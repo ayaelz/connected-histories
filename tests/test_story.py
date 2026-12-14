@@ -103,3 +103,9 @@ def test_a_context_sentence_with_a_figure_never_reaches_the_judge():
     assert not FIGURE_RE.search("Constantinople fell to the Ottomans in 1453.")
     assert not FIGURE_RE.search("Greek texts reached Toledo from 1100 to 1200 CE.")
     assert not FIGURE_RE.search("From 1100 to 1200, translators in Toledo turned Arabic texts into Latin.")
+
+
+def test_a_figure_no_check_reads_makes_a_sentence_uncertain():
+    from connected_histories.domain.story_checks import figures_in
+    assert [m.group(0) for _, m in figures_in("In 1990, 5,018,098 people moved; the 1790s; 500 BCE; 20.0 million km²")] \
+        == ["5,018,098", "20.0"]

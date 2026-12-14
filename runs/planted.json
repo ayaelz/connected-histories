@@ -1,33 +1,32 @@
 {
  "summary": {
   "checked_number": {
-   "mutants": 16,
-   "caught": 16,
-   "catch_rate": 1.0,
-   "verdicts": {
-    "contradicted": 16
-   }
-  },
-  "checked_name": {
    "mutants": 15,
    "caught": 15,
    "catch_rate": 1.0,
    "verdicts": {
+    "contradicted": 15
+   }
+  },
+  "checked_name": {
+   "mutants": 14,
+   "caught": 14,
+   "catch_rate": 1.0,
+   "verdicts": {
     "uncertain": 11,
-    "contradicted": 4
+    "contradicted": 3
    }
   },
   "unchecked_number": {
-   "mutants": 6,
-   "caught": 1,
-   "catch_rate": 0.167,
+   "mutants": 4,
+   "caught": 4,
+   "catch_rate": 1.0,
    "verdicts": {
-    "supported": 5,
-    "uncertain": 1
+    "uncertain": 4
    }
   }
  },
- "base_sentences": 28,
+ "base_sentences": 27,
  "rows": [
   {
    "error": "checked_name",
@@ -53,9 +52,9 @@
     "year": -500,
     "territory": "Achaemenid Empire"
    },
-   "got": "supported",
-   "caught": false,
-   "reason": "the largest state on the -500 map is Achaemenid Empire"
+   "got": "uncertain",
+   "caught": true,
+   "reason": "the largest state on the -500 map is Achaemenid Empire; but the sentence also states '8,946,022', which no check reads"
   },
   {
    "error": "checked_name",
@@ -81,9 +80,9 @@
     "year": 1279,
     "territory": "Great Khanate"
    },
-   "got": "supported",
-   "caught": false,
-   "reason": "the largest state on the 1279 map is Great Khanate"
+   "got": "uncertain",
+   "caught": true,
+   "reason": "the largest state on the 1279 map is Great Khanate; but the sentence also states '15,840,471', which no check reads"
   },
   {
    "error": "checked_name",
@@ -109,9 +108,9 @@
     "year": -200,
     "territory": "Xiongnu"
    },
-   "got": "supported",
-   "caught": false,
-   "reason": "the largest state on the -200 map is Xiongnu"
+   "got": "uncertain",
+   "caught": true,
+   "reason": "the largest state on the -200 map is Xiongnu; but the sentence also states '4,845,886', which no check reads"
   },
   {
    "error": "checked_name",
@@ -151,9 +150,9 @@
     "year": 1500,
     "territory": "Chagatai Khanate"
    },
-   "got": "supported",
-   "caught": false,
-   "reason": "the largest state on the 1500 map is Chagatai Khanate"
+   "got": "uncertain",
+   "caught": true,
+   "reason": "the largest state on the 1500 map is Chagatai Khanate; but the sentence also states '12,607,083', which no check reads"
   },
   {
    "error": "checked_number",
@@ -169,36 +168,6 @@
    "got": "contradicted",
    "caught": true,
    "reason": "COLDAT counts 47 present-day countries ruled by britain in 1900"
-  },
-  {
-   "error": "checked_number",
-   "origin": "agent:independence",
-   "kind": "colonial_count",
-   "original": "From 1971 to 1975, 14 colonial rule ended, with 6 under Portuguese administration, 5 under British, 1 under Dutch, 1 under French, and 1 under Spanish administration.",
-   "mutant": "From 1971 to 1975, 14 colonial rule ended, with 9 under Portuguese administration, 5 under British, 1 under Dutch, 1 under French, and 1 under Spanish administration.",
-   "value": {
-    "ruler": "portugal",
-    "year": 1971,
-    "count": 9.0
-   },
-   "got": "contradicted",
-   "caught": true,
-   "reason": "COLDAT counts 6 present-day countries ruled by portugal in 1971"
-  },
-  {
-   "error": "unchecked_number",
-   "origin": "agent:independence",
-   "kind": "colonial_count",
-   "original": "From 1971 to 1975, 14 colonial rule ended, with 6 under Portuguese administration, 5 under British, 1 under Dutch, 1 under French, and 1 under Spanish administration.",
-   "mutant": "From 1971 to 1975, 21 colonial rule ended, with 6 under Portuguese administration, 5 under British, 1 under Dutch, 1 under French, and 1 under Spanish administration.",
-   "value": {
-    "ruler": "portugal",
-    "year": 1971,
-    "count": 6
-   },
-   "got": "supported",
-   "caught": false,
-   "reason": "COLDAT counts 6 present-day countries ruled by portugal in 1971"
   },
   {
    "error": "checked_number",
@@ -390,21 +359,6 @@
    "reason": "COLDAT counts 54 present-day countries ruled by britain in 1914"
   },
   {
-   "error": "checked_name",
-   "origin": "case:t04",
-   "kind": "colonial_count",
-   "original": "In 1914 Britain ruled 54 present-day countries.",
-   "mutant": "In 1914 portugal ruled 54 present-day countries.",
-   "value": {
-    "ruler": "portugal",
-    "year": 1914,
-    "count": 54
-   },
-   "got": "contradicted",
-   "caught": true,
-   "reason": "COLDAT counts 6 present-day countries ruled by portugal in 1914"
-  },
-  {
    "error": "checked_number",
    "origin": "case:t07",
    "kind": "independence_count",
@@ -479,22 +433,6 @@
    "got": "uncertain",
    "caught": true,
    "reason": "Russian Federation to United States of America is not among the corridors kept for 2024"
-  },
-  {
-   "error": "unchecked_number",
-   "origin": "case:t14",
-   "kind": "migration_corridor",
-   "original": "In 2024, 11.3 million people born in Mexico lived in the United States.",
-   "mutant": "In 2024, 17.0 million people born in Mexico lived in the United States.",
-   "value": {
-    "from": "Mexico",
-    "to": "United States of America",
-    "year": 2024,
-    "people": 11300000
-   },
-   "got": "uncertain",
-   "caught": true,
-   "reason": "the tagged value does not match the sentence (people 11300000 not in the sentence), so the check would test a different claim"
   },
   {
    "error": "checked_name",
@@ -586,7 +524,7 @@
   }
  ],
  "meta": {
-  "finished": "2026-12-14T14:47:10+00:00",
+  "finished": "2026-12-14T14:49:02+00:00",
   "story_run_model": "qwen/qwen3-4b-2507"
  }
 }

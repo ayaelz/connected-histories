@@ -107,12 +107,74 @@ def mismatch(claim: Claim) -> str | None:
     return None
 
 
+FIGURE_RE = re.compile(r"(?<![\w.])(\d{1,3}(?:,\d{3})+|\d+(?:\.\d+)?)(?![\w])")
+FIGURE_UNIT_RE = re.compile(r"\s*(million|billion|km|square|people|%|percent)", re.I)
+# Words that mark a sentence about the end of rule, which colonial_count (rule in force in one year) cannot test.
+END_OF_RULE_RE = re.compile(r"\b(ended|ending|end of|independen|decoloni)", re.I)
+
+
+def figures_in(text: str) -> list[tuple[float, re.Match]]:
+    """Figures a reader takes as facts: every number of 10 or more in the sentence except years and decades ("in
+    1990", "the 1790s", "500 BCE"). A number with a unit ("20.0 million km²") or thousands separators is a figure."""
+    out = []
+    for m in FIGURE_RE.finditer(text):
+        token = m.group(1)
+        n = float(token.replace(",", ""))
+        unit = FIGURE_UNIT_RE.match(text, m.end(1))
+        word = unit.group(1).lower() if unit else ""
+        if n < 10 and not unit:
+            continue  # small counts that read as words ("the two largest")
+        if n.is_integer() and 100 <= n <= 2100 and "," not in token and not unit:
+            continue  # a year
+        out.append((n * {"million": 1e6, "billion": 1e9}.get(word, 1), m))
+    return out
+
+
+def _value_figures(v: dict) -> list[float]:
+    out = []
+    for x in v.values():
+        try:
+            out.append(abs(float(str(x).replace(",", ""))))
+        except (TypeError, ValueError):
+            continue
+    return out
+
+
+def _explained(claim: Claim, d: StoryData) -> list[float]:
+    """Figures the data confirms beyond the tagged value: the areas of the states a largest-state sentence names."""
+    if claim.kind is ClaimKind.LARGEST_STATE:
+        snap = max(y for y in d.map_years if y <= int(claim.value["year"]))
+        low = claim.text.casefold()
+        return [a for s, a in d.areas.get(snap, {}).items() if s.casefold() in low]
+    return []
+
+
+def unchecked_figures(claim: Claim, d: StoryData) -> list[str]:
+    """Figures in the sentence that no check reads. A sentence is only as checked as its least checked figure."""
+    if not isinstance(claim.value, dict):
+        return []
+    known = _value_figures(claim.value)
+    confirmed = _explained(claim, d)
+    return [m.group(0) for n, m in figures_in(claim.text)
+            if not any(n == k or (k and abs(n - k) / k <= 0.01) for k in known)
+            and not any(_close(n, c) for c in confirmed)]
+
+
 def check_story(claim: Claim, d: StoryData) -> CheckResult:
     try:
         why = mismatch(claim)
         if why:
             return CheckResult(claim, Verdict.UNCERTAIN, why)
-        return _check(claim, d)
+        if claim.kind is ClaimKind.COLONIAL_COUNT and END_OF_RULE_RE.search(claim.text):
+            return CheckResult(claim, Verdict.UNCERTAIN, "the sentence is about the end of colonial rule, which a "
+                               "colonial_count claim (rule in force in one year) cannot test; it needs independence_count")
+        result = _check(claim, d)
+        if result.verdict is Verdict.SUPPORTED:
+            rest = unchecked_figures(claim, d)
+            if rest:
+                return CheckResult(claim, Verdict.UNCERTAIN, result.reason + "; but the sentence also states "
+                                   + ", ".join(repr(x) for x in rest) + ", which no check reads", result.evidence)
+        return result
     except (TypeError, ValueError, KeyError, AttributeError):
         return CheckResult(claim, Verdict.UNCERTAIN, f"value not in the expected form for a {claim.kind.value} claim: {claim.value!r}")
 

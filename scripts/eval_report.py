@@ -9,7 +9,7 @@
 The bars, on human-reviewed cases only:
 - false-pass rate is 0: no wrong claim may come back "supported";
 - the offline sets (story and structured) match every expected verdict, since they involve no model.
-- planted errors in a figure or name the check reads are all caught (unchecked figures are reported, not gated).
+- every planted error is caught.
 The live set (relation, judged by a model) is reported but not gated here: it needs a model and varies by model.
 """
 from __future__ import annotations
@@ -22,7 +22,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 README = ROOT / "README.md"
 MARKERS = {"eval": ("<!-- eval:start -->", "<!-- eval:end -->"), "planted": ("<!-- planted:start -->", "<!-- planted:end -->")}
-GATED_ERRORS = ("checked_number", "checked_name")
+GATED_ERRORS = ("checked_number", "checked_name", "unchecked_number")
 ERROR_NAMES = {"checked_number": "A figure the check reads is changed", "checked_name": "A name the check reads is swapped",
                "unchecked_number": "A figure the check does not read is changed"}
 OFFLINE_SETS = {"story", "structured"}

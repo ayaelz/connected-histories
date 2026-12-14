@@ -24,7 +24,7 @@ jobs:
         run: PYTHONPATH=src python -m connected_histories eval --out runs/eval_offline.json
       - name: Planted errors in sentences the checker passed
         run: PYTHONPATH=src python -m connected_histories planted --out runs/planted.json
-      - name: Quality gate (false-pass rate 0, offline sets exact, planted errors in checked fields all caught)
+      - name: Quality gate (false-pass rate 0, offline sets exact, every planted error caught)
         run: python scripts/eval_report.py runs/eval_offline.json --planted runs/planted.json --gate --check-readme
       - name: Eval tables in the job summary
         if: always()
