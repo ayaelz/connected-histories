@@ -57,6 +57,8 @@ def _main(argv=None):
     n.add_argument("--recheck", action="store_true", help="check the sentences already in --out again, without writing new ones")
     pl = sub.add_parser("planted", help="plant known errors in sentences the checker passed; report how many are caught")
     pl.add_argument("--out", default=str(ROOT / "runs" / "planted.json"))
+    sc = sub.add_parser("scorecard", help="what each agent run produced and why its claims failed, from saved runs")
+    sc.add_argument("--out", default=str(ROOT / "runs" / "scorecard.json"))
     i = sub.add_parser("ideas", help="the agent reads each idea's Wikipedia article: origin, spread, events that shaped it and that it shaped; every item is checked")
     i.add_argument("--ideas", nargs="*", help="idea names (default: all 40)")
     i.add_argument("--out", default=str(ROOT / "runs" / "ideas.verified.json"))
@@ -162,6 +164,37 @@ def _main(argv=None):
         Path(a.out).write_text(json.dumps(result, ensure_ascii=False, indent=1), encoding="utf-8")
         for c in result["chapters"]:
             print(c["id"], dict(Counter(x.get("verdict") for x in c["sentences"])), c.get("error", ""))
+        print("->", a.out)
+    elif a.cmd == "scorecard":
+        from .services.scorecard import score
+        runs, rows = ROOT / "runs", []
+        read = lambda f: json.loads((runs / f).read_text(encoding="utf-8")) if (runs / f).exists() else None
+        if (story := read("story.verified.json")):
+            m = story.get("meta", {})
+            rows.append(score("Story captions (narrate)", m.get("model"), m.get("rechecked") or m.get("finished"),
+                              [s for c in story["chapters"] for s in c["sentences"]], "sentences"))
+        if (rel := read("religions.verified.json")):
+            m = rel.get("meta", {})
+            rows.append(score("How religions spread (religions)", m.get("model"), m.get("finished"),
+                              [{**s, "kind": "spread_step"} for r in rel["religions"] for s in r["steps"]], "steps"))
+        log = [json.loads(x) for x in (runs / "run_log.jsonl").read_text(encoding="utf-8").splitlines() if x.strip()]
+        logged = {x["anchor"] for x in log}  # only runs whose model is on record
+        sites = [c for f in sorted(runs.glob("whs-*.verified.json")) if f.name.split(".")[0] in logged
+                 for c in json.loads(f.read_text(encoding="utf-8"))]
+        if sites:
+            row = score("Links between World Heritage sites (run)", log[-1]["model"] if log else None,
+                        log[-1]["finished"] if log else None,
+                        [{"kind": r["claim"]["kind"], "verdict": r["verdict"], "reason": r["reason"]}
+                         for c in sites for r in c["results"]])
+            row["connections"] = len(sites)
+            row["connections_supported"] = sum(c["verdict"] == "supported" for c in sites)
+            row["sites"] = len({c["source_id"] for c in sites})
+            rows.append(row)
+        report = {"meta": {"finished": _now()}, "tasks": rows}
+        Path(a.out).write_text(json.dumps(report, ensure_ascii=False, indent=1), encoding="utf-8")
+        for r in rows:
+            print(f"{r['task']}: {r['items']} {r['unit']}, {r['supported']} supported, {r['wrong']} wrong, "
+                  f"{r['uncertain']} uncertain; {r['failure_modes']}")
         print("->", a.out)
     elif a.cmd == "planted":
         from .domain.story_checks import check_story
