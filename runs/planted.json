@@ -1,0 +1,592 @@
+{
+ "summary": {
+  "checked_number": {
+   "mutants": 16,
+   "caught": 16,
+   "catch_rate": 1.0,
+   "verdicts": {
+    "contradicted": 16
+   }
+  },
+  "checked_name": {
+   "mutants": 15,
+   "caught": 15,
+   "catch_rate": 1.0,
+   "verdicts": {
+    "uncertain": 11,
+    "contradicted": 4
+   }
+  },
+  "unchecked_number": {
+   "mutants": 6,
+   "caught": 1,
+   "catch_rate": 0.167,
+   "verdicts": {
+    "supported": 5,
+    "uncertain": 1
+   }
+  }
+ },
+ "base_sentences": 28,
+ "rows": [
+  {
+   "error": "checked_name",
+   "origin": "agent:empires",
+   "kind": "largest_state",
+   "original": "The Achaemenid Empire was the largest state in 500 BCE, covering 5,964,015 square kilometers.",
+   "mutant": "The Great Khanate was the largest state in 500 BCE, covering 5,964,015 square kilometers.",
+   "value": {
+    "year": -500,
+    "territory": "Great Khanate"
+   },
+   "got": "uncertain",
+   "caught": true,
+   "reason": "no state named 'Great Khanate' on the -500 map; the largest is Achaemenid Empire"
+  },
+  {
+   "error": "unchecked_number",
+   "origin": "agent:empires",
+   "kind": "largest_state",
+   "original": "The Achaemenid Empire was the largest state in 500 BCE, covering 5,964,015 square kilometers.",
+   "mutant": "The Achaemenid Empire was the largest state in 500 BCE, covering 8,946,022 square kilometers.",
+   "value": {
+    "year": -500,
+    "territory": "Achaemenid Empire"
+   },
+   "got": "supported",
+   "caught": false,
+   "reason": "the largest state on the -500 map is Achaemenid Empire"
+  },
+  {
+   "error": "checked_name",
+   "origin": "agent:empires",
+   "kind": "largest_state",
+   "original": "By 1279, the Great Khanate became the largest state, covering 10,560,314 square kilometers.",
+   "mutant": "By 1279, the Achaemenid Empire became the largest state, covering 10,560,314 square kilometers.",
+   "value": {
+    "year": 1279,
+    "territory": "Achaemenid Empire"
+   },
+   "got": "uncertain",
+   "caught": true,
+   "reason": "no state named 'Achaemenid Empire' on the 1279 map; the largest is Great Khanate"
+  },
+  {
+   "error": "unchecked_number",
+   "origin": "agent:empires",
+   "kind": "largest_state",
+   "original": "By 1279, the Great Khanate became the largest state, covering 10,560,314 square kilometers.",
+   "mutant": "By 1279, the Great Khanate became the largest state, covering 15,840,471 square kilometers.",
+   "value": {
+    "year": 1279,
+    "territory": "Great Khanate"
+   },
+   "got": "supported",
+   "caught": false,
+   "reason": "the largest state on the 1279 map is Great Khanate"
+  },
+  {
+   "error": "checked_name",
+   "origin": "agent:empires",
+   "kind": "largest_state",
+   "original": "The Xiongnu were the largest state in 200 BCE, with an area of 3,230,591 square kilometers.",
+   "mutant": "The Achaemenid Empire were the largest state in 200 BCE, with an area of 3,230,591 square kilometers.",
+   "value": {
+    "year": -200,
+    "territory": "Achaemenid Empire"
+   },
+   "got": "uncertain",
+   "caught": true,
+   "reason": "no state named 'Achaemenid Empire' on the -200 map; the largest is Xiongnu"
+  },
+  {
+   "error": "unchecked_number",
+   "origin": "agent:empires",
+   "kind": "largest_state",
+   "original": "The Xiongnu were the largest state in 200 BCE, with an area of 3,230,591 square kilometers.",
+   "mutant": "The Xiongnu were the largest state in 200 BCE, with an area of 4,845,886 square kilometers.",
+   "value": {
+    "year": -200,
+    "territory": "Xiongnu"
+   },
+   "got": "supported",
+   "caught": false,
+   "reason": "the largest state on the -200 map is Xiongnu"
+  },
+  {
+   "error": "checked_name",
+   "origin": "agent:empires",
+   "kind": "event_year",
+   "original": "Meanwhile, in 312 CE, the Battle of the Milvian Bridge occurred, a key event in the rise of the Roman Empire under Constantine.",
+   "mutant": "Meanwhile, in 312 CE, the Battle of the Nile occurred, a key event in the rise of the Roman Empire under Constantine.",
+   "value": {
+    "event": "Battle of the Nile",
+    "year": 312
+   },
+   "got": "contradicted",
+   "caught": true,
+   "reason": "Wikidata dates Battle of the Nile: 1798"
+  },
+  {
+   "error": "checked_name",
+   "origin": "agent:empires",
+   "kind": "largest_state",
+   "original": "By 1500, the Chagatai Khanate and the Ming Empire were the two largest states, each with 8,404,722 and 4,179,460 square kilometers respectively.",
+   "mutant": "By 1500, the Achaemenid Empire and the Ming Empire were the two largest states, each with 8,404,722 and 4,179,460 square kilometers respectively.",
+   "value": {
+    "year": 1500,
+    "territory": "Achaemenid Empire"
+   },
+   "got": "uncertain",
+   "caught": true,
+   "reason": "no state named 'Achaemenid Empire' on the 1500 map; the largest is Chagatai Khanate"
+  },
+  {
+   "error": "unchecked_number",
+   "origin": "agent:empires",
+   "kind": "largest_state",
+   "original": "By 1500, the Chagatai Khanate and the Ming Empire were the two largest states, each with 8,404,722 and 4,179,460 square kilometers respectively.",
+   "mutant": "By 1500, the Chagatai Khanate and the Ming Empire were the two largest states, each with 12,607,083 and 4,179,460 square kilometers respectively.",
+   "value": {
+    "year": 1500,
+    "territory": "Chagatai Khanate"
+   },
+   "got": "supported",
+   "caught": false,
+   "reason": "the largest state on the 1500 map is Chagatai Khanate"
+  },
+  {
+   "error": "checked_number",
+   "origin": "agent:colonial",
+   "kind": "colonial_count",
+   "original": "By 1900, the British Empire ruled 47 countries, the highest number among the eight European colonial powers.",
+   "mutant": "By 1900, the British Empire ruled 50 countries, the highest number among the eight European colonial powers.",
+   "value": {
+    "ruler": "Britain",
+    "year": 1900,
+    "count": 50.0
+   },
+   "got": "contradicted",
+   "caught": true,
+   "reason": "COLDAT counts 47 present-day countries ruled by britain in 1900"
+  },
+  {
+   "error": "checked_number",
+   "origin": "agent:independence",
+   "kind": "colonial_count",
+   "original": "From 1971 to 1975, 14 colonial rule ended, with 6 under Portuguese administration, 5 under British, 1 under Dutch, 1 under French, and 1 under Spanish administration.",
+   "mutant": "From 1971 to 1975, 14 colonial rule ended, with 9 under Portuguese administration, 5 under British, 1 under Dutch, 1 under French, and 1 under Spanish administration.",
+   "value": {
+    "ruler": "portugal",
+    "year": 1971,
+    "count": 9.0
+   },
+   "got": "contradicted",
+   "caught": true,
+   "reason": "COLDAT counts 6 present-day countries ruled by portugal in 1971"
+  },
+  {
+   "error": "unchecked_number",
+   "origin": "agent:independence",
+   "kind": "colonial_count",
+   "original": "From 1971 to 1975, 14 colonial rule ended, with 6 under Portuguese administration, 5 under British, 1 under Dutch, 1 under French, and 1 under Spanish administration.",
+   "mutant": "From 1971 to 1975, 21 colonial rule ended, with 6 under Portuguese administration, 5 under British, 1 under Dutch, 1 under French, and 1 under Spanish administration.",
+   "value": {
+    "ruler": "portugal",
+    "year": 1971,
+    "count": 6
+   },
+   "got": "supported",
+   "caught": false,
+   "reason": "COLDAT counts 6 present-day countries ruled by portugal in 1971"
+  },
+  {
+   "error": "checked_number",
+   "origin": "agent:migration",
+   "kind": "migration_corridor",
+   "original": "In 1990, 5,018,098 people migrated from the Russian Federation to Ukraine.",
+   "mutant": "In 1990, 6,523,527 people migrated from the Russian Federation to Ukraine.",
+   "value": {
+    "from": "Russian Federation",
+    "to": "Ukraine",
+    "year": 1990,
+    "people": 6523527
+   },
+   "got": "contradicted",
+   "caught": true,
+   "reason": "the UN counts 5,018,098 people born in Russian Federation living in Ukraine in 1990"
+  },
+  {
+   "error": "checked_name",
+   "origin": "agent:migration",
+   "kind": "migration_corridor",
+   "original": "In 1990, 5,018,098 people migrated from the Russian Federation to Ukraine.",
+   "mutant": "In 1990, 5,018,098 people migrated from the Mexico to Ukraine.",
+   "value": {
+    "from": "Mexico",
+    "to": "Ukraine",
+    "year": 1990,
+    "people": 5018098
+   },
+   "got": "uncertain",
+   "caught": true,
+   "reason": "Mexico to Ukraine is not among the corridors kept for 1990"
+  },
+  {
+   "error": "checked_number",
+   "origin": "agent:migration",
+   "kind": "migration_corridor",
+   "original": "By 2024, 11,279,561 people migrated from Mexico to the United States of America.",
+   "mutant": "By 2024, 14,663,429 people migrated from Mexico to the United States of America.",
+   "value": {
+    "from": "Mexico",
+    "to": "United States of America",
+    "year": 2024,
+    "people": 14663429
+   },
+   "got": "contradicted",
+   "caught": true,
+   "reason": "the UN counts 11,279,561 people born in Mexico living in United States of America in 2024"
+  },
+  {
+   "error": "checked_name",
+   "origin": "agent:migration",
+   "kind": "migration_corridor",
+   "original": "By 2024, 11,279,561 people migrated from Mexico to the United States of America.",
+   "mutant": "By 2024, 11,279,561 people migrated from Russian Federation to the United States of America.",
+   "value": {
+    "from": "Russian Federation",
+    "to": "United States of America",
+    "year": 2024,
+    "people": 11279561
+   },
+   "got": "uncertain",
+   "caught": true,
+   "reason": "Russian Federation to United States of America is not among the corridors kept for 2024"
+  },
+  {
+   "error": "checked_number",
+   "origin": "agent:migration",
+   "kind": "migration_corridor",
+   "original": "In 2020, 3,375,095 people migrated from the Russian Federation to Ukraine.",
+   "mutant": "In 2020, 4,387,624 people migrated from the Russian Federation to Ukraine.",
+   "value": {
+    "from": "Russian Federation",
+    "to": "Ukraine",
+    "year": 2020,
+    "people": 4387624
+   },
+   "got": "contradicted",
+   "caught": true,
+   "reason": "the UN counts 3,330,586 people born in Russian Federation living in Ukraine in 2020"
+  },
+  {
+   "error": "checked_name",
+   "origin": "agent:migration",
+   "kind": "migration_corridor",
+   "original": "In 2020, 3,375,095 people migrated from the Russian Federation to Ukraine.",
+   "mutant": "In 2020, 3,375,095 people migrated from the Mexico to Ukraine.",
+   "value": {
+    "from": "Mexico",
+    "to": "Ukraine",
+    "year": 2020,
+    "people": 3375095
+   },
+   "got": "uncertain",
+   "caught": true,
+   "reason": "Mexico to Ukraine is not among the corridors kept for 2020"
+  },
+  {
+   "error": "checked_number",
+   "origin": "agent:migration",
+   "kind": "migration_corridor",
+   "original": "From 1990 to 2024, the largest migration corridor between India and the United Arab Emirates saw 2,731,583 people move from India to the United Arab Emirates in 2015.",
+   "mutant": "From 1990 to 2024, the largest migration corridor between India and the United Arab Emirates saw 3,551,058 people move from India to the United Arab Emirates in 2015.",
+   "value": {
+    "from": "India",
+    "to": "United Arab Emirates",
+    "year": 2015,
+    "people": 3551058
+   },
+   "got": "contradicted",
+   "caught": true,
+   "reason": "the UN counts 2,731,583 people born in India living in United Arab Emirates in 2015"
+  },
+  {
+   "error": "checked_name",
+   "origin": "agent:migration",
+   "kind": "migration_corridor",
+   "original": "From 1990 to 2024, the largest migration corridor between India and the United Arab Emirates saw 2,731,583 people move from India to the United Arab Emirates in 2015.",
+   "mutant": "From 1990 to 2024, the largest migration corridor between Russian Federation and the United Arab Emirates saw 2,731,583 people move from India to the United Arab Emirates in 2015.",
+   "value": {
+    "from": "Russian Federation",
+    "to": "United Arab Emirates",
+    "year": 2015,
+    "people": 2731583
+   },
+   "got": "uncertain",
+   "caught": true,
+   "reason": "Russian Federation to United Arab Emirates is not among the corridors kept for 2015"
+  },
+  {
+   "error": "checked_number",
+   "origin": "agent:migration",
+   "kind": "migration_corridor",
+   "original": "Meanwhile, in 2020, the Syrian Arab Republic saw 3,830,526 people migrate to Türkiye.",
+   "mutant": "Meanwhile, in 2020, the Syrian Arab Republic saw 4,979,684 people migrate to Türkiye.",
+   "value": {
+    "from": "Syrian Arab Republic",
+    "to": "Türkiye",
+    "year": 2020,
+    "people": 4979684
+   },
+   "got": "contradicted",
+   "caught": true,
+   "reason": "the UN counts 3,830,526 people born in Syrian Arab Republic living in Türkiye in 2020"
+  },
+  {
+   "error": "checked_name",
+   "origin": "agent:migration",
+   "kind": "migration_corridor",
+   "original": "Meanwhile, in 2020, the Syrian Arab Republic saw 3,830,526 people migrate to Türkiye.",
+   "mutant": "Meanwhile, in 2020, the Russian Federation saw 3,830,526 people migrate to Türkiye.",
+   "value": {
+    "from": "Russian Federation",
+    "to": "Türkiye",
+    "year": 2020,
+    "people": 3830526
+   },
+   "got": "uncertain",
+   "caught": true,
+   "reason": "Russian Federation to Türkiye is not among the corridors kept for 2020"
+  },
+  {
+   "error": "checked_name",
+   "origin": "case:t01",
+   "kind": "largest_state",
+   "original": "In 1279 the Great Khanate was the largest state on the map.",
+   "mutant": "In 1279 the Achaemenid Empire was the largest state on the map.",
+   "value": {
+    "year": 1279,
+    "territory": "Achaemenid Empire"
+   },
+   "got": "uncertain",
+   "caught": true,
+   "reason": "no state named 'Achaemenid Empire' on the 1279 map; the largest is Great Khanate"
+  },
+  {
+   "error": "checked_number",
+   "origin": "case:t04",
+   "kind": "colonial_count",
+   "original": "In 1914 Britain ruled 54 present-day countries.",
+   "mutant": "In 1914 Britain ruled 57 present-day countries.",
+   "value": {
+    "ruler": "Britain",
+    "year": 1914,
+    "count": 57.0
+   },
+   "got": "contradicted",
+   "caught": true,
+   "reason": "COLDAT counts 54 present-day countries ruled by britain in 1914"
+  },
+  {
+   "error": "checked_name",
+   "origin": "case:t04",
+   "kind": "colonial_count",
+   "original": "In 1914 Britain ruled 54 present-day countries.",
+   "mutant": "In 1914 portugal ruled 54 present-day countries.",
+   "value": {
+    "ruler": "portugal",
+    "year": 1914,
+    "count": 54
+   },
+   "got": "contradicted",
+   "caught": true,
+   "reason": "COLDAT counts 6 present-day countries ruled by portugal in 1914"
+  },
+  {
+   "error": "checked_number",
+   "origin": "case:t07",
+   "kind": "independence_count",
+   "original": "Colonial rule ended over 44 present-day countries in the 1960s.",
+   "mutant": "Colonial rule ended over 47 present-day countries in the 1960s.",
+   "value": {
+    "start": 1960,
+    "end": 1969,
+    "count": 47.0
+   },
+   "got": "contradicted",
+   "caught": true,
+   "reason": "COLDAT dates the end of colonial rule over 44 countries in 1960–1969"
+  },
+  {
+   "error": "checked_number",
+   "origin": "case:t09",
+   "kind": "slave_flow",
+   "original": "670,772 people taken from West Central Africa were recorded arriving in Southeast Brazil.",
+   "mutant": "872,004 people taken from West Central Africa were recorded arriving in Southeast Brazil.",
+   "value": {
+    "from": "West Central Africa and St. Helena",
+    "to": "Southeast Brazil",
+    "arrived": 872004
+   },
+   "got": "contradicted",
+   "caught": true,
+   "reason": "the voyage records document 670,772 arrivals"
+  },
+  {
+   "error": "checked_number",
+   "origin": "case:t10",
+   "kind": "slave_flow",
+   "original": "About 700,000 people taken from West Central Africa were recorded arriving in Southeast Brazil.",
+   "mutant": "About 910,000 people taken from West Central Africa were recorded arriving in Southeast Brazil.",
+   "value": {
+    "from": "West Central Africa",
+    "to": "Southeast Brazil",
+    "arrived": 910000
+   },
+   "got": "contradicted",
+   "caught": true,
+   "reason": "the voyage records document 670,772 arrivals"
+  },
+  {
+   "error": "checked_number",
+   "origin": "case:t13",
+   "kind": "slave_total",
+   "original": "The 1790s had the most documented arrivals, about 510,000.",
+   "mutant": "The 1790s had the most documented arrivals, about 663,000.",
+   "value": {
+    "start": 1790,
+    "end": 1790,
+    "arrived": 663000
+   },
+   "got": "contradicted",
+   "caught": true,
+   "reason": "the voyage records document 509,931 arrivals in the decades 1790–1790"
+  },
+  {
+   "error": "checked_name",
+   "origin": "case:t14",
+   "kind": "migration_corridor",
+   "original": "In 2024, 11.3 million people born in Mexico lived in the United States.",
+   "mutant": "In 2024, 11.3 million people born in Russian Federation lived in the United States.",
+   "value": {
+    "from": "Russian Federation",
+    "to": "United States of America",
+    "year": 2024,
+    "people": 11300000
+   },
+   "got": "uncertain",
+   "caught": true,
+   "reason": "Russian Federation to United States of America is not among the corridors kept for 2024"
+  },
+  {
+   "error": "unchecked_number",
+   "origin": "case:t14",
+   "kind": "migration_corridor",
+   "original": "In 2024, 11.3 million people born in Mexico lived in the United States.",
+   "mutant": "In 2024, 17.0 million people born in Mexico lived in the United States.",
+   "value": {
+    "from": "Mexico",
+    "to": "United States of America",
+    "year": 2024,
+    "people": 11300000
+   },
+   "got": "uncertain",
+   "caught": true,
+   "reason": "the tagged value does not match the sentence (people 11300000 not in the sentence), so the check would test a different claim"
+  },
+  {
+   "error": "checked_name",
+   "origin": "case:t27",
+   "kind": "event_year",
+   "original": "Meanwhile, the Battle of the Nile was fought in 1798.",
+   "mutant": "Meanwhile, the Battle of the Milvian Bridge was fought in 1798.",
+   "value": {
+    "event": "Battle of the Milvian Bridge",
+    "year": 1798
+   },
+   "got": "contradicted",
+   "caught": true,
+   "reason": "Wikidata dates Battle of the Milvian Bridge: 312"
+  },
+  {
+   "error": "checked_name",
+   "origin": "case:t29",
+   "kind": "event_year",
+   "original": "The Battle of Marathon took place in 490 BCE.",
+   "mutant": "The Battle of the Milvian Bridge took place in 490 BCE.",
+   "value": {
+    "event": "Battle of the Milvian Bridge",
+    "year": -490
+   },
+   "got": "contradicted",
+   "caught": true,
+   "reason": "Wikidata dates Battle of the Milvian Bridge: 312"
+  },
+  {
+   "error": "checked_number",
+   "origin": "case:t30",
+   "kind": "thinkers_active",
+   "original": "In the 1600s, 320 thinkers were active on the map.",
+   "mutant": "In the 1600s, 323 thinkers were active on the map.",
+   "value": {
+    "century": 1600,
+    "count": 323.0
+   },
+   "got": "contradicted",
+   "caught": true,
+   "reason": "320 thinkers are active in 1600–1699 on the map"
+  },
+  {
+   "error": "checked_number",
+   "origin": "case:t31",
+   "kind": "named_as_influence",
+   "original": "Thinkers active in the 1600s named René Descartes as an influence 10 times.",
+   "mutant": "Thinkers active in the 1600s named René Descartes as an influence 13 times.",
+   "value": {
+    "century": 1600,
+    "thinker": "René Descartes",
+    "times": 13.0
+   },
+   "got": "contradicted",
+   "caught": true,
+   "reason": "thinkers active in 1600–1699 name René Descartes as an influence 10 times"
+  },
+  {
+   "error": "checked_number",
+   "origin": "case:t33",
+   "kind": "influence_between",
+   "original": "In the 1900s, thinkers born in France named thinkers born in Germany as influences 77 times.",
+   "mutant": "In the 1900s, thinkers born in France named thinkers born in Germany as influences 80 times.",
+   "value": {
+    "century": 1900,
+    "from": "Germany",
+    "to": "France",
+    "influences": 80.0
+   },
+   "got": "contradicted",
+   "caught": true,
+   "reason": "thinkers born in France and active in 1900–1999 name thinkers born in Germany as influences 77 times"
+  },
+  {
+   "error": "checked_number",
+   "origin": "case:t35",
+   "kind": "idea_thinkers",
+   "original": "In the 800s, 17 thinkers on the map carried Islam.",
+   "mutant": "In the 800s, 20 thinkers on the map carried Islam.",
+   "value": {
+    "century": 800,
+    "idea": "Islam",
+    "count": 20.0
+   },
+   "got": "contradicted",
+   "caught": true,
+   "reason": "17 thinkers carrying Islam are active in 800–899"
+  }
+ ],
+ "meta": {
+  "finished": "2026-12-14T14:47:10+00:00",
+  "story_run_model": "qwen/qwen3-4b-2507"
+ }
+}

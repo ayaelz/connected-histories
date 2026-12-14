@@ -55,6 +55,8 @@ def _main(argv=None):
     n.add_argument("--chapters", nargs="*", help="chapter ids (default: all)")
     n.add_argument("--out", default=str(ROOT / "runs" / "story.verified.json"))
     n.add_argument("--recheck", action="store_true", help="check the sentences already in --out again, without writing new ones")
+    pl = sub.add_parser("planted", help="plant known errors in sentences the checker passed; report how many are caught")
+    pl.add_argument("--out", default=str(ROOT / "runs" / "planted.json"))
     i = sub.add_parser("ideas", help="the agent reads each idea's Wikipedia article: origin, spread, events that shaped it and that it shaped; every item is checked")
     i.add_argument("--ideas", nargs="*", help="idea names (default: all 40)")
     i.add_argument("--out", default=str(ROOT / "runs" / "ideas.verified.json"))
@@ -160,6 +162,21 @@ def _main(argv=None):
         Path(a.out).write_text(json.dumps(result, ensure_ascii=False, indent=1), encoding="utf-8")
         for c in result["chapters"]:
             print(c["id"], dict(Counter(x.get("verdict") for x in c["sentences"])), c.get("error", ""))
+        print("->", a.out)
+    elif a.cmd == "planted":
+        from .domain.story_checks import check_story
+        from .services.planted import run_planted
+        data = load_story_data(ROOT / "data")
+        story = json.loads((ROOT / "runs" / "story.verified.json").read_text(encoding="utf-8"))
+        base = [{**s, "origin": f"agent:{c['id']}"} for c in story["chapters"] for s in c["sentences"]
+                if s["verdict"] == "supported" and isinstance(s.get("value"), dict)]
+        base += [{**c["claim"], "origin": f"case:{c['id']}"} for c in load_cases(ROOT / "evals" / "story_cases.jsonl")
+                 if c["reviewed"] and c["expected"] == "supported" and isinstance(c["claim"].get("value"), dict)]
+        report = run_planted(base, lambda claim: check_story(claim, data))
+        report["meta"] = {"finished": _now(), "story_run_model": story.get("meta", {}).get("model")}
+        Path(a.out).write_text(json.dumps(report, ensure_ascii=False, indent=1), encoding="utf-8")
+        for k, s in report["summary"].items():
+            print(f"{k:17} {s['caught']}/{s['mutants']} caught  {s['verdicts']}")
         print("->", a.out)
     elif a.cmd == "eval":
         cases = load_cases(ROOT / "evals" / "structured_cases.jsonl") + load_cases(ROOT / "evals" / "story_cases.jsonl")
