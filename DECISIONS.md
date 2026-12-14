@@ -334,6 +334,9 @@ The writer tagged four "from 1946 to 1950 … rule ended" sentences as colonial_
 ### D72. The writer's prompt fits the model's context window (agent, from the failed ideas chapter)
 An earlier ideas chapter came back empty: its prompt was longer than the local model's context window. The ideas chapter is gone (D63), but the colonial chapter's prompt (about 5,300 tokens, plus room for the answer) is past an 8K window too. The story writer now estimates the prompt's size against `CH_CONTEXT_TOKENS` (8192 for local models, no limit otherwise) and, when it does not fit, sends every other item of the longest fact list until it does. Every sentence is still checked against the full data; the run records what was left out under the chapter's `notes`. `narrate --recheck` drops chapters the story no longer has.
 
+### D73. A second judge from another model family, and both must agree (Aya: gpt-oss-20b on Hugging Face)
+With `--second-judge` (on `eval --live` and `narrate`), context sentences go to a panel: the local judge and gpt-oss-20b on Hugging Face (`CH_JUDGE2_PROVIDER`, `CH_JUDGE2_MODEL`). A verdict stands only when both reach it and both quotes are found in the cited source; a disagreement is *uncertain*, naming both verdicts. Every pair is kept, and the live eval reports agreement, Cohen's kappa, and the false-pass and false-alarm rates of each judge alone and of the panel. Free on the Hugging Face tier; responses are cached, so a rerun costs nothing.
+
 ## Open
 
 - Extend the relation cases to about 50, including more multi-place claims.
