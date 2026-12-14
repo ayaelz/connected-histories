@@ -186,14 +186,46 @@ matches what the sentence says (a sentence about how many countries gained indep
 Answer with JSON only: [{"text": sentence, "kind": kind, "value": value}, ...]"""
 
 
+# The model's context window in tokens (LM Studio loads small models with 4096 or 8192). 0 means no limit.
+CONTEXT_TOKENS = int(os.environ.get("CH_CONTEXT_TOKENS", "8192" if PROVIDER == "local" else "0"))
+CHARS_PER_TOKEN = 3  # a cautious estimate for JSON with names and numbers
+
+
+def fit_facts(facts: dict, max_chars: int) -> tuple[dict, list[str]]:
+    """Shrink a chapter's facts until their JSON fits in max_chars: the longest list keeps every other item, again
+    and again. Every remaining fact is still checked against the full data, so trimming only narrows what the writer
+    can say. Returns the facts and a note per list that was shortened."""
+    facts = dict(facts)
+    notes: dict[str, tuple[int, int]] = {}
+    while len(json.dumps(facts, ensure_ascii=False)) > max_chars:
+        lists = [k for k, v in facts.items() if isinstance(v, list) and len(v) > 2]
+        if not lists:
+            break
+        k = max(lists, key=lambda k: len(json.dumps(facts[k], ensure_ascii=False)))
+        before = notes.get(k, (len(facts[k]), 0))[0]
+        facts[k] = facts[k][::2]
+        notes[k] = (before, len(facts[k]))
+    return facts, [f"{k}: {n} of {total} items sent to fit the model's context" for k, (total, n) in notes.items()]
+
+
 class LLMStoryWriter:
-    def __init__(self, chat_fn=None):
+    def __init__(self, chat_fn=None, context_tokens: int | None = None):
         self._chat = chat_fn or chat
+        self._context = CONTEXT_TOKENS if context_tokens is None else context_tokens
+        self.notes: list[str] = []  # what the last write had to leave out
 
     def write(self, chapter: dict) -> list[dict]:
+        max_tokens = 2500
+        facts, self.notes = chapter["facts"], []
+        if self._context:
+            # room for the answer (local reasoning models get twice the tokens, see chat()) and the fixed parts
+            answer = max_tokens * (2 if PROVIDER == "local" else 1)
+            fixed = len(STORY_SYSTEM) + len(chapter["title"]) + len(chapter["intro"]) + len(json.dumps(chapter["articles"])) + 80
+            room = (self._context - answer) * CHARS_PER_TOKEN - fixed
+            facts, self.notes = fit_facts(facts, max(room, 0))
         user = json.dumps({"chapter": chapter["title"], "intro": chapter["intro"], "articles": chapter["articles"],
-                           "FACTS": chapter["facts"]}, ensure_ascii=False)
-        out = parse_json(self._chat(STORY_SYSTEM, user, max_tokens=2500))
+                           "FACTS": facts}, ensure_ascii=False)
+        out = parse_json(self._chat(STORY_SYSTEM, user, max_tokens=max_tokens))
         return [x for x in out if isinstance(x, dict) and x.get("text")] if isinstance(out, list) else []
 
 

@@ -331,6 +331,9 @@ The writer tagged four "from 1946 to 1950 … rule ended" sentences as colonial_
 ### D71. An agent scorecard next to the checker's eval (Aya, from the Refine review plan)
 `python -m connected_histories scorecard` reads the verdicts saved with each run and reports, per task and model, how many claims were supported, wrong or uncertain, and why the rest fell short (failure modes read from the checker's reasons: wrong claim kind, malformed value, quote not found in the source, and so on). The README table is generated from it, so the agent's numbers cannot drift from the runs. Site runs count only where the model is on record in `runs/run_log.jsonl`.
 
+### D72. The writer's prompt fits the model's context window (agent, from the failed ideas chapter)
+An earlier ideas chapter came back empty: its prompt was longer than the local model's context window. The ideas chapter is gone (D63), but the colonial chapter's prompt (about 5,300 tokens, plus room for the answer) is past an 8K window too. The story writer now estimates the prompt's size against `CH_CONTEXT_TOKENS` (8192 for local models, no limit otherwise) and, when it does not fit, sends every other item of the longest fact list until it does. Every sentence is still checked against the full data; the run records what was left out under the chapter's `notes`. `narrate --recheck` drops chapters the story no longer has.
+
 ## Open
 
 - Extend the relation cases to about 50, including more multi-place claims.

@@ -58,3 +58,23 @@ def test_local_provider_uses_base_url_without_a_key(monkeypatch, tmp_path):
     seen = []
     llm.chat("s", "u", post=lambda url, body, headers: seen.append((url, headers)) or {"choices": [{"message": {"content": "ok"}}]})
     assert seen == [("http://localhost:1234/v1/chat/completions", {})]
+
+
+def test_fit_facts_halves_the_longest_list_until_the_facts_fit():
+    import json
+    from connected_histories.adapters.llm import fit_facts
+    facts = {"by_decade": [{"decade": d, "n": d * 7} for d in range(1500, 1900, 10)], "summary": {"total": 1}}
+    small, notes = fit_facts(facts, 600)
+    assert len(json.dumps(small)) <= 600 and small["summary"] == {"total": 1}
+    assert small["by_decade"][0] == facts["by_decade"][0] and len(small["by_decade"]) < 40
+    assert notes == [f"by_decade: {len(small['by_decade'])} of 40 items sent to fit the model's context"]
+    assert fit_facts(facts, 10**6) == (facts, [])
+
+
+def test_story_writer_stays_inside_the_context_window():
+    from connected_histories.adapters.llm import LLMStoryWriter
+    chapter = {"title": "t", "intro": "i", "articles": [], "facts": {"rows": list(range(5000))}}
+    sizes = []
+    w = LLMStoryWriter(chat_fn=lambda s, u, max_tokens: sizes.append(len(s) + len(u)) or "[]", context_tokens=4096)
+    w.write(chapter)
+    assert sizes[0] <= (4096 - 2500) * 3 and w.notes

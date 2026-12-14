@@ -60,7 +60,9 @@ def narrate(chapters: list[dict], writer, verifier: StoryVerifier) -> list[dict]
             r = verifier.check(claim, ch)
             sentences.append({"text": claim.text, "kind": claim.kind.value, "value": claim.value, "verdict": r.verdict.value,
                               "reason": r.reason, "evidence": [{"source": e.source, "quote": e.quote} for e in r.evidence]})
-        out.append({"id": ch["id"], "sentences": sentences, **({"error": error} if error else {})})
+        notes = list(getattr(writer, "notes", []) or [])
+        out.append({"id": ch["id"], "sentences": sentences, **({"error": error} if error else {}),
+                    **({"notes": notes} if notes else {})})
     return out
 
 
@@ -70,6 +72,8 @@ def recheck(doc: dict, chapters: list[dict], verifier: StoryVerifier) -> list[di
     out = []
     for c in doc["chapters"]:
         ch = by_id.get(c["id"])
+        if ch is None:
+            continue  # a chapter the story no longer has (the ideas chapter was removed, D63)
         sentences = []
         for s in c["sentences"]:
             claim = claim_from_dict({"text": s["text"], "kind": s["kind"], "place_ids": [], "value": s["value"]})
