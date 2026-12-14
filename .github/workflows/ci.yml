@@ -1,0 +1,47 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  python:
+    name: Tests, architecture and offline eval
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install "pytest>=8"
+      - name: Unit, service, contract and architecture tests
+        run: python -m pytest -q
+      - name: Offline eval (no model, no network)
+        run: PYTHONPATH=src python -m connected_histories eval --out runs/eval_offline.json
+      - name: Quality gate (false-pass rate 0, offline sets exact)
+        run: python scripts/eval_report.py runs/eval_offline.json --gate --check-readme
+      - name: Eval table in the job summary
+        if: always()
+        run: python scripts/eval_report.py runs/eval_offline.json --markdown >> "$GITHUB_STEP_SUMMARY"
+
+  viewer:
+    name: Viewer tests, types and build
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: viewer
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: viewer/package-lock.json
+      - run: npm ci
+      - run: npm run build
+      - run: npm test
+      - run: npm run typecheck
