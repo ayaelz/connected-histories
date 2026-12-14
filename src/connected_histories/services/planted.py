@@ -16,6 +16,7 @@ from collections import Counter
 from typing import Callable, Iterable
 
 from ..domain.models import CheckResult, claim_from_dict
+from ..domain.story_checks import figures_in
 
 CHECKED_NUMBER_FIELDS = ("count", "people", "arrived", "times", "influences")
 CHECKED_NAME_FIELDS = ("territory", "ruler", "from", "to", "thinker", "influencer", "event", "idea")
@@ -88,18 +89,11 @@ def mutate(sentence: dict, names: dict[tuple[str, str], list[str]]) -> Iterable[
             break
 
     checked = _value_numbers(value)
-    for m in NUMBER_RE.finditer(text):
-        n = _as_number(m.group(1))
-        if n >= 10 and not _covered(n, checked) and not _is_year_like(n, text, m):
-            t = text[: m.start(1)] + _format_like(m.group(1), n * 1.5) + text[m.end(1):]
+    for n, m in figures_in(text):
+        if not _covered(n, checked):
+            t = text[: m.start(1)] + _format_like(m.group(1), float(m.group(1).replace(",", "")) * 1.5) + text[m.end(1):]
             yield "unchecked_number", {"text": t, "kind": kind, "value": value}
             break
-
-
-def _is_year_like(n: float, text: str, m: re.Match) -> bool:
-    """A year (or decade) is context, not a figure: "in 1990", "the 1790s", "500 BCE"."""
-    after = text[m.end(1): m.end(1) + 5]
-    return n.is_integer() and 100 <= n <= 2100 and "," not in m.group(1) and not re.match(r"\s*(million|billion|km|square|people|%)", after)
 
 
 def name_pool(sentences: list[dict]) -> dict[tuple[str, str], list[str]]:
@@ -114,6 +108,8 @@ def name_pool(sentences: list[dict]) -> dict[tuple[str, str], list[str]]:
 
 def run_planted(base: list[dict], check: Callable) -> dict:
     """base: supported sentences, each {text, kind, value, origin}. check: claim -> CheckResult, the story checker."""
+    # only sentences the current checker passes: a mutant of a sentence it already rejects measures nothing
+    base = [s for s in base if check(claim_from_dict({**s, "place_ids": []})).verdict.value == "supported"]
     names = name_pool(base)
     rows = []
     for s in base:

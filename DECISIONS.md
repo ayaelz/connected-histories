@@ -317,6 +317,17 @@ The world map's borders cannot show this: at world scale the West Bank is a few 
 ### D16. License: GPL-3.0 (Aya, 2026-12-14)
 The project stays free to use. The border maps are GPL-3.0, so a repository that ships the derived border data should be GPL-3.0 too. The CShapes borders (`data/cshapes.json`) are CC BY-NC-SA 4.0: they may be shared with credit, not used commercially, and derived data keeps that license. The repository is GPL-3.0 (`LICENSE`); the README lists every source and its terms. Raw downloads are not committed.
 
+## 2026-12-14
+
+### D68. Plant errors in the sentences the checker passed (Aya, from the Refine review plan)
+`python -m connected_histories planted` takes every sentence the current checker passes (the agent's story run and the reviewed story cases), plants one error per type (a checked figure changed, a checked name swapped, an unchecked figure changed) and counts how many come back *supported*. The first run caught 16/16 and 15/15 of the first two types but only 1/6 of the third: a wrong area for the largest state passed.
+
+### D69. Every figure in a sentence must be confirmed (agent, from the planted errors)
+A supported sentence that states a figure no check reads is now *uncertain*, naming the figure. Years and decades are context, not figures. The area of a state a largest-state sentence names is confirmed against the map (within 5%). After the change all planted errors are caught, and CI gates on it.
+
+### D70. A sentence about the end of rule cannot be a colonial_count claim (agent, from rechecking the story run)
+The writer tagged four "from 1946 to 1950 … rule ended" sentences as colonial_count (rule in force in one year), so the check tested a claim the sentences did not make and called them *contradicted*. Their figures were right when tested as independence_count. Such sentences are now *uncertain*, with the kind they need. The README no longer says the model miscounted colonies. New cases t37 to t40 cover both rules and wait for review.
+
 ## Open
 
 - Extend the relation cases to about 50, including more multi-place claims.

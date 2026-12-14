@@ -13,14 +13,14 @@
         }
       },
       "all_including_unreviewed": {
-        "cases": 36,
+        "cases": 40,
         "exact_match": 1.0,
         "false_pass_rate": 0.0,
         "false_alarm_rate": 0.0,
         "confusion": {
-          "supported->supported": 16,
+          "supported->supported": 18,
           "contradicted->contradicted": 10,
-          "uncertain->uncertain": 10
+          "uncertain->uncertain": 12
         }
       }
     },
@@ -945,10 +945,42 @@
       "expected": "contradicted",
       "got": "contradicted",
       "reason": "17 thinkers carrying Islam are active in 800–899"
+    },
+    {
+      "id": "t37",
+      "set": "story",
+      "reviewed": false,
+      "expected": "supported",
+      "got": "supported",
+      "reason": "the largest state on the 1279 map is Great Khanate"
+    },
+    {
+      "id": "t38",
+      "set": "story",
+      "reviewed": false,
+      "expected": "uncertain",
+      "got": "uncertain",
+      "reason": "the largest state on the 1279 map is Great Khanate; but the sentence also states '15,840,471', which no check reads"
+    },
+    {
+      "id": "t39",
+      "set": "story",
+      "reviewed": false,
+      "expected": "uncertain",
+      "got": "uncertain",
+      "reason": "the sentence is about the end of colonial rule, which a colonial_count claim (rule in force in one year) cannot test; it needs independence_count"
+    },
+    {
+      "id": "t40",
+      "set": "story",
+      "reviewed": false,
+      "expected": "supported",
+      "got": "supported",
+      "reason": "COLDAT dates the end of colonial rule by britain over 8 countries in 1946–1950"
     }
   ],
   "meta": {
-    "finished": "2026-12-14T14:47:44+00:00",
+    "finished": "2026-12-14T14:49:12+00:00",
     "live": false
   }
 }

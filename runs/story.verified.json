@@ -2,7 +2,8 @@
  "meta": {
   "provider": "local",
   "model": "qwen/qwen3-4b-2507",
-  "finished": "2026-12-06T19:41:22+00:00"
+  "finished": "2026-12-06T19:41:22+00:00",
+  "rechecked": "2026-12-14T14:48:57+00:00"
  },
  "chapters": [
   {
@@ -171,14 +172,9 @@
       "year": 1946,
       "count": 8
      },
-     "verdict": "contradicted",
-     "reason": "COLDAT counts 55 present-day countries ruled by britain in 1946",
-     "evidence": [
-      {
-       "source": "COLDAT (Becker 2019), Harvard Dataverse doi:10.7910/DVN/T9SDEW, CC0",
-       "quote": "britain ruled 55 present-day countries in 1946"
-      }
-     ]
+     "verdict": "uncertain",
+     "reason": "the sentence is about the end of colonial rule, which a colonial_count claim (rule in force in one year) cannot test; it needs independence_count",
+     "evidence": []
     },
     {
      "text": "From 1951 to 1955, 5 colonial rule ended, with 3 under French administration and 2 under British administration.",
@@ -188,14 +184,9 @@
       "year": 1951,
       "count": 3
      },
-     "verdict": "contradicted",
-     "reason": "COLDAT counts 24 present-day countries ruled by france in 1951",
-     "evidence": [
-      {
-       "source": "COLDAT (Becker 2019), Harvard Dataverse doi:10.7910/DVN/T9SDEW, CC0",
-       "quote": "france ruled 24 present-day countries in 1951"
-      }
-     ]
+     "verdict": "uncertain",
+     "reason": "the sentence is about the end of colonial rule, which a colonial_count claim (rule in force in one year) cannot test; it needs independence_count",
+     "evidence": []
     },
     {
      "text": "From 1956 to 1960, 23 colonial rule ended, with 17 under French administration, 5 under British, and 1 under Belgian administration.",
@@ -205,14 +196,9 @@
       "year": 1956,
       "count": 17
      },
-     "verdict": "contradicted",
-     "reason": "COLDAT counts 21 present-day countries ruled by france in 1956",
-     "evidence": [
-      {
-       "source": "COLDAT (Becker 2019), Harvard Dataverse doi:10.7910/DVN/T9SDEW, CC0",
-       "quote": "france ruled 21 present-day countries in 1956"
-      }
-     ]
+     "verdict": "uncertain",
+     "reason": "the sentence is about the end of colonial rule, which a colonial_count claim (rule in force in one year) cannot test; it needs independence_count",
+     "evidence": []
     },
     {
      "text": "From 1961 to 1965, 17 colonial rule ended, with 13 under British administration, 1 under Dutch, 1 under French, and 2 under Belgian administration.",
@@ -222,14 +208,9 @@
       "year": 1961,
       "count": 13
      },
-     "verdict": "contradicted",
-     "reason": "COLDAT counts 41 present-day countries ruled by britain in 1961",
-     "evidence": [
-      {
-       "source": "COLDAT (Becker 2019), Harvard Dataverse doi:10.7910/DVN/T9SDEW, CC0",
-       "quote": "britain ruled 41 present-day countries in 1961"
-      }
-     ]
+     "verdict": "uncertain",
+     "reason": "the sentence is about the end of colonial rule, which a colonial_count claim (rule in force in one year) cannot test; it needs independence_count",
+     "evidence": []
     },
     {
      "text": "From 1971 to 1975, 14 colonial rule ended, with 6 under Portuguese administration, 5 under British, 1 under Dutch, 1 under French, and 1 under Spanish administration.",
@@ -239,14 +220,9 @@
       "year": 1971,
       "count": 6
      },
-     "verdict": "supported",
-     "reason": "COLDAT counts 6 present-day countries ruled by portugal in 1971",
-     "evidence": [
-      {
-       "source": "COLDAT (Becker 2019), Harvard Dataverse doi:10.7910/DVN/T9SDEW, CC0",
-       "quote": "portugal ruled 6 present-day countries in 1971"
-      }
-     ]
+     "verdict": "uncertain",
+     "reason": "the sentence is about the end of colonial rule, which a colonial_count claim (rule in force in one year) cannot test; it needs independence_count",
+     "evidence": []
     },
     {
      "text": "meanwhile_elsewhere: Meanwhile, in 1945, the USSR had 21.8 million km² on the map, and the United States had 9.3 million km², while the Potsdam Conference and Battle of Berlin occurred.",
