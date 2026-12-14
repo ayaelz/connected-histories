@@ -1,7 +1,8 @@
 """The structured eval set doubles as a regression test for the checker rules."""
 from pathlib import Path
 from connected_histories.adapters.json_repo import JsonPlaceRepository
-from connected_histories.services.evaluate import load_cases, run_eval
+from connected_histories.adapters.cases import load_cases
+from connected_histories.services.evaluate import run_eval
 from connected_histories.adapters.colonial import load_colonial_rule
 from connected_histories.adapters.map_names import load_map_names
 from fakes import FixedEvidence

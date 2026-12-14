@@ -6,7 +6,7 @@ Wikipedia articles, under the same rule as elsewhere: its quote must be found wo
 """
 from __future__ import annotations
 
-from ..adapters.serialize import claim_from_dict
+from ..domain.models import claim_from_dict
 from ..domain.models import CheckResult, Claim, ClaimKind, Verdict
 from ..domain.story_checks import StoryData, check_story
 from .verify import quote_is_grounded

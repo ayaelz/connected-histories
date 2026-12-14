@@ -148,3 +148,15 @@ def aggregate(verdicts: list[Verdict]) -> Verdict:
     if Verdict.UNSUPPORTED in verdicts:
         return Verdict.UNSUPPORTED
     return Verdict.UNCERTAIN
+
+
+def claim_from_dict(d: dict) -> Claim:
+    """Read a claim from plain data (a model's answer, an eval case, a saved run).
+    A model can invent a claim kind; such a claim is kept as "other", so the checker marks it uncertain and the
+    original kind stays visible in its text."""
+    try:
+        kind = ClaimKind(d["kind"])
+    except ValueError:
+        kind = ClaimKind.OTHER
+    text = d["text"] if kind is not ClaimKind.OTHER or str(d["text"]).startswith(str(d["kind"])) else f'{d["kind"]}: {d["text"]}'
+    return Claim(text=text, kind=kind, place_ids=tuple(d["place_ids"]), value=d.get("value"))

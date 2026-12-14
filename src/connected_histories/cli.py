@@ -19,7 +19,8 @@ from .adapters.wikipedia import WikipediaSummaries
 from .adapters.colonial import load_colonial_rule
 from .adapters.map_names import load_map_names
 from .adapters.story_data import load_story_data
-from .services.evaluate import load_cases, run_eval
+from .adapters.cases import load_cases
+from .services.evaluate import run_eval
 from .services.propose import ProposeConnections
 from .services.verify import Verifier
 

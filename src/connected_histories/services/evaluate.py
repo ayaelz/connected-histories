@@ -4,18 +4,11 @@ The number that matters most is the false-pass rate: how often a wrong claim com
 Cases carry a "reviewed" flag; only human-reviewed labels count toward the headline numbers."""
 from __future__ import annotations
 
-import json
 from collections import Counter
-from pathlib import Path
 
-from ..adapters.serialize import claim_from_dict
-from ..domain.models import Verdict
+from ..domain.models import Verdict, claim_from_dict
 from ..ports import ClaimJudge, EvidenceSource, PlaceRepository
 from .verify import Verifier
-
-
-def load_cases(path: str | Path) -> list[dict]:
-    return [json.loads(line) for line in Path(path).read_text(encoding="utf-8").splitlines() if line.strip()]
 
 
 class _NoJudge:
@@ -55,4 +48,4 @@ def _summary(rows: list[dict]) -> dict:
             "all_including_unreviewed": stats(rows)}
 
 
-__all__ = ["load_cases", "run_eval", "Verdict"]
+__all__ = ["run_eval", "Verdict"]

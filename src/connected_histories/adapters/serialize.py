@@ -1,7 +1,7 @@
 """JSON <-> domain objects. Kept out of the domain so the model stays free of I/O formats."""
 from __future__ import annotations
 
-from ..domain.models import Claim, ClaimKind, Connection, Place, VerifiedConnection
+from ..domain.models import Claim, Connection, Place, VerifiedConnection, claim_from_dict  # noqa: F401 (re-exported)
 
 
 def place_from_dict(d: dict) -> Place:
@@ -14,16 +14,6 @@ def place_from_dict(d: dict) -> Place:
                  polities=tuple(tuple(r) for r in d.get("polities") or ()),
                  country_iso=tuple(d.get("country_iso") or ()), list=d.get("list"))
 
-
-def claim_from_dict(d: dict) -> Claim:
-    """A model can invent a claim kind; such a claim is kept as "other", so the checker marks it uncertain and the
-    original kind stays visible in its text."""
-    try:
-        kind = ClaimKind(d["kind"])
-    except ValueError:
-        kind = ClaimKind.OTHER
-    text = d["text"] if kind is not ClaimKind.OTHER or str(d["text"]).startswith(str(d["kind"])) else f'{d["kind"]}: {d["text"]}'
-    return Claim(text=text, kind=kind, place_ids=tuple(d["place_ids"]), value=d.get("value"))
 
 
 def claim_to_dict(c: Claim) -> dict:
