@@ -133,6 +133,10 @@ PYTHONPATH=src python -m connected_histories religions
 
 # 5. relation eval with the live judge
 PYTHONPATH=src python -m connected_histories eval --live --out runs/eval_live.json
+#    with a second judge from another model family (gpt-oss-20b on Hugging Face by default; needs HF_TOKEN):
+#    a verdict stands only when both judges reach it with quotes found in the source; agreement and each judge's
+#    rates go in the "panel" block of the output
+PYTHONPATH=src python -m connected_histories eval --live --second-judge --out runs/eval_live.json
 
 # 6. site connections (the earlier task, shown on the Evaluation tab)
 PYTHONPATH=src python -m connected_histories run whs-602 whs-114 whs-356 whs-91 whs-252

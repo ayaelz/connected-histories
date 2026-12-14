@@ -51,10 +51,12 @@ def _main(argv=None):
     v = sub.add_parser("verify"); v.add_argument("file"); v.add_argument("--out")
     r = sub.add_parser("run"); r.add_argument("anchors", nargs="+"); r.add_argument("-k", type=int, default=12)
     e = sub.add_parser("eval"); e.add_argument("--live", action="store_true"); e.add_argument("--out")
+    e.add_argument("--second-judge", action="store_true", help="with --live: a panel of two judges that must agree")
     n = sub.add_parser("narrate", help="the agent writes each chapter's captions; every sentence is checked")
     n.add_argument("--chapters", nargs="*", help="chapter ids (default: all)")
     n.add_argument("--out", default=str(ROOT / "runs" / "story.verified.json"))
     n.add_argument("--recheck", action="store_true", help="check the sentences already in --out again, without writing new ones")
+    n.add_argument("--second-judge", action="store_true", help="context sentences go to a panel of two judges that must agree")
     pl = sub.add_parser("planted", help="plant known errors in sentences the checker passed; report how many are caught")
     pl.add_argument("--out", default=str(ROOT / "runs" / "planted.json"))
     sc = sub.add_parser("scorecard", help="what each agent run produced and why its claims failed, from saved runs")
@@ -147,7 +149,9 @@ def _main(argv=None):
         from .services.narrate import StoryVerifier, narrate, recheck
         story = json.loads((ROOT / "data" / "story.json").read_text(encoding="utf-8"))
         chapters = [c for c in story["chapters"] if not a.chapters or c["id"] in a.chapters]
-        verifier = StoryVerifier(load_story_data(ROOT / "data"), WikipediaSummaries(ROOT / ".cache" / "wikipedia-text"), LLMJudge())
+        panel = _panel() if a.second_judge else None
+        verifier = StoryVerifier(load_story_data(ROOT / "data"), WikipediaSummaries(ROOT / ".cache" / "wikipedia-text"),
+                                 panel or LLMJudge())
         if a.recheck:  # same sentences, current checks; the writer's model and time are kept
             old = json.loads(Path(a.out).read_text(encoding="utf-8"))
             result = {"meta": {**old.get("meta", {}), "rechecked": _now()}, "chapters": recheck(old, story["chapters"], verifier)}
@@ -160,6 +164,10 @@ def _main(argv=None):
                 order = [c["id"] for c in story["chapters"]]
                 kept = {c["id"]: c for c in old.get("chapters", []) if c["id"] not in new}
                 result["chapters"] = [x for x in ({**kept, **new}.get(i) for i in order) if x]
+        if panel:
+            from .services.panel import panel_report
+            result["meta"]["second_judge"] = panel.names[1]
+            result["panel"] = panel_report(panel.records, panel.names)
         Path(a.out).parent.mkdir(exist_ok=True)
         Path(a.out).write_text(json.dumps(result, ensure_ascii=False, indent=1), encoding="utf-8")
         for c in result["chapters"]:
@@ -213,11 +221,12 @@ def _main(argv=None):
         print("->", a.out)
     elif a.cmd == "eval":
         cases = load_cases(ROOT / "evals" / "structured_cases.jsonl") + load_cases(ROOT / "evals" / "story_cases.jsonl")
-        judge = None
+        judge = panel = None
         if a.live:
             from .adapters.llm import LLMJudge
             cases += load_cases(ROOT / "evals" / "relation_cases.jsonl")
-            judge = LLMJudge()
+            judge = panel = _panel() if a.second_judge else None
+            judge = judge or LLMJudge()
         report = run_eval(cases, repo, WikipediaSummaries(ROOT / ".cache" / "wikipedia-text"), judge,
                           load_colonial_rule(ROOT / "data" / "colonial_rule.json"),
                           load_map_names(ROOT / "data" / "borders.json", ROOT / "data" / "polities.json"),
@@ -225,9 +234,22 @@ def _main(argv=None):
         if a.live:
             from .adapters.llm import MODEL, PROVIDER
             report["meta"] = {"provider": PROVIDER, "model": MODEL, "finished": _now(), "live": True}
+            if panel:
+                from .services.panel import panel_report
+                expected = {c["claim"]["text"]: c["expected"] for c in cases if c["set"] == "relation" and c.get("reviewed")}
+                report["panel"] = panel_report(panel.records, panel.names, expected)
+                report["meta"]["second_judge"] = panel.names[1]
         else:
             report["meta"] = {"finished": _now(), "live": False}
         _write(report, a.out)
+
+
+def _panel():
+    """The first judge (CH_PROVIDER, CH_MODEL) and a second from another model family (CH_JUDGE2_*)."""
+    from .adapters.llm import JUDGE2_MODEL, JUDGE2_PROVIDER, MODEL, LLMJudge, chat_with
+    from .services.panel import PanelJudge
+    names = (MODEL.split("/")[-1], JUDGE2_MODEL.split("/")[-1])
+    return PanelJudge(LLMJudge(name=names[0]), LLMJudge(chat_with(JUDGE2_PROVIDER, JUDGE2_MODEL), name=names[1]), names)
 
 
 def _now() -> str:

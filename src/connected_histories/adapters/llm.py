@@ -5,6 +5,7 @@ Transports, picked with CH_PROVIDER:
   local      any OpenAI-compatible server on your machine, e.g. Ollama or LM Studio (CH_BASE_URL, no key).
   anthropic  Anthropic Messages API (needs ANTHROPIC_API_KEY).
 CH_MODEL sets the model id. Every response is cached on disk by request, so a rerun costs nothing.
+A second judge (--second-judge) uses CH_JUDGE2_PROVIDER and CH_JUDGE2_MODEL, by default gpt-oss-20b on Hugging Face.
 """
 from __future__ import annotations
 
@@ -23,6 +24,8 @@ PROVIDER = os.environ.get("CH_PROVIDER", "hf")
 DEFAULT_MODELS = {"hf": "openai/gpt-oss-20b", "local": "qwen3:8b", "anthropic": "claude-sonnet-5-5"}
 BASE_URLS = {"hf": "https://router.huggingface.co/v1", "local": os.environ.get("CH_BASE_URL", "http://localhost:11434/v1")}
 MODEL = os.environ.get("CH_MODEL", DEFAULT_MODELS.get(PROVIDER, ""))
+JUDGE2_PROVIDER = os.environ.get("CH_JUDGE2_PROVIDER", "hf")
+JUDGE2_MODEL = os.environ.get("CH_JUDGE2_MODEL", DEFAULT_MODELS.get(JUDGE2_PROVIDER, ""))
 CACHE = Path(os.environ.get("CH_CACHE", Path(__file__).resolve().parents[3] / ".cache" / "llm"))
 # claim kinds for linking places; the story's kinds are offered only to the story writer
 KINDS = ", ".join(k.value for k in ClaimKind if not k.story)
@@ -49,8 +52,10 @@ def _post(url: str, body: dict, headers: dict) -> dict:
         raise ModelUnavailable(f"could not reach {url} ({e.reason}). For CH_PROVIDER=local, start the model server first.") from None
 
 
-def chat(system: str, user: str, max_tokens: int = 4000, post=_post) -> str:
+def chat(system: str, user: str, max_tokens: int = 4000, post=_post, provider: str | None = None,
+         model: str | None = None) -> str:
     """One system + user turn; returns the text. Cached by provider, model and messages."""
+    PROVIDER, MODEL = provider or globals()["PROVIDER"], model or globals()["MODEL"]
     key = hashlib.sha256(json.dumps([PROVIDER, MODEL, system, user, max_tokens]).encode()).hexdigest()
     hit = CACHE / f"{key}.txt"
     if hit.exists():
@@ -143,9 +148,17 @@ but cannot settle it). For supported or contradicted, copy the exact sentence yo
 its source into "source". Answer with JSON only: {"verdict","quote","source","reason"}"""
 
 
+def chat_with(provider: str, model: str):
+    """chat() bound to another provider and model, e.g. for a second judge."""
+    def bound(system: str, user: str, max_tokens: int = 4000, post=_post) -> str:
+        return chat(system, user, max_tokens, post, provider=provider, model=model)
+    return bound
+
+
 class LLMJudge:
-    def __init__(self, chat_fn=None):
+    def __init__(self, chat_fn=None, name: str | None = None):
         self._chat = chat_fn or chat
+        self.name = name or MODEL
 
     def judge(self, claim: Claim, evidence: list[Evidence]) -> Judgment:
         user = json.dumps({"claim": claim.text,
