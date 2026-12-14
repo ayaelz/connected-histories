@@ -24,11 +24,13 @@ jobs:
         run: PYTHONPATH=src python -m connected_histories eval --out runs/eval_offline.json
       - name: Planted errors in sentences the checker passed
         run: PYTHONPATH=src python -m connected_histories planted --out runs/planted.json
+      - name: Agent scorecard from the saved runs
+        run: PYTHONPATH=src python -m connected_histories scorecard --out runs/scorecard.json
       - name: Quality gate (false-pass rate 0, offline sets exact, every planted error caught)
-        run: python scripts/eval_report.py runs/eval_offline.json --planted runs/planted.json --gate --check-readme
+        run: python scripts/eval_report.py runs/eval_offline.json --planted runs/planted.json --scorecard runs/scorecard.json --gate --check-readme
       - name: Eval tables in the job summary
         if: always()
-        run: python scripts/eval_report.py runs/eval_offline.json --planted runs/planted.json --markdown >> "$GITHUB_STEP_SUMMARY"
+        run: python scripts/eval_report.py runs/eval_offline.json --planted runs/planted.json --scorecard runs/scorecard.json --markdown >> "$GITHUB_STEP_SUMMARY"
 
   viewer:
     name: Viewer tests, types and build

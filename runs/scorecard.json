@@ -1,0 +1,145 @@
+{
+ "meta": {
+  "finished": "2026-12-14T14:51:04+00:00"
+ },
+ "tasks": [
+  {
+   "task": "Story captions (narrate)",
+   "model": "qwen/qwen3-4b-2507",
+   "finished": "2026-12-14T14:48:57+00:00",
+   "unit": "sentences",
+   "items": 21,
+   "supported": 11,
+   "wrong": 0,
+   "uncertain": 10,
+   "supported_rate": 0.524,
+   "wrong_rate": 0.0,
+   "by_kind": {
+    "colonial_count": {
+     "supported": 1,
+     "uncertain": 5
+    },
+    "event_year": {
+     "supported": 1
+    },
+    "largest_state": {
+     "supported": 4,
+     "uncertain": 1
+    },
+    "migration_corridor": {
+     "supported": 5
+    },
+    "other": {
+     "uncertain": 1
+    },
+    "relation": {
+     "uncertain": 1
+    },
+    "slave_flow": {
+     "uncertain": 2
+    }
+   },
+   "failure_modes": {
+    "wrong claim kind": 7,
+    "value does not match sentence": 2,
+    "name not in the data": 1
+   }
+  },
+  {
+   "task": "How religions spread (religions)",
+   "model": "qwen/qwen3-4b-2507",
+   "finished": "2026-12-12T16:15:42+00:00",
+   "unit": "steps",
+   "items": 231,
+   "supported": 175,
+   "wrong": 0,
+   "uncertain": 56,
+   "supported_rate": 0.758,
+   "wrong_rate": 0.0,
+   "by_kind": {
+    "spread_step": {
+     "uncertain": 56,
+     "supported": 175
+    }
+   },
+   "failure_modes": {
+    "quote does not back the claim": 45,
+    "quote not found in the source": 11
+   }
+  },
+  {
+   "task": "Links between World Heritage sites (run)",
+   "model": "qwen/qwen3-4b-2507",
+   "finished": "2026-12-06T09:52:03+00:00",
+   "unit": "claims",
+   "items": 595,
+   "supported": 178,
+   "wrong": 228,
+   "uncertain": 189,
+   "supported_rate": 0.299,
+   "wrong_rate": 0.383,
+   "by_kind": {
+    "category": {
+     "supported": 44,
+     "contradicted": 3,
+     "uncertain": 1
+    },
+    "country": {
+     "supported": 35,
+     "contradicted": 18
+    },
+    "criterion": {
+     "uncertain": 5,
+     "supported": 5
+    },
+    "distance_km": {
+     "contradicted": 18,
+     "unsupported": 2
+    },
+    "inscribed_year": {
+     "contradicted": 20,
+     "supported": 8,
+     "uncertain": 1
+    },
+    "list": {
+     "supported": 4,
+     "unsupported": 1
+    },
+    "other": {
+     "uncertain": 4
+    },
+    "polity": {
+     "supported": 52,
+     "uncertain": 162,
+     "contradicted": 3
+    },
+    "relation": {
+     "unsupported": 142,
+     "supported": 15,
+     "contradicted": 4,
+     "uncertain": 14
+    },
+    "ruled_from": {
+     "uncertain": 2
+    },
+    "start_year": {
+     "supported": 15,
+     "unsupported": 15,
+     "contradicted": 2
+    }
+   },
+   "failure_modes": {
+    "malformed value": 161,
+    "source does not back it": 160,
+    "contradicted by the data or source": 68,
+    "quote not found in the source": 14,
+    "uncertain, other reason": 8,
+    "wrong claim kind": 4,
+    "name not in the data": 2
+   },
+   "connections": 145,
+   "connections_supported": 3,
+   "sites": 30
+  }
+ ]
+}

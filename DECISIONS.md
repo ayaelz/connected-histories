@@ -328,6 +328,9 @@ A supported sentence that states a figure no check reads is now *uncertain*, nam
 ### D70. A sentence about the end of rule cannot be a colonial_count claim (agent, from rechecking the story run)
 The writer tagged four "from 1946 to 1950 … rule ended" sentences as colonial_count (rule in force in one year), so the check tested a claim the sentences did not make and called them *contradicted*. Their figures were right when tested as independence_count. Such sentences are now *uncertain*, with the kind they need. The README no longer says the model miscounted colonies. New cases t37 to t40 cover both rules and wait for review.
 
+### D71. An agent scorecard next to the checker's eval (Aya, from the Refine review plan)
+`python -m connected_histories scorecard` reads the verdicts saved with each run and reports, per task and model, how many claims were supported, wrong or uncertain, and why the rest fell short (failure modes read from the checker's reasons: wrong claim kind, malformed value, quote not found in the source, and so on). The README table is generated from it, so the agent's numbers cannot drift from the runs. Site runs count only where the model is on record in `runs/run_log.jsonl`.
+
 ## Open
 
 - Extend the relation cases to about 50, including more multi-place claims.
