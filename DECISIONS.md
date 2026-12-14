@@ -314,11 +314,10 @@ The world map's borders cannot show this: at world scale the West Bank is a few 
 - **Where it shows:** hover on the map, the Here card, the country's panel (spans and ICOW's earlier rulers), and a time-deck lane counting the territories each year.
 - **Soviet rule** is drawn under this name, not as colonial rule, because whether the Soviet republics were colonies is disputed; ICOW codes their 1991 independence as independence from Russia/USSR.
 
-### D16. License (open)
-The border maps are GPL-3.0, so a repository that ships the derived border data should be GPL-3.0 too. The CShapes borders (`data/cshapes.json`) are CC BY-NC-SA 4.0: they may be shared with credit, not used commercially, and derived data keeps that license.
+### D16. License: GPL-3.0 (Aya, 2026-12-14)
+The project stays free to use. The border maps are GPL-3.0, so a repository that ships the derived border data should be GPL-3.0 too. The CShapes borders (`data/cshapes.json`) are CC BY-NC-SA 4.0: they may be shared with credit, not used commercially, and derived data keeps that license. The repository is GPL-3.0 (`LICENSE`); the README lists every source and its terms. Raw downloads are not committed.
 
 ## Open
 
 - Extend the relation cases to about 50, including more multi-place claims.
-- Confirm the license (D16).
 - Intangible heritage countries come from Wikidata and do not always match the submitting states (see `DATA_NOTES.md`, couscous).

@@ -118,8 +118,26 @@ python analysis/regimes.py                # -> data/regimes.json
 python analysis/story.py                  # -> data/story.json
 ```
 
-## License note
+## License and data credits
 
-The border maps come from [historical-basemaps](https://github.com/aourednik/historical-basemaps) by André Ourednik, licensed GPL-3.0. `data/borders.json` and the border timelines in `data/places.json` are derived from them, so a repository that ships those files should be GPL-3.0 as well. Wikidata content is CC0. The UNESCO files are published by the World Heritage Centre under its own terms of use. The yearly borders come from [CShapes 2.0](https://icr.ethz.ch/data/cshapes/) (Schvitz et al. 2022, ETH Zurich), licensed CC BY-NC-SA 4.0, so `data/cshapes.json` may be shared with credit for non-commercial use only. COLDAT is CC0; the UN migrant stock tables are CC BY 3.0 IGO; the SlaveVoyages data asks for citation and is fetched rather than stored.
+The code and the data in this repository are licensed under the [GNU General Public License v3.0](LICENSE). Everything here is free to use, share and change. The GPL is chosen because the historical border maps it builds on are GPL-3.0, and a repository that ships data derived from them must use the same license.
+
+One file carries an extra condition: `data/cshapes.json` comes from CShapes 2.0 (CC BY-NC-SA 4.0), so it may be shared with credit and under the same terms, **for non-commercial use only**. Fetched raw files (`raw/`) are not in the repository; the scripts under "Rebuild the data" download them from their publishers.
+
+| Source | Used for | License or terms |
+| --- | --- | --- |
+| [historical-basemaps](https://github.com/aourednik/historical-basemaps) (André Ourednik) | Borders before 1886, territories followed across maps | GPL-3.0 |
+| [CShapes 2.0](https://icr.ethz.ch/data/cshapes/) (Schvitz et al. 2022, ETH Zurich) | Yearly borders 1886-2019 | CC BY-NC-SA 4.0, non-commercial |
+| [COLDAT](https://doi.org/10.7910/DVN/T9SDEW) (Becker 2019) | Colonial rule | CC0 |
+| [ICOW Colonial History](https://www.paulhensel.org/icowcol.html) (Hensel) | Ottoman, Russian, Japanese, US and other rule | Free to use with citation |
+| [SlaveVoyages](https://www.slavevoyages.org/) | Transatlantic slave trade | Citation requested; fetched, not stored |
+| [UN DESA International Migrant Stock](https://www.un.org/development/desa/pd/content/international-migrant-stock) | Migration since 1990 | CC BY 3.0 IGO |
+| [V-Dem Regimes of the World via Our World in Data](https://ourworldindata.org/grapher/political-regime) | Political system | CC BY 4.0 |
+| [World Religion Project](https://correlatesofwar.org/data-sets/world-religion-data/) (Maoz and Henderson) | Religion by state | Free to use with citation |
+| [Wikidata](https://www.wikidata.org/) | Heritage places, events, thinkers, art movements, settlements | CC0 |
+| Wikipedia, via the MediaWiki API and [DBpedia](https://www.dbpedia.org/) | Evidence for the judge, art influences | CC BY-SA |
+| [Natural Earth](https://www.naturalearthdata.com/) | Country outlines, disputed areas | Public domain |
+| [OCHA oPt via HDX](https://data.humdata.org/) | Oslo areas, settlements, barrier | CC BY and CC BY-IGO |
+| [UNESCO World Heritage Centre](https://whc.unesco.org/) | World Heritage list and States Parties | UNESCO terms of use; raw files not stored |
 
 See `DECISIONS.md` for what was decided and why, and `DATA_NOTES.md` for known limits of the data.
