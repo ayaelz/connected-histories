@@ -3,7 +3,7 @@
   "provider": "local",
   "model": "qwen/qwen3-4b-2507",
   "finished": "2026-12-06T19:41:22+00:00",
-  "rechecked": "2026-12-14T14:48:57+00:00"
+  "rechecked": "2026-12-14T14:52:31+00:00"
  },
  "chapters": [
   {
@@ -336,11 +336,6 @@
      ]
     }
    ]
-  },
-  {
-   "id": "ideas",
-   "sentences": [],
-   "error": "ModelUnavailable: HTTP 400 from http://localhost:1234/v1/chat/completions: request refused. Provider says: {\"error\":\"The number of tokens to keep from the initial prompt is greater than the context length. Try to load the model with a larger context length, or provide a shorter input\"}"
   }
  ]
 }
