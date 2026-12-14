@@ -1,0 +1,12 @@
+[project]
+name = "connected-histories"
+version = "0.1.0"
+description = "Agent-proposed connections between heritage places, checked claim by claim against sources"
+requires-python = ">=3.11"
+dependencies = []          # standard library only; pandas is needed just for scripts/build_data.py
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "pandas>=2"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

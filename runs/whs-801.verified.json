@@ -1,0 +1,402 @@
+[
+  {
+    "source_id": "whs-801",
+    "target_id": "whs-1808",
+    "theme": "Transboundary pastoral and migratory practices",
+    "summary": "Both sites reflect migratory landscapes tied to pastoralist movements of Bantu and West African cereal farmers, with shared historical polities and ecological zones. The Boma-Badingilo Migratory Landscape (South Sudan) and Lake Turkana National Parks (Kenya) are linked through shared ancestral pastoralist traditions of Bantu and West African cereal farmers, evident in the polity records from -3000 to 1500 CE.",
+    "claims": [
+      {
+        "text": "shared polity: Bantu, West African cereal farmers",
+        "kind": "polity",
+        "place_ids": [
+          "whs-801",
+          "whs-1808"
+        ],
+        "value": "Bantu, West African cereal farmers"
+      },
+      {
+        "text": "shared polity period: -3000 to 1500",
+        "kind": "polity",
+        "place_ids": [
+          "whs-801",
+          "whs-1808"
+        ],
+        "value": "-3000 to 1500"
+      },
+      {
+        "text": "relation: pastoral migration patterns of Bantu and West African cereal farmers",
+        "kind": "relation",
+        "place_ids": [
+          "whs-801",
+          "whs-1808"
+        ],
+        "value": "pastoral migration patterns of Bantu and West African cereal farmers"
+      }
+    ],
+    "verdict": "unsupported",
+    "results": [
+      {
+        "claim": {
+          "text": "shared polity: Bantu, West African cereal farmers",
+          "kind": "polity",
+          "place_ids": [
+            "whs-801",
+            "whs-1808"
+          ],
+          "value": "Bantu, West African cereal farmers"
+        },
+        "verdict": "uncertain",
+        "reason": "Lake Turkana National Parks: value not in the expected form for a polity claim: 'Bantu, West African cereal farmers'; Boma-Badingilo Migratory Landscape: value not in the expected form for a polity claim: 'Bantu, West African cereal farmers'",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "shared polity period: -3000 to 1500",
+          "kind": "polity",
+          "place_ids": [
+            "whs-801",
+            "whs-1808"
+          ],
+          "value": "-3000 to 1500"
+        },
+        "verdict": "uncertain",
+        "reason": "Lake Turkana National Parks: value not in the expected form for a polity claim: '-3000 to 1500'; Boma-Badingilo Migratory Landscape: value not in the expected form for a polity claim: '-3000 to 1500'",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "relation: pastoral migration patterns of Bantu and West African cereal farmers",
+          "kind": "relation",
+          "place_ids": [
+            "whs-801",
+            "whs-1808"
+          ],
+          "value": "pastoral migration patterns of Bantu and West African cereal farmers"
+        },
+        "verdict": "unsupported",
+        "reason": "The provided evidence discusses the Boma–Badingilo Migratory Landscape and the seasonal movement of antelope, but it does not mention pastoral migration patterns of Bantu or West African cereal farmers. Therefore, the claim is not addressed by the evidence.",
+        "evidence": []
+      }
+    ]
+  },
+  {
+    "source_id": "whs-801",
+    "target_id": "whs-1641",
+    "theme": "Shared cultural and religious traditions of Oromo and Bantu peoples",
+    "summary": "Both sites reflect cultural landscapes shaped by Oromo and Bantu migrations. Lake Turkana (Kenya) and The Gedeo Cultural Landscape (Ethiopia) share historical polities including Oromo and Bantu presence, with Oromo influence evident from 1530 onward, and Bantu presence from -3000 onward.",
+    "claims": [
+      {
+        "text": "shared polity: Oromo, Bantu",
+        "kind": "polity",
+        "place_ids": [
+          "whs-801",
+          "whs-1641"
+        ],
+        "value": "Oromo, Bantu"
+      },
+      {
+        "text": "Oromo polity period: 1530 to 1650",
+        "kind": "polity",
+        "place_ids": [
+          "whs-801",
+          "whs-1641"
+        ],
+        "value": "1530 to 1650"
+      },
+      {
+        "text": "relation: Oromo and Bantu cultural influence through migration and settlement patterns",
+        "kind": "relation",
+        "place_ids": [
+          "whs-801",
+          "whs-1641"
+        ],
+        "value": "Oromo and Bantu cultural influence through migration and settlement patterns"
+      }
+    ],
+    "verdict": "unsupported",
+    "results": [
+      {
+        "claim": {
+          "text": "shared polity: Oromo, Bantu",
+          "kind": "polity",
+          "place_ids": [
+            "whs-801",
+            "whs-1641"
+          ],
+          "value": "Oromo, Bantu"
+        },
+        "verdict": "uncertain",
+        "reason": "Lake Turkana National Parks: value not in the expected form for a polity claim: 'Oromo, Bantu'; The Gedeo Cultural Landscape: value not in the expected form for a polity claim: 'Oromo, Bantu'",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "Oromo polity period: 1530 to 1650",
+          "kind": "polity",
+          "place_ids": [
+            "whs-801",
+            "whs-1641"
+          ],
+          "value": "1530 to 1650"
+        },
+        "verdict": "uncertain",
+        "reason": "Lake Turkana National Parks: value not in the expected form for a polity claim: '1530 to 1650'; The Gedeo Cultural Landscape: value not in the expected form for a polity claim: '1530 to 1650'",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "relation: Oromo and Bantu cultural influence through migration and settlement patterns",
+          "kind": "relation",
+          "place_ids": [
+            "whs-801",
+            "whs-1641"
+          ],
+          "value": "Oromo and Bantu cultural influence through migration and settlement patterns"
+        },
+        "verdict": "unsupported",
+        "reason": "The provided evidence does not mention Oromo or Bantu cultural influence through migration and settlement patterns. The texts discuss Lake Turkana National Parks and the Gedeo Cultural Landscape, including agroforestry, stone monuments, and traditional practices, but neither text addresses Oromo or Bantu cultural influence specifically or their migration and settlement patterns.",
+        "evidence": []
+      }
+    ]
+  },
+  {
+    "source_id": "whs-801",
+    "target_id": "whs-111",
+    "theme": "Shared ecological and cultural landscapes of Ethiopian and Kenyan highlands",
+    "summary": "Lake Turkana National Parks (Kenya) and Bale Mountains National Park (Ethiopia) are linked through shared ecological zones and historical polities of Bantu, Azandes, and West African cereal farmers, with overlapping presence from 900 to 1650 CE.",
+    "claims": [
+      {
+        "text": "shared polity: Bantu, Azandes, West African cereal farmers",
+        "kind": "polity",
+        "place_ids": [
+          "whs-801",
+          "whs-111"
+        ],
+        "value": "Bantu, Azandes, West African cereal farmers"
+      },
+      {
+        "text": "shared polity period: 900 to 1650",
+        "kind": "polity",
+        "place_ids": [
+          "whs-801",
+          "whs-111"
+        ],
+        "value": "900 to 1650"
+      },
+      {
+        "text": "relation: shared ecological and cultural practices in highland regions",
+        "kind": "relation",
+        "place_ids": [
+          "whs-801",
+          "whs-111"
+        ],
+        "value": "shared ecological and cultural practices in highland regions"
+      }
+    ],
+    "verdict": "unsupported",
+    "results": [
+      {
+        "claim": {
+          "text": "shared polity: Bantu, Azandes, West African cereal farmers",
+          "kind": "polity",
+          "place_ids": [
+            "whs-801",
+            "whs-111"
+          ],
+          "value": "Bantu, Azandes, West African cereal farmers"
+        },
+        "verdict": "uncertain",
+        "reason": "Lake Turkana National Parks: value not in the expected form for a polity claim: 'Bantu, Azandes, West African cereal farmers'; Bale Mountains National Park: value not in the expected form for a polity claim: 'Bantu, Azandes, West African cereal farmers'",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "shared polity period: 900 to 1650",
+          "kind": "polity",
+          "place_ids": [
+            "whs-801",
+            "whs-111"
+          ],
+          "value": "900 to 1650"
+        },
+        "verdict": "uncertain",
+        "reason": "Lake Turkana National Parks: value not in the expected form for a polity claim: '900 to 1650'; Bale Mountains National Park: value not in the expected form for a polity claim: '900 to 1650'",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "relation: shared ecological and cultural practices in highland regions",
+          "kind": "relation",
+          "place_ids": [
+            "whs-801",
+            "whs-111"
+          ],
+          "value": "shared ecological and cultural practices in highland regions"
+        },
+        "verdict": "unsupported",
+        "reason": "The provided evidence discusses ecological and cultural aspects of the Bale Mountains National Park, including flora, fauna, climate, and the local population being predominantly farmers and cattle herders. However, there is no mention of shared ecological and cultural practices between highland regions, nor any explicit reference to inter-regional cultural or ecological interactions. Thus, the claim cannot be supported or contradicted based on the evidence.",
+        "evidence": []
+      }
+    ]
+  },
+  {
+    "source_id": "whs-801",
+    "target_id": "whs-1450",
+    "theme": "Shared cultural and religious traditions of the Mijikenda and Khoisan peoples",
+    "summary": "Both sites reflect cultural traditions of the Mijikenda and Khoisan communities. Lake Turkana (Kenya) and Thimlich Ohinga (Kenya) share Khoisan and Bantu polities, with Khoisan presence from -1500 onward and Bantu presence from -3000 onward, indicating shared indigenous cultural practices.",
+    "claims": [
+      {
+        "text": "shared polity: Khoisan, Bantu",
+        "kind": "polity",
+        "place_ids": [
+          "whs-801",
+          "whs-1450"
+        ],
+        "value": "Khoisan, Bantu"
+      },
+      {
+        "text": "Khoisan polity period: -1500 to 1914",
+        "kind": "polity",
+        "place_ids": [
+          "whs-801",
+          "whs-1450"
+        ],
+        "value": "-1500 to 1914"
+      },
+      {
+        "text": "relation: shared indigenous cultural and spiritual practices of Khoisan and Bantu communities",
+        "kind": "relation",
+        "place_ids": [
+          "whs-801",
+          "whs-1450"
+        ],
+        "value": "shared indigenous cultural and spiritual practices of Khoisan and Bantu communities"
+      }
+    ],
+    "verdict": "unsupported",
+    "results": [
+      {
+        "claim": {
+          "text": "shared polity: Khoisan, Bantu",
+          "kind": "polity",
+          "place_ids": [
+            "whs-801",
+            "whs-1450"
+          ],
+          "value": "Khoisan, Bantu"
+        },
+        "verdict": "uncertain",
+        "reason": "Lake Turkana National Parks: value not in the expected form for a polity claim: 'Khoisan, Bantu'; Thimlich Ohinga: value not in the expected form for a polity claim: 'Khoisan, Bantu'",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "Khoisan polity period: -1500 to 1914",
+          "kind": "polity",
+          "place_ids": [
+            "whs-801",
+            "whs-1450"
+          ],
+          "value": "-1500 to 1914"
+        },
+        "verdict": "uncertain",
+        "reason": "Lake Turkana National Parks: value not in the expected form for a polity claim: '-1500 to 1914'; Thimlich Ohinga: value not in the expected form for a polity claim: '-1500 to 1914'",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "relation: shared indigenous cultural and spiritual practices of Khoisan and Bantu communities",
+          "kind": "relation",
+          "place_ids": [
+            "whs-801",
+            "whs-1450"
+          ],
+          "value": "shared indigenous cultural and spiritual practices of Khoisan and Bantu communities"
+        },
+        "verdict": "unsupported",
+        "reason": "The provided evidence does not mention any shared indigenous cultural and spiritual practices between Khoisan and Bantu communities. The text discusses Thimlich Ohinga, associated with Luo (Nilotic) and Bantu-speaking populations, and highlights architectural, economic, and social aspects, but there is no information about shared spiritual or cultural practices between Khoisan and Bantu communities.",
+        "evidence": []
+      }
+    ]
+  },
+  {
+    "source_id": "whs-801",
+    "target_id": "whs-1055",
+    "theme": "Shared Islamic and trade-based cultural networks",
+    "summary": "Lake Turkana National Parks (Kenya) and Lamu Old Town (Kenya) share a history of Islamic city-states and Zanzibar influence, with both sites showing polities from 1000 CE onward, including the Sultanate of Zanzibar (1878–1960), indicating shared trade and cultural networks.",
+    "claims": [
+      {
+        "text": "shared polity: Islamic city-states, Sultanate of Zanzibar",
+        "kind": "polity",
+        "place_ids": [
+          "whs-801",
+          "whs-1055"
+        ],
+        "value": "Islamic city-states, Sultanate of Zanzibar"
+      },
+      {
+        "text": "Sultanate of Zanzibar period: 1878 to 1960",
+        "kind": "polity",
+        "place_ids": [
+          "whs-801",
+          "whs-1055"
+        ],
+        "value": "1878 to 1960"
+      },
+      {
+        "text": "relation: shared Islamic trade and cultural networks via Zanzibar and Indian Ocean routes",
+        "kind": "relation",
+        "place_ids": [
+          "whs-801",
+          "whs-1055"
+        ],
+        "value": "shared Islamic trade and cultural networks via Zanzibar and Indian Ocean routes"
+      }
+    ],
+    "verdict": "uncertain",
+    "results": [
+      {
+        "claim": {
+          "text": "shared polity: Islamic city-states, Sultanate of Zanzibar",
+          "kind": "polity",
+          "place_ids": [
+            "whs-801",
+            "whs-1055"
+          ],
+          "value": "Islamic city-states, Sultanate of Zanzibar"
+        },
+        "verdict": "uncertain",
+        "reason": "Lake Turkana National Parks: value not in the expected form for a polity claim: 'Islamic city-states, Sultanate of Zanzibar'; Lamu Old Town: value not in the expected form for a polity claim: 'Islamic city-states, Sultanate of Zanzibar'",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "Sultanate of Zanzibar period: 1878 to 1960",
+          "kind": "polity",
+          "place_ids": [
+            "whs-801",
+            "whs-1055"
+          ],
+          "value": "1878 to 1960"
+        },
+        "verdict": "uncertain",
+        "reason": "Lake Turkana National Parks: value not in the expected form for a polity claim: '1878 to 1960'; Lamu Old Town: value not in the expected form for a polity claim: '1878 to 1960'",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "relation: shared Islamic trade and cultural networks via Zanzibar and Indian Ocean routes",
+          "kind": "relation",
+          "place_ids": [
+            "whs-801",
+            "whs-1055"
+          ],
+          "value": "shared Islamic trade and cultural networks via Zanzibar and Indian Ocean routes"
+        },
+        "verdict": "uncertain",
+        "reason": "judge said supported but its quote is not in the cited source",
+        "evidence": []
+      }
+    ]
+  }
+]

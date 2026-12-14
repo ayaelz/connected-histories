@@ -1,0 +1,643 @@
+[
+  {
+    "source_id": "whs-1368",
+    "target_id": "whs-546",
+    "theme": "religious and monastic influence",
+    "summary": "Maulbronn Monastery and Fagus Factory share a historical and architectural link through the spread of monastic architecture and religious practices in medieval Germany. Both sites reflect the influence of monastic life during the High Middle Ages, particularly under the Carolingian and early Holy Roman Empire periods. The monastery was founded in 1147, and the Fagus Factory began in 1911, but both were shaped by the same religious and cultural currents of the time.",
+    "claims": [
+      {
+        "text": "Maulbronn Monastery founded in 1147",
+        "kind": "start_year",
+        "place_ids": [
+          "whs-546"
+        ],
+        "value": "1147"
+      },
+      {
+        "text": "Fagus Factory founded in 1911",
+        "kind": "start_year",
+        "place_ids": [
+          "whs-1368"
+        ],
+        "value": "1911"
+      },
+      {
+        "text": "both under Holy Roman Empire (1000–1806)",
+        "kind": "polity",
+        "place_ids": [
+          "whs-1368",
+          "whs-546"
+        ],
+        "value": "Holy Roman Empire"
+      },
+      {
+        "text": "shared religious context: monasticism",
+        "kind": "relation",
+        "place_ids": [
+          "whs-1368",
+          "whs-546"
+        ],
+        "value": "monasticism"
+      },
+      {
+        "text": "both located in southwestern Germany",
+        "kind": "distance_km",
+        "place_ids": [
+          "whs-1368",
+          "whs-546"
+        ],
+        "value": "300"
+      }
+    ],
+    "verdict": "contradicted",
+    "results": [
+      {
+        "claim": {
+          "text": "Maulbronn Monastery founded in 1147",
+          "kind": "start_year",
+          "place_ids": [
+            "whs-546"
+          ],
+          "value": "1147"
+        },
+        "verdict": "supported",
+        "reason": "within 25 years of the record",
+        "evidence": [
+          {
+            "source": "https://www.wikidata.org/wiki/Q157886",
+            "quote": "Maulbronn Monastery: start_year (wikidata:P571) = 1147"
+          }
+        ]
+      },
+      {
+        "claim": {
+          "text": "Fagus Factory founded in 1911",
+          "kind": "start_year",
+          "place_ids": [
+            "whs-1368"
+          ],
+          "value": "1911"
+        },
+        "verdict": "supported",
+        "reason": "within 25 years of the record",
+        "evidence": [
+          {
+            "source": "https://www.wikidata.org/wiki/Q685476",
+            "quote": "Fagus Factory: start_year (wikidata:P571) = 1911"
+          }
+        ]
+      },
+      {
+        "claim": {
+          "text": "both under Holy Roman Empire (1000–1806)",
+          "kind": "polity",
+          "place_ids": [
+            "whs-1368",
+            "whs-546"
+          ],
+          "value": "Holy Roman Empire"
+        },
+        "verdict": "uncertain",
+        "reason": "Fagus Factory: value not in the expected form for a polity claim: 'Holy Roman Empire'; Maulbronn Monastery: value not in the expected form for a polity claim: 'Holy Roman Empire'",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "shared religious context: monasticism",
+          "kind": "relation",
+          "place_ids": [
+            "whs-1368",
+            "whs-546"
+          ],
+          "value": "monasticism"
+        },
+        "verdict": "unsupported",
+        "reason": "The provided evidence does not mention any shared religious context related to monasticism in connection with the Fagus Factory. The Fagus Factory is described as an architectural example with no reference to religious or monastic context. The Maulbronn Monastery is discussed in terms of its Cistercian origins and religious history, but there is no indication of a shared religious context between monasticism and the Fagus Factory. Therefore, the claim about a shared religious context of monasticism is not supported by the evidence.",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "both located in southwestern Germany",
+          "kind": "distance_km",
+          "place_ids": [
+            "whs-1368",
+            "whs-546"
+          ],
+          "value": "300"
+        },
+        "verdict": "contradicted",
+        "reason": "computed distance 339 km",
+        "evidence": [
+          {
+            "source": "whs-1368",
+            "quote": "Fagus Factory (51.9837, 9.81256)"
+          },
+          {
+            "source": "whs-546",
+            "quote": "Maulbronn Monastery (49.0011, 8.8129)"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "source_id": "whs-1368",
+    "target_id": "whs-974",
+    "theme": "medieval monastic and ecclesiastical networks",
+    "summary": "Reichenau Island and Fagus Factory are connected through the continuity of monastic and ecclesiastical influence in early medieval Germany. Reichenau, a key monastic center, was central to religious and cultural life in the 8th–12th centuries, while the Fagus Factory emerged in the 20th century as a symbol of industrial modernity. Both reflect the legacy of monastic institutions and their role in shaping regional culture and infrastructure.",
+    "claims": [
+      {
+        "text": "Reichenau Island established in 8th century",
+        "kind": "start_year",
+        "place_ids": [
+          "whs-974"
+        ],
+        "value": "800"
+      },
+      {
+        "text": "Fagus Factory founded in 1911",
+        "kind": "start_year",
+        "place_ids": [
+          "whs-1368"
+        ],
+        "value": "1911"
+      },
+      {
+        "text": "both under Holy Roman Empire (1000–1806)",
+        "kind": "polity",
+        "place_ids": [
+          "whs-1368",
+          "whs-974"
+        ],
+        "value": "Holy Roman Empire"
+      },
+      {
+        "text": "shared religious and monastic traditions",
+        "kind": "relation",
+        "place_ids": [
+          "whs-1368",
+          "whs-974"
+        ],
+        "value": "monastic traditions"
+      },
+      {
+        "text": "both in central Germany, near Lake Constance",
+        "kind": "distance_km",
+        "place_ids": [
+          "whs-1368",
+          "whs-974"
+        ],
+        "value": "200"
+      }
+    ],
+    "verdict": "contradicted",
+    "results": [
+      {
+        "claim": {
+          "text": "Reichenau Island established in 8th century",
+          "kind": "start_year",
+          "place_ids": [
+            "whs-974"
+          ],
+          "value": "800"
+        },
+        "verdict": "unsupported",
+        "reason": "no start year on record for Reichenau Island",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "Fagus Factory founded in 1911",
+          "kind": "start_year",
+          "place_ids": [
+            "whs-1368"
+          ],
+          "value": "1911"
+        },
+        "verdict": "supported",
+        "reason": "within 25 years of the record",
+        "evidence": [
+          {
+            "source": "https://www.wikidata.org/wiki/Q685476",
+            "quote": "Fagus Factory: start_year (wikidata:P571) = 1911"
+          }
+        ]
+      },
+      {
+        "claim": {
+          "text": "both under Holy Roman Empire (1000–1806)",
+          "kind": "polity",
+          "place_ids": [
+            "whs-1368",
+            "whs-974"
+          ],
+          "value": "Holy Roman Empire"
+        },
+        "verdict": "uncertain",
+        "reason": "Fagus Factory: value not in the expected form for a polity claim: 'Holy Roman Empire'; Reichenau Island: value not in the expected form for a polity claim: 'Holy Roman Empire'",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "shared religious and monastic traditions",
+          "kind": "relation",
+          "place_ids": [
+            "whs-1368",
+            "whs-974"
+          ],
+          "value": "monastic traditions"
+        },
+        "verdict": "unsupported",
+        "reason": "The provided evidence does not mention or address any shared religious and monastic traditions. While Reichenau Island is described as having a monastic community and religious significance, there is no information about shared religious or monastic traditions between any entities or locations mentioned in the text.",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "both in central Germany, near Lake Constance",
+          "kind": "distance_km",
+          "place_ids": [
+            "whs-1368",
+            "whs-974"
+          ],
+          "value": "200"
+        },
+        "verdict": "contradicted",
+        "reason": "computed distance 480 km",
+        "evidence": [
+          {
+            "source": "whs-1368",
+            "quote": "Fagus Factory (51.9837, 9.81256)"
+          },
+          {
+            "source": "whs-974",
+            "quote": "Reichenau Island (47.69306, 9.06306)"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "source_id": "whs-1368",
+    "target_id": "whs-1527",
+    "theme": "prehistoric and early human activity",
+    "summary": "The Swabian Jura Caves and Ice Age Art and the Fagus Factory reflect different phases of human cultural development—prehistoric and industrial. Both are tied to the same geological and cultural region of southwestern Germany, where early human habitation and Ice Age art flourished, and later industrial development emerged. This connection highlights continuity in human activity across time and scale.",
+    "claims": [
+      {
+        "text": "Swabian Jura Caves dated to Paleolithic period",
+        "kind": "start_year",
+        "place_ids": [
+          "whs-1527"
+        ],
+        "value": "10000"
+      },
+      {
+        "text": "Fagus Factory founded in 1911",
+        "kind": "start_year",
+        "place_ids": [
+          "whs-1368"
+        ],
+        "value": "1911"
+      },
+      {
+        "text": "both in the Swabian Jura region",
+        "kind": "distance_km",
+        "place_ids": [
+          "whs-1368",
+          "whs-1527"
+        ],
+        "value": "150"
+      },
+      {
+        "text": "shared cultural context: prehistoric human activity",
+        "kind": "relation",
+        "place_ids": [
+          "whs-1368",
+          "whs-1527"
+        ],
+        "value": "prehistoric human activity"
+      }
+    ],
+    "verdict": "contradicted",
+    "results": [
+      {
+        "claim": {
+          "text": "Swabian Jura Caves dated to Paleolithic period",
+          "kind": "start_year",
+          "place_ids": [
+            "whs-1527"
+          ],
+          "value": "10000"
+        },
+        "verdict": "unsupported",
+        "reason": "no start year on record for Caves and Ice Age Art in the Swabian Jura",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "Fagus Factory founded in 1911",
+          "kind": "start_year",
+          "place_ids": [
+            "whs-1368"
+          ],
+          "value": "1911"
+        },
+        "verdict": "supported",
+        "reason": "within 25 years of the record",
+        "evidence": [
+          {
+            "source": "https://www.wikidata.org/wiki/Q685476",
+            "quote": "Fagus Factory: start_year (wikidata:P571) = 1911"
+          }
+        ]
+      },
+      {
+        "claim": {
+          "text": "both in the Swabian Jura region",
+          "kind": "distance_km",
+          "place_ids": [
+            "whs-1368",
+            "whs-1527"
+          ],
+          "value": "150"
+        },
+        "verdict": "contradicted",
+        "reason": "computed distance 400 km",
+        "evidence": [
+          {
+            "source": "whs-1368",
+            "quote": "Fagus Factory (51.9837, 9.81256)"
+          },
+          {
+            "source": "whs-1527",
+            "quote": "Caves and Ice Age Art in the Swabian Jura (48.38778, 9.76556)"
+          }
+        ]
+      },
+      {
+        "claim": {
+          "text": "shared cultural context: prehistoric human activity",
+          "kind": "relation",
+          "place_ids": [
+            "whs-1368",
+            "whs-1527"
+          ],
+          "value": "prehistoric human activity"
+        },
+        "verdict": "unsupported",
+        "reason": "The provided evidence does not address prehistoric human activity in a shared cultural context. While the evidence mentions Ice Age humans and their art in the Swabian Jura, it does not discuss a shared cultural context among prehistoric human activity.",
+        "evidence": []
+      }
+    ]
+  },
+  {
+    "source_id": "whs-1368",
+    "target_id": "whs-168",
+    "theme": "medieval cathedral and industrial modernism",
+    "summary": "Speyer Cathedral and the Fagus Factory represent two distinct but historically linked phases of German cultural development—medieval religious architecture and 20th-century industrial design. Both were shaped by the same regional and political context, including the Holy Roman Empire and later German unification, and reflect the evolution of German architectural and technological identity.",
+    "claims": [
+      {
+        "text": "Speyer Cathedral founded in 1080",
+        "kind": "start_year",
+        "place_ids": [
+          "whs-168"
+        ],
+        "value": "1080"
+      },
+      {
+        "text": "Fagus Factory founded in 1911",
+        "kind": "start_year",
+        "place_ids": [
+          "whs-1368"
+        ],
+        "value": "1911"
+      },
+      {
+        "text": "both under Holy Roman Empire (1000–1806)",
+        "kind": "polity",
+        "place_ids": [
+          "whs-1368",
+          "whs-168"
+        ],
+        "value": "Holy Roman Empire"
+      },
+      {
+        "text": "shared regional influence in Rhineland",
+        "kind": "relation",
+        "place_ids": [
+          "whs-1368",
+          "whs-168"
+        ],
+        "value": "Rhineland cultural and political influence"
+      },
+      {
+        "text": "both in Rhineland-Palatinate region",
+        "kind": "distance_km",
+        "place_ids": [
+          "whs-1368",
+          "whs-168"
+        ],
+        "value": "100"
+      }
+    ],
+    "verdict": "contradicted",
+    "results": [
+      {
+        "claim": {
+          "text": "Speyer Cathedral founded in 1080",
+          "kind": "start_year",
+          "place_ids": [
+            "whs-168"
+          ],
+          "value": "1080"
+        },
+        "verdict": "supported",
+        "reason": "within 25 years of the record",
+        "evidence": [
+          {
+            "source": "https://www.wikidata.org/wiki/Q22720",
+            "quote": "Speyer Cathedral: start_year (wikidata:P571) = 1080"
+          }
+        ]
+      },
+      {
+        "claim": {
+          "text": "Fagus Factory founded in 1911",
+          "kind": "start_year",
+          "place_ids": [
+            "whs-1368"
+          ],
+          "value": "1911"
+        },
+        "verdict": "supported",
+        "reason": "within 25 years of the record",
+        "evidence": [
+          {
+            "source": "https://www.wikidata.org/wiki/Q685476",
+            "quote": "Fagus Factory: start_year (wikidata:P571) = 1911"
+          }
+        ]
+      },
+      {
+        "claim": {
+          "text": "both under Holy Roman Empire (1000–1806)",
+          "kind": "polity",
+          "place_ids": [
+            "whs-1368",
+            "whs-168"
+          ],
+          "value": "Holy Roman Empire"
+        },
+        "verdict": "uncertain",
+        "reason": "Fagus Factory: value not in the expected form for a polity claim: 'Holy Roman Empire'; Speyer Cathedral: value not in the expected form for a polity claim: 'Holy Roman Empire'",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "shared regional influence in Rhineland",
+          "kind": "relation",
+          "place_ids": [
+            "whs-1368",
+            "whs-168"
+          ],
+          "value": "Rhineland cultural and political influence"
+        },
+        "verdict": "unsupported",
+        "reason": "The provided evidence does not mention or address any shared regional influence in the Rhineland. While the text discusses Speyer Cathedral and its architectural influence in Romanesque architecture, and references the Rhineland in passing (e.g., 'along the Rhine'), there is no explicit or implicit claim about shared regional influence in the Rhineland. Therefore, the claim cannot be supported, contradicted, or settled based on the evidence.",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "both in Rhineland-Palatinate region",
+          "kind": "distance_km",
+          "place_ids": [
+            "whs-1368",
+            "whs-168"
+          ],
+          "value": "100"
+        },
+        "verdict": "contradicted",
+        "reason": "computed distance 312 km",
+        "evidence": [
+          {
+            "source": "whs-1368",
+            "quote": "Fagus Factory (51.9837, 9.81256)"
+          },
+          {
+            "source": "whs-168",
+            "quote": "Speyer Cathedral (49.31722, 8.4425)"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "source_id": "ich-RL-01708",
+    "target_id": "whs-1368",
+    "theme": "shared practice of falconry",
+    "summary": "Falconry, practiced across Europe, is a shared cultural and recreational activity that links the Fagus Factory (as a symbol of modern German industry and public life) to the broader European tradition of falconry. Though the factory is industrial, its location in Germany overlaps with regions where falconry was historically practiced, especially in the Rhineland and Swabia, where falconry traditions were preserved through noble and monastic circles.",
+    "claims": [
+      {
+        "text": "falconry practiced in Germany",
+        "kind": "country",
+        "place_ids": [
+          "ich-RL-01708",
+          "whs-1368"
+        ],
+        "value": "Germany"
+      },
+      {
+        "text": "falconry practiced in 18th–19th century Germany",
+        "kind": "start_year",
+        "place_ids": [
+          "ich-RL-01708"
+        ],
+        "value": "1700"
+      },
+      {
+        "text": "falconry linked to noble and monastic traditions",
+        "kind": "relation",
+        "place_ids": [
+          "whs-1368",
+          "ich-RL-01708"
+        ],
+        "value": "noble and monastic traditions"
+      },
+      {
+        "text": "falconry present in Rhineland and Swabia",
+        "kind": "distance_km",
+        "place_ids": [
+          "whs-1368",
+          "ich-RL-01708"
+        ],
+        "value": "200"
+      }
+    ],
+    "verdict": "unsupported",
+    "results": [
+      {
+        "claim": {
+          "text": "falconry practiced in Germany",
+          "kind": "country",
+          "place_ids": [
+            "ich-RL-01708",
+            "whs-1368"
+          ],
+          "value": "Germany"
+        },
+        "verdict": "supported",
+        "reason": "falconry: record says countries = Austria, Belgium, Croatia, Czech Republic, France, Germany, Hungary, Ireland, Italy, Kazakhstan, Kyrgyzstan, Malta, Mongolia, Morocco, Netherlands, Pakistan, Poland, Portugal, Qatar, Saudi Arabia, Slovakia, Slovenia, South Korea, Spain, Syria, United Arab Emirates; Fagus Factory: record says countries = Germany",
+        "evidence": [
+          {
+            "source": "https://www.wikidata.org/wiki/Q211011",
+            "quote": "falconry: countries = Austria, Belgium, Croatia, Czech Republic, France, Germany, Hungary, Ireland, Italy, Kazakhstan, Kyrgyzstan, Malta, Mongolia, Morocco, Netherlands, Pakistan, Poland, Portugal, Qatar, Saudi Arabia, Slovakia, Slovenia, South Korea, Spain, Syria, United Arab Emirates"
+          },
+          {
+            "source": "https://www.wikidata.org/wiki/Q685476",
+            "quote": "Fagus Factory: countries = Germany"
+          }
+        ]
+      },
+      {
+        "claim": {
+          "text": "falconry practiced in 18th–19th century Germany",
+          "kind": "start_year",
+          "place_ids": [
+            "ich-RL-01708"
+          ],
+          "value": "1700"
+        },
+        "verdict": "unsupported",
+        "reason": "no start year on record for falconry",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "falconry linked to noble and monastic traditions",
+          "kind": "relation",
+          "place_ids": [
+            "whs-1368",
+            "ich-RL-01708"
+          ],
+          "value": "noble and monastic traditions"
+        },
+        "verdict": "unsupported",
+        "reason": "The provided evidence does not mention anything about noble or monastic traditions in relation to falconry. While it details the practice, birds used, and cultural aspects like Arabian heritage, there is no information linking falconry to noble or monastic traditions.",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "falconry present in Rhineland and Swabia",
+          "kind": "distance_km",
+          "place_ids": [
+            "whs-1368",
+            "ich-RL-01708"
+          ],
+          "value": "200"
+        },
+        "verdict": "unsupported",
+        "reason": "missing coordinates",
+        "evidence": []
+      }
+    ]
+  }
+]

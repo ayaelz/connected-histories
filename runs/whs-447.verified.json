@@ -1,0 +1,594 @@
+[
+  {
+    "source_id": "whs-447",
+    "target_id": "whs-1094",
+    "theme": "Aboriginal cultural and spiritual practices",
+    "summary": "Both sites are located in Australia and reflect the traditional lands and cultural significance of Aboriginal peoples, particularly the Anangu and other Indigenous groups, who have maintained deep spiritual and cultural connections to the land across generations. The Uluṟu-Kata Tjuṯa and Purnululu National Parks are both situated in remote arid regions and are central to the Dreaming stories and ancestral knowledge of Aboriginal tribes.",
+    "claims": [
+      {
+        "text": "shared polity: -3000: Aboriginal tribes",
+        "kind": "polity",
+        "place_ids": [
+          "whs-447",
+          "whs-1094"
+        ],
+        "value": "-3000: Aboriginal tribes"
+      },
+      {
+        "text": "shared polity: -2000: Australian aboriginal hunter-gatherers",
+        "kind": "polity",
+        "place_ids": [
+          "whs-447",
+          "whs-1094"
+        ],
+        "value": "-2000: Australian aboriginal hunter-gatherers"
+      },
+      {
+        "text": "relation: shared Dreaming stories and ancestral knowledge",
+        "kind": "relation",
+        "place_ids": [
+          "whs-447",
+          "whs-1094"
+        ],
+        "value": "shared Dreaming stories and ancestral knowledge"
+      },
+      {
+        "text": "relation: traditional land use and spiritual significance",
+        "kind": "relation",
+        "place_ids": [
+          "whs-447",
+          "whs-1094"
+        ],
+        "value": "traditional land use and spiritual significance"
+      }
+    ],
+    "verdict": "unsupported",
+    "results": [
+      {
+        "claim": {
+          "text": "shared polity: -3000: Aboriginal tribes",
+          "kind": "polity",
+          "place_ids": [
+            "whs-447",
+            "whs-1094"
+          ],
+          "value": "-3000: Aboriginal tribes"
+        },
+        "verdict": "supported",
+        "reason": "Uluṟu-Kata Tjuṯa National Park: border snapshot -3000 places it in Aboriginal tribes (borders approximate); Purnululu National Park: border snapshot -3000 places it in Aboriginal tribes (borders approximate)",
+        "evidence": [
+          {
+            "source": "historical-basemaps:-3000",
+            "quote": "Uluṟu-Kata Tjuṯa National Park lies in Aboriginal tribes, snapshot -3000, border precision 1"
+          },
+          {
+            "source": "historical-basemaps:-3000",
+            "quote": "Purnululu National Park lies in Aboriginal tribes, snapshot -3000, border precision 1"
+          }
+        ]
+      },
+      {
+        "claim": {
+          "text": "shared polity: -2000: Australian aboriginal hunter-gatherers",
+          "kind": "polity",
+          "place_ids": [
+            "whs-447",
+            "whs-1094"
+          ],
+          "value": "-2000: Australian aboriginal hunter-gatherers"
+        },
+        "verdict": "supported",
+        "reason": "Uluṟu-Kata Tjuṯa National Park: border snapshot -2000 places it in Australian aboriginal hunter-gatherers (borders approximate); Purnululu National Park: border snapshot -2000 places it in Australian aboriginal hunter-gatherers (borders approximate)",
+        "evidence": [
+          {
+            "source": "historical-basemaps:-2000",
+            "quote": "Uluṟu-Kata Tjuṯa National Park lies in Australian aboriginal hunter-gatherers, snapshot -2000, border precision 1"
+          },
+          {
+            "source": "historical-basemaps:-2000",
+            "quote": "Purnululu National Park lies in Australian aboriginal hunter-gatherers, snapshot -2000, border precision 1"
+          }
+        ]
+      },
+      {
+        "claim": {
+          "text": "relation: shared Dreaming stories and ancestral knowledge",
+          "kind": "relation",
+          "place_ids": [
+            "whs-447",
+            "whs-1094"
+          ],
+          "value": "shared Dreaming stories and ancestral knowledge"
+        },
+        "verdict": "unsupported",
+        "reason": "The provided evidence does not mention a 'relation: shared Dreaming stories and ancestral knowledge' between the Anangu and other groups or any explicit connection between shared Dreaming stories and ancestral knowledge. While the text references Dreamtime stories and ancestral beings in the context of Uluru-Kata Tjuta, and mentions ancestral knowledge and Dreaming stories in relation to the Anangu, there is no explicit or implicit statement about shared Dreaming stories or a relation between shared Dreaming stories and ancestral knowledge as a concept.",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "relation: traditional land use and spiritual significance",
+          "kind": "relation",
+          "place_ids": [
+            "whs-447",
+            "whs-1094"
+          ],
+          "value": "traditional land use and spiritual significance"
+        },
+        "verdict": "uncertain",
+        "reason": "judge said supported but its quote is not in the cited source",
+        "evidence": []
+      }
+    ]
+  },
+  {
+    "source_id": "whs-447",
+    "target_id": "whs-147",
+    "theme": "Aboriginal cultural and spiritual practices",
+    "summary": "Both Uluṟu-Kata Tjuṯa and Kakadu National Park are significant cultural and spiritual sites for Aboriginal peoples, with overlapping ancestral connections tied to the traditional custodianship of the land and the Dreaming. Kakadu is known for its rock art and ceremonial sites, while Uluṟu-Kata Tjuṯa is central to the Tjuṯa and Pitjantjatjara peoples' spiritual beliefs.",
+    "claims": [
+      {
+        "text": "shared polity: -3000: Aboriginal tribes",
+        "kind": "polity",
+        "place_ids": [
+          "whs-447",
+          "whs-147"
+        ],
+        "value": "-3000: Aboriginal tribes"
+      },
+      {
+        "text": "shared polity: -2000: Australian aboriginal hunter-gatherers",
+        "kind": "polity",
+        "place_ids": [
+          "whs-447",
+          "whs-147"
+        ],
+        "value": "-2000: Australian aboriginal hunter-gatherers"
+      },
+      {
+        "text": "relation: shared Dreaming narratives and ceremonial traditions",
+        "kind": "relation",
+        "place_ids": [
+          "whs-447",
+          "whs-147"
+        ],
+        "value": "shared Dreaming narratives and ceremonial traditions"
+      },
+      {
+        "text": "relation: intergenerational transmission of cultural knowledge",
+        "kind": "relation",
+        "place_ids": [
+          "whs-447",
+          "whs-147"
+        ],
+        "value": "intergenerational transmission of cultural knowledge"
+      }
+    ],
+    "verdict": "unsupported",
+    "results": [
+      {
+        "claim": {
+          "text": "shared polity: -3000: Aboriginal tribes",
+          "kind": "polity",
+          "place_ids": [
+            "whs-447",
+            "whs-147"
+          ],
+          "value": "-3000: Aboriginal tribes"
+        },
+        "verdict": "supported",
+        "reason": "Uluṟu-Kata Tjuṯa National Park: border snapshot -3000 places it in Aboriginal tribes (borders approximate); Kakadu National Park: border snapshot -3000 places it in Aboriginal tribes (borders approximate)",
+        "evidence": [
+          {
+            "source": "historical-basemaps:-3000",
+            "quote": "Uluṟu-Kata Tjuṯa National Park lies in Aboriginal tribes, snapshot -3000, border precision 1"
+          },
+          {
+            "source": "historical-basemaps:-3000",
+            "quote": "Kakadu National Park lies in Aboriginal tribes, snapshot -3000, border precision 1"
+          }
+        ]
+      },
+      {
+        "claim": {
+          "text": "shared polity: -2000: Australian aboriginal hunter-gatherers",
+          "kind": "polity",
+          "place_ids": [
+            "whs-447",
+            "whs-147"
+          ],
+          "value": "-2000: Australian aboriginal hunter-gatherers"
+        },
+        "verdict": "supported",
+        "reason": "Uluṟu-Kata Tjuṯa National Park: border snapshot -2000 places it in Australian aboriginal hunter-gatherers (borders approximate); Kakadu National Park: border snapshot -2000 places it in Australian aboriginal hunter-gatherers (borders approximate)",
+        "evidence": [
+          {
+            "source": "historical-basemaps:-2000",
+            "quote": "Uluṟu-Kata Tjuṯa National Park lies in Australian aboriginal hunter-gatherers, snapshot -2000, border precision 1"
+          },
+          {
+            "source": "historical-basemaps:-2000",
+            "quote": "Kakadu National Park lies in Australian aboriginal hunter-gatherers, snapshot -2000, border precision 1"
+          }
+        ]
+      },
+      {
+        "claim": {
+          "text": "relation: shared Dreaming narratives and ceremonial traditions",
+          "kind": "relation",
+          "place_ids": [
+            "whs-447",
+            "whs-147"
+          ],
+          "value": "shared Dreaming narratives and ceremonial traditions"
+        },
+        "verdict": "unsupported",
+        "reason": "The provided evidence does not contain any information about a shared Dreaming narratives and ceremonial traditions between the Anangu and other groups, nor does it explicitly discuss shared Dreaming narratives or ceremonial traditions in the context of the two parks (Uluru-Kata Tjuta and Kakadu). While both texts mention Dreaming stories and ceremonial practices (e.g., Dreamtime stories, rock art, and ceremonial knowledge), there is no direct reference to shared narratives or traditions between the groups.",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "relation: intergenerational transmission of cultural knowledge",
+          "kind": "relation",
+          "place_ids": [
+            "whs-447",
+            "whs-147"
+          ],
+          "value": "intergenerational transmission of cultural knowledge"
+        },
+        "verdict": "unsupported",
+        "reason": "The provided evidence does not contain any explicit information about the intergenerational transmission of cultural knowledge. While the text mentions that Anangu and other Aboriginal groups have occupied the land for tens of thousands of years and that they manage the parks jointly with Parks Australia, and that they have Dreamtime stories and rock art, there is no direct statement or evidence supporting or contradicting the claim of intergenerational transmission of cultural knowledge.",
+        "evidence": []
+      }
+    ]
+  },
+  {
+    "source_id": "whs-447",
+    "target_id": "whs-578",
+    "theme": "Aboriginal environmental knowledge",
+    "summary": "Both Uluṟu-Kata Tjuṯa and Shark Bay are linked through the traditional ecological knowledge of Aboriginal peoples, who have long managed and conserved coastal and arid ecosystems through sustainable practices. These practices reflect deep understanding of local biodiversity and environmental cycles.",
+    "claims": [
+      {
+        "text": "shared polity: -3000: Aboriginal tribes",
+        "kind": "polity",
+        "place_ids": [
+          "whs-447",
+          "whs-578"
+        ],
+        "value": "-3000: Aboriginal tribes"
+      },
+      {
+        "text": "shared polity: -2000: Australian aboriginal hunter-gatherers",
+        "kind": "polity",
+        "place_ids": [
+          "whs-447",
+          "whs-578"
+        ],
+        "value": "-2000: Australian aboriginal hunter-gatherers"
+      },
+      {
+        "text": "relation: traditional ecological knowledge of coastal and arid environments",
+        "kind": "relation",
+        "place_ids": [
+          "whs-447",
+          "whs-578"
+        ],
+        "value": "traditional ecological knowledge of coastal and arid environments"
+      }
+    ],
+    "verdict": "unsupported",
+    "results": [
+      {
+        "claim": {
+          "text": "shared polity: -3000: Aboriginal tribes",
+          "kind": "polity",
+          "place_ids": [
+            "whs-447",
+            "whs-578"
+          ],
+          "value": "-3000: Aboriginal tribes"
+        },
+        "verdict": "supported",
+        "reason": "Uluṟu-Kata Tjuṯa National Park: border snapshot -3000 places it in Aboriginal tribes (borders approximate); Shark Bay: border snapshot -3000 places it in Aboriginal tribes (borders approximate)",
+        "evidence": [
+          {
+            "source": "historical-basemaps:-3000",
+            "quote": "Uluṟu-Kata Tjuṯa National Park lies in Aboriginal tribes, snapshot -3000, border precision 1"
+          },
+          {
+            "source": "historical-basemaps:-3000",
+            "quote": "Shark Bay lies in Aboriginal tribes, snapshot -3000, border precision 1"
+          }
+        ]
+      },
+      {
+        "claim": {
+          "text": "shared polity: -2000: Australian aboriginal hunter-gatherers",
+          "kind": "polity",
+          "place_ids": [
+            "whs-447",
+            "whs-578"
+          ],
+          "value": "-2000: Australian aboriginal hunter-gatherers"
+        },
+        "verdict": "supported",
+        "reason": "Uluṟu-Kata Tjuṯa National Park: border snapshot -2000 places it in Australian aboriginal hunter-gatherers (borders approximate); Shark Bay: border snapshot -2000 places it in Australian aboriginal hunter-gatherers (borders approximate)",
+        "evidence": [
+          {
+            "source": "historical-basemaps:-2000",
+            "quote": "Uluṟu-Kata Tjuṯa National Park lies in Australian aboriginal hunter-gatherers, snapshot -2000, border precision 1"
+          },
+          {
+            "source": "historical-basemaps:-2000",
+            "quote": "Shark Bay lies in Australian aboriginal hunter-gatherers, snapshot -2000, border precision 1"
+          }
+        ]
+      },
+      {
+        "claim": {
+          "text": "relation: traditional ecological knowledge of coastal and arid environments",
+          "kind": "relation",
+          "place_ids": [
+            "whs-447",
+            "whs-578"
+          ],
+          "value": "traditional ecological knowledge of coastal and arid environments"
+        },
+        "verdict": "unsupported",
+        "reason": "The provided evidence does not mention traditional ecological knowledge specifically in relation to coastal and arid environments. While the texts describe Aboriginal connections to Uluru-Kata Tjuta and Shark Bay, including Dreamtime stories, flora, fauna, and land management practices, there is no explicit reference to 'traditional ecological knowledge' in the context of coastal or arid environments. Therefore, the claim cannot be supported or contradicted based on the evidence.",
+        "evidence": []
+      }
+    ]
+  },
+  {
+    "source_id": "whs-447",
+    "target_id": "whs-1577",
+    "theme": "Aboriginal cultural heritage and land management",
+    "summary": "Both Uluṟu-Kata Tjuṯa and Budj Bim are cultural heritage sites managed by Aboriginal communities, reflecting traditional land-based practices such as aquaculture, ceremonial use, and sustainable resource management. Budj Bim features ancient Aboriginal-built stone terraces, while Uluṟu-Kata Tjuṯa is tied to spiritual and ceremonial traditions of the Pitjantjatjara and Yankunytjatjara peoples.",
+    "claims": [
+      {
+        "text": "shared polity: -3000: Aboriginal tribes",
+        "kind": "polity",
+        "place_ids": [
+          "whs-447",
+          "whs-1577"
+        ],
+        "value": "-3000: Aboriginal tribes"
+      },
+      {
+        "text": "shared polity: -2000: Australian aboriginal hunter-gatherers",
+        "kind": "polity",
+        "place_ids": [
+          "whs-447",
+          "whs-1577"
+        ],
+        "value": "-2000: Australian aboriginal hunter-gatherers"
+      },
+      {
+        "text": "relation: shared traditional land management practices",
+        "kind": "relation",
+        "place_ids": [
+          "whs-447",
+          "whs-1577"
+        ],
+        "value": "shared traditional land management practices"
+      },
+      {
+        "text": "relation: ceremonial and spiritual significance of land-based structures",
+        "kind": "relation",
+        "place_ids": [
+          "whs-447",
+          "whs-1577"
+        ],
+        "value": "ceremonial and spiritual significance of land-based structures"
+      }
+    ],
+    "verdict": "unsupported",
+    "results": [
+      {
+        "claim": {
+          "text": "shared polity: -3000: Aboriginal tribes",
+          "kind": "polity",
+          "place_ids": [
+            "whs-447",
+            "whs-1577"
+          ],
+          "value": "-3000: Aboriginal tribes"
+        },
+        "verdict": "supported",
+        "reason": "Uluṟu-Kata Tjuṯa National Park: border snapshot -3000 places it in Aboriginal tribes (borders approximate); Budj Bim: border snapshot -3000 places it in Aboriginal tribes (borders approximate)",
+        "evidence": [
+          {
+            "source": "historical-basemaps:-3000",
+            "quote": "Uluṟu-Kata Tjuṯa National Park lies in Aboriginal tribes, snapshot -3000, border precision 1"
+          },
+          {
+            "source": "historical-basemaps:-3000",
+            "quote": "Budj Bim lies in Aboriginal tribes, snapshot -3000, border precision 1"
+          }
+        ]
+      },
+      {
+        "claim": {
+          "text": "shared polity: -2000: Australian aboriginal hunter-gatherers",
+          "kind": "polity",
+          "place_ids": [
+            "whs-447",
+            "whs-1577"
+          ],
+          "value": "-2000: Australian aboriginal hunter-gatherers"
+        },
+        "verdict": "supported",
+        "reason": "Uluṟu-Kata Tjuṯa National Park: border snapshot -2000 places it in Australian aboriginal hunter-gatherers (borders approximate); Budj Bim: border snapshot -2000 places it in Australian aboriginal hunter-gatherers (borders approximate)",
+        "evidence": [
+          {
+            "source": "historical-basemaps:-2000",
+            "quote": "Uluṟu-Kata Tjuṯa National Park lies in Australian aboriginal hunter-gatherers, snapshot -2000, border precision 1"
+          },
+          {
+            "source": "historical-basemaps:-2000",
+            "quote": "Budj Bim lies in Australian aboriginal hunter-gatherers, snapshot -2000, border precision 1"
+          }
+        ]
+      },
+      {
+        "claim": {
+          "text": "relation: shared traditional land management practices",
+          "kind": "relation",
+          "place_ids": [
+            "whs-447",
+            "whs-1577"
+          ],
+          "value": "shared traditional land management practices"
+        },
+        "verdict": "unsupported",
+        "reason": "The provided evidence does not mention or support any claim about shared traditional land management practices between the Anangu and the Gunditjmara or any other Indigenous group. While both groups are described as having traditional knowledge and land-based practices (e.g., aquaculture, Dreamtime stories), there is no explicit reference to shared or joint traditional land management practices.",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "relation: ceremonial and spiritual significance of land-based structures",
+          "kind": "relation",
+          "place_ids": [
+            "whs-447",
+            "whs-1577"
+          ],
+          "value": "ceremonial and spiritual significance of land-based structures"
+        },
+        "verdict": "supported",
+        "reason": "The provided text supports the ceremonial and spiritual significance of land-based structures by detailing how the Anangu, the traditional Aboriginal owners, view Uluru and Kata Tjuta as sacred places tied to ancestral beings and Dreamtime stories. It explicitly states that these landmarks are physical evidence of feats performed during the creation period and that the Anangu lead walking tours to share Dreamtime stories, indicating deep ceremonial and spiritual significance.",
+        "evidence": [
+          {
+            "source": "https://en.wikipedia.org/wiki/Ulu%E1%B9%9Fu-Kata_Tju%E1%B9%AFa_National_Park",
+            "quote": "The Aboriginal Land Rights (Northern Territory) Act was passed in 1976, meaning that after many years Aboriginal law and land rights were finally recognised in Australian law. Nine years later on 26 October 1985 the traditional owners were presented with the freehold title deeds for the park, who, in turn, leased the land back to the Australian Government through the Director of National Parks (formerly the Australian National Parks and Wildlife Service) for 99 years."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "source_id": "whs-447",
+    "target_id": "whs-167",
+    "theme": "Aboriginal environmental and cultural continuity",
+    "summary": "Both Uluṟu-Kata Tjuṯa and the Willandra Lakes Region are key sites of Aboriginal cultural and environmental continuity, with evidence of human occupation dating back over 40,000 years. The Willandra Lakes are known for their fossil and archaeological remains, while Uluṟu-Kata Tjuṯa is a spiritual and cultural center for the Anangu people.",
+    "claims": [
+      {
+        "text": "shared polity: -3000: Aboriginal tribes",
+        "kind": "polity",
+        "place_ids": [
+          "whs-447",
+          "whs-167"
+        ],
+        "value": "-3000: Aboriginal tribes"
+      },
+      {
+        "text": "shared polity: -2000: Australian aboriginal hunter-gatherers",
+        "kind": "polity",
+        "place_ids": [
+          "whs-447",
+          "whs-167"
+        ],
+        "value": "-2000: Australian aboriginal hunter-gatherers"
+      },
+      {
+        "text": "relation: long-term human occupation and environmental adaptation",
+        "kind": "relation",
+        "place_ids": [
+          "whs-447",
+          "whs-167"
+        ],
+        "value": "long-term human occupation and environmental adaptation"
+      },
+      {
+        "text": "relation: shared ancestral knowledge of ancient ecosystems",
+        "kind": "relation",
+        "place_ids": [
+          "whs-447",
+          "whs-167"
+        ],
+        "value": "shared ancestral knowledge of ancient ecosystems"
+      }
+    ],
+    "verdict": "unsupported",
+    "results": [
+      {
+        "claim": {
+          "text": "shared polity: -3000: Aboriginal tribes",
+          "kind": "polity",
+          "place_ids": [
+            "whs-447",
+            "whs-167"
+          ],
+          "value": "-3000: Aboriginal tribes"
+        },
+        "verdict": "supported",
+        "reason": "Uluṟu-Kata Tjuṯa National Park: border snapshot -3000 places it in Aboriginal tribes (borders approximate); Willandra Lakes Region: border snapshot -3000 places it in Aboriginal tribes (borders approximate)",
+        "evidence": [
+          {
+            "source": "historical-basemaps:-3000",
+            "quote": "Uluṟu-Kata Tjuṯa National Park lies in Aboriginal tribes, snapshot -3000, border precision 1"
+          },
+          {
+            "source": "historical-basemaps:-3000",
+            "quote": "Willandra Lakes Region lies in Aboriginal tribes, snapshot -3000, border precision 1"
+          }
+        ]
+      },
+      {
+        "claim": {
+          "text": "shared polity: -2000: Australian aboriginal hunter-gatherers",
+          "kind": "polity",
+          "place_ids": [
+            "whs-447",
+            "whs-167"
+          ],
+          "value": "-2000: Australian aboriginal hunter-gatherers"
+        },
+        "verdict": "supported",
+        "reason": "Uluṟu-Kata Tjuṯa National Park: border snapshot -2000 places it in Australian aboriginal hunter-gatherers (borders approximate); Willandra Lakes Region: border snapshot -2000 places it in Australian aboriginal hunter-gatherers (borders approximate)",
+        "evidence": [
+          {
+            "source": "historical-basemaps:-2000",
+            "quote": "Uluṟu-Kata Tjuṯa National Park lies in Australian aboriginal hunter-gatherers, snapshot -2000, border precision 1"
+          },
+          {
+            "source": "historical-basemaps:-2000",
+            "quote": "Willandra Lakes Region lies in Australian aboriginal hunter-gatherers, snapshot -2000, border precision 1"
+          }
+        ]
+      },
+      {
+        "claim": {
+          "text": "relation: long-term human occupation and environmental adaptation",
+          "kind": "relation",
+          "place_ids": [
+            "whs-447",
+            "whs-167"
+          ],
+          "value": "long-term human occupation and environmental adaptation"
+        },
+        "verdict": "supported",
+        "reason": "The claim involves long-term human occupation and environmental adaptation. The evidence states that the Anangu have connected to the area for thousands of years and may have lived there for more than 10,000 years, indicating long-term human occupation. While direct evidence of environmental adaptation is not explicitly stated, the reference to their deep cultural and spiritual connection to the land (e.g., Dreamtime stories, ancestral beings, and traditional knowledge) implies an adaptive relationship with the environment. Thus, the claim is supported by the provided text.",
+        "evidence": [
+          {
+            "source": "https://en.wikipedia.org/wiki/Ulu%E1%B9%9Fu-Kata_Tju%E1%B9%AFa_National_Park",
+            "quote": "The Anangu have connected to the area for thousands of years and some records suggested that they may have lived there for more than 10,000 years."
+          }
+        ]
+      },
+      {
+        "claim": {
+          "text": "relation: shared ancestral knowledge of ancient ecosystems",
+          "kind": "relation",
+          "place_ids": [
+            "whs-447",
+            "whs-167"
+          ],
+          "value": "shared ancestral knowledge of ancient ecosystems"
+        },
+        "verdict": "unsupported",
+        "reason": "The provided evidence does not contain any information about a shared ancestral knowledge of ancient ecosystems between different Aboriginal groups or any explicit connection to such a shared knowledge. While the text mentions that Anangu and other Aboriginal peoples (e.g., Muthi Muthi, Ngiyampaa, Paakantyi) have ancestral connections to specific landscapes and possess knowledge of ancient ecosystems (e.g., Dreamtime stories, flora, fauna), there is no mention of shared ancestral knowledge of ancient ecosystems across these groups. Thus, the claim cannot be supported or contradicted based on the evidence.",
+        "evidence": []
+      }
+    ]
+  }
+]

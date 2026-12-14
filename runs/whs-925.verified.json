@@ -1,0 +1,535 @@
+[
+  {
+    "source_id": "whs-925",
+    "target_id": "whs-247",
+    "theme": "Shared rock art and prehistoric cultural traditions",
+    "summary": "Both Bhimbetka rock shelters and the Hill Forts of Rajasthan feature prehistoric rock art and early human settlements, with overlapping polities such as the Austro-Asiatic rice cultures and Vedic Aryans. The rock art at Bhimbetka dates back to at least 30,000 years, and the hill forts reflect early tribal and agrarian societies during the same period.",
+    "claims": [
+      {
+        "text": "shared prehistoric rock art traditions",
+        "kind": "relation",
+        "place_ids": [
+          "whs-925",
+          "whs-247"
+        ],
+        "value": "rock art traditions from Austro-Asiatic and Vedic Aryans, with early human occupation and ritualistic expression"
+      },
+      {
+        "text": "start_year",
+        "kind": "start_year",
+        "place_ids": [
+          "whs-925",
+          "whs-247"
+        ],
+        "value": "30000"
+      },
+      {
+        "text": "category",
+        "kind": "category",
+        "place_ids": [
+          "whs-925",
+          "whs-247"
+        ],
+        "value": "cultural"
+      },
+      {
+        "text": "polity",
+        "kind": "polity",
+        "place_ids": [
+          "whs-925",
+          "whs-247"
+        ],
+        "value": "3000: Indus valley civilization"
+      }
+    ],
+    "verdict": "unsupported",
+    "results": [
+      {
+        "claim": {
+          "text": "shared prehistoric rock art traditions",
+          "kind": "relation",
+          "place_ids": [
+            "whs-925",
+            "whs-247"
+          ],
+          "value": "rock art traditions from Austro-Asiatic and Vedic Aryans, with early human occupation and ritualistic expression"
+        },
+        "verdict": "unsupported",
+        "reason": "The provided evidence does not contain any information about shared prehistoric rock art traditions across different regions or cultures. While Bhimbetka is mentioned as having prehistoric rock art dating back to 10,000 BCE and earlier, and while it is noted that the art includes themes like animals, dance, and hunting, there is no mention of shared traditions, interconnectivity, or comparative evidence of similar rock art traditions existing elsewhere in prehistory. Thus, the claim cannot be supported or contradicted based on the evidence.",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "start_year",
+          "kind": "start_year",
+          "place_ids": [
+            "whs-925",
+            "whs-247"
+          ],
+          "value": "30000"
+        },
+        "verdict": "unsupported",
+        "reason": "Bhimbetka rock shelters: no start year on record for Bhimbetka rock shelters; Hill Forts of Rajasthan: no start year on record for Hill Forts of Rajasthan",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "category",
+          "kind": "category",
+          "place_ids": [
+            "whs-925",
+            "whs-247"
+          ],
+          "value": "cultural"
+        },
+        "verdict": "supported",
+        "reason": "Bhimbetka rock shelters: record says category = cultural; Hill Forts of Rajasthan: record says category = cultural",
+        "evidence": [
+          {
+            "source": "https://www.wikidata.org/wiki/Q331603",
+            "quote": "Bhimbetka rock shelters: category = cultural"
+          },
+          {
+            "source": "https://www.wikidata.org/wiki/Q10428494",
+            "quote": "Hill Forts of Rajasthan: category = cultural"
+          }
+        ]
+      },
+      {
+        "claim": {
+          "text": "polity",
+          "kind": "polity",
+          "place_ids": [
+            "whs-925",
+            "whs-247"
+          ],
+          "value": "3000: Indus valley civilization"
+        },
+        "verdict": "uncertain",
+        "reason": "Bhimbetka rock shelters: nearest border snapshot is 1000 years from 3000; Hill Forts of Rajasthan: nearest border snapshot is 1000 years from 3000",
+        "evidence": [
+          {
+            "source": "historical-basemaps:2000",
+            "quote": "Bhimbetka rock shelters lies in India, snapshot 2000, border precision 3"
+          },
+          {
+            "source": "historical-basemaps:2000",
+            "quote": "Hill Forts of Rajasthan lies in India, snapshot 2000, border precision 3"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "source_id": "whs-925",
+    "target_id": "whs-255",
+    "theme": "Shared Mughal-era architectural and religious influence",
+    "summary": "Fatehpur Sikri, built by Akbar in the 16th century, and Bhimbetka reflect shared Mughal and Hindu architectural synthesis, especially in the use of symmetry, courtyards, and spiritual symbolism. Both sites show the fusion of Hindu and Islamic aesthetics during the Mughal period.",
+    "claims": [
+      {
+        "text": "shared Mughal-era architectural synthesis",
+        "kind": "relation",
+        "place_ids": [
+          "whs-925",
+          "whs-255"
+        ],
+        "value": "Mughal-era architectural fusion, including symmetry, courtyards, and spiritual symbolism"
+      },
+      {
+        "text": "ruled_from",
+        "kind": "ruled_from",
+        "place_ids": [
+          "whs-925",
+          "whs-255"
+        ],
+        "value": {
+          "ruler": "Mughal Empire",
+          "year": 1569
+        }
+      },
+      {
+        "text": "start_year",
+        "kind": "start_year",
+        "place_ids": [
+          "whs-255"
+        ],
+        "value": 1569
+      },
+      {
+        "text": "polity",
+        "kind": "polity",
+        "place_ids": [
+          "whs-255"
+        ],
+        "value": "1530: Mughal Empire"
+      }
+    ],
+    "verdict": "unsupported",
+    "results": [
+      {
+        "claim": {
+          "text": "shared Mughal-era architectural synthesis",
+          "kind": "relation",
+          "place_ids": [
+            "whs-925",
+            "whs-255"
+          ],
+          "value": "Mughal-era architectural fusion, including symmetry, courtyards, and spiritual symbolism"
+        },
+        "verdict": "unsupported",
+        "reason": "The provided evidence does not mention or support the claim of a 'shared Mughal-era architectural synthesis'. While the evidence discusses Fatehpur Sikri as a Mughal-era site with architectural significance and references pre-Mughal and early settlement, there is no explicit mention of a shared architectural synthesis during the Mughal era, nor any comparative or syncretic architectural features between Mughal and other traditions that would support such a claim.",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "ruled_from",
+          "kind": "ruled_from",
+          "place_ids": [
+            "whs-925",
+            "whs-255"
+          ],
+          "value": {
+            "ruler": "Mughal Empire",
+            "year": 1569
+          }
+        },
+        "verdict": "uncertain",
+        "reason": "Bhimbetka rock shelters: Mughal Empire is outside COLDAT, which covers Belgium, Britain, France, Germany, Italy, the Netherlands, Portugal and Spain; Fatehpur Sikri: Mughal Empire is outside COLDAT, which covers Belgium, Britain, France, Germany, Italy, the Netherlands, Portugal and Spain",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "start_year",
+          "kind": "start_year",
+          "place_ids": [
+            "whs-255"
+          ],
+          "value": 1569
+        },
+        "verdict": "supported",
+        "reason": "within 25 years of the record",
+        "evidence": [
+          {
+            "source": "https://www.wikidata.org/wiki/Q179046",
+            "quote": "Fatehpur Sikri: start_year (wikidata:P571) = 1569"
+          }
+        ]
+      },
+      {
+        "claim": {
+          "text": "polity",
+          "kind": "polity",
+          "place_ids": [
+            "whs-255"
+          ],
+          "value": "1530: Mughal Empire"
+        },
+        "verdict": "supported",
+        "reason": "border snapshot 1530 places it in Mughal Empire (borders approximate)",
+        "evidence": [
+          {
+            "source": "historical-basemaps:1530",
+            "quote": "Fatehpur Sikri lies in Mughal Empire, snapshot 1530, border precision 1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "source_id": "whs-925",
+    "target_id": "whs-1551",
+    "theme": "Shared urban development and Hindu-Muslim coexistence in Gujarat",
+    "summary": "Ahmadabad and Bhimbetka both reflect the development of urban centers during the Sultanate and Mughal periods, with shared cultural and religious coexistence. The city of Ahmadabad saw significant growth under the Sultanate and Mughal rule, overlapping with the Hindu and Jain traditions present in Bhimbetka's early rock art.",
+    "claims": [
+      {
+        "text": "shared urban development under Islamic and Hindu rule",
+        "kind": "relation",
+        "place_ids": [
+          "whs-925",
+          "whs-1551"
+        ],
+        "value": "urban growth under Sultanate and Mughal rule, with coexistence of Hindu and Islamic traditions"
+      },
+      {
+        "text": "polity",
+        "kind": "polity",
+        "place_ids": [
+          "whs-1551"
+        ],
+        "value": "1492: Gujarat"
+      },
+      {
+        "text": "polity",
+        "kind": "polity",
+        "place_ids": [
+          "whs-925"
+        ],
+        "value": "-500: Hindu kingdoms"
+      }
+    ],
+    "verdict": "unsupported",
+    "results": [
+      {
+        "claim": {
+          "text": "shared urban development under Islamic and Hindu rule",
+          "kind": "relation",
+          "place_ids": [
+            "whs-925",
+            "whs-1551"
+          ],
+          "value": "urban growth under Sultanate and Mughal rule, with coexistence of Hindu and Islamic traditions"
+        },
+        "verdict": "unsupported",
+        "reason": "The provided evidence does not mention any shared urban development under Islamic and Hindu rule. The evidence discusses Bhimbetka rock shelters and the historic city of Ahmedabad, focusing on prehistoric and medieval settlements, cultural and religious practices, and urban development under various dynasties, but there is no information about shared urban development specifically under both Islamic and Hindu rule.",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "polity",
+          "kind": "polity",
+          "place_ids": [
+            "whs-1551"
+          ],
+          "value": "1492: Gujarat"
+        },
+        "verdict": "supported",
+        "reason": "border snapshot 1492 places it in Gujarat (borders approximate)",
+        "evidence": [
+          {
+            "source": "historical-basemaps:1492",
+            "quote": "Historic City of Ahmadabad lies in Gujarat, snapshot 1492, border precision 1"
+          }
+        ]
+      },
+      {
+        "claim": {
+          "text": "polity",
+          "kind": "polity",
+          "place_ids": [
+            "whs-925"
+          ],
+          "value": "-500: Hindu kingdoms"
+        },
+        "verdict": "supported",
+        "reason": "border snapshot -500 places it in Hindu kingdoms (borders approximate)",
+        "evidence": [
+          {
+            "source": "historical-basemaps:-500",
+            "quote": "Bhimbetka rock shelters lies in Hindu kingdoms, snapshot -500, border precision 1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "source_id": "whs-925",
+    "target_id": "whs-240",
+    "theme": "Shared Hindu temple architecture and religious symbolism",
+    "summary": "Khajuraho and Bhimbetka both reflect early Hindu temple architecture and religious symbolism, with Khajuraho's temples dating to the 10th–12th centuries under the Chandella dynasty, and Bhimbetka's rock shelters showing early ritualistic and devotional practices.",
+    "claims": [
+      {
+        "text": "shared Hindu temple architecture and devotional practices",
+        "kind": "relation",
+        "place_ids": [
+          "whs-925",
+          "whs-240"
+        ],
+        "value": "Hindu temple design, devotional symbolism, and early ritual expression"
+      },
+      {
+        "text": "polity",
+        "kind": "polity",
+        "place_ids": [
+          "whs-240"
+        ],
+        "value": "1100: Chandellas"
+      },
+      {
+        "text": "start_year",
+        "kind": "start_year",
+        "place_ids": [
+          "whs-240"
+        ],
+        "value": null
+      }
+    ],
+    "verdict": "unsupported",
+    "results": [
+      {
+        "claim": {
+          "text": "shared Hindu temple architecture and devotional practices",
+          "kind": "relation",
+          "place_ids": [
+            "whs-925",
+            "whs-240"
+          ],
+          "value": "Hindu temple design, devotional symbolism, and early ritual expression"
+        },
+        "verdict": "uncertain",
+        "reason": "judge said supported but its quote is not in the cited source",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "polity",
+          "kind": "polity",
+          "place_ids": [
+            "whs-240"
+          ],
+          "value": "1100: Chandellas"
+        },
+        "verdict": "supported",
+        "reason": "border snapshot 1100 places it in Chandellas (borders approximate)",
+        "evidence": [
+          {
+            "source": "historical-basemaps:1100",
+            "quote": "Khajuraho Group of Monuments lies in Chandellas, snapshot 1100, border precision 1"
+          }
+        ]
+      },
+      {
+        "claim": {
+          "text": "start_year",
+          "kind": "start_year",
+          "place_ids": [
+            "whs-240"
+          ],
+          "value": null
+        },
+        "verdict": "unsupported",
+        "reason": "no start year on record for Khajuraho Group of Monuments",
+        "evidence": []
+      }
+    ]
+  },
+  {
+    "source_id": "whs-925",
+    "target_id": "ich-RL-00010",
+    "theme": "Shared Vedic and ritualistic traditions",
+    "summary": "Koodiyattam, a classical Sanskrit drama from Kerala, shares roots with the Vedic chant and ritual traditions present in Bhimbetka's early rock art and Vedic Aryans. Both reflect ancient Indian performance traditions rooted in Vedic and ritualistic expression.",
+    "claims": [
+      {
+        "text": "shared Vedic and ritualistic performance traditions",
+        "kind": "relation",
+        "place_ids": [
+          "whs-925",
+          "ich-RL-00010"
+        ],
+        "value": "Vedic chant and ritual performance traditions in early Indian culture"
+      },
+      {
+        "text": "category",
+        "kind": "category",
+        "place_ids": [
+          "ich-RL-00010"
+        ],
+        "value": "intangible"
+      },
+      {
+        "text": "list",
+        "kind": "list",
+        "place_ids": [
+          "ich-RL-00010"
+        ],
+        "value": "Representative List"
+      },
+      {
+        "text": "polity",
+        "kind": "polity",
+        "place_ids": [
+          "whs-925"
+        ],
+        "value": "-700: Vedic Aryans"
+      },
+      {
+        "text": "relation",
+        "kind": "relation",
+        "place_ids": [
+          "whs-925",
+          "ich-RL-00010"
+        ],
+        "value": "Vedic chant and ritual performance traditions"
+      }
+    ],
+    "verdict": "unsupported",
+    "results": [
+      {
+        "claim": {
+          "text": "shared Vedic and ritualistic performance traditions",
+          "kind": "relation",
+          "place_ids": [
+            "whs-925",
+            "ich-RL-00010"
+          ],
+          "value": "Vedic chant and ritual performance traditions in early Indian culture"
+        },
+        "verdict": "unsupported",
+        "reason": "The provided evidence does not mention any shared Vedic and ritualistic performance traditions between the Bhimbetka rock shelters and Koodiyattam, nor does it establish a connection between Vedic traditions and ritualistic performance traditions in either context. While Koodiyattam is described as blending Sanskrit theatre with ancient performing arts, and Bhimbetka is noted for prehistoric rock art and spiritual expressions, there is no explicit or implicit claim of shared Vedic or ritualistic performance traditions between them.",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "category",
+          "kind": "category",
+          "place_ids": [
+            "ich-RL-00010"
+          ],
+          "value": "intangible"
+        },
+        "verdict": "uncertain",
+        "reason": "value not in the expected form for a category claim: 'intangible'",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "list",
+          "kind": "list",
+          "place_ids": [
+            "ich-RL-00010"
+          ],
+          "value": "Representative List"
+        },
+        "verdict": "supported",
+        "reason": "record says list = Representative List",
+        "evidence": [
+          {
+            "source": "https://www.wikidata.org/wiki/Q1641463",
+            "quote": "Koodiyattam: list = Representative List"
+          }
+        ]
+      },
+      {
+        "claim": {
+          "text": "polity",
+          "kind": "polity",
+          "place_ids": [
+            "whs-925"
+          ],
+          "value": "-700: Vedic Aryans"
+        },
+        "verdict": "supported",
+        "reason": "border snapshot -700 places it in Vedic Aryans (borders approximate)",
+        "evidence": [
+          {
+            "source": "historical-basemaps:-700",
+            "quote": "Bhimbetka rock shelters lies in Vedic Aryans, snapshot -700, border precision 1"
+          }
+        ]
+      },
+      {
+        "claim": {
+          "text": "relation",
+          "kind": "relation",
+          "place_ids": [
+            "whs-925",
+            "ich-RL-00010"
+          ],
+          "value": "Vedic chant and ritual performance traditions"
+        },
+        "verdict": "unsupported",
+        "reason": "The claim 'relation' is too vague and abstract to be evaluated against the provided evidence. There is no specific relationship or factual connection being asserted that can be confirmed, contradicted, or assessed with the given information.",
+        "evidence": []
+      }
+    ]
+  }
+]

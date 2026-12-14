@@ -1,0 +1,595 @@
+[
+  {
+    "source_id": "whs-881",
+    "target_id": "whs-1442",
+    "theme": "Trade Routes",
+    "summary": "The Temple of Heaven and the Silk Roads: Chang'an-Tianshan Corridor are connected through the historical network of overland trade that linked China's central plains with Central Asia and the West. The Temple of Heaven, built during the Ming Dynasty, reflects the cosmopolitan and ritualistic traditions of imperial China, which were part of a broader cultural and economic exchange along the Silk Roads. This network facilitated not only goods but also religious practices, artistic styles, and intercultural exchange.",
+    "claims": [
+      {
+        "text": "1492: Ming Empire",
+        "kind": "polity",
+        "place_ids": [
+          "whs-881",
+          "whs-1442"
+        ],
+        "value": "Ming Empire"
+      },
+      {
+        "text": "1987",
+        "kind": "inscribed_year",
+        "place_ids": [
+          "whs-881",
+          "whs-1442"
+        ],
+        "value": 1987
+      },
+      {
+        "text": "2014",
+        "kind": "inscribed_year",
+        "place_ids": [
+          "whs-881",
+          "whs-1442"
+        ],
+        "value": 2014
+      },
+      {
+        "text": "Silk Roads: the Routes Network of Chang'an-Tianshan Corridor",
+        "kind": "relation",
+        "place_ids": [
+          "whs-881",
+          "whs-1442"
+        ],
+        "value": "connected via the Chang'an-Tianshan Corridor, a major overland trade route linking the Chinese heartland with Central Asia and the West, facilitating cultural and religious exchange"
+      }
+    ],
+    "verdict": "contradicted",
+    "results": [
+      {
+        "claim": {
+          "text": "1492: Ming Empire",
+          "kind": "polity",
+          "place_ids": [
+            "whs-881",
+            "whs-1442"
+          ],
+          "value": "Ming Empire"
+        },
+        "verdict": "uncertain",
+        "reason": "Temple of Heaven: value not in the expected form for a polity claim: 'Ming Empire'; Silk Roads: the Routes Network of Chang'an-Tianshan Corridor: value not in the expected form for a polity claim: 'Ming Empire'",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "1987",
+          "kind": "inscribed_year",
+          "place_ids": [
+            "whs-881",
+            "whs-1442"
+          ],
+          "value": 1987
+        },
+        "verdict": "contradicted",
+        "reason": "Temple of Heaven: record says inscribed_year = 1998; Silk Roads: the Routes Network of Chang'an-Tianshan Corridor: record says inscribed_year = 2014",
+        "evidence": [
+          {
+            "source": "https://www.wikidata.org/wiki/Q125445",
+            "quote": "Temple of Heaven: inscribed_year = 1998"
+          },
+          {
+            "source": "https://www.wikidata.org/wiki/Q17277933",
+            "quote": "Silk Roads: the Routes Network of Chang'an-Tianshan Corridor: inscribed_year = 2014"
+          }
+        ]
+      },
+      {
+        "claim": {
+          "text": "2014",
+          "kind": "inscribed_year",
+          "place_ids": [
+            "whs-881",
+            "whs-1442"
+          ],
+          "value": 2014
+        },
+        "verdict": "contradicted",
+        "reason": "Temple of Heaven: record says inscribed_year = 1998; Silk Roads: the Routes Network of Chang'an-Tianshan Corridor: record says inscribed_year = 2014",
+        "evidence": [
+          {
+            "source": "https://www.wikidata.org/wiki/Q125445",
+            "quote": "Temple of Heaven: inscribed_year = 1998"
+          },
+          {
+            "source": "https://www.wikidata.org/wiki/Q17277933",
+            "quote": "Silk Roads: the Routes Network of Chang'an-Tianshan Corridor: inscribed_year = 2014"
+          }
+        ]
+      },
+      {
+        "claim": {
+          "text": "Silk Roads: the Routes Network of Chang'an-Tianshan Corridor",
+          "kind": "relation",
+          "place_ids": [
+            "whs-881",
+            "whs-1442"
+          ],
+          "value": "connected via the Chang'an-Tianshan Corridor, a major overland trade route linking the Chinese heartland with Central Asia and the West, facilitating cultural and religious exchange"
+        },
+        "verdict": "uncertain",
+        "reason": "judge said supported but its quote is not in the cited source",
+        "evidence": []
+      }
+    ]
+  },
+  {
+    "source_id": "whs-881",
+    "target_id": "whs-1003",
+    "theme": "Shared Religious and Artistic Traditions",
+    "summary": "The Temple of Heaven and the Longmen Grottoes both reflect Buddhist and Daoist influences in Ming and Tang-era China. The Longmen Grottoes, carved over centuries, contain Buddhist art and inscriptions that mirror the ritual and spiritual symbolism found in the Temple of Heaven, especially in its celestial and cosmological design.",
+    "claims": [
+      {
+        "text": "1492: Ming Empire",
+        "kind": "polity",
+        "place_ids": [
+          "whs-881",
+          "whs-1003"
+        ],
+        "value": "Ming Empire"
+      },
+      {
+        "text": "1987",
+        "kind": "inscribed_year",
+        "place_ids": [
+          "whs-881",
+          "whs-1003"
+        ],
+        "value": 1987
+      },
+      {
+        "text": "2000",
+        "kind": "inscribed_year",
+        "place_ids": [
+          "whs-881",
+          "whs-1003"
+        ],
+        "value": 2000
+      },
+      {
+        "text": "Buddhist art and ritual symbolism",
+        "kind": "relation",
+        "place_ids": [
+          "whs-881",
+          "whs-1003"
+        ],
+        "value": "shared Buddhist and Daoist artistic and ritual traditions, especially in celestial and cosmological symbolism"
+      }
+    ],
+    "verdict": "contradicted",
+    "results": [
+      {
+        "claim": {
+          "text": "1492: Ming Empire",
+          "kind": "polity",
+          "place_ids": [
+            "whs-881",
+            "whs-1003"
+          ],
+          "value": "Ming Empire"
+        },
+        "verdict": "uncertain",
+        "reason": "Temple of Heaven: value not in the expected form for a polity claim: 'Ming Empire'; Longmen Grottoes: value not in the expected form for a polity claim: 'Ming Empire'",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "1987",
+          "kind": "inscribed_year",
+          "place_ids": [
+            "whs-881",
+            "whs-1003"
+          ],
+          "value": 1987
+        },
+        "verdict": "contradicted",
+        "reason": "Temple of Heaven: record says inscribed_year = 1998; Longmen Grottoes: record says inscribed_year = 2000",
+        "evidence": [
+          {
+            "source": "https://www.wikidata.org/wiki/Q125445",
+            "quote": "Temple of Heaven: inscribed_year = 1998"
+          },
+          {
+            "source": "https://www.wikidata.org/wiki/Q273834",
+            "quote": "Longmen Grottoes: inscribed_year = 2000"
+          }
+        ]
+      },
+      {
+        "claim": {
+          "text": "2000",
+          "kind": "inscribed_year",
+          "place_ids": [
+            "whs-881",
+            "whs-1003"
+          ],
+          "value": 2000
+        },
+        "verdict": "contradicted",
+        "reason": "Temple of Heaven: record says inscribed_year = 1998; Longmen Grottoes: record says inscribed_year = 2000",
+        "evidence": [
+          {
+            "source": "https://www.wikidata.org/wiki/Q125445",
+            "quote": "Temple of Heaven: inscribed_year = 1998"
+          },
+          {
+            "source": "https://www.wikidata.org/wiki/Q273834",
+            "quote": "Longmen Grottoes: inscribed_year = 2000"
+          }
+        ]
+      },
+      {
+        "claim": {
+          "text": "Buddhist art and ritual symbolism",
+          "kind": "relation",
+          "place_ids": [
+            "whs-881",
+            "whs-1003"
+          ],
+          "value": "shared Buddhist and Daoist artistic and ritual traditions, especially in celestial and cosmological symbolism"
+        },
+        "verdict": "uncertain",
+        "reason": "judge said supported but its quote is not in the cited source",
+        "evidence": []
+      }
+    ]
+  },
+  {
+    "source_id": "whs-881",
+    "target_id": "whs-437",
+    "theme": "Imperial Cosmology and Sacred Geography",
+    "summary": "Both the Temple of Heaven and Mount Tai were central to the imperial ideology of the Ming and Tang dynasties, where mountains and celestial structures symbolized the connection between heaven and earth. Mount Tai, as the 'Holy Mountain', was a site of imperial ascension and ritual, mirroring the cosmological function of the Temple of Heaven as a site of imperial communication with heaven.",
+    "claims": [
+      {
+        "text": "1492: Ming Empire",
+        "kind": "polity",
+        "place_ids": [
+          "whs-881",
+          "whs-437"
+        ],
+        "value": "Ming Empire"
+      },
+      {
+        "text": "1987",
+        "kind": "inscribed_year",
+        "place_ids": [
+          "whs-881",
+          "whs-437"
+        ],
+        "value": 1987
+      },
+      {
+        "text": "1987",
+        "kind": "inscribed_year",
+        "place_ids": [
+          "whs-437"
+        ],
+        "value": 1987
+      },
+      {
+        "text": "imperial cosmology and ritual ascension",
+        "kind": "relation",
+        "place_ids": [
+          "whs-881",
+          "whs-437"
+        ],
+        "value": "both sites reflect the Ming and Tang imperial ideology of heaven-earth connection, with Mount Tai as a sacred mountain and the Temple of Heaven as a celestial hall"
+      }
+    ],
+    "verdict": "contradicted",
+    "results": [
+      {
+        "claim": {
+          "text": "1492: Ming Empire",
+          "kind": "polity",
+          "place_ids": [
+            "whs-881",
+            "whs-437"
+          ],
+          "value": "Ming Empire"
+        },
+        "verdict": "uncertain",
+        "reason": "Temple of Heaven: value not in the expected form for a polity claim: 'Ming Empire'; Mount Tai: value not in the expected form for a polity claim: 'Ming Empire'",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "1987",
+          "kind": "inscribed_year",
+          "place_ids": [
+            "whs-881",
+            "whs-437"
+          ],
+          "value": 1987
+        },
+        "verdict": "contradicted",
+        "reason": "Temple of Heaven: record says inscribed_year = 1998; Mount Tai: record says inscribed_year = 1987",
+        "evidence": [
+          {
+            "source": "https://www.wikidata.org/wiki/Q125445",
+            "quote": "Temple of Heaven: inscribed_year = 1998"
+          },
+          {
+            "source": "https://www.wikidata.org/wiki/Q216059",
+            "quote": "Mount Tai: inscribed_year = 1987"
+          }
+        ]
+      },
+      {
+        "claim": {
+          "text": "1987",
+          "kind": "inscribed_year",
+          "place_ids": [
+            "whs-437"
+          ],
+          "value": 1987
+        },
+        "verdict": "supported",
+        "reason": "record says inscribed_year = 1987",
+        "evidence": [
+          {
+            "source": "https://www.wikidata.org/wiki/Q216059",
+            "quote": "Mount Tai: inscribed_year = 1987"
+          }
+        ]
+      },
+      {
+        "claim": {
+          "text": "imperial cosmology and ritual ascension",
+          "kind": "relation",
+          "place_ids": [
+            "whs-881",
+            "whs-437"
+          ],
+          "value": "both sites reflect the Ming and Tang imperial ideology of heaven-earth connection, with Mount Tai as a sacred mountain and the Temple of Heaven as a celestial hall"
+        },
+        "verdict": "unsupported",
+        "reason": "The provided evidence does not contain any information about 'imperial cosmology and ritual ascension' in a way that directly supports or contradicts the claim. While the evidence discusses imperial rituals at the Temple of Heaven and Mount Tai, including sacrifices to Heaven and Earth, and references to cosmological symbolism (e.g., circle for Heaven, square for Earth), there is no explicit mention or support for the concept of 'ritual ascension' as part of imperial cosmology. Therefore, the claim is unsupported by the provided text.",
+        "evidence": []
+      }
+    ]
+  },
+  {
+    "source_id": "whs-881",
+    "target_id": "whs-912",
+    "theme": "Shared Buddhist Art and Carving Techniques",
+    "summary": "The Temple of Heaven and the Dazu Rock Carvings both reflect the influence of Buddhist art and stone carving traditions in Tang and Song China. The Dazu Rock Carvings, dating from the 8th to 13th centuries, include intricate Buddhist narratives and figures that parallel the spiritual and artistic motifs found in the Temple of Heaven's celestial design.",
+    "claims": [
+      {
+        "text": "800: Tang Empire",
+        "kind": "polity",
+        "place_ids": [
+          "whs-881",
+          "whs-912"
+        ],
+        "value": "Tang Empire"
+      },
+      {
+        "text": "1987",
+        "kind": "inscribed_year",
+        "place_ids": [
+          "whs-881",
+          "whs-912"
+        ],
+        "value": 1987
+      },
+      {
+        "text": "1999",
+        "kind": "inscribed_year",
+        "place_ids": [
+          "whs-881",
+          "whs-912"
+        ],
+        "value": 1999
+      },
+      {
+        "text": "Buddhist rock carving traditions",
+        "kind": "relation",
+        "place_ids": [
+          "whs-881",
+          "whs-912"
+        ],
+        "value": "shared Buddhist rock carving traditions and iconographic styles, especially during the Tang and Song periods"
+      }
+    ],
+    "verdict": "contradicted",
+    "results": [
+      {
+        "claim": {
+          "text": "800: Tang Empire",
+          "kind": "polity",
+          "place_ids": [
+            "whs-881",
+            "whs-912"
+          ],
+          "value": "Tang Empire"
+        },
+        "verdict": "uncertain",
+        "reason": "Temple of Heaven: value not in the expected form for a polity claim: 'Tang Empire'; Dazu Rock Carvings: value not in the expected form for a polity claim: 'Tang Empire'",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "1987",
+          "kind": "inscribed_year",
+          "place_ids": [
+            "whs-881",
+            "whs-912"
+          ],
+          "value": 1987
+        },
+        "verdict": "contradicted",
+        "reason": "Temple of Heaven: record says inscribed_year = 1998; Dazu Rock Carvings: record says inscribed_year = 1999",
+        "evidence": [
+          {
+            "source": "https://www.wikidata.org/wiki/Q125445",
+            "quote": "Temple of Heaven: inscribed_year = 1998"
+          },
+          {
+            "source": "https://www.wikidata.org/wiki/Q651278",
+            "quote": "Dazu Rock Carvings: inscribed_year = 1999"
+          }
+        ]
+      },
+      {
+        "claim": {
+          "text": "1999",
+          "kind": "inscribed_year",
+          "place_ids": [
+            "whs-881",
+            "whs-912"
+          ],
+          "value": 1999
+        },
+        "verdict": "contradicted",
+        "reason": "Temple of Heaven: record says inscribed_year = 1998; Dazu Rock Carvings: record says inscribed_year = 1999",
+        "evidence": [
+          {
+            "source": "https://www.wikidata.org/wiki/Q125445",
+            "quote": "Temple of Heaven: inscribed_year = 1998"
+          },
+          {
+            "source": "https://www.wikidata.org/wiki/Q651278",
+            "quote": "Dazu Rock Carvings: inscribed_year = 1999"
+          }
+        ]
+      },
+      {
+        "claim": {
+          "text": "Buddhist rock carving traditions",
+          "kind": "relation",
+          "place_ids": [
+            "whs-881",
+            "whs-912"
+          ],
+          "value": "shared Buddhist rock carving traditions and iconographic styles, especially during the Tang and Song periods"
+        },
+        "verdict": "uncertain",
+        "reason": "judge said supported but its quote is not in the cited source",
+        "evidence": []
+      }
+    ]
+  },
+  {
+    "source_id": "whs-881",
+    "target_id": "whs-1004",
+    "theme": "Imperial Burial and State Rituals",
+    "summary": "The Temple of Heaven and the Imperial Tombs of the Ming and Qing Dynasties share a deep connection through the ritual and symbolic function of imperial burial. Both reflect the Ming and Qing dynasties' emphasis on state rituals, ancestral veneration, and the cosmological order of the imperial state, with the tombs serving as physical extensions of the celestial order represented in the Temple of Heaven.",
+    "claims": [
+      {
+        "text": "1492: Ming Empire",
+        "kind": "polity",
+        "place_ids": [
+          "whs-881",
+          "whs-1004"
+        ],
+        "value": "Ming Empire"
+      },
+      {
+        "text": "2000",
+        "kind": "inscribed_year",
+        "place_ids": [
+          "whs-881",
+          "whs-1004"
+        ],
+        "value": 2000
+      },
+      {
+        "text": "1987",
+        "kind": "inscribed_year",
+        "place_ids": [
+          "whs-881"
+        ],
+        "value": 1987
+      },
+      {
+        "text": "imperial burial rituals and cosmological order",
+        "kind": "relation",
+        "place_ids": [
+          "whs-881",
+          "whs-1004"
+        ],
+        "value": "shared ritual traditions in imperial burial, reflecting the Ming and Qing dynasties' cosmological worldview and state ideology"
+      }
+    ],
+    "verdict": "contradicted",
+    "results": [
+      {
+        "claim": {
+          "text": "1492: Ming Empire",
+          "kind": "polity",
+          "place_ids": [
+            "whs-881",
+            "whs-1004"
+          ],
+          "value": "Ming Empire"
+        },
+        "verdict": "uncertain",
+        "reason": "Temple of Heaven: value not in the expected form for a polity claim: 'Ming Empire'; Imperial Tombs of the Ming and Qing Dynasties: value not in the expected form for a polity claim: 'Ming Empire'",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "2000",
+          "kind": "inscribed_year",
+          "place_ids": [
+            "whs-881",
+            "whs-1004"
+          ],
+          "value": 2000
+        },
+        "verdict": "contradicted",
+        "reason": "Temple of Heaven: record says inscribed_year = 1998; Imperial Tombs of the Ming and Qing Dynasties: record says inscribed_year = 2000",
+        "evidence": [
+          {
+            "source": "https://www.wikidata.org/wiki/Q125445",
+            "quote": "Temple of Heaven: inscribed_year = 1998"
+          },
+          {
+            "source": "https://www.wikidata.org/wiki/Q817164",
+            "quote": "Imperial Tombs of the Ming and Qing Dynasties: inscribed_year = 2000"
+          }
+        ]
+      },
+      {
+        "claim": {
+          "text": "1987",
+          "kind": "inscribed_year",
+          "place_ids": [
+            "whs-881"
+          ],
+          "value": 1987
+        },
+        "verdict": "contradicted",
+        "reason": "record says inscribed_year = 1998",
+        "evidence": [
+          {
+            "source": "https://www.wikidata.org/wiki/Q125445",
+            "quote": "Temple of Heaven: inscribed_year = 1998"
+          }
+        ]
+      },
+      {
+        "claim": {
+          "text": "imperial burial rituals and cosmological order",
+          "kind": "relation",
+          "place_ids": [
+            "whs-881",
+            "whs-1004"
+          ],
+          "value": "shared ritual traditions in imperial burial, reflecting the Ming and Qing dynasties' cosmological worldview and state ideology"
+        },
+        "verdict": "uncertain",
+        "reason": "judge said supported but its quote is not in the cited source",
+        "evidence": []
+      }
+    ]
+  }
+]

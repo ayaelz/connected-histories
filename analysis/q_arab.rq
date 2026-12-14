@@ -1,0 +1,1 @@
+SELECT ?iso WHERE { ?c wdt:P463 wd:Q7172 ; wdt:P299 ?iso . }

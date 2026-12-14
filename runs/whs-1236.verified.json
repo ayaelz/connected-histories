@@ -1,0 +1,829 @@
+[
+  {
+    "source_id": "whs-1236",
+    "target_id": "whs-790",
+    "theme": "Trade and colonial administration",
+    "summary": "León Cathedral in Nicaragua and Panamá Viejo/Panamá share a colonial-era connection through the Viceroyalty of New Spain, with both sites reflecting Spanish colonial administration and trade networks across Central America.",
+    "claims": [
+      {
+        "text": "1530: Viceroyalty of New Spain",
+        "kind": "polity",
+        "place_ids": [
+          "whs-1236",
+          "whs-790"
+        ],
+        "value": "1530"
+      },
+      {
+        "text": "1600: Viceroyalty of Peru",
+        "kind": "polity",
+        "place_ids": [
+          "whs-1236",
+          "whs-790"
+        ],
+        "value": "1600"
+      },
+      {
+        "text": "1715: Viceroyalty of Peru",
+        "kind": "polity",
+        "place_ids": [
+          "whs-1236",
+          "whs-790"
+        ],
+        "value": "1715"
+      },
+      {
+        "text": "1783: Viceroyalty of New Granada",
+        "kind": "polity",
+        "place_ids": [
+          "whs-1236",
+          "whs-790"
+        ],
+        "value": "1783"
+      },
+      {
+        "text": "1878: Nicaragua",
+        "kind": "polity",
+        "place_ids": [
+          "whs-1236",
+          "whs-790"
+        ],
+        "value": "1878"
+      },
+      {
+        "text": "1878: Colombia",
+        "kind": "polity",
+        "place_ids": [
+          "whs-1236",
+          "whs-790"
+        ],
+        "value": "1878"
+      },
+      {
+        "text": "shared colonial administration under Spanish Viceroyalty",
+        "kind": "relation",
+        "place_ids": [
+          "whs-1236",
+          "whs-790"
+        ],
+        "value": "Both sites were under the administrative and religious influence of the Spanish colonial system, with Panamá serving as a key hub for trade and governance in the isthmus."
+      }
+    ],
+    "verdict": "unsupported",
+    "results": [
+      {
+        "claim": {
+          "text": "1530: Viceroyalty of New Spain",
+          "kind": "polity",
+          "place_ids": [
+            "whs-1236",
+            "whs-790"
+          ],
+          "value": "1530"
+        },
+        "verdict": "uncertain",
+        "reason": "León Cathedral: value not in the expected form for a polity claim: '1530'; Archaeological Site of Panamá Viejo and Historic District of Panamá: value not in the expected form for a polity claim: '1530'",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "1600: Viceroyalty of Peru",
+          "kind": "polity",
+          "place_ids": [
+            "whs-1236",
+            "whs-790"
+          ],
+          "value": "1600"
+        },
+        "verdict": "uncertain",
+        "reason": "León Cathedral: value not in the expected form for a polity claim: '1600'; Archaeological Site of Panamá Viejo and Historic District of Panamá: value not in the expected form for a polity claim: '1600'",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "1715: Viceroyalty of Peru",
+          "kind": "polity",
+          "place_ids": [
+            "whs-1236",
+            "whs-790"
+          ],
+          "value": "1715"
+        },
+        "verdict": "uncertain",
+        "reason": "León Cathedral: value not in the expected form for a polity claim: '1715'; Archaeological Site of Panamá Viejo and Historic District of Panamá: value not in the expected form for a polity claim: '1715'",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "1783: Viceroyalty of New Granada",
+          "kind": "polity",
+          "place_ids": [
+            "whs-1236",
+            "whs-790"
+          ],
+          "value": "1783"
+        },
+        "verdict": "uncertain",
+        "reason": "León Cathedral: value not in the expected form for a polity claim: '1783'; Archaeological Site of Panamá Viejo and Historic District of Panamá: value not in the expected form for a polity claim: '1783'",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "1878: Nicaragua",
+          "kind": "polity",
+          "place_ids": [
+            "whs-1236",
+            "whs-790"
+          ],
+          "value": "1878"
+        },
+        "verdict": "uncertain",
+        "reason": "León Cathedral: value not in the expected form for a polity claim: '1878'; Archaeological Site of Panamá Viejo and Historic District of Panamá: value not in the expected form for a polity claim: '1878'",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "1878: Colombia",
+          "kind": "polity",
+          "place_ids": [
+            "whs-1236",
+            "whs-790"
+          ],
+          "value": "1878"
+        },
+        "verdict": "uncertain",
+        "reason": "León Cathedral: value not in the expected form for a polity claim: '1878'; Archaeological Site of Panamá Viejo and Historic District of Panamá: value not in the expected form for a polity claim: '1878'",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "shared colonial administration under Spanish Viceroyalty",
+          "kind": "relation",
+          "place_ids": [
+            "whs-1236",
+            "whs-790"
+          ],
+          "value": "Both sites were under the administrative and religious influence of the Spanish colonial system, with Panamá serving as a key hub for trade and governance in the isthmus."
+        },
+        "verdict": "unsupported",
+        "reason": "The provided evidence does not mention or imply any shared colonial administration under Spanish Viceroyalty in relation to León Cathedral or Panamá Viejo. While both sites are in Spanish-speaking regions with colonial histories, there is no direct information about a shared colonial administration under a Spanish Viceroyalty that connects the two locations or supports the claim.",
+        "evidence": []
+      }
+    ]
+  },
+  {
+    "source_id": "whs-1236",
+    "target_id": "whs-1582",
+    "theme": "Colonial trade routes",
+    "summary": "León Cathedral and the Colonial Transisthmian Route of Panamá are linked through the movement of goods, people, and religious practices along the isthmus, a key overland and maritime trade corridor.",
+    "claims": [
+      {
+        "text": "1530: Viceroyalty of New Spain",
+        "kind": "polity",
+        "place_ids": [
+          "whs-1236",
+          "whs-1582"
+        ],
+        "value": "1530"
+      },
+      {
+        "text": "1600: Viceroyalty of Peru",
+        "kind": "polity",
+        "place_ids": [
+          "whs-1236",
+          "whs-1582"
+        ],
+        "value": "1600"
+      },
+      {
+        "text": "1715: Viceroyalty of Peru",
+        "kind": "polity",
+        "place_ids": [
+          "whs-1236",
+          "whs-1582"
+        ],
+        "value": "1715"
+      },
+      {
+        "text": "1783: Viceroyalty of New Granada",
+        "kind": "polity",
+        "place_ids": [
+          "whs-1236",
+          "whs-1582"
+        ],
+        "value": "1783"
+      },
+      {
+        "text": "1914: Panama",
+        "kind": "polity",
+        "place_ids": [
+          "whs-1236",
+          "whs-1582"
+        ],
+        "value": "1914"
+      },
+      {
+        "text": "shared use of the transisthmian route for trade and migration",
+        "kind": "relation",
+        "place_ids": [
+          "whs-1236",
+          "whs-1582"
+        ],
+        "value": "The route connected Nicaragua to Panama, facilitating movement of goods, missionaries, and colonial administrators, with León as a religious and administrative center."
+      }
+    ],
+    "verdict": "unsupported",
+    "results": [
+      {
+        "claim": {
+          "text": "1530: Viceroyalty of New Spain",
+          "kind": "polity",
+          "place_ids": [
+            "whs-1236",
+            "whs-1582"
+          ],
+          "value": "1530"
+        },
+        "verdict": "uncertain",
+        "reason": "León Cathedral: value not in the expected form for a polity claim: '1530'; The Colonial Transisthmian Route of Panamá: value not in the expected form for a polity claim: '1530'",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "1600: Viceroyalty of Peru",
+          "kind": "polity",
+          "place_ids": [
+            "whs-1236",
+            "whs-1582"
+          ],
+          "value": "1600"
+        },
+        "verdict": "uncertain",
+        "reason": "León Cathedral: value not in the expected form for a polity claim: '1600'; The Colonial Transisthmian Route of Panamá: value not in the expected form for a polity claim: '1600'",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "1715: Viceroyalty of Peru",
+          "kind": "polity",
+          "place_ids": [
+            "whs-1236",
+            "whs-1582"
+          ],
+          "value": "1715"
+        },
+        "verdict": "uncertain",
+        "reason": "León Cathedral: value not in the expected form for a polity claim: '1715'; The Colonial Transisthmian Route of Panamá: value not in the expected form for a polity claim: '1715'",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "1783: Viceroyalty of New Granada",
+          "kind": "polity",
+          "place_ids": [
+            "whs-1236",
+            "whs-1582"
+          ],
+          "value": "1783"
+        },
+        "verdict": "uncertain",
+        "reason": "León Cathedral: value not in the expected form for a polity claim: '1783'; The Colonial Transisthmian Route of Panamá: value not in the expected form for a polity claim: '1783'",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "1914: Panama",
+          "kind": "polity",
+          "place_ids": [
+            "whs-1236",
+            "whs-1582"
+          ],
+          "value": "1914"
+        },
+        "verdict": "uncertain",
+        "reason": "León Cathedral: value not in the expected form for a polity claim: '1914'; The Colonial Transisthmian Route of Panamá: value not in the expected form for a polity claim: '1914'",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "shared use of the transisthmian route for trade and migration",
+          "kind": "relation",
+          "place_ids": [
+            "whs-1236",
+            "whs-1582"
+          ],
+          "value": "The route connected Nicaragua to Panama, facilitating movement of goods, missionaries, and colonial administrators, with León as a religious and administrative center."
+        },
+        "verdict": "unsupported",
+        "reason": "The provided evidence does not mention or imply any shared use of the transisthmian route for trade and migration in the context of Nicaragua or beyond. The text refers to the Colonial Transisthmian Route of Panama, which is a separate entity and does not address shared use for trade and migration in relation to Nicaragua or any other region.",
+        "evidence": []
+      }
+    ]
+  },
+  {
+    "source_id": "whs-1236",
+    "target_id": "whs-285",
+    "theme": "Colonial military and religious influence",
+    "summary": "León Cathedral and Cartagena share a colonial-era military and religious network under Spanish rule, with both reflecting Spanish colonial defense and Catholic missionary efforts in the Caribbean.",
+    "claims": [
+      {
+        "text": "1492: Mokaná",
+        "kind": "polity",
+        "place_ids": [
+          "whs-1236",
+          "whs-285"
+        ],
+        "value": "1492"
+      },
+      {
+        "text": "1530: Viceroyalty of New Spain",
+        "kind": "polity",
+        "place_ids": [
+          "whs-1236",
+          "whs-285"
+        ],
+        "value": "1530"
+      },
+      {
+        "text": "1600: Viceroyalty of Peru",
+        "kind": "polity",
+        "place_ids": [
+          "whs-1236",
+          "whs-285"
+        ],
+        "value": "1600"
+      },
+      {
+        "text": "1715: Viceroyalty of Peru",
+        "kind": "polity",
+        "place_ids": [
+          "whs-1236",
+          "whs-285"
+        ],
+        "value": "1715"
+      },
+      {
+        "text": "1783: Viceroyalty of New Granada",
+        "kind": "polity",
+        "place_ids": [
+          "whs-1236",
+          "whs-285"
+        ],
+        "value": "1783"
+      },
+      {
+        "text": "1878: Colombia",
+        "kind": "polity",
+        "place_ids": [
+          "whs-1236",
+          "whs-285"
+        ],
+        "value": "1878"
+      },
+      {
+        "text": "shared Spanish colonial military and religious infrastructure",
+        "kind": "relation",
+        "place_ids": [
+          "whs-1236",
+          "whs-285"
+        ],
+        "value": "Both sites reflect Spanish colonial military presence and Catholic missionary activity, with Cartagena as a key fortress and León as a religious center."
+      }
+    ],
+    "verdict": "unsupported",
+    "results": [
+      {
+        "claim": {
+          "text": "1492: Mokaná",
+          "kind": "polity",
+          "place_ids": [
+            "whs-1236",
+            "whs-285"
+          ],
+          "value": "1492"
+        },
+        "verdict": "uncertain",
+        "reason": "León Cathedral: value not in the expected form for a polity claim: '1492'; Port, Fortresses and Group of Monuments, Cartagena: value not in the expected form for a polity claim: '1492'",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "1530: Viceroyalty of New Spain",
+          "kind": "polity",
+          "place_ids": [
+            "whs-1236",
+            "whs-285"
+          ],
+          "value": "1530"
+        },
+        "verdict": "uncertain",
+        "reason": "León Cathedral: value not in the expected form for a polity claim: '1530'; Port, Fortresses and Group of Monuments, Cartagena: value not in the expected form for a polity claim: '1530'",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "1600: Viceroyalty of Peru",
+          "kind": "polity",
+          "place_ids": [
+            "whs-1236",
+            "whs-285"
+          ],
+          "value": "1600"
+        },
+        "verdict": "uncertain",
+        "reason": "León Cathedral: value not in the expected form for a polity claim: '1600'; Port, Fortresses and Group of Monuments, Cartagena: value not in the expected form for a polity claim: '1600'",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "1715: Viceroyalty of Peru",
+          "kind": "polity",
+          "place_ids": [
+            "whs-1236",
+            "whs-285"
+          ],
+          "value": "1715"
+        },
+        "verdict": "uncertain",
+        "reason": "León Cathedral: value not in the expected form for a polity claim: '1715'; Port, Fortresses and Group of Monuments, Cartagena: value not in the expected form for a polity claim: '1715'",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "1783: Viceroyalty of New Granada",
+          "kind": "polity",
+          "place_ids": [
+            "whs-1236",
+            "whs-285"
+          ],
+          "value": "1783"
+        },
+        "verdict": "uncertain",
+        "reason": "León Cathedral: value not in the expected form for a polity claim: '1783'; Port, Fortresses and Group of Monuments, Cartagena: value not in the expected form for a polity claim: '1783'",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "1878: Colombia",
+          "kind": "polity",
+          "place_ids": [
+            "whs-1236",
+            "whs-285"
+          ],
+          "value": "1878"
+        },
+        "verdict": "uncertain",
+        "reason": "León Cathedral: value not in the expected form for a polity claim: '1878'; Port, Fortresses and Group of Monuments, Cartagena: value not in the expected form for a polity claim: '1878'",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "shared Spanish colonial military and religious infrastructure",
+          "kind": "relation",
+          "place_ids": [
+            "whs-1236",
+            "whs-285"
+          ],
+          "value": "Both sites reflect Spanish colonial military presence and Catholic missionary activity, with Cartagena as a key fortress and León as a religious center."
+        },
+        "verdict": "unsupported",
+        "reason": "The provided evidence does not mention or support the claim of shared Spanish colonial military and religious infrastructure. While the text discusses the León Cathedral and its religious significance, and references Spanish colonial influence in religious institutions, there is no explicit mention of shared military or religious infrastructure under Spanish colonial rule. Therefore, the claim is not addressed with sufficient evidence to be supported or contradicted.",
+        "evidence": []
+      }
+    ]
+  },
+  {
+    "source_id": "whs-1236",
+    "target_id": "whs-567",
+    "theme": "Pre-Columbian and colonial cultural exchange",
+    "summary": "León Cathedral and Tiwanaku share a cultural and religious link through the presence of pre-Columbian Andean traditions and the spread of Andean agricultural and religious practices into Central America.",
+    "claims": [
+      {
+        "text": "1492: Uru",
+        "kind": "polity",
+        "place_ids": [
+          "whs-1236",
+          "whs-567"
+        ],
+        "value": "1492"
+      },
+      {
+        "text": "1500: Inca Empire",
+        "kind": "polity",
+        "place_ids": [
+          "whs-1236",
+          "whs-567"
+        ],
+        "value": "1500"
+      },
+      {
+        "text": "1600: Viceroyalty of Peru",
+        "kind": "polity",
+        "place_ids": [
+          "whs-1236",
+          "whs-567"
+        ],
+        "value": "1600"
+      },
+      {
+        "text": "1715: Viceroyalty of Peru",
+        "kind": "polity",
+        "place_ids": [
+          "whs-1236",
+          "whs-567"
+        ],
+        "value": "1715"
+      },
+      {
+        "text": "1783: Viceroyalty of the Río de la Plata",
+        "kind": "polity",
+        "place_ids": [
+          "whs-1236",
+          "whs-567"
+        ],
+        "value": "1783"
+      },
+      {
+        "text": "1815: Viceroyalty of Peru",
+        "kind": "polity",
+        "place_ids": [
+          "whs-1236",
+          "whs-567"
+        ],
+        "value": "1815"
+      },
+      {
+        "text": "shared Andean agricultural and religious traditions",
+        "kind": "relation",
+        "place_ids": [
+          "whs-1236",
+          "whs-567"
+        ],
+        "value": "Both sites reflect the influence of pre-Columbian Andean cultures, with Tiwanaku as a center of early Andean civilization and León as a site of colonial-era syncretism."
+      }
+    ],
+    "verdict": "unsupported",
+    "results": [
+      {
+        "claim": {
+          "text": "1492: Uru",
+          "kind": "polity",
+          "place_ids": [
+            "whs-1236",
+            "whs-567"
+          ],
+          "value": "1492"
+        },
+        "verdict": "uncertain",
+        "reason": "León Cathedral: value not in the expected form for a polity claim: '1492'; Tiwanaku: value not in the expected form for a polity claim: '1492'",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "1500: Inca Empire",
+          "kind": "polity",
+          "place_ids": [
+            "whs-1236",
+            "whs-567"
+          ],
+          "value": "1500"
+        },
+        "verdict": "uncertain",
+        "reason": "León Cathedral: value not in the expected form for a polity claim: '1500'; Tiwanaku: value not in the expected form for a polity claim: '1500'",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "1600: Viceroyalty of Peru",
+          "kind": "polity",
+          "place_ids": [
+            "whs-1236",
+            "whs-567"
+          ],
+          "value": "1600"
+        },
+        "verdict": "uncertain",
+        "reason": "León Cathedral: value not in the expected form for a polity claim: '1600'; Tiwanaku: value not in the expected form for a polity claim: '1600'",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "1715: Viceroyalty of Peru",
+          "kind": "polity",
+          "place_ids": [
+            "whs-1236",
+            "whs-567"
+          ],
+          "value": "1715"
+        },
+        "verdict": "uncertain",
+        "reason": "León Cathedral: value not in the expected form for a polity claim: '1715'; Tiwanaku: value not in the expected form for a polity claim: '1715'",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "1783: Viceroyalty of the Río de la Plata",
+          "kind": "polity",
+          "place_ids": [
+            "whs-1236",
+            "whs-567"
+          ],
+          "value": "1783"
+        },
+        "verdict": "uncertain",
+        "reason": "León Cathedral: value not in the expected form for a polity claim: '1783'; Tiwanaku: value not in the expected form for a polity claim: '1783'",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "1815: Viceroyalty of Peru",
+          "kind": "polity",
+          "place_ids": [
+            "whs-1236",
+            "whs-567"
+          ],
+          "value": "1815"
+        },
+        "verdict": "uncertain",
+        "reason": "León Cathedral: value not in the expected form for a polity claim: '1815'; Tiwanaku: value not in the expected form for a polity claim: '1815'",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "shared Andean agricultural and religious traditions",
+          "kind": "relation",
+          "place_ids": [
+            "whs-1236",
+            "whs-567"
+          ],
+          "value": "Both sites reflect the influence of pre-Columbian Andean cultures, with Tiwanaku as a center of early Andean civilization and León as a site of colonial-era syncretism."
+        },
+        "verdict": "unsupported",
+        "reason": "The provided evidence does not mention or support the claim of shared Andean agricultural and religious traditions. While the text discusses Tiwanaku's agricultural economy, trade, and religious or architectural practices, it does not explicitly address shared agricultural and religious traditions between Tiwanaku and other Andean cultures, nor does it provide evidence for such shared traditions.",
+        "evidence": []
+      }
+    ]
+  },
+  {
+    "source_id": "whs-1236",
+    "target_id": "ich-RL-00001",
+    "theme": "Intangible cultural heritage and migration",
+    "summary": "León Cathedral and the Garifuna people share a cultural and historical link through the migration of Garifuna communities from Central America to Nicaragua, where they established communities and traditions.",
+    "claims": [
+      {
+        "text": "Nicaragua",
+        "kind": "country",
+        "place_ids": [
+          "whs-1236",
+          "ich-RL-00001"
+        ],
+        "value": "Nicaragua"
+      },
+      {
+        "text": "Honduras",
+        "kind": "country",
+        "place_ids": [
+          "whs-1236",
+          "ich-RL-00001"
+        ],
+        "value": "Honduras"
+      },
+      {
+        "text": "Guatemala",
+        "kind": "country",
+        "place_ids": [
+          "whs-1236",
+          "ich-RL-00001"
+        ],
+        "value": "Guatemala"
+      },
+      {
+        "text": "Belize",
+        "kind": "country",
+        "place_ids": [
+          "whs-1236",
+          "ich-RL-00001"
+        ],
+        "value": "Belize"
+      },
+      {
+        "text": "shared Garifuna migration and cultural practices",
+        "kind": "relation",
+        "place_ids": [
+          "whs-1236",
+          "ich-RL-00001"
+        ],
+        "value": "The Garifuna people, descended from African, Caribbean, and indigenous groups, migrated through Central America and settled in Nicaragua, bringing their music, language, and traditions."
+      }
+    ],
+    "verdict": "contradicted",
+    "results": [
+      {
+        "claim": {
+          "text": "Nicaragua",
+          "kind": "country",
+          "place_ids": [
+            "whs-1236",
+            "ich-RL-00001"
+          ],
+          "value": "Nicaragua"
+        },
+        "verdict": "supported",
+        "reason": "León Cathedral: record says countries = Nicaragua; Garifuna: record says countries = Belize, Guatemala, Honduras, Nicaragua, United States",
+        "evidence": [
+          {
+            "source": "https://www.wikidata.org/wiki/Q48605",
+            "quote": "León Cathedral: countries = Nicaragua"
+          },
+          {
+            "source": "https://www.wikidata.org/wiki/Q863927",
+            "quote": "Garifuna: countries = Belize, Guatemala, Honduras, Nicaragua, United States"
+          }
+        ]
+      },
+      {
+        "claim": {
+          "text": "Honduras",
+          "kind": "country",
+          "place_ids": [
+            "whs-1236",
+            "ich-RL-00001"
+          ],
+          "value": "Honduras"
+        },
+        "verdict": "contradicted",
+        "reason": "León Cathedral: record says countries = Nicaragua; Garifuna: record says countries = Belize, Guatemala, Honduras, Nicaragua, United States",
+        "evidence": [
+          {
+            "source": "https://www.wikidata.org/wiki/Q48605",
+            "quote": "León Cathedral: countries = Nicaragua"
+          },
+          {
+            "source": "https://www.wikidata.org/wiki/Q863927",
+            "quote": "Garifuna: countries = Belize, Guatemala, Honduras, Nicaragua, United States"
+          }
+        ]
+      },
+      {
+        "claim": {
+          "text": "Guatemala",
+          "kind": "country",
+          "place_ids": [
+            "whs-1236",
+            "ich-RL-00001"
+          ],
+          "value": "Guatemala"
+        },
+        "verdict": "contradicted",
+        "reason": "León Cathedral: record says countries = Nicaragua; Garifuna: record says countries = Belize, Guatemala, Honduras, Nicaragua, United States",
+        "evidence": [
+          {
+            "source": "https://www.wikidata.org/wiki/Q48605",
+            "quote": "León Cathedral: countries = Nicaragua"
+          },
+          {
+            "source": "https://www.wikidata.org/wiki/Q863927",
+            "quote": "Garifuna: countries = Belize, Guatemala, Honduras, Nicaragua, United States"
+          }
+        ]
+      },
+      {
+        "claim": {
+          "text": "Belize",
+          "kind": "country",
+          "place_ids": [
+            "whs-1236",
+            "ich-RL-00001"
+          ],
+          "value": "Belize"
+        },
+        "verdict": "contradicted",
+        "reason": "León Cathedral: record says countries = Nicaragua; Garifuna: record says countries = Belize, Guatemala, Honduras, Nicaragua, United States",
+        "evidence": [
+          {
+            "source": "https://www.wikidata.org/wiki/Q48605",
+            "quote": "León Cathedral: countries = Nicaragua"
+          },
+          {
+            "source": "https://www.wikidata.org/wiki/Q863927",
+            "quote": "Garifuna: countries = Belize, Guatemala, Honduras, Nicaragua, United States"
+          }
+        ]
+      },
+      {
+        "claim": {
+          "text": "shared Garifuna migration and cultural practices",
+          "kind": "relation",
+          "place_ids": [
+            "whs-1236",
+            "ich-RL-00001"
+          ],
+          "value": "The Garifuna people, descended from African, Caribbean, and indigenous groups, migrated through Central America and settled in Nicaragua, bringing their music, language, and traditions."
+        },
+        "verdict": "unsupported",
+        "reason": "The provided evidence does not mention or support a claim about shared Garifuna migration and cultural practices. While the text describes the origins of the Garifuna people as descendants of African and Indigenous populations who migrated from Saint Vincent and settled in Central America, it does not specifically address shared migration or cultural practices among Garifuna communities. Thus, the claim is not directly supported, contradicted, or addressed with sufficient detail.",
+        "evidence": []
+      }
+    ]
+  }
+]

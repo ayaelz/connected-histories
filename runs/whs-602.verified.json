@@ -1,0 +1,866 @@
+[
+  {
+    "source_id": "whs-602",
+    "target_id": "whs-1675",
+    "theme": "Silk Road trade and cultural exchange",
+    "summary": "Bukhara and the Zarafshan-Karakum Corridor were interconnected through the Silk Road network, facilitating trade, religious diffusion, and artistic exchange across Central Asia.",
+    "claims": [
+      {
+        "text": "shared trade route",
+        "kind": "relation",
+        "place_ids": [
+          "whs-602",
+          "whs-1675"
+        ],
+        "value": "Silk Road trade network"
+      },
+      {
+        "text": "shared polity period",
+        "kind": "polity",
+        "place_ids": [
+          "whs-602",
+          "whs-1675"
+        ],
+        "value": {
+          "polity": "Timurid Empire",
+          "year": 1400
+        }
+      },
+      {
+        "text": "shared polity period",
+        "kind": "polity",
+        "place_ids": [
+          "whs-602",
+          "whs-1675"
+        ],
+        "value": {
+          "polity": "Khiva Khanate",
+          "year": 1530
+        }
+      },
+      {
+        "text": "shared polity period",
+        "kind": "polity",
+        "place_ids": [
+          "whs-602",
+          "whs-1675"
+        ],
+        "value": {
+          "polity": "Chagatai Khanate",
+          "year": 1279
+        }
+      },
+      {
+        "text": "shared polity period",
+        "kind": "polity",
+        "place_ids": [
+          "whs-602",
+          "whs-1675"
+        ],
+        "value": {
+          "polity": "Samanid Empire",
+          "year": 900
+        }
+      },
+      {
+        "text": "shared polity period",
+        "kind": "polity",
+        "place_ids": [
+          "whs-602",
+          "whs-1675"
+        ],
+        "value": {
+          "polity": "Abbasid Caliphate",
+          "year": 800
+        }
+      }
+    ],
+    "verdict": "uncertain",
+    "results": [
+      {
+        "claim": {
+          "text": "shared trade route",
+          "kind": "relation",
+          "place_ids": [
+            "whs-602",
+            "whs-1675"
+          ],
+          "value": "Silk Road trade network"
+        },
+        "verdict": "supported",
+        "reason": "",
+        "evidence": [
+          {
+            "source": "https://en.wikipedia.org/wiki/Bukhara",
+            "quote": "Bukhara was one of the most prosperous cities in Transoxiana alongside neighboring Samarkand owing to its location on the Silk Road."
+          }
+        ]
+      },
+      {
+        "claim": {
+          "text": "shared polity period",
+          "kind": "polity",
+          "place_ids": [
+            "whs-602",
+            "whs-1675"
+          ],
+          "value": {
+            "polity": "Timurid Empire",
+            "year": 1400
+          }
+        },
+        "verdict": "supported",
+        "reason": "Historic Centre of Bukhara: border snapshot 1400 places it in Timurid Empire (borders approximate); Silk Roads: Zarafshan-Karakum Corridor: border snapshot 1400 places it in Timurid Empire (borders approximate)",
+        "evidence": [
+          {
+            "source": "historical-basemaps:1400",
+            "quote": "Historic Centre of Bukhara lies in Timurid Empire, snapshot 1400, border precision 1"
+          },
+          {
+            "source": "historical-basemaps:1400",
+            "quote": "Silk Roads: Zarafshan-Karakum Corridor lies in Timurid Empire, snapshot 1400, border precision 1"
+          }
+        ]
+      },
+      {
+        "claim": {
+          "text": "shared polity period",
+          "kind": "polity",
+          "place_ids": [
+            "whs-602",
+            "whs-1675"
+          ],
+          "value": {
+            "polity": "Khiva Khanate",
+            "year": 1530
+          }
+        },
+        "verdict": "uncertain",
+        "reason": "Historic Centre of Bukhara: border snapshot 1530 places it in Khiva Khanate (borders approximate); Silk Roads: Zarafshan-Karakum Corridor: snapshot 1530 shows Bukara Khanate, but its borders are approximate",
+        "evidence": [
+          {
+            "source": "historical-basemaps:1530",
+            "quote": "Historic Centre of Bukhara lies in Khiva Khanate, snapshot 1530, border precision 1"
+          },
+          {
+            "source": "historical-basemaps:1530",
+            "quote": "Silk Roads: Zarafshan-Karakum Corridor lies in Bukara Khanate, snapshot 1530, border precision 1"
+          }
+        ]
+      },
+      {
+        "claim": {
+          "text": "shared polity period",
+          "kind": "polity",
+          "place_ids": [
+            "whs-602",
+            "whs-1675"
+          ],
+          "value": {
+            "polity": "Chagatai Khanate",
+            "year": 1279
+          }
+        },
+        "verdict": "supported",
+        "reason": "Historic Centre of Bukhara: border snapshot 1279 places it in Chagatai Khanate (borders approximate); Silk Roads: Zarafshan-Karakum Corridor: border snapshot 1279 places it in Chagatai Khanate (borders approximate)",
+        "evidence": [
+          {
+            "source": "historical-basemaps:1279",
+            "quote": "Historic Centre of Bukhara lies in Chagatai Khanate (ruled by Mongol Empire), snapshot 1279, border precision 1"
+          },
+          {
+            "source": "historical-basemaps:1279",
+            "quote": "Silk Roads: Zarafshan-Karakum Corridor lies in Chagatai Khanate (ruled by Mongol Empire), snapshot 1279, border precision 1"
+          }
+        ]
+      },
+      {
+        "claim": {
+          "text": "shared polity period",
+          "kind": "polity",
+          "place_ids": [
+            "whs-602",
+            "whs-1675"
+          ],
+          "value": {
+            "polity": "Samanid Empire",
+            "year": 900
+          }
+        },
+        "verdict": "supported",
+        "reason": "Historic Centre of Bukhara: border snapshot 900 places it in Samanid Empire (borders approximate); Silk Roads: Zarafshan-Karakum Corridor: border snapshot 900 places it in Samanid Empire (borders approximate)",
+        "evidence": [
+          {
+            "source": "historical-basemaps:900",
+            "quote": "Historic Centre of Bukhara lies in Samanid Empire, snapshot 900, border precision 1"
+          },
+          {
+            "source": "historical-basemaps:900",
+            "quote": "Silk Roads: Zarafshan-Karakum Corridor lies in Samanid Empire, snapshot 900, border precision 1"
+          }
+        ]
+      },
+      {
+        "claim": {
+          "text": "shared polity period",
+          "kind": "polity",
+          "place_ids": [
+            "whs-602",
+            "whs-1675"
+          ],
+          "value": {
+            "polity": "Abbasid Caliphate",
+            "year": 800
+          }
+        },
+        "verdict": "supported",
+        "reason": "Historic Centre of Bukhara: border snapshot 800 places it in Abbasid Caliphate (borders approximate); Silk Roads: Zarafshan-Karakum Corridor: border snapshot 800 places it in Abbasid Caliphate (borders approximate)",
+        "evidence": [
+          {
+            "source": "historical-basemaps:800",
+            "quote": "Historic Centre of Bukhara lies in Abbasid Caliphate, snapshot 800, border precision 1"
+          },
+          {
+            "source": "historical-basemaps:800",
+            "quote": "Silk Roads: Zarafshan-Karakum Corridor lies in Abbasid Caliphate, snapshot 800, border precision 1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "source_id": "whs-602",
+    "target_id": "whs-1627",
+    "theme": "Ancient steppe and pastoralist cultural continuity",
+    "summary": "Both sites reflect shared steppe pastoralist traditions and early urban development under Iranian and Central Asian steppe polities, particularly during the Samanid and early Islamic periods.",
+    "claims": [
+      {
+        "text": "shared polity period",
+        "kind": "polity",
+        "place_ids": [
+          "whs-602",
+          "whs-1627"
+        ],
+        "value": {
+          "polity": "Samanid Empire",
+          "year": 900
+        }
+      },
+      {
+        "text": "shared polity period",
+        "kind": "polity",
+        "place_ids": [
+          "whs-602",
+          "whs-1627"
+        ],
+        "value": {
+          "polity": "Abbasid Caliphate",
+          "year": 800
+        }
+      },
+      {
+        "text": "shared polity period",
+        "kind": "polity",
+        "place_ids": [
+          "whs-602",
+          "whs-1627"
+        ],
+        "value": {
+          "polity": "Kushan Empire",
+          "year": 100
+        }
+      },
+      {
+        "text": "shared polity period",
+        "kind": "polity",
+        "place_ids": [
+          "whs-602",
+          "whs-1627"
+        ],
+        "value": {
+          "polity": "Bactria",
+          "year": -200
+        }
+      },
+      {
+        "text": "shared polity period",
+        "kind": "polity",
+        "place_ids": [
+          "whs-602",
+          "whs-1627"
+        ],
+        "value": {
+          "polity": "Iranian pastoralists",
+          "year": -1500
+        }
+      },
+      {
+        "text": "shared trade and cultural exchange",
+        "kind": "relation",
+        "place_ids": [
+          "whs-602",
+          "whs-1627"
+        ],
+        "value": "pastoralist and early urban traditions"
+      }
+    ],
+    "verdict": "uncertain",
+    "results": [
+      {
+        "claim": {
+          "text": "shared polity period",
+          "kind": "polity",
+          "place_ids": [
+            "whs-602",
+            "whs-1627"
+          ],
+          "value": {
+            "polity": "Samanid Empire",
+            "year": 900
+          }
+        },
+        "verdict": "supported",
+        "reason": "Historic Centre of Bukhara: border snapshot 900 places it in Samanid Empire (borders approximate); Cultural Heritage Sites of Ancient Khuttal: border snapshot 900 places it in Samanid Empire (borders approximate)",
+        "evidence": [
+          {
+            "source": "historical-basemaps:900",
+            "quote": "Historic Centre of Bukhara lies in Samanid Empire, snapshot 900, border precision 1"
+          },
+          {
+            "source": "historical-basemaps:900",
+            "quote": "Cultural Heritage Sites of Ancient Khuttal lies in Samanid Empire, snapshot 900, border precision 1"
+          }
+        ]
+      },
+      {
+        "claim": {
+          "text": "shared polity period",
+          "kind": "polity",
+          "place_ids": [
+            "whs-602",
+            "whs-1627"
+          ],
+          "value": {
+            "polity": "Abbasid Caliphate",
+            "year": 800
+          }
+        },
+        "verdict": "supported",
+        "reason": "Historic Centre of Bukhara: border snapshot 800 places it in Abbasid Caliphate (borders approximate); Cultural Heritage Sites of Ancient Khuttal: border snapshot 800 places it in Abbasid Caliphate (borders approximate)",
+        "evidence": [
+          {
+            "source": "historical-basemaps:800",
+            "quote": "Historic Centre of Bukhara lies in Abbasid Caliphate, snapshot 800, border precision 1"
+          },
+          {
+            "source": "historical-basemaps:800",
+            "quote": "Cultural Heritage Sites of Ancient Khuttal lies in Abbasid Caliphate, snapshot 800, border precision 1"
+          }
+        ]
+      },
+      {
+        "claim": {
+          "text": "shared polity period",
+          "kind": "polity",
+          "place_ids": [
+            "whs-602",
+            "whs-1627"
+          ],
+          "value": {
+            "polity": "Kushan Empire",
+            "year": 100
+          }
+        },
+        "verdict": "supported",
+        "reason": "Historic Centre of Bukhara: border snapshot 100 places it in Kushan Empire (borders approximate); Cultural Heritage Sites of Ancient Khuttal: border snapshot 100 places it in Kushan Empire (borders approximate)",
+        "evidence": [
+          {
+            "source": "historical-basemaps:100",
+            "quote": "Historic Centre of Bukhara lies in Kushan Empire, snapshot 100, border precision 1"
+          },
+          {
+            "source": "historical-basemaps:100",
+            "quote": "Cultural Heritage Sites of Ancient Khuttal lies in Kushan Empire, snapshot 100, border precision 1"
+          }
+        ]
+      },
+      {
+        "claim": {
+          "text": "shared polity period",
+          "kind": "polity",
+          "place_ids": [
+            "whs-602",
+            "whs-1627"
+          ],
+          "value": {
+            "polity": "Bactria",
+            "year": -200
+          }
+        },
+        "verdict": "uncertain",
+        "reason": "Historic Centre of Bukhara: snapshot -200 shows Scythians, but its borders are approximate; Cultural Heritage Sites of Ancient Khuttal: border snapshot -200 places it in Bactria (borders approximate)",
+        "evidence": [
+          {
+            "source": "historical-basemaps:-200",
+            "quote": "Historic Centre of Bukhara lies in Scythians, snapshot -200, border precision 1"
+          },
+          {
+            "source": "historical-basemaps:-200",
+            "quote": "Cultural Heritage Sites of Ancient Khuttal lies in Bactria (ruled by Scythians), snapshot -200, border precision 1"
+          }
+        ]
+      },
+      {
+        "claim": {
+          "text": "shared polity period",
+          "kind": "polity",
+          "place_ids": [
+            "whs-602",
+            "whs-1627"
+          ],
+          "value": {
+            "polity": "Iranian pastoralists",
+            "year": -1500
+          }
+        },
+        "verdict": "supported",
+        "reason": "Historic Centre of Bukhara: border snapshot -1500 places it in Iranian pastoralists (borders approximate); Cultural Heritage Sites of Ancient Khuttal: border snapshot -1500 places it in Iranian pastoralists (borders approximate)",
+        "evidence": [
+          {
+            "source": "historical-basemaps:-1500",
+            "quote": "Historic Centre of Bukhara lies in Iranian pastoralists, snapshot -1500, border precision 1"
+          },
+          {
+            "source": "historical-basemaps:-1500",
+            "quote": "Cultural Heritage Sites of Ancient Khuttal lies in Iranian pastoralists, snapshot -1500, border precision 1"
+          }
+        ]
+      },
+      {
+        "claim": {
+          "text": "shared trade and cultural exchange",
+          "kind": "relation",
+          "place_ids": [
+            "whs-602",
+            "whs-1627"
+          ],
+          "value": "pastoralist and early urban traditions"
+        },
+        "verdict": "uncertain",
+        "reason": "judge said supported but its quote is not in the cited source",
+        "evidence": []
+      }
+    ]
+  },
+  {
+    "source_id": "whs-602",
+    "target_id": "whs-543",
+    "theme": "Shared architectural and urban traditions in Central Asia",
+    "summary": "Itchan Kala and Bukhara share architectural styles, urban planning, and historical continuity under the influence of the Timurid and Samanid periods, particularly in fortress and residential design.",
+    "claims": [
+      {
+        "text": "shared polity period",
+        "kind": "polity",
+        "place_ids": [
+          "whs-602",
+          "whs-543"
+        ],
+        "value": {
+          "polity": "Timurid Empire",
+          "year": 1400
+        }
+      },
+      {
+        "text": "shared polity period",
+        "kind": "polity",
+        "place_ids": [
+          "whs-602",
+          "whs-543"
+        ],
+        "value": {
+          "polity": "Samanid Empire",
+          "year": 900
+        }
+      },
+      {
+        "text": "shared polity period",
+        "kind": "polity",
+        "place_ids": [
+          "whs-602",
+          "whs-543"
+        ],
+        "value": {
+          "polity": "Abbasid Caliphate",
+          "year": 800
+        }
+      },
+      {
+        "text": "shared architectural style",
+        "kind": "relation",
+        "place_ids": [
+          "whs-602",
+          "whs-543"
+        ],
+        "value": "Timurid and Samanid urban design"
+      }
+    ],
+    "verdict": "unsupported",
+    "results": [
+      {
+        "claim": {
+          "text": "shared polity period",
+          "kind": "polity",
+          "place_ids": [
+            "whs-602",
+            "whs-543"
+          ],
+          "value": {
+            "polity": "Timurid Empire",
+            "year": 1400
+          }
+        },
+        "verdict": "supported",
+        "reason": "Historic Centre of Bukhara: border snapshot 1400 places it in Timurid Empire (borders approximate); Itchan Kala: border snapshot 1400 places it in Timurid Empire (borders approximate)",
+        "evidence": [
+          {
+            "source": "historical-basemaps:1400",
+            "quote": "Historic Centre of Bukhara lies in Timurid Empire, snapshot 1400, border precision 1"
+          },
+          {
+            "source": "historical-basemaps:1400",
+            "quote": "Itchan Kala lies in Timurid Empire, snapshot 1400, border precision 1"
+          }
+        ]
+      },
+      {
+        "claim": {
+          "text": "shared polity period",
+          "kind": "polity",
+          "place_ids": [
+            "whs-602",
+            "whs-543"
+          ],
+          "value": {
+            "polity": "Samanid Empire",
+            "year": 900
+          }
+        },
+        "verdict": "supported",
+        "reason": "Historic Centre of Bukhara: border snapshot 900 places it in Samanid Empire (borders approximate); Itchan Kala: border snapshot 900 places it in Samanid Empire (borders approximate)",
+        "evidence": [
+          {
+            "source": "historical-basemaps:900",
+            "quote": "Historic Centre of Bukhara lies in Samanid Empire, snapshot 900, border precision 1"
+          },
+          {
+            "source": "historical-basemaps:900",
+            "quote": "Itchan Kala lies in Samanid Empire, snapshot 900, border precision 1"
+          }
+        ]
+      },
+      {
+        "claim": {
+          "text": "shared polity period",
+          "kind": "polity",
+          "place_ids": [
+            "whs-602",
+            "whs-543"
+          ],
+          "value": {
+            "polity": "Abbasid Caliphate",
+            "year": 800
+          }
+        },
+        "verdict": "supported",
+        "reason": "Historic Centre of Bukhara: border snapshot 800 places it in Abbasid Caliphate (borders approximate); Itchan Kala: border snapshot 800 places it in Abbasid Caliphate (borders approximate)",
+        "evidence": [
+          {
+            "source": "historical-basemaps:800",
+            "quote": "Historic Centre of Bukhara lies in Abbasid Caliphate, snapshot 800, border precision 1"
+          },
+          {
+            "source": "historical-basemaps:800",
+            "quote": "Itchan Kala lies in Abbasid Caliphate, snapshot 800, border precision 1"
+          }
+        ]
+      },
+      {
+        "claim": {
+          "text": "shared architectural style",
+          "kind": "relation",
+          "place_ids": [
+            "whs-602",
+            "whs-543"
+          ],
+          "value": "Timurid and Samanid urban design"
+        },
+        "verdict": "unsupported",
+        "reason": "The provided evidence discusses the architectural history and monuments of Bukhara and Khiva separately, mentioning various monuments and periods of construction, but there is no mention of a shared architectural style between Bukhara and Khiva. Therefore, the claim of a 'shared architectural style' is not addressed in the evidence.",
+        "evidence": []
+      }
+    ]
+  },
+  {
+    "source_id": "whs-602",
+    "target_id": "whs-886",
+    "theme": "Shared Silk Road and Islamic cultural networks",
+    "summary": "Bukhara and Merv were key nodes in the Silk Road and Islamic cultural networks, linked through shared religious, artistic, and commercial traditions during the Islamic and Timurid periods.",
+    "claims": [
+      {
+        "text": "shared polity period",
+        "kind": "polity",
+        "place_ids": [
+          "whs-602",
+          "whs-886"
+        ],
+        "value": {
+          "polity": "Timurid Empire",
+          "year": 1400
+        }
+      },
+      {
+        "text": "shared polity period",
+        "kind": "polity",
+        "place_ids": [
+          "whs-602",
+          "whs-886"
+        ],
+        "value": {
+          "polity": "Safavid Empire",
+          "year": 1530
+        }
+      },
+      {
+        "text": "shared polity period",
+        "kind": "polity",
+        "place_ids": [
+          "whs-602",
+          "whs-886"
+        ],
+        "value": {
+          "polity": "Ilkhanate",
+          "year": 1279
+        }
+      },
+      {
+        "text": "shared trade and religious exchange",
+        "kind": "relation",
+        "place_ids": [
+          "whs-602",
+          "whs-886"
+        ],
+        "value": "Islamic and Silk Road trade routes"
+      }
+    ],
+    "verdict": "uncertain",
+    "results": [
+      {
+        "claim": {
+          "text": "shared polity period",
+          "kind": "polity",
+          "place_ids": [
+            "whs-602",
+            "whs-886"
+          ],
+          "value": {
+            "polity": "Timurid Empire",
+            "year": 1400
+          }
+        },
+        "verdict": "supported",
+        "reason": "Historic Centre of Bukhara: border snapshot 1400 places it in Timurid Empire (borders approximate); Merv: border snapshot 1400 places it in Timurid Empire (borders approximate)",
+        "evidence": [
+          {
+            "source": "historical-basemaps:1400",
+            "quote": "Historic Centre of Bukhara lies in Timurid Empire, snapshot 1400, border precision 1"
+          },
+          {
+            "source": "historical-basemaps:1400",
+            "quote": "Merv lies in Timurid Empire, snapshot 1400, border precision 1"
+          }
+        ]
+      },
+      {
+        "claim": {
+          "text": "shared polity period",
+          "kind": "polity",
+          "place_ids": [
+            "whs-602",
+            "whs-886"
+          ],
+          "value": {
+            "polity": "Safavid Empire",
+            "year": 1530
+          }
+        },
+        "verdict": "uncertain",
+        "reason": "Historic Centre of Bukhara: snapshot 1530 shows Khiva Khanate, but its borders are approximate; Merv: border snapshot 1530 places it in Safavid Empire (borders approximate)",
+        "evidence": [
+          {
+            "source": "historical-basemaps:1530",
+            "quote": "Historic Centre of Bukhara lies in Khiva Khanate, snapshot 1530, border precision 1"
+          },
+          {
+            "source": "historical-basemaps:1530",
+            "quote": "Merv lies in Safavid Empire, snapshot 1530, border precision 1"
+          }
+        ]
+      },
+      {
+        "claim": {
+          "text": "shared polity period",
+          "kind": "polity",
+          "place_ids": [
+            "whs-602",
+            "whs-886"
+          ],
+          "value": {
+            "polity": "Ilkhanate",
+            "year": 1279
+          }
+        },
+        "verdict": "uncertain",
+        "reason": "Historic Centre of Bukhara: snapshot 1279 shows Chagatai Khanate, but its borders are approximate; Merv: border snapshot 1279 places it in Ilkhanate (borders approximate)",
+        "evidence": [
+          {
+            "source": "historical-basemaps:1279",
+            "quote": "Historic Centre of Bukhara lies in Chagatai Khanate (ruled by Mongol Empire), snapshot 1279, border precision 1"
+          },
+          {
+            "source": "historical-basemaps:1279",
+            "quote": "Merv lies in Ilkhanate (ruled by Mongol Empire), snapshot 1279, border precision 1"
+          }
+        ]
+      },
+      {
+        "claim": {
+          "text": "shared trade and religious exchange",
+          "kind": "relation",
+          "place_ids": [
+            "whs-602",
+            "whs-886"
+          ],
+          "value": "Islamic and Silk Road trade routes"
+        },
+        "verdict": "supported",
+        "reason": "The passage explicitly states that Bukhara became a center of trade and religion, directly supporting the claim of shared trade and religious exchange.",
+        "evidence": [
+          {
+            "source": "https://en.wikipedia.org/wiki/Bukhara",
+            "quote": "Located on the Silk Road, the city became a center of trade, scholarship, culture, and religion."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "source_id": "whs-602",
+    "target_id": "whs-1766",
+    "theme": "Modernist architectural and urban development",
+    "summary": "Both sites reflect the influence of modernist architecture in Central Asia, particularly during the Soviet and post-Soviet periods, with shared urban planning and modernization efforts.",
+    "claims": [
+      {
+        "text": "shared polity period",
+        "kind": "polity",
+        "place_ids": [
+          "whs-602",
+          "whs-1766"
+        ],
+        "value": {
+          "polity": "Soviet Union",
+          "year": 1920
+        }
+      },
+      {
+        "text": "shared polity period",
+        "kind": "polity",
+        "place_ids": [
+          "whs-602",
+          "whs-1766"
+        ],
+        "value": {
+          "polity": "Russian Empire",
+          "year": 1914
+        }
+      },
+      {
+        "text": "shared urban development",
+        "kind": "relation",
+        "place_ids": [
+          "whs-602",
+          "whs-1766"
+        ],
+        "value": "Soviet modernist architecture"
+      }
+    ],
+    "verdict": "unsupported",
+    "results": [
+      {
+        "claim": {
+          "text": "shared polity period",
+          "kind": "polity",
+          "place_ids": [
+            "whs-602",
+            "whs-1766"
+          ],
+          "value": {
+            "polity": "Soviet Union",
+            "year": 1920
+          }
+        },
+        "verdict": "uncertain",
+        "reason": "Historic Centre of Bukhara: no territory named 'Soviet Union' on the 1920 map, which places it in USSR; Tashkent Modernist Architecture. Modernity and Tradition in Central Asia: no territory named 'Soviet Union' on the 1920 map, which places it in USSR",
+        "evidence": [
+          {
+            "source": "historical-basemaps:1920",
+            "quote": "Historic Centre of Bukhara lies in USSR, snapshot 1920, border precision 3"
+          },
+          {
+            "source": "historical-basemaps:1920",
+            "quote": "Tashkent Modernist Architecture. Modernity and Tradition in Central Asia lies in USSR, snapshot 1920, border precision 3"
+          }
+        ]
+      },
+      {
+        "claim": {
+          "text": "shared polity period",
+          "kind": "polity",
+          "place_ids": [
+            "whs-602",
+            "whs-1766"
+          ],
+          "value": {
+            "polity": "Russian Empire",
+            "year": 1914
+          }
+        },
+        "verdict": "supported",
+        "reason": "Historic Centre of Bukhara: border snapshot 1914 places it in Russian Empire; Tashkent Modernist Architecture. Modernity and Tradition in Central Asia: border snapshot 1914 places it in Russian Empire",
+        "evidence": [
+          {
+            "source": "historical-basemaps:1914",
+            "quote": "Historic Centre of Bukhara lies in Russian Empire (ruled by Russia), snapshot 1914, border precision 3"
+          },
+          {
+            "source": "historical-basemaps:1914",
+            "quote": "Tashkent Modernist Architecture. Modernity and Tradition in Central Asia lies in Russian Empire (ruled by Russia), snapshot 1914, border precision 3"
+          }
+        ]
+      },
+      {
+        "claim": {
+          "text": "shared urban development",
+          "kind": "relation",
+          "place_ids": [
+            "whs-602",
+            "whs-1766"
+          ],
+          "value": "Soviet modernist architecture"
+        },
+        "verdict": "unsupported",
+        "reason": "The provided evidence does not mention or address 'shared urban development' in any context. While the text discusses urban centers, architecture, and historical development in cities like Bukhara, Samarkand, and Khiva, there is no information about shared urban development as a concept or practice.",
+        "evidence": []
+      }
+    ]
+  }
+]

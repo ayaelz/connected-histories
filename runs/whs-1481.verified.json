@@ -1,0 +1,448 @@
+[
+  {
+    "source_id": "whs-1481",
+    "target_id": "whs-278",
+    "theme": "Pilgrimage and religious traditions",
+    "summary": "Both Ahwar of Southern Iraq and Hatra are linked through shared religious and cultural practices, particularly the presence of Zoroastrian and early Christian elements in the region during the Parthian and Sasanian periods. Hatra's role as a major religious center under Parthian and Sasanian rule, and its proximity to the Ahwar region, supports a shared religious and spiritual landscape.",
+    "claims": [
+      {
+        "text": "shared religious traditions during Parthian and Sasanian periods",
+        "kind": "relation",
+        "place_ids": [
+          "whs-1481",
+          "whs-278"
+        ],
+        "value": "Zoroastrian and early Christian communities in both regions, with Hatra hosting major religious sites like the Temple of Shapur and the Zoroastrian fire temple"
+      },
+      {
+        "text": "both sites reflect continuity of religious architecture and practices from pre-Islamic times",
+        "kind": "relation",
+        "place_ids": [
+          "whs-1481",
+          "whs-278"
+        ],
+        "value": "Hatra's rock-cut and mud-brick temples and Ahwar's ancient irrigation systems used for religious and agricultural purposes"
+      },
+      {
+        "text": "both were under Parthian and Sasanian rule",
+        "kind": "polity",
+        "place_ids": [
+          "whs-1481",
+          "whs-278"
+        ],
+        "value": "1000: Buwayhid Emirates, 1100: Seljuk Empire, 1200: Buwayhid Emirates, 1279: Ilkhanate, 1300: Ilkhanate, 1400: Timurid Empire"
+      }
+    ],
+    "verdict": "unsupported",
+    "results": [
+      {
+        "claim": {
+          "text": "shared religious traditions during Parthian and Sasanian periods",
+          "kind": "relation",
+          "place_ids": [
+            "whs-1481",
+            "whs-278"
+          ],
+          "value": "Zoroastrian and early Christian communities in both regions, with Hatra hosting major religious sites like the Temple of Shapur and the Zoroastrian fire temple"
+        },
+        "verdict": "unsupported",
+        "reason": "The provided evidence does not mention any shared religious traditions during the Parthian and Sasanian periods. The text discusses the historical and political context of Babylon, the Akkadian Empire, and various empires, including the Parthian and Sasanian, but does not address religious traditions or their shared nature between these periods.",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "both sites reflect continuity of religious architecture and practices from pre-Islamic times",
+          "kind": "relation",
+          "place_ids": [
+            "whs-1481",
+            "whs-278"
+          ],
+          "value": "Hatra's rock-cut and mud-brick temples and Ahwar's ancient irrigation systems used for religious and agricultural purposes"
+        },
+        "verdict": "unsupported",
+        "reason": "The provided evidence does not contain any information about religious architecture and practices continuing from pre-Islamic times in the Ahwar of Southern Iraq or Babylon. While the text mentions ancient cities, religious centers (like Marduk), and historical empires, it does not explicitly address continuity of religious architecture and practices from pre-Islamic times. Therefore, the claim cannot be supported or contradicted based on the evidence.",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "both were under Parthian and Sasanian rule",
+          "kind": "polity",
+          "place_ids": [
+            "whs-1481",
+            "whs-278"
+          ],
+          "value": "1000: Buwayhid Emirates, 1100: Seljuk Empire, 1200: Buwayhid Emirates, 1279: Ilkhanate, 1300: Ilkhanate, 1400: Timurid Empire"
+        },
+        "verdict": "uncertain",
+        "reason": "Ahwar of Southern Iraq: snapshot 1000 shows Buwayhid Emirates, but its borders are approximate; Babylon: snapshot 1000 shows Buwayhid Emirates, but its borders are approximate",
+        "evidence": [
+          {
+            "source": "historical-basemaps:1000",
+            "quote": "Ahwar of Southern Iraq lies in Buwayhid Emirates, snapshot 1000, border precision 1"
+          },
+          {
+            "source": "historical-basemaps:1000",
+            "quote": "Babylon lies in Buwayhid Emirates, snapshot 1000, border precision 1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "source_id": "whs-1481",
+    "target_id": "whs-1130",
+    "theme": "Ancient trade and urban development",
+    "summary": "Ahwar of Southern Iraq and Assur share a historical connection through ancient trade networks and urban development in the Tigris-Euphrates basin. Both were key centers in the Assyrian and early Mesopotamian trade systems, with Assur as a political and commercial hub and Ahwar as a region of agricultural and trade-based settlement.",
+    "claims": [
+      {
+        "text": "both were key nodes in ancient Mesopotamian trade networks",
+        "kind": "relation",
+        "place_ids": [
+          "whs-1481",
+          "whs-1130"
+        ],
+        "value": "Assur controlled trade routes from the Zagros to the Tigris, while Ahwar's wetlands supported trade in grain and livestock"
+      },
+      {
+        "text": "both were under Assyrian and Achaemenid influence",
+        "kind": "polity",
+        "place_ids": [
+          "whs-1481",
+          "whs-1130"
+        ],
+        "value": "-1500: Assyria, -500: Achaemenid Empire, -323: Empire of Alexander, -300: Seleucid Kingdom"
+      },
+      {
+        "text": "both show continuity of urban planning and infrastructure from early 2nd millennium BCE",
+        "kind": "relation",
+        "place_ids": [
+          "whs-1481",
+          "whs-1130"
+        ],
+        "value": "Assur's city walls and Ahwar's irrigation systems reflect shared architectural and engineering traditions"
+      }
+    ],
+    "verdict": "unsupported",
+    "results": [
+      {
+        "claim": {
+          "text": "both were key nodes in ancient Mesopotamian trade networks",
+          "kind": "relation",
+          "place_ids": [
+            "whs-1481",
+            "whs-1130"
+          ],
+          "value": "Assur controlled trade routes from the Zagros to the Tigris, while Ahwar's wetlands supported trade in grain and livestock"
+        },
+        "verdict": "unsupported",
+        "reason": "The provided evidence does not mention either the Ahwar of Southern Iraq or Assur being key nodes in ancient Mesopotamian trade networks. While both sites are discussed in terms of historical and archaeological significance, there is no explicit information about their role in trade networks.",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "both were under Assyrian and Achaemenid influence",
+          "kind": "polity",
+          "place_ids": [
+            "whs-1481",
+            "whs-1130"
+          ],
+          "value": "-1500: Assyria, -500: Achaemenid Empire, -323: Empire of Alexander, -300: Seleucid Kingdom"
+        },
+        "verdict": "uncertain",
+        "reason": "Ahwar of Southern Iraq: snapshot -1500 shows Babylonia, but its borders are approximate; Assur: snapshot -1500 shows Assyria, but its borders are approximate",
+        "evidence": [
+          {
+            "source": "historical-basemaps:-1500",
+            "quote": "Ahwar of Southern Iraq lies in Babylonia, snapshot -1500, border precision 1"
+          },
+          {
+            "source": "historical-basemaps:-1500",
+            "quote": "Assur lies in Assyria, snapshot -1500, border precision 1"
+          }
+        ]
+      },
+      {
+        "claim": {
+          "text": "both show continuity of urban planning and infrastructure from early 2nd millennium BCE",
+          "kind": "relation",
+          "place_ids": [
+            "whs-1481",
+            "whs-1130"
+          ],
+          "value": "Assur's city walls and Ahwar's irrigation systems reflect shared architectural and engineering traditions"
+        },
+        "verdict": "unsupported",
+        "reason": "The evidence does not provide any direct information about continuity of urban planning and infrastructure from the early 2nd millennium BCE across both the Ahwar of Southern Iraq and Assur. While the text mentions Early Dynastic III finds and a radiocarbon date of 2896–2702 BC for a charcoal sample at Assur, and references to Sumerian control during the Ur III period, there is no explicit claim or evidence of continuity of urban planning and infrastructure between these sites from the early 2nd millennium BCE. Therefore, the claim is unsupported by the provided evidence.",
+        "evidence": []
+      }
+    ]
+  },
+  {
+    "source_id": "whs-1481",
+    "target_id": "whs-1647",
+    "theme": "Shared cultural landscape and transregional practices",
+    "summary": "Ahwar of Southern Iraq and the Cultural Landscape of Hawraman/Uramanat are linked through shared cultural and environmental practices, including traditional agriculture, water management, and pastoralism in the mountainous and wetland regions of southern Iraq and northern Iran. These practices reflect a shared regional identity shaped by the Zagros and Tigris basin.",
+    "claims": [
+      {
+        "text": "shared traditional pastoral and agricultural practices",
+        "kind": "relation",
+        "place_ids": [
+          "whs-1481",
+          "whs-1647"
+        ],
+        "value": "use of noria and traditional irrigation systems in both regions for water management"
+      },
+      {
+        "text": "both are located in the broader Zagros-Tigris basin with shared environmental challenges",
+        "kind": "relation",
+        "place_ids": [
+          "whs-1481",
+          "whs-1647"
+        ],
+        "value": "shared vulnerability to desertification and seasonal flooding"
+      },
+      {
+        "text": "both reflect continuity of pre-Islamic rural traditions",
+        "kind": "relation",
+        "place_ids": [
+          "whs-1481",
+          "whs-1647"
+        ],
+        "value": "involvement of local communities in land use and seasonal migration patterns"
+      }
+    ],
+    "verdict": "unsupported",
+    "results": [
+      {
+        "claim": {
+          "text": "shared traditional pastoral and agricultural practices",
+          "kind": "relation",
+          "place_ids": [
+            "whs-1481",
+            "whs-1647"
+          ],
+          "value": "use of noria and traditional irrigation systems in both regions for water management"
+        },
+        "verdict": "supported",
+        "reason": "",
+        "evidence": [
+          {
+            "source": "https://en.wikipedia.org/wiki/Cultural_Landscape_of_Uramanat",
+            "quote": "The Uramanat Villages are located in the mountainous Kermanshah and Kurdistan Provinces of Iran and Halabja Governorate of Iraqi Kurdistan. The villages are unique in terms of architecture, lifestyle, and agricultural methodology. Villages are integrated with nature by incorporating steep-slope agriculture. The 12 villages included in the property illustrate the Hawrami people's evolving responses to the scarcity of productive land in their mountainous environment through the millennia."
+          }
+        ]
+      },
+      {
+        "claim": {
+          "text": "both are located in the broader Zagros-Tigris basin with shared environmental challenges",
+          "kind": "relation",
+          "place_ids": [
+            "whs-1481",
+            "whs-1647"
+          ],
+          "value": "shared vulnerability to desertification and seasonal flooding"
+        },
+        "verdict": "uncertain",
+        "reason": "judge said supported but its quote is not in the cited source",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "both reflect continuity of pre-Islamic rural traditions",
+          "kind": "relation",
+          "place_ids": [
+            "whs-1481",
+            "whs-1647"
+          ],
+          "value": "involvement of local communities in land use and seasonal migration patterns"
+        },
+        "verdict": "unsupported",
+        "reason": "The provided evidence does not contain any direct information or claim that both the Ahwar of Southern Iraq and the Cultural Landscape of Uramanat reflect continuity of pre-Islamic rural traditions. While both sites are described as having traditional cultural and agricultural practices and historical depth, there is no explicit statement linking either to the continuity of pre-Islamic rural traditions.",
+        "evidence": []
+      }
+    ]
+  },
+  {
+    "source_id": "whs-1481",
+    "target_id": "whs-1222",
+    "theme": "Shared ancient inscriptions and linguistic heritage",
+    "summary": "Ahwar of Southern Iraq and Behistun share a deep historical and linguistic connection through the use of cuneiform and ancient Iranian scripts. Behistun's rock inscriptions, including the first known use of the Persian language, are part of a broader regional tradition of monumental inscriptions that also appear in the southern Iraq region during the Achaemenid and Parthian periods.",
+    "claims": [
+      {
+        "text": "both sites feature ancient inscriptions in cuneiform and early Persian scripts",
+        "kind": "relation",
+        "place_ids": [
+          "whs-1481",
+          "whs-1222"
+        ],
+        "value": "Behistun's trilingual inscriptions (Old Persian, Babylonian, Aramaic) and Ahwar's ancient cuneiform tablets from the 1st millennium BCE"
+      },
+      {
+        "text": "both were under Achaemenid and Parthian rule",
+        "kind": "polity",
+        "place_ids": [
+          "whs-1481",
+          "whs-1222"
+        ],
+        "value": "-500: Achaemenid Empire, -323: Empire of Alexander, -300: Seleucid Kingdom, -1: Parthian Empire"
+      },
+      {
+        "text": "both reflect early efforts to establish state legitimacy through inscriptions",
+        "kind": "relation",
+        "place_ids": [
+          "whs-1481",
+          "whs-1222"
+        ],
+        "value": "use of inscriptions to document royal decrees and religious authority"
+      }
+    ],
+    "verdict": "contradicted",
+    "results": [
+      {
+        "claim": {
+          "text": "both sites feature ancient inscriptions in cuneiform and early Persian scripts",
+          "kind": "relation",
+          "place_ids": [
+            "whs-1481",
+            "whs-1222"
+          ],
+          "value": "Behistun's trilingual inscriptions (Old Persian, Babylonian, Aramaic) and Ahwar's ancient cuneiform tablets from the 1st millennium BCE"
+        },
+        "verdict": "uncertain",
+        "reason": "judge said contradicted but its quote is not in the cited source",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "both were under Achaemenid and Parthian rule",
+          "kind": "polity",
+          "place_ids": [
+            "whs-1481",
+            "whs-1222"
+          ],
+          "value": "-500: Achaemenid Empire, -323: Empire of Alexander, -300: Seleucid Kingdom, -1: Parthian Empire"
+        },
+        "verdict": "uncertain",
+        "reason": "Ahwar of Southern Iraq: snapshot -500 shows Achaemenid Empire, but its borders are approximate; Behistun: snapshot -500 shows Achaemenid Empire, but its borders are approximate",
+        "evidence": [
+          {
+            "source": "historical-basemaps:-500",
+            "quote": "Ahwar of Southern Iraq lies in Achaemenid Empire, snapshot -500, border precision 1"
+          },
+          {
+            "source": "historical-basemaps:-500",
+            "quote": "Behistun lies in Achaemenid Empire, snapshot -500, border precision 1"
+          }
+        ]
+      },
+      {
+        "claim": {
+          "text": "both reflect early efforts to establish state legitimacy through inscriptions",
+          "kind": "relation",
+          "place_ids": [
+            "whs-1481",
+            "whs-1222"
+          ],
+          "value": "use of inscriptions to document royal decrees and religious authority"
+        },
+        "verdict": "contradicted",
+        "reason": "The provided evidence states that the Ahwar of Southern Iraq was inscribed as a World Heritage Site in July 2016, but the claim says 'both reflect early efforts to establish state legitimacy through inscriptions.' The evidence does not mention any early efforts by states to establish legitimacy through inscriptions in the context of the Ahwar or the Behistun inscription. Moreover, the Behistun inscription is described as a royal Achaemenid royal inscription for historical and linguistic purposes, not as an early effort to establish state legitimacy through inscriptions in the way the claim suggests. The claim is therefore contradicted by the lack of evidence for such an early legitimacy effort in either site.",
+        "evidence": [
+          {
+            "source": "https://en.wikipedia.org/wiki/Ahwar_of_Southern_Iraq",
+            "quote": "The Ahwar of Southern Iraq were inscribed as a World Heritage Site in July 2016. Some believe its inscription may protect the natural environment and encourage further conservation."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "source_id": "whs-1481",
+    "target_id": "whs-1437",
+    "theme": "Shared architectural and urban traditions",
+    "summary": "Ahwar of Southern Iraq and the Citadel of Erbil share a connection through shared architectural styles and urban planning traditions, particularly in the use of mud-brick, defensive fortifications, and centralized urban design during the Parthian and Sasanian periods. Both reflect the influence of Persian-style urbanism in the region.",
+    "claims": [
+      {
+        "text": "both feature mud-brick fortifications and defensive architecture",
+        "kind": "relation",
+        "place_ids": [
+          "whs-1481",
+          "whs-1437"
+        ],
+        "value": "Erbil Citadel and Ahwar's ancient watchtowers and irrigation systems reflect shared building techniques"
+      },
+      {
+        "text": "both were under Parthian and Sasanian rule",
+        "kind": "polity",
+        "place_ids": [
+          "whs-1481",
+          "whs-1437"
+        ],
+        "value": "-1: Parthian Empire, 400: Persia, 500: Sasanian Empire"
+      },
+      {
+        "text": "both reflect continuity of Persian-style urbanism in the Tigris basin",
+        "kind": "relation",
+        "place_ids": [
+          "whs-1481",
+          "whs-1437"
+        ],
+        "value": "centralized fortifications and integration of religious and civic functions"
+      }
+    ],
+    "verdict": "unsupported",
+    "results": [
+      {
+        "claim": {
+          "text": "both feature mud-brick fortifications and defensive architecture",
+          "kind": "relation",
+          "place_ids": [
+            "whs-1481",
+            "whs-1437"
+          ],
+          "value": "Erbil Citadel and Ahwar's ancient watchtowers and irrigation systems reflect shared building techniques"
+        },
+        "verdict": "unsupported",
+        "reason": "The provided evidence does not mention either mud-brick fortifications or defensive architecture in the Ahwar of Southern Iraq or the Citadel of Erbil in a way that supports the claim that both feature such elements. While the text describes historical and archaeological sites, including early occupation and religious structures, there is no explicit reference to mud-brick fortifications or defensive architecture in both locations.",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "both were under Parthian and Sasanian rule",
+          "kind": "polity",
+          "place_ids": [
+            "whs-1481",
+            "whs-1437"
+          ],
+          "value": "-1: Parthian Empire, 400: Persia, 500: Sasanian Empire"
+        },
+        "verdict": "uncertain",
+        "reason": "Ahwar of Southern Iraq: snapshot -1 shows Parthian Empire, but its borders are approximate; Citadel of Erbil: snapshot -1 shows Parthian Empire, but its borders are approximate",
+        "evidence": [
+          {
+            "source": "historical-basemaps:-1",
+            "quote": "Ahwar of Southern Iraq lies in Parthian Empire, snapshot -1, border precision 1"
+          },
+          {
+            "source": "historical-basemaps:-1",
+            "quote": "Citadel of Erbil lies in Parthian Empire, snapshot -1, border precision 1"
+          }
+        ]
+      },
+      {
+        "claim": {
+          "text": "both reflect continuity of Persian-style urbanism in the Tigris basin",
+          "kind": "relation",
+          "place_ids": [
+            "whs-1481",
+            "whs-1437"
+          ],
+          "value": "centralized fortifications and integration of religious and civic functions"
+        },
+        "verdict": "unsupported",
+        "reason": "The provided evidence does not contain any information that directly supports or contradicts the claim that 'both reflect continuity of Persian-style urbanism in the Tigris basin'. The evidence discusses the Ahwar of Southern Iraq and the Citadel of Erbil, touching on historical occupations and urban development, but there is no mention of Persian-style urbanism or any comparative analysis between the two sites regarding such a style.",
+        "evidence": []
+      }
+    ]
+  }
+]

@@ -1,0 +1,10 @@
+SELECT ?e ?eLabel ?typeLabel ?start ?end ?point ?inception ?dissolved ?lat ?lon ?links ?article WHERE {
+  VALUES ?type { wd:Q198 wd:Q103495 wd:Q178561 wd:Q12184 wd:Q10931 wd:Q131569 wd:Q188055 wd:Q2001676 wd:Q1261499 wd:Q124734 wd:Q3024240 }
+  ?e wdt:P31 ?type ; wikibase:sitelinks ?links .
+  FILTER(?links >= 35)
+  OPTIONAL { ?e wdt:P580 ?start . } OPTIONAL { ?e wdt:P582 ?end . } OPTIONAL { ?e wdt:P585 ?point . }
+  OPTIONAL { ?e wdt:P571 ?inception . } OPTIONAL { ?e wdt:P576 ?dissolved . }
+  OPTIONAL { ?e p:P625/psv:P625 [ wikibase:geoLatitude ?lat ; wikibase:geoLongitude ?lon ] . }
+  OPTIONAL { ?article schema:about ?e ; schema:isPartOf <https://en.wikipedia.org/> . }
+  SERVICE wikibase:label { bd:serviceParam wikibase:language "en". }
+}

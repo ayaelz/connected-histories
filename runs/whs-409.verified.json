@@ -1,0 +1,448 @@
+[
+  {
+    "source_id": "whs-409",
+    "target_id": "whs-308",
+    "theme": "Pre-Columbian Indigenous Hunter-Gatherer Presence",
+    "summary": "Both parks reflect ancient Indigenous presence in North America prior to European contact, with overlapping evidence of pre-1492 hunter-gatherer cultures. The Yosemite and Hawaiʻi Volcanoes regions show evidence of early human occupation and adaptation to diverse ecosystems, including the presence of Archaic and Anasazi peoples in both areas.",
+    "claims": [
+      {
+        "text": "shared pre-Columbian hunter-gatherer presence",
+        "kind": "relation",
+        "place_ids": [
+          "whs-409",
+          "whs-308"
+        ],
+        "value": "Both sites show evidence of Archaic Amerindian hunter-gatherers (pre-1500), with Yosemite having Desert hunter-gatherers and Anasazi (800 CE) and Hawaiʻi showing Polynesian presence (1000 CE). These overlapping pre-contact cultural adaptations suggest shared patterns of human migration and settlement across diverse North American landscapes."
+      },
+      {
+        "text": "pre-1492 human occupation",
+        "kind": "start_year",
+        "place_ids": [
+          "whs-409",
+          "whs-308"
+        ],
+        "value": "1000"
+      },
+      {
+        "text": "category",
+        "kind": "category",
+        "place_ids": [
+          "whs-409",
+          "whs-308"
+        ],
+        "value": "natural"
+      }
+    ],
+    "verdict": "unsupported",
+    "results": [
+      {
+        "claim": {
+          "text": "shared pre-Columbian hunter-gatherer presence",
+          "kind": "relation",
+          "place_ids": [
+            "whs-409",
+            "whs-308"
+          ],
+          "value": "Both sites show evidence of Archaic Amerindian hunter-gatherers (pre-1500), with Yosemite having Desert hunter-gatherers and Anasazi (800 CE) and Hawaiʻi showing Polynesian presence (1000 CE). These overlapping pre-contact cultural adaptations suggest shared patterns of human migration and settlement across diverse North American landscapes."
+        },
+        "verdict": "unsupported",
+        "reason": "The provided evidence does not mention any shared pre-Columbian hunter-gatherer presence between the Hawaiian or Yosemite regions. While both texts reference indigenous populations (Kanaka Maoli in Hawaii and Ahwahneechee in Yosemite) and their pre-Columbian presence, there is no information about a shared presence or interaction between these groups prior to European contact. Thus, the claim cannot be supported or contradicted based on the evidence.",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "pre-1492 human occupation",
+          "kind": "start_year",
+          "place_ids": [
+            "whs-409",
+            "whs-308"
+          ],
+          "value": "1000"
+        },
+        "verdict": "unsupported",
+        "reason": "Hawaiʻi Volcanoes National Park: no start year on record for Hawaiʻi Volcanoes National Park; Yosemite National Park: no start year on record for Yosemite National Park",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "category",
+          "kind": "category",
+          "place_ids": [
+            "whs-409",
+            "whs-308"
+          ],
+          "value": "natural"
+        },
+        "verdict": "supported",
+        "reason": "Hawaiʻi Volcanoes National Park: record says category = natural; Yosemite National Park: record says category = natural",
+        "evidence": [
+          {
+            "source": "https://www.wikidata.org/wiki/Q205952",
+            "quote": "Hawaiʻi Volcanoes National Park: category = natural"
+          },
+          {
+            "source": "https://www.wikidata.org/wiki/Q180402",
+            "quote": "Yosemite National Park: category = natural"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "source_id": "whs-409",
+    "target_id": "whs-75",
+    "theme": "Indigenous Cultural Continuity in the Southwest and Southwestern United States",
+    "summary": "Both parks reflect the presence and adaptation of Indigenous peoples, including the Hopi and Havasupai, who lived in the Southwestern U.S. and adjacent regions. The Grand Canyon and Hawaiʻi Volcanoes show long-term human habitation and cultural continuity through pre-contact periods, with shared evidence of pre-1500 Indigenous communities.",
+    "claims": [
+      {
+        "text": "shared pre-contact Indigenous presence",
+        "kind": "relation",
+        "place_ids": [
+          "whs-409",
+          "whs-75"
+        ],
+        "value": "Both sites have evidence of pre-1500 Indigenous groups such as the Hopi (1500 CE), Havasupai (1530 CE), and Anasazi (800 CE), indicating long-term human occupation and cultural continuity in arid and mountainous environments."
+      },
+      {
+        "text": "pre-1500 Indigenous occupation",
+        "kind": "start_year",
+        "place_ids": [
+          "whs-409",
+          "whs-75"
+        ],
+        "value": "1500"
+      },
+      {
+        "text": "category",
+        "kind": "category",
+        "place_ids": [
+          "whs-409",
+          "whs-75"
+        ],
+        "value": "natural"
+      }
+    ],
+    "verdict": "unsupported",
+    "results": [
+      {
+        "claim": {
+          "text": "shared pre-contact Indigenous presence",
+          "kind": "relation",
+          "place_ids": [
+            "whs-409",
+            "whs-75"
+          ],
+          "value": "Both sites have evidence of pre-1500 Indigenous groups such as the Hopi (1500 CE), Havasupai (1530 CE), and Anasazi (800 CE), indicating long-term human occupation and cultural continuity in arid and mountainous environments."
+        },
+        "verdict": "unsupported",
+        "reason": "The provided evidence does not contain any information about pre-contact Indigenous presence in the Grand Canyon or Hawai'i Volcanoes National Park beyond the mention of traditional Hawaiian beliefs and visits by early Westerners. There is no explicit or implicit claim, evidence, or reference to shared pre-contact Indigenous presence between the regions or any Indigenous presence prior to contact that would support the claim.",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "pre-1500 Indigenous occupation",
+          "kind": "start_year",
+          "place_ids": [
+            "whs-409",
+            "whs-75"
+          ],
+          "value": "1500"
+        },
+        "verdict": "unsupported",
+        "reason": "Hawaiʻi Volcanoes National Park: no start year on record for Hawaiʻi Volcanoes National Park; Grand Canyon National Park: no start year on record for Grand Canyon National Park",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "category",
+          "kind": "category",
+          "place_ids": [
+            "whs-409",
+            "whs-75"
+          ],
+          "value": "natural"
+        },
+        "verdict": "supported",
+        "reason": "Hawaiʻi Volcanoes National Park: record says category = natural; Grand Canyon National Park: record says category = natural",
+        "evidence": [
+          {
+            "source": "https://www.wikidata.org/wiki/Q205952",
+            "quote": "Hawaiʻi Volcanoes National Park: category = natural"
+          },
+          {
+            "source": "https://www.wikidata.org/wiki/Q220289",
+            "quote": "Grand Canyon National Park: category = natural"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "source_id": "whs-409",
+    "target_id": "whs-28",
+    "theme": "Post-Contact Indigenous Cultural and Ecological Interactions",
+    "summary": "Both parks reflect the presence of Indigenous peoples after European contact, particularly the Shoshoni and Plains bison hunters. The Yellowstone and Hawaiʻi Volcanoes regions show evidence of Indigenous resilience and adaptation in the face of colonization, with shared patterns of post-1492 cultural and ecological interaction.",
+    "claims": [
+      {
+        "text": "shared post-contact Indigenous presence",
+        "kind": "relation",
+        "place_ids": [
+          "whs-409",
+          "whs-28"
+        ],
+        "value": "Both sites show evidence of post-1492 Indigenous groups such as the Shoshoni (1530 CE), Eastern Shoshone (1492 CE), and Plains bison hunters (post-1500), indicating shared patterns of adaptation and resilience in the face of European expansion and displacement."
+      },
+      {
+        "text": "post-contact Indigenous occupation",
+        "kind": "start_year",
+        "place_ids": [
+          "whs-409",
+          "whs-28"
+        ],
+        "value": "1500"
+      },
+      {
+        "text": "category",
+        "kind": "category",
+        "place_ids": [
+          "whs-409",
+          "whs-28"
+        ],
+        "value": "natural"
+      }
+    ],
+    "verdict": "unsupported",
+    "results": [
+      {
+        "claim": {
+          "text": "shared post-contact Indigenous presence",
+          "kind": "relation",
+          "place_ids": [
+            "whs-409",
+            "whs-28"
+          ],
+          "value": "Both sites show evidence of post-1492 Indigenous groups such as the Shoshoni (1530 CE), Eastern Shoshone (1492 CE), and Plains bison hunters (post-1500), indicating shared patterns of adaptation and resilience in the face of European expansion and displacement."
+        },
+        "verdict": "unsupported",
+        "reason": "The provided evidence does not mention any 'shared post-contact Indigenous presence' or any interaction between Indigenous peoples and non-Indigenous groups after European contact in a way that supports such a claim. The text discusses pre-Columbian Indigenous presence and activities in both Hawai'i and Yellowstone, as well as early Western exploration, but there is no evidence of a 'shared post-contact Indigenous presence' as claimed.",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "post-contact Indigenous occupation",
+          "kind": "start_year",
+          "place_ids": [
+            "whs-409",
+            "whs-28"
+          ],
+          "value": "1500"
+        },
+        "verdict": "unsupported",
+        "reason": "Hawaiʻi Volcanoes National Park: no start year on record for Hawaiʻi Volcanoes National Park; Yellowstone National Park: no start year on record for Yellowstone National Park",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "category",
+          "kind": "category",
+          "place_ids": [
+            "whs-409",
+            "whs-28"
+          ],
+          "value": "natural"
+        },
+        "verdict": "supported",
+        "reason": "Hawaiʻi Volcanoes National Park: record says category = natural; Yellowstone National Park: record says category = natural",
+        "evidence": [
+          {
+            "source": "https://www.wikidata.org/wiki/Q205952",
+            "quote": "Hawaiʻi Volcanoes National Park: category = natural"
+          },
+          {
+            "source": "https://www.wikidata.org/wiki/Q351",
+            "quote": "Yellowstone National Park: category = natural"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "source_id": "whs-409",
+    "target_id": "whs-76",
+    "theme": "Pre-Columbian and Colonial Indigenous Cultures in the Southeast and South",
+    "summary": "Both parks reflect the presence of Indigenous cultures in the southeastern U.S., including the Taino, Calusa, and Glades Culture. The Everglades and Hawaiʻi Volcanoes show evidence of pre-contact Indigenous societies with distinct cultural and ecological adaptations, including the use of wetland and volcanic environments.",
+    "claims": [
+      {
+        "text": "shared pre-contact Indigenous cultures",
+        "kind": "relation",
+        "place_ids": [
+          "whs-409",
+          "whs-76"
+        ],
+        "value": "Both sites show evidence of pre-contact Indigenous cultures such as the Taino (1492 CE), Calusa (1500 CE), and Glades Culture (500 CE), indicating shared patterns of adaptation to wetland and tropical environments."
+      },
+      {
+        "text": "pre-contact Indigenous presence",
+        "kind": "start_year",
+        "place_ids": [
+          "whs-409",
+          "whs-76"
+        ],
+        "value": "1492"
+      },
+      {
+        "text": "category",
+        "kind": "category",
+        "place_ids": [
+          "whs-409",
+          "whs-76"
+        ],
+        "value": "natural"
+      }
+    ],
+    "verdict": "unsupported",
+    "results": [
+      {
+        "claim": {
+          "text": "shared pre-contact Indigenous cultures",
+          "kind": "relation",
+          "place_ids": [
+            "whs-409",
+            "whs-76"
+          ],
+          "value": "Both sites show evidence of pre-contact Indigenous cultures such as the Taino (1492 CE), Calusa (1500 CE), and Glades Culture (500 CE), indicating shared patterns of adaptation to wetland and tropical environments."
+        },
+        "verdict": "unsupported",
+        "reason": "The provided evidence does not mention or address shared pre-contact Indigenous cultures between the Hawaiian and Everglades regions. While both texts reference Indigenous peoples (Kanaka Maoli in Hawaii and the Calusa in the Everglades), there is no information indicating shared pre-contact Indigenous cultures between them. Thus, the claim is unsupported by the evidence.",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "pre-contact Indigenous presence",
+          "kind": "start_year",
+          "place_ids": [
+            "whs-409",
+            "whs-76"
+          ],
+          "value": "1492"
+        },
+        "verdict": "unsupported",
+        "reason": "Hawaiʻi Volcanoes National Park: no start year on record for Hawaiʻi Volcanoes National Park; Everglades National Park: no start year on record for Everglades National Park",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "category",
+          "kind": "category",
+          "place_ids": [
+            "whs-409",
+            "whs-76"
+          ],
+          "value": "natural"
+        },
+        "verdict": "supported",
+        "reason": "Hawaiʻi Volcanoes National Park: record says category = natural; Everglades National Park: record says category = natural",
+        "evidence": [
+          {
+            "source": "https://www.wikidata.org/wiki/Q205952",
+            "quote": "Hawaiʻi Volcanoes National Park: category = natural"
+          },
+          {
+            "source": "https://www.wikidata.org/wiki/Q274131",
+            "quote": "Everglades National Park: category = natural"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "source_id": "whs-409",
+    "target_id": "ich-RL-00001",
+    "theme": "Indigenous Cultural Exchange and Diaspora",
+    "summary": "The Garifuna people, originating from the Caribbean and Central America, have cultural and linguistic ties to the Pacific and Atlantic coasts. Their migration and settlement patterns connect to Polynesian and Caribbean traditions, with Hawaiʻi Volcanoes reflecting Polynesian heritage and the Garifuna showing African, Taino, and Caribbean influences.",
+    "claims": [
+      {
+        "text": "shared Polynesian and Caribbean diasporic roots",
+        "kind": "relation",
+        "place_ids": [
+          "whs-409",
+          "ich-RL-00001"
+        ],
+        "value": "Hawaiʻi Volcanoes reflects Polynesian heritage (1000 CE onward), while the Garifuna people, originating from the Caribbean (Belize, Honduras), have roots in African, Taino, and Caribbean traditions. This shared diasporic pattern reflects transoceanic cultural exchange and migration."
+      },
+      {
+        "text": "Polynesian and Caribbean cultural links",
+        "kind": "relation",
+        "place_ids": [
+          "whs-409",
+          "ich-RL-00001"
+        ],
+        "value": "Both groups show evidence of transoceanic migration and cultural blending, with Hawaiʻi reflecting Polynesian settlement and the Garifuna reflecting African, Taino, and Caribbean syncretism."
+      },
+      {
+        "text": "shared diasporic cultural heritage",
+        "kind": "relation",
+        "place_ids": [
+          "whs-409",
+          "ich-RL-00001"
+        ],
+        "value": "The presence of Polynesian and Caribbean diasporic traditions in both locations highlights shared patterns of migration, cultural adaptation, and intercultural exchange across the Atlantic and Pacific."
+      }
+    ],
+    "verdict": "contradicted",
+    "results": [
+      {
+        "claim": {
+          "text": "shared Polynesian and Caribbean diasporic roots",
+          "kind": "relation",
+          "place_ids": [
+            "whs-409",
+            "ich-RL-00001"
+          ],
+          "value": "Hawaiʻi Volcanoes reflects Polynesian heritage (1000 CE onward), while the Garifuna people, originating from the Caribbean (Belize, Honduras), have roots in African, Taino, and Caribbean traditions. This shared diasporic pattern reflects transoceanic cultural exchange and migration."
+        },
+        "verdict": "contradicted",
+        "reason": "The provided text explicitly states that the Garifuna are descendants of Indigenous Arawak and Kalinago people and Afro-Caribbean people, originating in Saint Vincent. It does not mention any Polynesian roots or connections to the Caribbean diaspora in a way that supports shared Polynesian and Caribbean diasporic roots. Instead, it describes a distinct Afro-Indigenous origin in the Caribbean, which contradicts the claim of shared Polynesian and Caribbean diasporic roots.",
+        "evidence": [
+          {
+            "source": "https://en.wikipedia.org/wiki/Garifuna",
+            "quote": "The Garifuna are the descendants of Indigenous Arawak and Kalinago (Island Carib) people, and Afro-Caribbean people. The founding population of the Central American diaspora, estimated at 2,500 to 5,000 persons, were transplanted to Roatán from Saint Vincent, which was known to the Garinagu as Yurumein, in the Windward Islands of the Lesser Antilles."
+          }
+        ]
+      },
+      {
+        "claim": {
+          "text": "Polynesian and Caribbean cultural links",
+          "kind": "relation",
+          "place_ids": [
+            "whs-409",
+            "ich-RL-00001"
+          ],
+          "value": "Both groups show evidence of transoceanic migration and cultural blending, with Hawaiʻi reflecting Polynesian settlement and the Garifuna reflecting African, Taino, and Caribbean syncretism."
+        },
+        "verdict": "unsupported",
+        "reason": "The provided evidence does not mention any Polynesian and Caribbean cultural links. The text discusses the Garifuna people, who are Afro-Indigenous and originated in Saint Vincent, with some integration between Africans and Indigenous peoples, but there is no mention of Polynesian cultural connections or links between Polynesian and Caribbean cultures.",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "shared diasporic cultural heritage",
+          "kind": "relation",
+          "place_ids": [
+            "whs-409",
+            "ich-RL-00001"
+          ],
+          "value": "The presence of Polynesian and Caribbean diasporic traditions in both locations highlights shared patterns of migration, cultural adaptation, and intercultural exchange across the Atlantic and Pacific."
+        },
+        "verdict": "supported",
+        "reason": "The evidence explicitly states that the Garifuna are an Afro-Indigenous people with mixed African and Indigenous ancestry, originating in Saint Vincent, and that they form a diaspora with communities in Central America and the United States, indicating a shared diasporic cultural heritage.",
+        "evidence": [
+          {
+            "source": "https://en.wikipedia.org/wiki/Garifuna",
+            "quote": "The Garifuna are the descendants of Indigenous Arawak and Kalinago (Island Carib) people, and Afro-Caribbean people. The founding population of the Central American diaspora, estimated at 2,500 to 5,000 persons, were transplanted to Roatán from Saint Vincent, which was known to the Garinagu as Yurumein, in the Windward Islands of the Lesser Antilles. Small Garifuna communities still live in Saint Vincent and the Grenadines. The Garifuna diaspora abroad includes communities in Nicaragua, Honduras, Guatemala, Belize, and the United States."
+          }
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,628 @@
+[
+  {
+    "source_id": "whs-972",
+    "target_id": "whs-1142",
+    "theme": "Pilgrimage and religious practice",
+    "summary": "The Gusuku Sites and the Sacred Sites and Pilgrimage Routes in the Kii Mountain Range are linked through shared religious and spiritual traditions, particularly Shinto and Buddhist pilgrimage practices. The Kii Mountain Range is a major pilgrimage route for Shinto and Buddhist devotees, and the Ryukyu Kingdom (Gusuku) was a key center for Shinto and Buddhist syncretism, especially in the context of ritual travel and spiritual journeys.",
+    "claims": [
+      {
+        "text": "shared religious pilgrimage routes",
+        "kind": "relation",
+        "place_ids": [
+          "whs-972",
+          "whs-1142"
+        ],
+        "value": "Shinto and Buddhist pilgrimage traditions, including visits to sacred mountains and shrines, were practiced across Ryukyu and Kii, with shared spiritual motifs and ritual practices."
+      },
+      {
+        "text": "category",
+        "kind": "category",
+        "place_ids": [
+          "whs-972",
+          "whs-1142"
+        ],
+        "value": "cultural"
+      },
+      {
+        "text": "inscribed_year",
+        "kind": "inscribed_year",
+        "place_ids": [
+          "whs-972",
+          "whs-1142"
+        ],
+        "value": 2000
+      },
+      {
+        "text": "country",
+        "kind": "country",
+        "place_ids": [
+          "whs-972",
+          "whs-1142"
+        ],
+        "value": "Japan"
+      }
+    ],
+    "verdict": "contradicted",
+    "results": [
+      {
+        "claim": {
+          "text": "shared religious pilgrimage routes",
+          "kind": "relation",
+          "place_ids": [
+            "whs-972",
+            "whs-1142"
+          ],
+          "value": "Shinto and Buddhist pilgrimage traditions, including visits to sacred mountains and shrines, were practiced across Ryukyu and Kii, with shared spiritual motifs and ritual practices."
+        },
+        "verdict": "unsupported",
+        "reason": "The provided evidence does not mention or imply any shared religious pilgrimage routes. While the evidence discusses sacred sites and pilgrimage routes in the Kii Mountain Range and highlights their religious significance (Shinto and Buddhist), there is no information about shared religious pilgrimage routes between different regions or cultures.",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "category",
+          "kind": "category",
+          "place_ids": [
+            "whs-972",
+            "whs-1142"
+          ],
+          "value": "cultural"
+        },
+        "verdict": "supported",
+        "reason": "Gusuku Sites and Related Properties of the Kingdom of Ryukyu: record says category = cultural; Sacred Sites and Pilgrimage Routes in the Kii Mountain Range: record says category = cultural",
+        "evidence": [
+          {
+            "source": "https://www.wikidata.org/wiki/Q1333330",
+            "quote": "Gusuku Sites and Related Properties of the Kingdom of Ryukyu: category = cultural"
+          },
+          {
+            "source": "https://www.wikidata.org/wiki/Q611345",
+            "quote": "Sacred Sites and Pilgrimage Routes in the Kii Mountain Range: category = cultural"
+          }
+        ]
+      },
+      {
+        "claim": {
+          "text": "inscribed_year",
+          "kind": "inscribed_year",
+          "place_ids": [
+            "whs-972",
+            "whs-1142"
+          ],
+          "value": 2000
+        },
+        "verdict": "contradicted",
+        "reason": "Gusuku Sites and Related Properties of the Kingdom of Ryukyu: record says inscribed_year = 2000; Sacred Sites and Pilgrimage Routes in the Kii Mountain Range: record says inscribed_year = 2004",
+        "evidence": [
+          {
+            "source": "https://www.wikidata.org/wiki/Q1333330",
+            "quote": "Gusuku Sites and Related Properties of the Kingdom of Ryukyu: inscribed_year = 2000"
+          },
+          {
+            "source": "https://www.wikidata.org/wiki/Q611345",
+            "quote": "Sacred Sites and Pilgrimage Routes in the Kii Mountain Range: inscribed_year = 2004"
+          }
+        ]
+      },
+      {
+        "claim": {
+          "text": "country",
+          "kind": "country",
+          "place_ids": [
+            "whs-972",
+            "whs-1142"
+          ],
+          "value": "Japan"
+        },
+        "verdict": "supported",
+        "reason": "Gusuku Sites and Related Properties of the Kingdom of Ryukyu: record says countries = Japan; Sacred Sites and Pilgrimage Routes in the Kii Mountain Range: record says countries = Japan",
+        "evidence": [
+          {
+            "source": "https://www.wikidata.org/wiki/Q1333330",
+            "quote": "Gusuku Sites and Related Properties of the Kingdom of Ryukyu: countries = Japan"
+          },
+          {
+            "source": "https://www.wikidata.org/wiki/Q611345",
+            "quote": "Sacred Sites and Pilgrimage Routes in the Kii Mountain Range: countries = Japan"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "source_id": "whs-972",
+    "target_id": "whs-870",
+    "theme": "Shared architectural and ritual traditions",
+    "summary": "The Gusuku Sites and the Historic Monuments of Ancient Nara reflect shared architectural styles and ritual practices from the early Japanese state, particularly during the Nara period (8th century), when centralized state religion and temple construction flourished. Both sites showcase early Japanese Buddhist and Shinto temple architecture and ceremonial functions.",
+    "claims": [
+      {
+        "text": "shared architectural styles and temple construction",
+        "kind": "relation",
+        "place_ids": [
+          "whs-972",
+          "whs-870"
+        ],
+        "value": "Both sites reflect early Japanese temple architecture, including use of wooden halls, stone foundations, and ritual spaces, developed during the Nara period (8th century)."
+      },
+      {
+        "text": "category",
+        "kind": "category",
+        "place_ids": [
+          "whs-972",
+          "whs-870"
+        ],
+        "value": "cultural"
+      },
+      {
+        "text": "inscribed_year",
+        "kind": "inscribed_year",
+        "place_ids": [
+          "whs-972",
+          "whs-870"
+        ],
+        "value": 1998
+      },
+      {
+        "text": "country",
+        "kind": "country",
+        "place_ids": [
+          "whs-972",
+          "whs-870"
+        ],
+        "value": "Japan"
+      }
+    ],
+    "verdict": "contradicted",
+    "results": [
+      {
+        "claim": {
+          "text": "shared architectural styles and temple construction",
+          "kind": "relation",
+          "place_ids": [
+            "whs-972",
+            "whs-870"
+          ],
+          "value": "Both sites reflect early Japanese temple architecture, including use of wooden halls, stone foundations, and ritual spaces, developed during the Nara period (8th century)."
+        },
+        "verdict": "unsupported",
+        "reason": "The provided evidence does not mention or address shared architectural styles or temple construction between the Gusuku Sites of the Ryukyu Kingdom and the Historic Monuments of Ancient Nara. While both are UNESCO World Heritage Sites and include temples, there is no information in the passages about shared architectural styles or temple construction between them.",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "category",
+          "kind": "category",
+          "place_ids": [
+            "whs-972",
+            "whs-870"
+          ],
+          "value": "cultural"
+        },
+        "verdict": "supported",
+        "reason": "Gusuku Sites and Related Properties of the Kingdom of Ryukyu: record says category = cultural; Historic Monuments of Ancient Nara: record says category = cultural",
+        "evidence": [
+          {
+            "source": "https://www.wikidata.org/wiki/Q1333330",
+            "quote": "Gusuku Sites and Related Properties of the Kingdom of Ryukyu: category = cultural"
+          },
+          {
+            "source": "https://www.wikidata.org/wiki/Q1055749",
+            "quote": "Historic Monuments of Ancient Nara: category = cultural"
+          }
+        ]
+      },
+      {
+        "claim": {
+          "text": "inscribed_year",
+          "kind": "inscribed_year",
+          "place_ids": [
+            "whs-972",
+            "whs-870"
+          ],
+          "value": 1998
+        },
+        "verdict": "contradicted",
+        "reason": "Gusuku Sites and Related Properties of the Kingdom of Ryukyu: record says inscribed_year = 2000; Historic Monuments of Ancient Nara: record says inscribed_year = 1998",
+        "evidence": [
+          {
+            "source": "https://www.wikidata.org/wiki/Q1333330",
+            "quote": "Gusuku Sites and Related Properties of the Kingdom of Ryukyu: inscribed_year = 2000"
+          },
+          {
+            "source": "https://www.wikidata.org/wiki/Q1055749",
+            "quote": "Historic Monuments of Ancient Nara: inscribed_year = 1998"
+          }
+        ]
+      },
+      {
+        "claim": {
+          "text": "country",
+          "kind": "country",
+          "place_ids": [
+            "whs-972",
+            "whs-870"
+          ],
+          "value": "Japan"
+        },
+        "verdict": "supported",
+        "reason": "Gusuku Sites and Related Properties of the Kingdom of Ryukyu: record says countries = Japan; Historic Monuments of Ancient Nara: record says countries = Japan",
+        "evidence": [
+          {
+            "source": "https://www.wikidata.org/wiki/Q1333330",
+            "quote": "Gusuku Sites and Related Properties of the Kingdom of Ryukyu: countries = Japan"
+          },
+          {
+            "source": "https://www.wikidata.org/wiki/Q1055749",
+            "quote": "Historic Monuments of Ancient Nara: countries = Japan"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "source_id": "whs-972",
+    "target_id": "whs-776",
+    "theme": "Shared Shinto and regional religious traditions",
+    "summary": "The Gusuku Sites and Itsukushima Shrine are connected through shared Shinto traditions, particularly the veneration of local deities and the use of sacred natural sites. Both are located in regions with strong Shinto influence, and the Ryukyu Kingdom maintained Shinto practices alongside Buddhist elements, which are also evident in the Itsukushima Shrine's ritual use of the sea and its island setting.",
+    "claims": [
+      {
+        "text": "shared Shinto traditions and natural sacred sites",
+        "kind": "relation",
+        "place_ids": [
+          "whs-972",
+          "whs-776"
+        ],
+        "value": "Both sites reflect Shinto practices of venerating natural elements and local deities, with the Ryukyu and Itsukushima traditions emphasizing harmony with nature and ancestral spirits."
+      },
+      {
+        "text": "category",
+        "kind": "category",
+        "place_ids": [
+          "whs-972",
+          "whs-776"
+        ],
+        "value": "cultural"
+      },
+      {
+        "text": "start_year",
+        "kind": "start_year",
+        "place_ids": [
+          "whs-776"
+        ],
+        "value": 593
+      },
+      {
+        "text": "country",
+        "kind": "country",
+        "place_ids": [
+          "whs-972",
+          "whs-776"
+        ],
+        "value": "Japan"
+      }
+    ],
+    "verdict": "unsupported",
+    "results": [
+      {
+        "claim": {
+          "text": "shared Shinto traditions and natural sacred sites",
+          "kind": "relation",
+          "place_ids": [
+            "whs-972",
+            "whs-776"
+          ],
+          "value": "Both sites reflect Shinto practices of venerating natural elements and local deities, with the Ryukyu and Itsukushima traditions emphasizing harmony with nature and ancestral spirits."
+        },
+        "verdict": "unsupported",
+        "reason": "The evidence provided does not mention shared Shinto traditions or natural sacred sites in the Ryukyu Kingdom or Itsukushima Shrine in a way that supports the claim. While both sources mention Shinto shrines and sacred sites (e.g., utaki, torii, and sacred islands), there is no explicit reference to shared Shinto traditions between these sites or regions, nor to natural sacred sites being shared. Thus, the claim cannot be supported or contradicted based on the provided information.",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "category",
+          "kind": "category",
+          "place_ids": [
+            "whs-972",
+            "whs-776"
+          ],
+          "value": "cultural"
+        },
+        "verdict": "supported",
+        "reason": "Gusuku Sites and Related Properties of the Kingdom of Ryukyu: record says category = cultural; Itsukushima Shrine: record says category = cultural",
+        "evidence": [
+          {
+            "source": "https://www.wikidata.org/wiki/Q1333330",
+            "quote": "Gusuku Sites and Related Properties of the Kingdom of Ryukyu: category = cultural"
+          },
+          {
+            "source": "https://www.wikidata.org/wiki/Q191763",
+            "quote": "Itsukushima Shrine: category = cultural"
+          }
+        ]
+      },
+      {
+        "claim": {
+          "text": "start_year",
+          "kind": "start_year",
+          "place_ids": [
+            "whs-776"
+          ],
+          "value": 593
+        },
+        "verdict": "supported",
+        "reason": "within 25 years of the record",
+        "evidence": [
+          {
+            "source": "https://www.wikidata.org/wiki/Q191763",
+            "quote": "Itsukushima Shrine: start_year (wikidata:P571) = 593"
+          }
+        ]
+      },
+      {
+        "claim": {
+          "text": "country",
+          "kind": "country",
+          "place_ids": [
+            "whs-972",
+            "whs-776"
+          ],
+          "value": "Japan"
+        },
+        "verdict": "supported",
+        "reason": "Gusuku Sites and Related Properties of the Kingdom of Ryukyu: record says countries = Japan; Itsukushima Shrine: record says countries = Japan",
+        "evidence": [
+          {
+            "source": "https://www.wikidata.org/wiki/Q1333330",
+            "quote": "Gusuku Sites and Related Properties of the Kingdom of Ryukyu: countries = Japan"
+          },
+          {
+            "source": "https://www.wikidata.org/wiki/Q191763",
+            "quote": "Itsukushima Shrine: countries = Japan"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "source_id": "whs-972",
+    "target_id": "whs-1532",
+    "theme": "Maritime trade and cultural exchange",
+    "summary": "The Ryukyu Kingdom (Gusuku) was a key maritime trading hub between East Asia and Southeast Asia, and it maintained extensive trade and cultural links with the Khmer Empire, including the Sambor Prei Kuk site. This connection is evidenced by shared artifacts, religious elements, and the movement of people and goods along maritime trade routes.",
+    "claims": [
+      {
+        "text": "maritime trade and cultural exchange",
+        "kind": "relation",
+        "place_ids": [
+          "whs-972",
+          "whs-1532"
+        ],
+        "value": "The Ryukyu Kingdom engaged in maritime trade with Southeast Asia, including Cambodia, exchanging goods and cultural elements such as Buddhist art and inscriptions."
+      },
+      {
+        "text": "country",
+        "kind": "country",
+        "place_ids": [
+          "whs-972",
+          "whs-1532"
+        ],
+        "value": "Japan and Cambodia"
+      },
+      {
+        "text": "polity",
+        "kind": "polity",
+        "place_ids": [
+          "whs-1532"
+        ],
+        "value": "900: Khmer Empire"
+      },
+      {
+        "text": "inscribed_year",
+        "kind": "inscribed_year",
+        "place_ids": [
+          "whs-1532"
+        ],
+        "value": 2017
+      }
+    ],
+    "verdict": "contradicted",
+    "results": [
+      {
+        "claim": {
+          "text": "maritime trade and cultural exchange",
+          "kind": "relation",
+          "place_ids": [
+            "whs-972",
+            "whs-1532"
+          ],
+          "value": "The Ryukyu Kingdom engaged in maritime trade with Southeast Asia, including Cambodia, exchanging goods and cultural elements such as Buddhist art and inscriptions."
+        },
+        "verdict": "unsupported",
+        "reason": "The provided evidence does not mention or support the claim of 'maritime trade and cultural exchange' in the context of the Ryukyu Kingdom or Sambor Prei Kuk. While the Ryukyu text briefly references overseas trading, it does not explicitly or directly support the claim as a key feature of maritime trade and cultural exchange. The claim is not directly addressed in a way that confirms, contradicts, or provides sufficient detail to determine its validity.",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "country",
+          "kind": "country",
+          "place_ids": [
+            "whs-972",
+            "whs-1532"
+          ],
+          "value": "Japan and Cambodia"
+        },
+        "verdict": "contradicted",
+        "reason": "Gusuku Sites and Related Properties of the Kingdom of Ryukyu: record says countries = Japan; Sambor Prei Kuk: record says countries = Cambodia",
+        "evidence": [
+          {
+            "source": "https://www.wikidata.org/wiki/Q1333330",
+            "quote": "Gusuku Sites and Related Properties of the Kingdom of Ryukyu: countries = Japan"
+          },
+          {
+            "source": "https://www.wikidata.org/wiki/Q1818746",
+            "quote": "Sambor Prei Kuk: countries = Cambodia"
+          }
+        ]
+      },
+      {
+        "claim": {
+          "text": "polity",
+          "kind": "polity",
+          "place_ids": [
+            "whs-1532"
+          ],
+          "value": "900: Khmer Empire"
+        },
+        "verdict": "supported",
+        "reason": "border snapshot 900 places it in Khmer Empire (borders approximate)",
+        "evidence": [
+          {
+            "source": "historical-basemaps:900",
+            "quote": "Sambor Prei Kuk lies in Khmer Empire, snapshot 900, border precision 1"
+          }
+        ]
+      },
+      {
+        "claim": {
+          "text": "inscribed_year",
+          "kind": "inscribed_year",
+          "place_ids": [
+            "whs-1532"
+          ],
+          "value": 2017
+        },
+        "verdict": "supported",
+        "reason": "record says inscribed_year = 2017",
+        "evidence": [
+          {
+            "source": "https://www.wikidata.org/wiki/Q1818746",
+            "quote": "Sambor Prei Kuk: inscribed_year = 2017"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "source_id": "whs-972",
+    "target_id": "whs-1246",
+    "theme": "Shared economic and artisanal practices",
+    "summary": "The Gusuku Sites and the Iwami Ginzan Silver Mine are linked through shared economic and artisanal traditions, particularly in the context of metalworking and the use of silver in ritual and state economies. The Ryukyu Kingdom and the Iwami Mine both reflect state-controlled artisanal production and the integration of metal into religious and ceremonial objects.",
+    "claims": [
+      {
+        "text": "shared artisanal and metalworking traditions",
+        "kind": "relation",
+        "place_ids": [
+          "whs-972",
+          "whs-1246"
+        ],
+        "value": "Both sites reflect state-sponsored metalworking, with silver used in ritual objects and ceremonial items, indicating shared economic and technological practices."
+      },
+      {
+        "text": "category",
+        "kind": "category",
+        "place_ids": [
+          "whs-972",
+          "whs-1246"
+        ],
+        "value": "cultural"
+      },
+      {
+        "text": "start_year",
+        "kind": "start_year",
+        "place_ids": [
+          "whs-1246"
+        ],
+        "value": 1527
+      },
+      {
+        "text": "country",
+        "kind": "country",
+        "place_ids": [
+          "whs-972",
+          "whs-1246"
+        ],
+        "value": "Japan"
+      }
+    ],
+    "verdict": "unsupported",
+    "results": [
+      {
+        "claim": {
+          "text": "shared artisanal and metalworking traditions",
+          "kind": "relation",
+          "place_ids": [
+            "whs-972",
+            "whs-1246"
+          ],
+          "value": "Both sites reflect state-sponsored metalworking, with silver used in ritual objects and ceremonial items, indicating shared economic and technological practices."
+        },
+        "verdict": "unsupported",
+        "reason": "The provided evidence does not mention any shared artisanal and metalworking traditions between the Ryukyu Kingdom or the Iwami Ginzan Silver Mine and any other cultural or regional group. While the Iwami Ginzan Silver Mine is described in terms of silver production, mining techniques, and its economic and cultural significance, there is no reference to shared artisanal or metalworking traditions.",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "category",
+          "kind": "category",
+          "place_ids": [
+            "whs-972",
+            "whs-1246"
+          ],
+          "value": "cultural"
+        },
+        "verdict": "supported",
+        "reason": "Gusuku Sites and Related Properties of the Kingdom of Ryukyu: record says category = cultural; Iwami Ginzan Silver Mine: record says category = cultural",
+        "evidence": [
+          {
+            "source": "https://www.wikidata.org/wiki/Q1333330",
+            "quote": "Gusuku Sites and Related Properties of the Kingdom of Ryukyu: category = cultural"
+          },
+          {
+            "source": "https://www.wikidata.org/wiki/Q174139",
+            "quote": "Iwami Ginzan Silver Mine: category = cultural"
+          }
+        ]
+      },
+      {
+        "claim": {
+          "text": "start_year",
+          "kind": "start_year",
+          "place_ids": [
+            "whs-1246"
+          ],
+          "value": 1527
+        },
+        "verdict": "supported",
+        "reason": "within 25 years of the record",
+        "evidence": [
+          {
+            "source": "https://www.wikidata.org/wiki/Q174139",
+            "quote": "Iwami Ginzan Silver Mine: start_year (wikidata:P571) = 1527"
+          }
+        ]
+      },
+      {
+        "claim": {
+          "text": "country",
+          "kind": "country",
+          "place_ids": [
+            "whs-972",
+            "whs-1246"
+          ],
+          "value": "Japan"
+        },
+        "verdict": "supported",
+        "reason": "Gusuku Sites and Related Properties of the Kingdom of Ryukyu: record says countries = Japan; Iwami Ginzan Silver Mine: record says countries = Japan",
+        "evidence": [
+          {
+            "source": "https://www.wikidata.org/wiki/Q1333330",
+            "quote": "Gusuku Sites and Related Properties of the Kingdom of Ryukyu: countries = Japan"
+          },
+          {
+            "source": "https://www.wikidata.org/wiki/Q174139",
+            "quote": "Iwami Ginzan Silver Mine: countries = Japan"
+          }
+        ]
+      }
+    ]
+  }
+]

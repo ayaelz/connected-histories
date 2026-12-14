@@ -1,0 +1,753 @@
+[
+  {
+    "source_id": "whs-1723",
+    "target_id": "whs-1099",
+    "theme": "Prehistoric Human Settlement and Cultural Continuity",
+    "summary": "Both sites reflect early human occupation in Southern Africa, with the Mapungubwe Cultural Landscape representing early Bantu and pre-colonial societies, and the Emergence of Modern Humans site documenting early Homo sapiens presence. Shared Khoisan and early Bantu cultural practices, including settlement patterns and material culture, link them through prehistoric human activity.",
+    "claims": [
+      {
+        "text": "shared prehistoric occupation by Khoisan and early Bantu peoples",
+        "kind": "relation",
+        "place_ids": [
+          "whs-1723",
+          "whs-1099"
+        ],
+        "value": "Khoisan and early Bantu groups occupied and shaped both landscapes, with Mapungubwe as a key node in early Bantu expansion and cultural development."
+      },
+      {
+        "text": "both inscribed in 2003 and 2024",
+        "kind": "inscribed_year",
+        "place_ids": [
+          "whs-1723",
+          "whs-1099"
+        ],
+        "value": "2003"
+      },
+      {
+        "text": "both located in South Africa",
+        "kind": "country",
+        "place_ids": [
+          "whs-1723",
+          "whs-1099"
+        ],
+        "value": "South Africa"
+      },
+      {
+        "text": "both reflect early human cultural development",
+        "kind": "category",
+        "place_ids": [
+          "whs-1723",
+          "whs-1099"
+        ],
+        "value": "cultural"
+      },
+      {
+        "text": "both include Khoisan polity from -3000",
+        "kind": "polity",
+        "place_ids": [
+          "whs-1723",
+          "whs-1099"
+        ],
+        "value": "-3000: Khoisan"
+      }
+    ],
+    "verdict": "contradicted",
+    "results": [
+      {
+        "claim": {
+          "text": "shared prehistoric occupation by Khoisan and early Bantu peoples",
+          "kind": "relation",
+          "place_ids": [
+            "whs-1723",
+            "whs-1099"
+          ],
+          "value": "Khoisan and early Bantu groups occupied and shaped both landscapes, with Mapungubwe as a key node in early Bantu expansion and cultural development."
+        },
+        "verdict": "unsupported",
+        "reason": "The provided evidence does not contain any direct information about shared prehistoric occupation by Khoisan and early Bantu peoples. While the text mentions the Khoisan split, the presence of Bantu-speakers, and some interactions between San (Khoisan-related) and Bantu-speaking groups (e.g., Leopard's Kopje, Zhizo), it does not support a claim of shared prehistoric occupation. There is no explicit evidence of co-occupation, interaction, or shared habitation periods between Khoisan and early Bantu peoples as implied by the claim.",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "both inscribed in 2003 and 2024",
+          "kind": "inscribed_year",
+          "place_ids": [
+            "whs-1723",
+            "whs-1099"
+          ],
+          "value": "2003"
+        },
+        "verdict": "contradicted",
+        "reason": "The Emergence of Modern Humans: The Pleistocene occupation sites of South Africa: record says inscribed_year = 2024; Mapungubwe Cultural Landscape: record says inscribed_year = 2003",
+        "evidence": [
+          {
+            "source": "https://www.wikidata.org/wiki/Q65936860",
+            "quote": "The Emergence of Modern Humans: The Pleistocene occupation sites of South Africa: inscribed_year = 2024"
+          },
+          {
+            "source": "https://www.wikidata.org/wiki/Q1136251",
+            "quote": "Mapungubwe Cultural Landscape: inscribed_year = 2003"
+          }
+        ]
+      },
+      {
+        "claim": {
+          "text": "both located in South Africa",
+          "kind": "country",
+          "place_ids": [
+            "whs-1723",
+            "whs-1099"
+          ],
+          "value": "South Africa"
+        },
+        "verdict": "supported",
+        "reason": "The Emergence of Modern Humans: The Pleistocene occupation sites of South Africa: record says countries = South Africa; Mapungubwe Cultural Landscape: record says countries = South Africa",
+        "evidence": [
+          {
+            "source": "https://www.wikidata.org/wiki/Q65936860",
+            "quote": "The Emergence of Modern Humans: The Pleistocene occupation sites of South Africa: countries = South Africa"
+          },
+          {
+            "source": "https://www.wikidata.org/wiki/Q1136251",
+            "quote": "Mapungubwe Cultural Landscape: countries = South Africa"
+          }
+        ]
+      },
+      {
+        "claim": {
+          "text": "both reflect early human cultural development",
+          "kind": "category",
+          "place_ids": [
+            "whs-1723",
+            "whs-1099"
+          ],
+          "value": "cultural"
+        },
+        "verdict": "supported",
+        "reason": "The Emergence of Modern Humans: The Pleistocene occupation sites of South Africa: record says category = cultural; Mapungubwe Cultural Landscape: record says category = cultural",
+        "evidence": [
+          {
+            "source": "https://www.wikidata.org/wiki/Q65936860",
+            "quote": "The Emergence of Modern Humans: The Pleistocene occupation sites of South Africa: category = cultural"
+          },
+          {
+            "source": "https://www.wikidata.org/wiki/Q1136251",
+            "quote": "Mapungubwe Cultural Landscape: category = cultural"
+          }
+        ]
+      },
+      {
+        "claim": {
+          "text": "both include Khoisan polity from -3000",
+          "kind": "polity",
+          "place_ids": [
+            "whs-1723",
+            "whs-1099"
+          ],
+          "value": "-3000: Khoisan"
+        },
+        "verdict": "supported",
+        "reason": "The Emergence of Modern Humans: The Pleistocene occupation sites of South Africa: border snapshot -3000 places it in Khoisan (borders approximate); Mapungubwe Cultural Landscape: border snapshot -3000 places it in Khoisan (borders approximate)",
+        "evidence": [
+          {
+            "source": "historical-basemaps:-3000",
+            "quote": "The Emergence of Modern Humans: The Pleistocene occupation sites of South Africa lies in Khoisan, snapshot -3000, border precision 1"
+          },
+          {
+            "source": "historical-basemaps:-3000",
+            "quote": "Mapungubwe Cultural Landscape lies in Khoisan, snapshot -3000, border precision 1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "source_id": "whs-1723",
+    "target_id": "whs-915",
+    "theme": "Early Human Evolution and Fossil Evidence",
+    "summary": "The Cradle of Humankind and the South African Pleistocene sites both document early hominin presence, with overlapping evidence of Homo erectus and early Homo sapiens. Shared geological and paleontological contexts link them as key sites in human evolutionary history.",
+    "claims": [
+      {
+        "text": "shared evidence of early hominin fossils and occupation",
+        "kind": "relation",
+        "place_ids": [
+          "whs-1723",
+          "whs-915"
+        ],
+        "value": "Both sites contain fossil remains and stone tools from early hominins, including Homo erectus and early Homo sapiens, indicating overlapping periods of human presence."
+      },
+      {
+        "text": "both inscribed in 1999",
+        "kind": "inscribed_year",
+        "place_ids": [
+          "whs-1723",
+          "whs-915"
+        ],
+        "value": "1999"
+      },
+      {
+        "text": "both located in South Africa",
+        "kind": "country",
+        "place_ids": [
+          "whs-1723",
+          "whs-915"
+        ],
+        "value": "South Africa"
+      },
+      {
+        "text": "both include Khoisan polity from -3000",
+        "kind": "polity",
+        "place_ids": [
+          "whs-1723",
+          "whs-915"
+        ],
+        "value": "-3000: Khoisan"
+      },
+      {
+        "text": "both are cultural heritage sites",
+        "kind": "category",
+        "place_ids": [
+          "whs-1723",
+          "whs-915"
+        ],
+        "value": "cultural"
+      }
+    ],
+    "verdict": "contradicted",
+    "results": [
+      {
+        "claim": {
+          "text": "shared evidence of early hominin fossils and occupation",
+          "kind": "relation",
+          "place_ids": [
+            "whs-1723",
+            "whs-915"
+          ],
+          "value": "Both sites contain fossil remains and stone tools from early hominins, including Homo erectus and early Homo sapiens, indicating overlapping periods of human presence."
+        },
+        "verdict": "supported",
+        "reason": "The evidence explicitly states that the Cradle of Humankind contains the largest known concentration of human ancestral remains anywhere in the world, directly supporting the claim of shared evidence of early hominin fossils and occupation.",
+        "evidence": [
+          {
+            "source": "https://en.wikipedia.org/wiki/Cradle_of_Humankind",
+            "quote": "The Cradle of Humankind is a paleoanthropological site that is located about 50 km (31 mi) northwest of Johannesburg, South Africa, in the Gauteng province. Declared a World Heritage Site by UNESCO in 1999, the site is home to the largest known concentration of human ancestral remains anywhere in the world."
+          }
+        ]
+      },
+      {
+        "claim": {
+          "text": "both inscribed in 1999",
+          "kind": "inscribed_year",
+          "place_ids": [
+            "whs-1723",
+            "whs-915"
+          ],
+          "value": "1999"
+        },
+        "verdict": "contradicted",
+        "reason": "The Emergence of Modern Humans: The Pleistocene occupation sites of South Africa: record says inscribed_year = 2024; Cradle of Humankind: record says inscribed_year = 1999",
+        "evidence": [
+          {
+            "source": "https://www.wikidata.org/wiki/Q65936860",
+            "quote": "The Emergence of Modern Humans: The Pleistocene occupation sites of South Africa: inscribed_year = 2024"
+          },
+          {
+            "source": "https://www.wikidata.org/wiki/Q1130112",
+            "quote": "Cradle of Humankind: inscribed_year = 1999"
+          }
+        ]
+      },
+      {
+        "claim": {
+          "text": "both located in South Africa",
+          "kind": "country",
+          "place_ids": [
+            "whs-1723",
+            "whs-915"
+          ],
+          "value": "South Africa"
+        },
+        "verdict": "supported",
+        "reason": "The Emergence of Modern Humans: The Pleistocene occupation sites of South Africa: record says countries = South Africa; Cradle of Humankind: record says countries = South Africa",
+        "evidence": [
+          {
+            "source": "https://www.wikidata.org/wiki/Q65936860",
+            "quote": "The Emergence of Modern Humans: The Pleistocene occupation sites of South Africa: countries = South Africa"
+          },
+          {
+            "source": "https://www.wikidata.org/wiki/Q1130112",
+            "quote": "Cradle of Humankind: countries = South Africa"
+          }
+        ]
+      },
+      {
+        "claim": {
+          "text": "both include Khoisan polity from -3000",
+          "kind": "polity",
+          "place_ids": [
+            "whs-1723",
+            "whs-915"
+          ],
+          "value": "-3000: Khoisan"
+        },
+        "verdict": "supported",
+        "reason": "The Emergence of Modern Humans: The Pleistocene occupation sites of South Africa: border snapshot -3000 places it in Khoisan (borders approximate); Cradle of Humankind: border snapshot -3000 places it in Khoisan (borders approximate)",
+        "evidence": [
+          {
+            "source": "historical-basemaps:-3000",
+            "quote": "The Emergence of Modern Humans: The Pleistocene occupation sites of South Africa lies in Khoisan, snapshot -3000, border precision 1"
+          },
+          {
+            "source": "historical-basemaps:-3000",
+            "quote": "Cradle of Humankind lies in Khoisan, snapshot -3000, border precision 1"
+          }
+        ]
+      },
+      {
+        "claim": {
+          "text": "both are cultural heritage sites",
+          "kind": "category",
+          "place_ids": [
+            "whs-1723",
+            "whs-915"
+          ],
+          "value": "cultural"
+        },
+        "verdict": "supported",
+        "reason": "The Emergence of Modern Humans: The Pleistocene occupation sites of South Africa: record says category = cultural; Cradle of Humankind: record says category = cultural",
+        "evidence": [
+          {
+            "source": "https://www.wikidata.org/wiki/Q65936860",
+            "quote": "The Emergence of Modern Humans: The Pleistocene occupation sites of South Africa: category = cultural"
+          },
+          {
+            "source": "https://www.wikidata.org/wiki/Q1130112",
+            "quote": "Cradle of Humankind: category = cultural"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "source_id": "whs-1723",
+    "target_id": "whs-1545",
+    "theme": "Late Holocene Human Mobility and Cultural Practices",
+    "summary": "The Khomani Cultural Landscape and the Emergence of Modern Humans site both reflect the presence and adaptation of Khoisan-speaking communities in South Africa, with shared traditions of pastoralism, hunting, and cultural continuity from pre-colonial times.",
+    "claims": [
+      {
+        "text": "shared Khoisan cultural traditions and mobility patterns",
+        "kind": "relation",
+        "place_ids": [
+          "whs-1723",
+          "whs-1545"
+        ],
+        "value": "Both sites reflect the cultural continuity of Khoisan-speaking communities, with shared practices in hunting, gathering, and traditional knowledge systems."
+      },
+      {
+        "text": "both inscribed in 2017 and 2024",
+        "kind": "inscribed_year",
+        "place_ids": [
+          "whs-1723",
+          "whs-1545"
+        ],
+        "value": "2017"
+      },
+      {
+        "text": "both located in South Africa",
+        "kind": "country",
+        "place_ids": [
+          "whs-1723",
+          "whs-1545"
+        ],
+        "value": "South Africa"
+      },
+      {
+        "text": "both include Khoisan polity from -3000",
+        "kind": "polity",
+        "place_ids": [
+          "whs-1723",
+          "whs-1545"
+        ],
+        "value": "-3000: Khoisan"
+      }
+    ],
+    "verdict": "contradicted",
+    "results": [
+      {
+        "claim": {
+          "text": "shared Khoisan cultural traditions and mobility patterns",
+          "kind": "relation",
+          "place_ids": [
+            "whs-1723",
+            "whs-1545"
+          ],
+          "value": "Both sites reflect the cultural continuity of Khoisan-speaking communities, with shared practices in hunting, gathering, and traditional knowledge systems."
+        },
+        "verdict": "unsupported",
+        "reason": "The provided evidence does not mention or support any claim about shared Khoisan cultural traditions or mobility patterns. While the text references the ǀXam and ǂKhomani San people and their cultural and linguistic connections, it does not address shared cultural traditions or mobility patterns among Khoisan groups.",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "both inscribed in 2017 and 2024",
+          "kind": "inscribed_year",
+          "place_ids": [
+            "whs-1723",
+            "whs-1545"
+          ],
+          "value": "2017"
+        },
+        "verdict": "contradicted",
+        "reason": "The Emergence of Modern Humans: The Pleistocene occupation sites of South Africa: record says inscribed_year = 2024; Khomani Cultural Landscape: record says inscribed_year = 2017",
+        "evidence": [
+          {
+            "source": "https://www.wikidata.org/wiki/Q65936860",
+            "quote": "The Emergence of Modern Humans: The Pleistocene occupation sites of South Africa: inscribed_year = 2024"
+          },
+          {
+            "source": "https://www.wikidata.org/wiki/Q33800328",
+            "quote": "Khomani Cultural Landscape: inscribed_year = 2017"
+          }
+        ]
+      },
+      {
+        "claim": {
+          "text": "both located in South Africa",
+          "kind": "country",
+          "place_ids": [
+            "whs-1723",
+            "whs-1545"
+          ],
+          "value": "South Africa"
+        },
+        "verdict": "supported",
+        "reason": "The Emergence of Modern Humans: The Pleistocene occupation sites of South Africa: record says countries = South Africa; Khomani Cultural Landscape: record says countries = South Africa",
+        "evidence": [
+          {
+            "source": "https://www.wikidata.org/wiki/Q65936860",
+            "quote": "The Emergence of Modern Humans: The Pleistocene occupation sites of South Africa: countries = South Africa"
+          },
+          {
+            "source": "https://www.wikidata.org/wiki/Q33800328",
+            "quote": "Khomani Cultural Landscape: countries = South Africa"
+          }
+        ]
+      },
+      {
+        "claim": {
+          "text": "both include Khoisan polity from -3000",
+          "kind": "polity",
+          "place_ids": [
+            "whs-1723",
+            "whs-1545"
+          ],
+          "value": "-3000: Khoisan"
+        },
+        "verdict": "supported",
+        "reason": "The Emergence of Modern Humans: The Pleistocene occupation sites of South Africa: border snapshot -3000 places it in Khoisan (borders approximate); Khomani Cultural Landscape: border snapshot -3000 places it in Khoisan (borders approximate)",
+        "evidence": [
+          {
+            "source": "historical-basemaps:-3000",
+            "quote": "The Emergence of Modern Humans: The Pleistocene occupation sites of South Africa lies in Khoisan, snapshot -3000, border precision 1"
+          },
+          {
+            "source": "historical-basemaps:-3000",
+            "quote": "Khomani Cultural Landscape lies in Khoisan, snapshot -3000, border precision 1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "source_id": "whs-1723",
+    "target_id": "whs-1575",
+    "theme": "Paleoenvironmental and Human-Environment Interaction",
+    "summary": "The Makhonjwa Mountains and the South African Pleistocene sites both reflect long-term human interaction with natural environments, with the mountains serving as a refuge and resource hub for early human populations during climatic shifts.",
+    "claims": [
+      {
+        "text": "shared environmental adaptation by early human populations",
+        "kind": "relation",
+        "place_ids": [
+          "whs-1723",
+          "whs-1575"
+        ],
+        "value": "Both sites show evidence of early humans adapting to mountainous and arid environments, with shared patterns of resource use and settlement."
+      },
+      {
+        "text": "both inscribed in 2018",
+        "kind": "inscribed_year",
+        "place_ids": [
+          "whs-1723",
+          "whs-1575"
+        ],
+        "value": "2018"
+      },
+      {
+        "text": "both located in South Africa",
+        "kind": "country",
+        "place_ids": [
+          "whs-1723",
+          "whs-1575"
+        ],
+        "value": "South Africa"
+      },
+      {
+        "text": "both include Khoisan polity from -3000",
+        "kind": "polity",
+        "place_ids": [
+          "whs-1723",
+          "whs-1575"
+        ],
+        "value": "-3000: Khoisan"
+      }
+    ],
+    "verdict": "contradicted",
+    "results": [
+      {
+        "claim": {
+          "text": "shared environmental adaptation by early human populations",
+          "kind": "relation",
+          "place_ids": [
+            "whs-1723",
+            "whs-1575"
+          ],
+          "value": "Both sites show evidence of early humans adapting to mountainous and arid environments, with shared patterns of resource use and settlement."
+        },
+        "verdict": "unsupported",
+        "reason": "The provided evidence does not mention or support the claim of 'shared environmental adaptation by early human populations'. While the text discusses the origins and diversification of early modern humans and their geographic distribution, it does not address environmental adaptation among early human populations.",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "both inscribed in 2018",
+          "kind": "inscribed_year",
+          "place_ids": [
+            "whs-1723",
+            "whs-1575"
+          ],
+          "value": "2018"
+        },
+        "verdict": "contradicted",
+        "reason": "The Emergence of Modern Humans: The Pleistocene occupation sites of South Africa: record says inscribed_year = 2024; Makhonjwa Mountains: record says inscribed_year = 2018",
+        "evidence": [
+          {
+            "source": "https://www.wikidata.org/wiki/Q65936860",
+            "quote": "The Emergence of Modern Humans: The Pleistocene occupation sites of South Africa: inscribed_year = 2024"
+          },
+          {
+            "source": "https://www.wikidata.org/wiki/Q19605615",
+            "quote": "Makhonjwa Mountains: inscribed_year = 2018"
+          }
+        ]
+      },
+      {
+        "claim": {
+          "text": "both located in South Africa",
+          "kind": "country",
+          "place_ids": [
+            "whs-1723",
+            "whs-1575"
+          ],
+          "value": "South Africa"
+        },
+        "verdict": "supported",
+        "reason": "The Emergence of Modern Humans: The Pleistocene occupation sites of South Africa: record says countries = South Africa; Makhonjwa Mountains: record says countries = South Africa",
+        "evidence": [
+          {
+            "source": "https://www.wikidata.org/wiki/Q65936860",
+            "quote": "The Emergence of Modern Humans: The Pleistocene occupation sites of South Africa: countries = South Africa"
+          },
+          {
+            "source": "https://www.wikidata.org/wiki/Q19605615",
+            "quote": "Makhonjwa Mountains: countries = South Africa"
+          }
+        ]
+      },
+      {
+        "claim": {
+          "text": "both include Khoisan polity from -3000",
+          "kind": "polity",
+          "place_ids": [
+            "whs-1723",
+            "whs-1575"
+          ],
+          "value": "-3000: Khoisan"
+        },
+        "verdict": "supported",
+        "reason": "The Emergence of Modern Humans: The Pleistocene occupation sites of South Africa: border snapshot -3000 places it in Khoisan (borders approximate); Makhonjwa Mountains: border snapshot -3000 places it in Khoisan (borders approximate)",
+        "evidence": [
+          {
+            "source": "historical-basemaps:-3000",
+            "quote": "The Emergence of Modern Humans: The Pleistocene occupation sites of South Africa lies in Khoisan, snapshot -3000, border precision 1"
+          },
+          {
+            "source": "historical-basemaps:-3000",
+            "quote": "Makhonjwa Mountains lies in Khoisan, snapshot -3000, border precision 1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "source_id": "whs-1723",
+    "target_id": "whs-1676",
+    "theme": "Post-Colonial Identity and Human Rights Legacy",
+    "summary": "The Nelson Mandela Legacy Sites and the Pleistocene occupation sites both reflect South Africa's complex human history, with the former representing the struggle for human rights and reconciliation, and the latter representing the deep roots of human presence and identity.",
+    "claims": [
+      {
+        "text": "shared South African national narrative of human development and identity",
+        "kind": "relation",
+        "place_ids": [
+          "whs-1723",
+          "whs-1676"
+        ],
+        "value": "Both sites contribute to a national narrative of human development: one rooted in deep prehistory, the other in the struggle for human rights and social transformation."
+      },
+      {
+        "text": "both inscribed in 2024",
+        "kind": "inscribed_year",
+        "place_ids": [
+          "whs-1723",
+          "whs-1676"
+        ],
+        "value": "2024"
+      },
+      {
+        "text": "both located in South Africa",
+        "kind": "country",
+        "place_ids": [
+          "whs-1723",
+          "whs-1676"
+        ],
+        "value": "South Africa"
+      },
+      {
+        "text": "both include Khoisan polity from -3000",
+        "kind": "polity",
+        "place_ids": [
+          "whs-1723",
+          "whs-1676"
+        ],
+        "value": "-3000: Khoisan"
+      },
+      {
+        "text": "both are cultural heritage sites",
+        "kind": "category",
+        "place_ids": [
+          "whs-1723",
+          "whs-1676"
+        ],
+        "value": "cultural"
+      }
+    ],
+    "verdict": "unsupported",
+    "results": [
+      {
+        "claim": {
+          "text": "shared South African national narrative of human development and identity",
+          "kind": "relation",
+          "place_ids": [
+            "whs-1723",
+            "whs-1676"
+          ],
+          "value": "Both sites contribute to a national narrative of human development: one rooted in deep prehistory, the other in the struggle for human rights and social transformation."
+        },
+        "verdict": "unsupported",
+        "reason": "The provided evidence does not address a 'shared South African national narrative of human development and identity'. The text discusses early modern human origins, fossil evidence in South Africa, and human rights history, but none of these passages support, contradict, or even touch upon a national narrative related to human development and identity in South Africa.",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "both inscribed in 2024",
+          "kind": "inscribed_year",
+          "place_ids": [
+            "whs-1723",
+            "whs-1676"
+          ],
+          "value": "2024"
+        },
+        "verdict": "supported",
+        "reason": "The Emergence of Modern Humans: The Pleistocene occupation sites of South Africa: record says inscribed_year = 2024; Human Rights, Liberation and Reconciliation: Nelson Mandela Legacy Sites: record says inscribed_year = 2024",
+        "evidence": [
+          {
+            "source": "https://www.wikidata.org/wiki/Q65936860",
+            "quote": "The Emergence of Modern Humans: The Pleistocene occupation sites of South Africa: inscribed_year = 2024"
+          },
+          {
+            "source": "https://www.wikidata.org/wiki/Q65936861",
+            "quote": "Human Rights, Liberation and Reconciliation: Nelson Mandela Legacy Sites: inscribed_year = 2024"
+          }
+        ]
+      },
+      {
+        "claim": {
+          "text": "both located in South Africa",
+          "kind": "country",
+          "place_ids": [
+            "whs-1723",
+            "whs-1676"
+          ],
+          "value": "South Africa"
+        },
+        "verdict": "supported",
+        "reason": "The Emergence of Modern Humans: The Pleistocene occupation sites of South Africa: record says countries = South Africa; Human Rights, Liberation and Reconciliation: Nelson Mandela Legacy Sites: record says countries = South Africa",
+        "evidence": [
+          {
+            "source": "https://www.wikidata.org/wiki/Q65936860",
+            "quote": "The Emergence of Modern Humans: The Pleistocene occupation sites of South Africa: countries = South Africa"
+          },
+          {
+            "source": "https://www.wikidata.org/wiki/Q65936861",
+            "quote": "Human Rights, Liberation and Reconciliation: Nelson Mandela Legacy Sites: countries = South Africa"
+          }
+        ]
+      },
+      {
+        "claim": {
+          "text": "both include Khoisan polity from -3000",
+          "kind": "polity",
+          "place_ids": [
+            "whs-1723",
+            "whs-1676"
+          ],
+          "value": "-3000: Khoisan"
+        },
+        "verdict": "supported",
+        "reason": "The Emergence of Modern Humans: The Pleistocene occupation sites of South Africa: border snapshot -3000 places it in Khoisan (borders approximate); Human Rights, Liberation and Reconciliation: Nelson Mandela Legacy Sites: border snapshot -3000 places it in Khoisan (borders approximate)",
+        "evidence": [
+          {
+            "source": "historical-basemaps:-3000",
+            "quote": "The Emergence of Modern Humans: The Pleistocene occupation sites of South Africa lies in Khoisan, snapshot -3000, border precision 1"
+          },
+          {
+            "source": "historical-basemaps:-3000",
+            "quote": "Human Rights, Liberation and Reconciliation: Nelson Mandela Legacy Sites lies in Khoisan, snapshot -3000, border precision 1"
+          }
+        ]
+      },
+      {
+        "claim": {
+          "text": "both are cultural heritage sites",
+          "kind": "category",
+          "place_ids": [
+            "whs-1723",
+            "whs-1676"
+          ],
+          "value": "cultural"
+        },
+        "verdict": "supported",
+        "reason": "The Emergence of Modern Humans: The Pleistocene occupation sites of South Africa: record says category = cultural; Human Rights, Liberation and Reconciliation: Nelson Mandela Legacy Sites: record says category = cultural",
+        "evidence": [
+          {
+            "source": "https://www.wikidata.org/wiki/Q65936860",
+            "quote": "The Emergence of Modern Humans: The Pleistocene occupation sites of South Africa: category = cultural"
+          },
+          {
+            "source": "https://www.wikidata.org/wiki/Q65936861",
+            "quote": "Human Rights, Liberation and Reconciliation: Nelson Mandela Legacy Sites: category = cultural"
+          }
+        ]
+      }
+    ]
+  }
+]

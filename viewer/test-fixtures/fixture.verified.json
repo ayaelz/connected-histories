@@ -1,0 +1,6 @@
+[
+ {"source_id":"whs-114","target_id":"whs-252","theme":"FIXTURE (not model output): imperial capitals","summary":"Test fixture to exercise the viewer.","verdict":"supported",
+  "results":[{"claim":{"text":"Persepolis was the ceremonial capital of the Achaemenid Empire.","kind":"relation","place_ids":["whs-114"],"value":null},"verdict":"supported","reason":"fixture","evidence":[{"source":"https://en.wikipedia.org/wiki/Persepolis","quote":"Persepolis was the ceremonial capital of the Achaemenid Empire."}]}]},
+ {"source_id":"whs-114","target_id":"whs-326","theme":"FIXTURE: contradicted","summary":"fixture","verdict":"contradicted","results":[]},
+ {"source_id":"whs-114","target_id":"whs-404","theme":"FIXTURE: uncertain","summary":"fixture","verdict":"uncertain","results":[]}
+]

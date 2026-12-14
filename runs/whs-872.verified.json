@@ -1,0 +1,658 @@
+[
+  {
+    "source_id": "whs-872",
+    "target_id": "whs-345",
+    "theme": "Shared Roman and Medieval Urban Development",
+    "summary": "Both Vieux Lyon and Cité de Carcassonne reflect Roman and medieval urban planning, with strong continuity from Roman Empire (1st century BCE) through Frankish and Carolingian periods. The shared Roman foundation and subsequent fortification traditions link them through architectural continuity and civic design.",
+    "claims": [
+      {
+        "text": "shared Roman Empire period",
+        "kind": "polity",
+        "place_ids": [
+          "whs-872",
+          "whs-345"
+        ],
+        "value": "1: Roman Empire"
+      },
+      {
+        "text": "shared Frankish Kingdom period",
+        "kind": "polity",
+        "place_ids": [
+          "whs-872",
+          "whs-345"
+        ],
+        "value": "600: Frankish Kingdom"
+      },
+      {
+        "text": "shared Carolingian Empire period",
+        "kind": "polity",
+        "place_ids": [
+          "whs-872",
+          "whs-345"
+        ],
+        "value": "800: Carolingian Empire"
+      },
+      {
+        "text": "shared Western Roman Empire period",
+        "kind": "polity",
+        "place_ids": [
+          "whs-872",
+          "whs-345"
+        ],
+        "value": "400: Western Roman Empire"
+      },
+      {
+        "text": "relation: urban fortification and civic layout traditions",
+        "kind": "relation",
+        "place_ids": [
+          "whs-872",
+          "whs-345"
+        ],
+        "value": "Both sites exhibit Roman-style fortifications and medieval civic organization, reflecting shared military and urban planning traditions during the late Roman and early medieval periods."
+      }
+    ],
+    "verdict": "uncertain",
+    "results": [
+      {
+        "claim": {
+          "text": "shared Roman Empire period",
+          "kind": "polity",
+          "place_ids": [
+            "whs-872",
+            "whs-345"
+          ],
+          "value": "1: Roman Empire"
+        },
+        "verdict": "supported",
+        "reason": "Vieux Lyon: border snapshot -1 places it in Roman Empire (borders approximate); Cité de Carcassonne: border snapshot -1 places it in Roman Empire (borders approximate)",
+        "evidence": [
+          {
+            "source": "historical-basemaps:-1",
+            "quote": "Vieux Lyon lies in Roman Empire, snapshot -1, border precision 1"
+          },
+          {
+            "source": "historical-basemaps:-1",
+            "quote": "Cité de Carcassonne lies in Roman Empire, snapshot -1, border precision 1"
+          }
+        ]
+      },
+      {
+        "claim": {
+          "text": "shared Frankish Kingdom period",
+          "kind": "polity",
+          "place_ids": [
+            "whs-872",
+            "whs-345"
+          ],
+          "value": "600: Frankish Kingdom"
+        },
+        "verdict": "supported",
+        "reason": "Vieux Lyon: border snapshot 600 places it in Frankish Kingdom (borders approximate); Cité de Carcassonne: border snapshot 600 places it in Frankish Kingdom (borders approximate)",
+        "evidence": [
+          {
+            "source": "historical-basemaps:600",
+            "quote": "Vieux Lyon lies in Frankish Kingdom, snapshot 600, border precision 1"
+          },
+          {
+            "source": "historical-basemaps:600",
+            "quote": "Cité de Carcassonne lies in Frankish Kingdom, snapshot 600, border precision 1"
+          }
+        ]
+      },
+      {
+        "claim": {
+          "text": "shared Carolingian Empire period",
+          "kind": "polity",
+          "place_ids": [
+            "whs-872",
+            "whs-345"
+          ],
+          "value": "800: Carolingian Empire"
+        },
+        "verdict": "supported",
+        "reason": "Vieux Lyon: border snapshot 800 places it in Carolingian Empire (borders approximate); Cité de Carcassonne: border snapshot 800 places it in Carolingian Empire (borders approximate)",
+        "evidence": [
+          {
+            "source": "historical-basemaps:800",
+            "quote": "Vieux Lyon lies in Carolingian Empire, snapshot 800, border precision 1"
+          },
+          {
+            "source": "historical-basemaps:800",
+            "quote": "Cité de Carcassonne lies in Carolingian Empire, snapshot 800, border precision 1"
+          }
+        ]
+      },
+      {
+        "claim": {
+          "text": "shared Western Roman Empire period",
+          "kind": "polity",
+          "place_ids": [
+            "whs-872",
+            "whs-345"
+          ],
+          "value": "400: Western Roman Empire"
+        },
+        "verdict": "supported",
+        "reason": "Vieux Lyon: border snapshot 400 places it in Western Roman Empire (borders approximate); Cité de Carcassonne: border snapshot 400 places it in Western Roman Empire (borders approximate)",
+        "evidence": [
+          {
+            "source": "historical-basemaps:400",
+            "quote": "Vieux Lyon lies in Western Roman Empire, snapshot 400, border precision 1"
+          },
+          {
+            "source": "historical-basemaps:400",
+            "quote": "Cité de Carcassonne lies in Western Roman Empire, snapshot 400, border precision 1"
+          }
+        ]
+      },
+      {
+        "claim": {
+          "text": "relation: urban fortification and civic layout traditions",
+          "kind": "relation",
+          "place_ids": [
+            "whs-872",
+            "whs-345"
+          ],
+          "value": "Both sites exhibit Roman-style fortifications and medieval civic organization, reflecting shared military and urban planning traditions during the late Roman and early medieval periods."
+        },
+        "verdict": "uncertain",
+        "reason": "judge said supported but its quote is not in the cited source",
+        "evidence": []
+      }
+    ]
+  },
+  {
+    "source_id": "whs-872",
+    "target_id": "whs-770",
+    "theme": "Shared Hydraulic Engineering and Trade Networks",
+    "summary": "Vieux Lyon and the Canal du Midi are linked through shared hydraulic engineering traditions and the development of inland water transport in medieval and early modern France. Both reflect the integration of waterways into regional trade and urban economies.",
+    "claims": [
+      {
+        "text": "shared Roman Empire period",
+        "kind": "polity",
+        "place_ids": [
+          "whs-872",
+          "whs-770"
+        ],
+        "value": "1: Roman Empire"
+      },
+      {
+        "text": "shared Frankish Kingdom period",
+        "kind": "polity",
+        "place_ids": [
+          "whs-872",
+          "whs-770"
+        ],
+        "value": "600: Frankish Kingdom"
+      },
+      {
+        "text": "shared 1650: France",
+        "kind": "polity",
+        "place_ids": [
+          "whs-872",
+          "whs-770"
+        ],
+        "value": "1650: France"
+      },
+      {
+        "text": "relation: hydraulic engineering and inland water transport",
+        "kind": "relation",
+        "place_ids": [
+          "whs-872",
+          "whs-770"
+        ],
+        "value": "Both sites reflect the development of water-based transport systems, with Lyon as a key trade hub and the Canal du Midi as a major engineering feat for regional trade connectivity."
+      }
+    ],
+    "verdict": "supported",
+    "results": [
+      {
+        "claim": {
+          "text": "shared Roman Empire period",
+          "kind": "polity",
+          "place_ids": [
+            "whs-872",
+            "whs-770"
+          ],
+          "value": "1: Roman Empire"
+        },
+        "verdict": "supported",
+        "reason": "Vieux Lyon: border snapshot -1 places it in Roman Empire (borders approximate); Canal du Midi: border snapshot -1 places it in Roman Empire (borders approximate)",
+        "evidence": [
+          {
+            "source": "historical-basemaps:-1",
+            "quote": "Vieux Lyon lies in Roman Empire, snapshot -1, border precision 1"
+          },
+          {
+            "source": "historical-basemaps:-1",
+            "quote": "Canal du Midi lies in Roman Empire, snapshot -1, border precision 1"
+          }
+        ]
+      },
+      {
+        "claim": {
+          "text": "shared Frankish Kingdom period",
+          "kind": "polity",
+          "place_ids": [
+            "whs-872",
+            "whs-770"
+          ],
+          "value": "600: Frankish Kingdom"
+        },
+        "verdict": "supported",
+        "reason": "Vieux Lyon: border snapshot 600 places it in Frankish Kingdom (borders approximate); Canal du Midi: border snapshot 600 places it in Frankish Kingdom (borders approximate)",
+        "evidence": [
+          {
+            "source": "historical-basemaps:600",
+            "quote": "Vieux Lyon lies in Frankish Kingdom, snapshot 600, border precision 1"
+          },
+          {
+            "source": "historical-basemaps:600",
+            "quote": "Canal du Midi lies in Frankish Kingdom, snapshot 600, border precision 1"
+          }
+        ]
+      },
+      {
+        "claim": {
+          "text": "shared 1650: France",
+          "kind": "polity",
+          "place_ids": [
+            "whs-872",
+            "whs-770"
+          ],
+          "value": "1650: France"
+        },
+        "verdict": "supported",
+        "reason": "Vieux Lyon: border snapshot 1650 places it in France; Canal du Midi: border snapshot 1650 places it in France",
+        "evidence": [
+          {
+            "source": "historical-basemaps:1650",
+            "quote": "Vieux Lyon lies in France, snapshot 1650, border precision 3"
+          },
+          {
+            "source": "historical-basemaps:1650",
+            "quote": "Canal du Midi lies in France, snapshot 1650, border precision 3"
+          }
+        ]
+      },
+      {
+        "claim": {
+          "text": "relation: hydraulic engineering and inland water transport",
+          "kind": "relation",
+          "place_ids": [
+            "whs-872",
+            "whs-770"
+          ],
+          "value": "Both sites reflect the development of water-based transport systems, with Lyon as a key trade hub and the Canal du Midi as a major engineering feat for regional trade connectivity."
+        },
+        "verdict": "supported",
+        "reason": "",
+        "evidence": [
+          {
+            "source": "https://en.wikipedia.org/wiki/Canal_du_Midi",
+            "quote": "The Canal du Midi is one of the oldest canals of Europe still in operation (the prototype being the Briare Canal). The challenges in these works are closely related to the challenges of inland water transport today."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "source_id": "whs-872",
+    "target_id": "whs-873",
+    "theme": "Shared Carolingian and Medieval Defensive Architecture",
+    "summary": "Vieux Lyon and Provins share a strong tradition of medieval fortification, particularly during the Carolingian and early medieval periods, with both sites reflecting the transition from Roman to early medieval defensive structures.",
+    "claims": [
+      {
+        "text": "shared Roman Empire period",
+        "kind": "polity",
+        "place_ids": [
+          "whs-872",
+          "whs-873"
+        ],
+        "value": "1: Roman Empire"
+      },
+      {
+        "text": "shared 800: Carolingian Empire",
+        "kind": "polity",
+        "place_ids": [
+          "whs-872",
+          "whs-873"
+        ],
+        "value": "800: Carolingian Empire"
+      },
+      {
+        "text": "shared 1000: Kingdom of France",
+        "kind": "polity",
+        "place_ids": [
+          "whs-872",
+          "whs-873"
+        ],
+        "value": "1000: Kingdom of France"
+      },
+      {
+        "text": "relation: defensive urban design and fortification styles",
+        "kind": "relation",
+        "place_ids": [
+          "whs-872",
+          "whs-873"
+        ],
+        "value": "Both sites feature fortified urban cores with similar defensive architecture, reflecting shared medieval military and civic planning traditions."
+      }
+    ],
+    "verdict": "unsupported",
+    "results": [
+      {
+        "claim": {
+          "text": "shared Roman Empire period",
+          "kind": "polity",
+          "place_ids": [
+            "whs-872",
+            "whs-873"
+          ],
+          "value": "1: Roman Empire"
+        },
+        "verdict": "supported",
+        "reason": "Vieux Lyon: border snapshot -1 places it in Roman Empire (borders approximate); Provins: border snapshot -1 places it in Roman Empire (borders approximate)",
+        "evidence": [
+          {
+            "source": "historical-basemaps:-1",
+            "quote": "Vieux Lyon lies in Roman Empire, snapshot -1, border precision 1"
+          },
+          {
+            "source": "historical-basemaps:-1",
+            "quote": "Provins lies in Roman Empire, snapshot -1, border precision 1"
+          }
+        ]
+      },
+      {
+        "claim": {
+          "text": "shared 800: Carolingian Empire",
+          "kind": "polity",
+          "place_ids": [
+            "whs-872",
+            "whs-873"
+          ],
+          "value": "800: Carolingian Empire"
+        },
+        "verdict": "supported",
+        "reason": "Vieux Lyon: border snapshot 800 places it in Carolingian Empire (borders approximate); Provins: border snapshot 800 places it in Carolingian Empire (borders approximate)",
+        "evidence": [
+          {
+            "source": "historical-basemaps:800",
+            "quote": "Vieux Lyon lies in Carolingian Empire, snapshot 800, border precision 1"
+          },
+          {
+            "source": "historical-basemaps:800",
+            "quote": "Provins lies in Carolingian Empire, snapshot 800, border precision 1"
+          }
+        ]
+      },
+      {
+        "claim": {
+          "text": "shared 1000: Kingdom of France",
+          "kind": "polity",
+          "place_ids": [
+            "whs-872",
+            "whs-873"
+          ],
+          "value": "1000: Kingdom of France"
+        },
+        "verdict": "supported",
+        "reason": "Vieux Lyon: border snapshot 1000 places it in Kingdom of France (borders approximate); Provins: border snapshot 1000 places it in Kingdom of France (borders approximate)",
+        "evidence": [
+          {
+            "source": "historical-basemaps:1000",
+            "quote": "Vieux Lyon lies in Kingdom of France (ruled by France), snapshot 1000, border precision 1"
+          },
+          {
+            "source": "historical-basemaps:1000",
+            "quote": "Provins lies in Kingdom of France (ruled by France), snapshot 1000, border precision 1"
+          }
+        ]
+      },
+      {
+        "claim": {
+          "text": "relation: defensive urban design and fortification styles",
+          "kind": "relation",
+          "place_ids": [
+            "whs-872",
+            "whs-873"
+          ],
+          "value": "Both sites feature fortified urban cores with similar defensive architecture, reflecting shared medieval military and civic planning traditions."
+        },
+        "verdict": "unsupported",
+        "reason": "The provided evidence does not mention or address defensive urban design or fortification styles in relation to Lyon or Provins beyond noting the presence of well-preserved medieval fortifications in Provins. While it states that Provins has 'well-preserved original fortifications from the 12th century', it does not discuss defensive urban design or fortification styles in a comparative or analytical way, nor does it link these to any specific design or strategic purpose. Thus, the claim about a relation between defensive urban design and fortification styles is not directly supported, contradicted, or clearly addressed.",
+        "evidence": []
+      }
+    ]
+  },
+  {
+    "source_id": "whs-872",
+    "target_id": "whs-81",
+    "theme": "Shared Gothic Architecture and Religious Construction",
+    "summary": "Vieux Lyon and Notre-Dame de Chartres are linked through shared Gothic architectural traditions, particularly in the development of cathedral design and the use of flying buttresses, with both sites representing key expressions of Gothic religious architecture in France.",
+    "claims": [
+      {
+        "text": "shared 800: Carolingian Empire",
+        "kind": "polity",
+        "place_ids": [
+          "whs-872",
+          "whs-81"
+        ],
+        "value": "800: Carolingian Empire"
+      },
+      {
+        "text": "shared 1000: Kingdom of France",
+        "kind": "polity",
+        "place_ids": [
+          "whs-872",
+          "whs-81"
+        ],
+        "value": "1000: Kingdom of France"
+      },
+      {
+        "text": "shared 1279: France",
+        "kind": "polity",
+        "place_ids": [
+          "whs-872",
+          "whs-81"
+        ],
+        "value": "1279: France"
+      },
+      {
+        "text": "relation: Gothic cathedral construction and religious symbolism",
+        "kind": "relation",
+        "place_ids": [
+          "whs-872",
+          "whs-81"
+        ],
+        "value": "Both sites reflect the spread of Gothic architectural styles, with Chartres as a model for early Gothic cathedrals and Lyon as a site of religious and civic integration through Gothic design."
+      }
+    ],
+    "verdict": "uncertain",
+    "results": [
+      {
+        "claim": {
+          "text": "shared 800: Carolingian Empire",
+          "kind": "polity",
+          "place_ids": [
+            "whs-872",
+            "whs-81"
+          ],
+          "value": "800: Carolingian Empire"
+        },
+        "verdict": "supported",
+        "reason": "Vieux Lyon: border snapshot 800 places it in Carolingian Empire (borders approximate); Notre-Dame de Chartres: border snapshot 800 places it in Carolingian Empire (borders approximate)",
+        "evidence": [
+          {
+            "source": "historical-basemaps:800",
+            "quote": "Vieux Lyon lies in Carolingian Empire, snapshot 800, border precision 1"
+          },
+          {
+            "source": "historical-basemaps:800",
+            "quote": "Notre-Dame de Chartres lies in Carolingian Empire, snapshot 800, border precision 1"
+          }
+        ]
+      },
+      {
+        "claim": {
+          "text": "shared 1000: Kingdom of France",
+          "kind": "polity",
+          "place_ids": [
+            "whs-872",
+            "whs-81"
+          ],
+          "value": "1000: Kingdom of France"
+        },
+        "verdict": "supported",
+        "reason": "Vieux Lyon: border snapshot 1000 places it in Kingdom of France (borders approximate); Notre-Dame de Chartres: border snapshot 1000 places it in Kingdom of France (borders approximate)",
+        "evidence": [
+          {
+            "source": "historical-basemaps:1000",
+            "quote": "Vieux Lyon lies in Kingdom of France (ruled by France), snapshot 1000, border precision 1"
+          },
+          {
+            "source": "historical-basemaps:1000",
+            "quote": "Notre-Dame de Chartres lies in Kingdom of France (ruled by France), snapshot 1000, border precision 1"
+          }
+        ]
+      },
+      {
+        "claim": {
+          "text": "shared 1279: France",
+          "kind": "polity",
+          "place_ids": [
+            "whs-872",
+            "whs-81"
+          ],
+          "value": "1279: France"
+        },
+        "verdict": "supported",
+        "reason": "Vieux Lyon: border snapshot 1279 places it in France (borders approximate); Notre-Dame de Chartres: border snapshot 1279 places it in France (borders approximate)",
+        "evidence": [
+          {
+            "source": "historical-basemaps:1279",
+            "quote": "Vieux Lyon lies in France, snapshot 1279, border precision 1"
+          },
+          {
+            "source": "historical-basemaps:1279",
+            "quote": "Notre-Dame de Chartres lies in France, snapshot 1279, border precision 1"
+          }
+        ]
+      },
+      {
+        "claim": {
+          "text": "relation: Gothic cathedral construction and religious symbolism",
+          "kind": "relation",
+          "place_ids": [
+            "whs-872",
+            "whs-81"
+          ],
+          "value": "Both sites reflect the spread of Gothic architectural styles, with Chartres as a model for early Gothic cathedrals and Lyon as a site of religious and civic integration through Gothic design."
+        },
+        "verdict": "uncertain",
+        "reason": "judge said supported but its quote is not in the cited source",
+        "evidence": []
+      }
+    ]
+  },
+  {
+    "source_id": "whs-872",
+    "target_id": "ich-RL-00153",
+    "theme": "Shared Intangible Heritage of Processional Giants",
+    "summary": "Vieux Lyon and the processional giants and dragons tradition (Belgium and France) are linked through shared cultural practices of folk processions and traditional performance, with Lyon hosting such events and the tradition spreading across the French and Belgian border regions.",
+    "claims": [
+      {
+        "text": "relation: shared folk traditions of processional giants and dragons",
+        "kind": "relation",
+        "place_ids": [
+          "whs-872",
+          "ich-RL-00153"
+        ],
+        "value": "Both locations are part of a broader cultural tradition of folk processions involving giant figures, with Lyon and Belgium sharing regional and intercultural performance practices."
+      },
+      {
+        "text": "shared country: France",
+        "kind": "country",
+        "place_ids": [
+          "whs-872",
+          "ich-RL-00153"
+        ],
+        "value": "France"
+      },
+      {
+        "text": "shared list: Representative List",
+        "kind": "list",
+        "place_ids": [
+          "whs-872",
+          "ich-RL-00153"
+        ],
+        "value": "Representative List"
+      }
+    ],
+    "verdict": "unsupported",
+    "results": [
+      {
+        "claim": {
+          "text": "relation: shared folk traditions of processional giants and dragons",
+          "kind": "relation",
+          "place_ids": [
+            "whs-872",
+            "ich-RL-00153"
+          ],
+          "value": "Both locations are part of a broader cultural tradition of folk processions involving giant figures, with Lyon and Belgium sharing regional and intercultural performance practices."
+        },
+        "verdict": "supported",
+        "reason": "The evidence explicitly states that processional giants and dragons are a set of folkloric manifestations and confirms their shared nature across Belgium and France, with specific examples like the Tarasque of Tarascon and giants in Douai, Cassel, and other regions. This directly supports the claim of shared folk traditions of processional giants and dragons.",
+        "evidence": [
+          {
+            "source": "https://en.wikipedia.org/wiki/Processional_giants_and_dragons_in_Belgium_and_France",
+            "quote": "The processional giants and dragons (French: Géants et dragons processionnels) of Belgium and France are a set of folkloric manifestations involving processional giants, which have been inscribed by UNESCO on the lists of Intangible Cultural Heritage in 2008, originally proclaimed in November 2005."
+          }
+        ]
+      },
+      {
+        "claim": {
+          "text": "shared country: France",
+          "kind": "country",
+          "place_ids": [
+            "whs-872",
+            "ich-RL-00153"
+          ],
+          "value": "France"
+        },
+        "verdict": "supported",
+        "reason": "Vieux Lyon: record says countries = France; Processional giants and dragons in Belgium and France: record says countries = Belgium, France",
+        "evidence": [
+          {
+            "source": "https://www.wikidata.org/wiki/Q8399",
+            "quote": "Vieux Lyon: countries = France"
+          },
+          {
+            "source": "https://www.wikidata.org/wiki/Q1025375",
+            "quote": "Processional giants and dragons in Belgium and France: countries = Belgium, France"
+          }
+        ]
+      },
+      {
+        "claim": {
+          "text": "shared list: Representative List",
+          "kind": "list",
+          "place_ids": [
+            "whs-872",
+            "ich-RL-00153"
+          ],
+          "value": "Representative List"
+        },
+        "verdict": "unsupported",
+        "reason": "Vieux Lyon: no list on record for Vieux Lyon; Processional giants and dragons in Belgium and France: record says list = Representative List",
+        "evidence": [
+          {
+            "source": "https://www.wikidata.org/wiki/Q1025375",
+            "quote": "Processional giants and dragons in Belgium and France: list = Representative List"
+          }
+        ]
+      }
+    ]
+  }
+]

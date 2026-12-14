@@ -1,0 +1,508 @@
+[
+  {
+    "source_id": "whs-303",
+    "target_id": "whs-999",
+    "theme": "shared ecological and cultural landscape of the Amazon basin",
+    "summary": "Iguazú National Park and Pantanal share a transboundary ecosystem linked through the movement of indigenous peoples and shared environmental conditions across South America.",
+    "claims": [
+      {
+        "text": "shared ecological region",
+        "kind": "category",
+        "place_ids": [
+          "whs-303",
+          "whs-999"
+        ],
+        "value": "natural"
+      },
+      {
+        "text": "shared indigenous presence",
+        "kind": "relation",
+        "place_ids": [
+          "whs-303",
+          "whs-999"
+        ],
+        "value": "Savanna hunter-gatherers (1500), Boe (1492), and Archaic Amerindian hunter-gatherers (pre-1500) present in both regions"
+      },
+      {
+        "text": "shared polity period",
+        "kind": "polity",
+        "place_ids": [
+          "whs-303",
+          "whs-999"
+        ],
+        "value": {
+          "polity": "Viceroyalty of Brazil",
+          "year": 1783
+        }
+      },
+      {
+        "text": "shared pre-colonial hunter-gatherer traditions",
+        "kind": "relation",
+        "place_ids": [
+          "whs-303",
+          "whs-999"
+        ],
+        "value": "Archaic and savanna hunter-gatherer traditions, including migration patterns and subsistence practices, connected across the Pantanal and Iguazú regions"
+      }
+    ],
+    "verdict": "unsupported",
+    "results": [
+      {
+        "claim": {
+          "text": "shared ecological region",
+          "kind": "category",
+          "place_ids": [
+            "whs-303",
+            "whs-999"
+          ],
+          "value": "natural"
+        },
+        "verdict": "supported",
+        "reason": "Iguazú National Park World Heritage Site: record says category = natural; Pantanal: record says category = natural",
+        "evidence": [
+          {
+            "source": "https://www.wikidata.org/wiki/Q57072712",
+            "quote": "Iguazú National Park World Heritage Site: category = natural"
+          },
+          {
+            "source": "https://www.wikidata.org/wiki/Q157603",
+            "quote": "Pantanal: category = natural"
+          }
+        ]
+      },
+      {
+        "claim": {
+          "text": "shared indigenous presence",
+          "kind": "relation",
+          "place_ids": [
+            "whs-303",
+            "whs-999"
+          ],
+          "value": "Savanna hunter-gatherers (1500), Boe (1492), and Archaic Amerindian hunter-gatherers (pre-1500) present in both regions"
+        },
+        "verdict": "unsupported",
+        "reason": "The provided evidence does not mention or support a 'shared indigenous presence' in the context of Iguazú National Park or the Pantanal. While the Iguazú text references the Guaraní and earlier hunter-gatherers, it does not explicitly describe a shared indigenous presence between regions or nations. The claim lacks direct support in the given passages.",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "shared polity period",
+          "kind": "polity",
+          "place_ids": [
+            "whs-303",
+            "whs-999"
+          ],
+          "value": {
+            "polity": "Viceroyalty of Brazil",
+            "year": 1783
+          }
+        },
+        "verdict": "supported",
+        "reason": "Iguazú National Park World Heritage Site: border snapshot 1783 places it in Viceroyalty of Brazil; Pantanal: border snapshot 1783 places it in Viceroyalty of Brazil",
+        "evidence": [
+          {
+            "source": "historical-basemaps:1783",
+            "quote": "Iguazú National Park World Heritage Site lies in Viceroyalty of Brazil (ruled by Portugal), snapshot 1783, border precision 3"
+          },
+          {
+            "source": "historical-basemaps:1783",
+            "quote": "Pantanal lies in Viceroyalty of Brazil (ruled by Portugal), snapshot 1783, border precision 3"
+          }
+        ]
+      },
+      {
+        "claim": {
+          "text": "shared pre-colonial hunter-gatherer traditions",
+          "kind": "relation",
+          "place_ids": [
+            "whs-303",
+            "whs-999"
+          ],
+          "value": "Archaic and savanna hunter-gatherer traditions, including migration patterns and subsistence practices, connected across the Pantanal and Iguazú regions"
+        },
+        "verdict": "unsupported",
+        "reason": "The provided evidence does not mention or address shared pre-colonial hunter-gatherer traditions. The text discusses the Eldoradense culture and the Guaraní in the context of Iguazú National Park, noting their displacement, but does not indicate any shared traditions between them or with other groups prior to colonization. Thus, the claim is not supported, contradicted, or addressed by the evidence.",
+        "evidence": []
+      }
+    ]
+  },
+  {
+    "source_id": "whs-303",
+    "target_id": "whs-893",
+    "theme": "shared Atlantic Forest and indigenous spiritual practices",
+    "summary": "Iguazú and Atlantic Forest South-East Reserves are linked through shared indigenous spiritual traditions and environmental stewardship in Brazil's eastern forests.",
+    "claims": [
+      {
+        "text": "shared indigenous presence",
+        "kind": "relation",
+        "place_ids": [
+          "whs-303",
+          "whs-893"
+        ],
+        "value": "Mbya (1492), Tupis (800), and Pataxó (1492) present in both regions, with shared spiritual and ecological knowledge"
+      },
+      {
+        "text": "shared polity period",
+        "kind": "polity",
+        "place_ids": [
+          "whs-303",
+          "whs-893"
+        ],
+        "value": {
+          "polity": "Viceroyalty of Brazil",
+          "year": 1715
+        }
+      },
+      {
+        "text": "shared environmental management",
+        "kind": "relation",
+        "place_ids": [
+          "whs-303",
+          "whs-893"
+        ],
+        "value": "Indigenous knowledge of forest regeneration, water cycles, and biodiversity conservation"
+      }
+    ],
+    "verdict": "contradicted",
+    "results": [
+      {
+        "claim": {
+          "text": "shared indigenous presence",
+          "kind": "relation",
+          "place_ids": [
+            "whs-303",
+            "whs-893"
+          ],
+          "value": "Mbya (1492), Tupis (800), and Pataxó (1492) present in both regions, with shared spiritual and ecological knowledge"
+        },
+        "verdict": "uncertain",
+        "reason": "judge said supported but its quote is not in the cited source",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "shared polity period",
+          "kind": "polity",
+          "place_ids": [
+            "whs-303",
+            "whs-893"
+          ],
+          "value": {
+            "polity": "Viceroyalty of Brazil",
+            "year": 1715
+          }
+        },
+        "verdict": "contradicted",
+        "reason": "Iguazú National Park World Heritage Site: border snapshot 1715 places it in Viceroyalty of Peru, and Viceroyalty of Brazil is elsewhere on that map; Atlantic Forest South-East Reserves: border snapshot 1715 places it in Viceroyalty of Brazil",
+        "evidence": [
+          {
+            "source": "historical-basemaps:1715",
+            "quote": "Iguazú National Park World Heritage Site lies in Viceroyalty of Peru (ruled by Spain), snapshot 1715, border precision 3"
+          },
+          {
+            "source": "historical-basemaps:1715",
+            "quote": "Atlantic Forest South-East Reserves lies in Viceroyalty of Brazil (ruled by Portugal), snapshot 1715, border precision 3"
+          }
+        ]
+      },
+      {
+        "claim": {
+          "text": "shared environmental management",
+          "kind": "relation",
+          "place_ids": [
+            "whs-303",
+            "whs-893"
+          ],
+          "value": "Indigenous knowledge of forest regeneration, water cycles, and biodiversity conservation"
+        },
+        "verdict": "unsupported",
+        "reason": "The provided evidence does not mention or address 'shared environmental management' at any point. While the text discusses conservation, biodiversity, indigenous land management, and transnational conservation efforts (e.g., the Trinational Biodiversity Corridor), there is no explicit reference to 'shared environmental management' as a concept, practice, or policy.",
+        "evidence": []
+      }
+    ]
+  },
+  {
+    "source_id": "whs-303",
+    "target_id": "whs-1035",
+    "theme": "shared indigenous spiritual and ecological knowledge",
+    "summary": "Iguazú and Cavernas do Peruaçu National Park share indigenous traditions and environmental stewardship rooted in pre-colonial Tupi and Xakriabá practices.",
+    "claims": [
+      {
+        "text": "shared indigenous presence",
+        "kind": "relation",
+        "place_ids": [
+          "whs-303",
+          "whs-1035"
+        ],
+        "value": "Xakriabá (1492) and Tupis (800) present in both regions, with shared spiritual and ecological knowledge"
+      },
+      {
+        "text": "shared polity period",
+        "kind": "polity",
+        "place_ids": [
+          "whs-303",
+          "whs-1035"
+        ],
+        "value": {
+          "polity": "Viceroyalty of Brazil",
+          "year": 1715
+        }
+      },
+      {
+        "text": "shared environmental practices",
+        "kind": "relation",
+        "place_ids": [
+          "whs-303",
+          "whs-1035"
+        ],
+        "value": "Traditional land use, forest conservation, and spiritual connection to the land"
+      }
+    ],
+    "verdict": "contradicted",
+    "results": [
+      {
+        "claim": {
+          "text": "shared indigenous presence",
+          "kind": "relation",
+          "place_ids": [
+            "whs-303",
+            "whs-1035"
+          ],
+          "value": "Xakriabá (1492) and Tupis (800) present in both regions, with shared spiritual and ecological knowledge"
+        },
+        "verdict": "supported",
+        "reason": "The evidence mentions rock art in the caves of Cavernas do Peruaçu National Park that is more than 10,000 years old, indicating a shared indigenous presence in the region, as such art is typically created by indigenous peoples.",
+        "evidence": [
+          {
+            "source": "https://en.wikipedia.org/wiki/Cavernas_do_Perua%C3%A7u_National_Park",
+            "quote": "The Gruta do Janelão and other caves have rock art more than 10,000 years old."
+          }
+        ]
+      },
+      {
+        "claim": {
+          "text": "shared polity period",
+          "kind": "polity",
+          "place_ids": [
+            "whs-303",
+            "whs-1035"
+          ],
+          "value": {
+            "polity": "Viceroyalty of Brazil",
+            "year": 1715
+          }
+        },
+        "verdict": "contradicted",
+        "reason": "Iguazú National Park World Heritage Site: border snapshot 1715 places it in Viceroyalty of Peru, and Viceroyalty of Brazil is elsewhere on that map; Cavernas do Peruaçu National Park: border snapshot 1715 places it in Viceroyalty of Brazil",
+        "evidence": [
+          {
+            "source": "historical-basemaps:1715",
+            "quote": "Iguazú National Park World Heritage Site lies in Viceroyalty of Peru (ruled by Spain), snapshot 1715, border precision 3"
+          },
+          {
+            "source": "historical-basemaps:1715",
+            "quote": "Cavernas do Peruaçu National Park lies in Viceroyalty of Brazil (ruled by Portugal), snapshot 1715, border precision 3"
+          }
+        ]
+      },
+      {
+        "claim": {
+          "text": "shared environmental practices",
+          "kind": "relation",
+          "place_ids": [
+            "whs-303",
+            "whs-1035"
+          ],
+          "value": "Traditional land use, forest conservation, and spiritual connection to the land"
+        },
+        "verdict": "unsupported",
+        "reason": "The provided evidence does not mention or address 'shared environmental practices' in any context. Therefore, the claim cannot be supported, contradicted, or considered uncertain based on the information given.",
+        "evidence": []
+      }
+    ]
+  },
+  {
+    "source_id": "whs-303",
+    "target_id": "whs-892",
+    "theme": "shared indigenous and colonial-era cultural continuity",
+    "summary": "Iguazú and Discovery Coast Atlantic Forest Reserves share indigenous and colonial-era cultural continuity through the presence of Tupi and Pataxó peoples and Portuguese colonial administration.",
+    "claims": [
+      {
+        "text": "shared indigenous presence",
+        "kind": "relation",
+        "place_ids": [
+          "whs-303",
+          "whs-892"
+        ],
+        "value": "Pataxó (1492), Tupis (800), and savanna hunter-gatherers (pre-1500) present in both regions"
+      },
+      {
+        "text": "shared polity period",
+        "kind": "polity",
+        "place_ids": [
+          "whs-303",
+          "whs-892"
+        ],
+        "value": {
+          "polity": "Portuguese Brazil",
+          "year": 1600
+        }
+      },
+      {
+        "text": "shared colonial administration",
+        "kind": "relation",
+        "place_ids": [
+          "whs-303",
+          "whs-892"
+        ],
+        "value": "Portuguese colonial governance and indigenous integration in forest conservation and land use"
+      }
+    ],
+    "verdict": "contradicted",
+    "results": [
+      {
+        "claim": {
+          "text": "shared indigenous presence",
+          "kind": "relation",
+          "place_ids": [
+            "whs-303",
+            "whs-892"
+          ],
+          "value": "Pataxó (1492), Tupis (800), and savanna hunter-gatherers (pre-1500) present in both regions"
+        },
+        "verdict": "uncertain",
+        "reason": "judge said supported but its quote is not in the cited source",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "shared polity period",
+          "kind": "polity",
+          "place_ids": [
+            "whs-303",
+            "whs-892"
+          ],
+          "value": {
+            "polity": "Portuguese Brazil",
+            "year": 1600
+          }
+        },
+        "verdict": "contradicted",
+        "reason": "Iguazú National Park World Heritage Site: border snapshot 1600 places it in Viceroyalty of Peru, and Portuguese Brazil is elsewhere on that map; Discovery Coast Atlantic Forest Reserves: border snapshot 1600 places it in Portuguese Brazil",
+        "evidence": [
+          {
+            "source": "historical-basemaps:1600",
+            "quote": "Iguazú National Park World Heritage Site lies in Viceroyalty of Peru (ruled by Spanish Habsburg), snapshot 1600, border precision 3"
+          },
+          {
+            "source": "historical-basemaps:1600",
+            "quote": "Discovery Coast Atlantic Forest Reserves lies in Portuguese Brazil (ruled by Portugal), snapshot 1600, border precision 3"
+          }
+        ]
+      },
+      {
+        "claim": {
+          "text": "shared colonial administration",
+          "kind": "relation",
+          "place_ids": [
+            "whs-303",
+            "whs-892"
+          ],
+          "value": "Portuguese colonial governance and indigenous integration in forest conservation and land use"
+        },
+        "verdict": "unsupported",
+        "reason": "The provided evidence does not mention or imply any shared colonial administration between Argentina, Brazil, or Paraguay. While the text notes the presence of the Atlantic Forest extending into Paraguay and Argentina and references Portuguese colonization and interactions, there is no mention of a shared colonial administration. Thus, the claim of 'shared colonial administration' is not addressed directly or indirectly in the evidence.",
+        "evidence": []
+      }
+    ]
+  },
+  {
+    "source_id": "whs-303",
+    "target_id": "ich-RL-00258",
+    "theme": "shared cultural expression through tango and indigenous influence",
+    "summary": "Iguazú National Park (Argentina) and tango (Argentina, Uruguay) share a cultural and historical link through the convergence of indigenous and European influences in the Río de la Plata region.",
+    "claims": [
+      {
+        "text": "shared cultural expression",
+        "kind": "relation",
+        "place_ids": [
+          "whs-303",
+          "ich-RL-00258"
+        ],
+        "value": "Tango emerged in the late 19th century in the Río de la Plata region, influenced by indigenous (Mbya, Pataxó) and European (especially Italian and African) traditions"
+      },
+      {
+        "text": "shared indigenous roots",
+        "kind": "relation",
+        "place_ids": [
+          "whs-303",
+          "ich-RL-00258"
+        ],
+        "value": "Mbya and Pataxó cultural elements (dance, rhythm, and social structure) influenced tango's development"
+      },
+      {
+        "text": "shared country",
+        "kind": "country",
+        "place_ids": [
+          "whs-303",
+          "ich-RL-00258"
+        ],
+        "value": "Argentina"
+      }
+    ],
+    "verdict": "unsupported",
+    "results": [
+      {
+        "claim": {
+          "text": "shared cultural expression",
+          "kind": "relation",
+          "place_ids": [
+            "whs-303",
+            "ich-RL-00258"
+          ],
+          "value": "Tango emerged in the late 19th century in the Río de la Plata region, influenced by indigenous (Mbya, Pataxó) and European (especially Italian and African) traditions"
+        },
+        "verdict": "unsupported",
+        "reason": "The provided evidence does not mention or support the claim of 'shared cultural expression' in any context related to the Iguazú National Park or tango. While the tango section discusses cultural and ethnic influences (African, European, etc.), it does not explicitly address or establish a 'shared cultural expression' as a result of such interactions.",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "shared indigenous roots",
+          "kind": "relation",
+          "place_ids": [
+            "whs-303",
+            "ich-RL-00258"
+          ],
+          "value": "Mbya and Pataxó cultural elements (dance, rhythm, and social structure) influenced tango's development"
+        },
+        "verdict": "unsupported",
+        "reason": "The provided evidence does not mention or address any claim about shared indigenous roots between the regions or populations referenced in the context of Iguazú National Park or tango. While the text discusses the African, indigenous, and European influences in the development of tango, it does not explicitly or implicitly support a claim of 'shared indigenous roots' as a cultural or historical fact.",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "shared country",
+          "kind": "country",
+          "place_ids": [
+            "whs-303",
+            "ich-RL-00258"
+          ],
+          "value": "Argentina"
+        },
+        "verdict": "supported",
+        "reason": "Iguazú National Park World Heritage Site: record says countries = Argentina; tango: record says countries = Argentina, Uruguay",
+        "evidence": [
+          {
+            "source": "https://www.wikidata.org/wiki/Q57072712",
+            "quote": "Iguazú National Park World Heritage Site: countries = Argentina"
+          },
+          {
+            "source": "https://www.wikidata.org/wiki/Q338450",
+            "quote": "tango: countries = Argentina, Uruguay"
+          }
+        ]
+      }
+    ]
+  }
+]

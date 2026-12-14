@@ -1,0 +1,839 @@
+[
+  {
+    "source_id": "whs-116",
+    "target_id": "whs-119",
+    "theme": "Trade and religious networks in the Sahel",
+    "summary": "Both Djenné and Timbuktu were key centers in the trans-Saharan trade network, especially for gold, salt, and Islamic learning. They were linked through shared religious and commercial networks under the Mali Empire (1279–1492), with Timbuktu serving as a major center for Islamic scholarship and trade, and Djenné as a hub for architecture and trade. The shared history of the Mali Empire (1279–1492) and the presence of Islamic institutions in both sites establish a strong connection.",
+    "claims": [
+      {
+        "text": "1279: Mali",
+        "kind": "polity",
+        "place_ids": [
+          "whs-116",
+          "whs-119"
+        ],
+        "value": "Mali"
+      },
+      {
+        "text": "1492: Songhai",
+        "kind": "polity",
+        "place_ids": [
+          "whs-116",
+          "whs-119"
+        ],
+        "value": "Songhai"
+      },
+      {
+        "text": "1495: Tomb of Askia",
+        "kind": "start_year",
+        "place_ids": [
+          "whs-1139"
+        ],
+        "value": 1495
+      },
+      {
+        "text": "1988",
+        "kind": "inscribed_year",
+        "place_ids": [
+          "whs-116",
+          "whs-119"
+        ],
+        "value": 1988
+      },
+      {
+        "text": "cultural",
+        "kind": "category",
+        "place_ids": [
+          "whs-116",
+          "whs-119"
+        ],
+        "value": "cultural"
+      },
+      {
+        "text": "trade routes",
+        "kind": "relation",
+        "place_ids": [
+          "whs-116",
+          "whs-119"
+        ],
+        "value": "trans-Saharan trade routes for gold, salt, and Islamic texts"
+      },
+      {
+        "text": "Islamic scholarship",
+        "kind": "relation",
+        "place_ids": [
+          "whs-116",
+          "whs-119"
+        ],
+        "value": "shared Islamic scholarly traditions and institutions"
+      }
+    ],
+    "verdict": "unsupported",
+    "results": [
+      {
+        "claim": {
+          "text": "1279: Mali",
+          "kind": "polity",
+          "place_ids": [
+            "whs-116",
+            "whs-119"
+          ],
+          "value": "Mali"
+        },
+        "verdict": "uncertain",
+        "reason": "Old Towns of Djenné: value not in the expected form for a polity claim: 'Mali'; Timbuktu: value not in the expected form for a polity claim: 'Mali'",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "1492: Songhai",
+          "kind": "polity",
+          "place_ids": [
+            "whs-116",
+            "whs-119"
+          ],
+          "value": "Songhai"
+        },
+        "verdict": "uncertain",
+        "reason": "Old Towns of Djenné: value not in the expected form for a polity claim: 'Songhai'; Timbuktu: value not in the expected form for a polity claim: 'Songhai'",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "1495: Tomb of Askia",
+          "kind": "start_year",
+          "place_ids": [
+            "whs-1139"
+          ],
+          "value": 1495
+        },
+        "verdict": "supported",
+        "reason": "within 25 years of the record",
+        "evidence": [
+          {
+            "source": "https://www.wikidata.org/wiki/Q503823",
+            "quote": "Tomb of Askia: start_year (wikidata:P571) = 1495"
+          }
+        ]
+      },
+      {
+        "claim": {
+          "text": "1988",
+          "kind": "inscribed_year",
+          "place_ids": [
+            "whs-116",
+            "whs-119"
+          ],
+          "value": 1988
+        },
+        "verdict": "supported",
+        "reason": "Old Towns of Djenné: record says inscribed_year = 1988; Timbuktu: record says inscribed_year = 1988",
+        "evidence": [
+          {
+            "source": "https://www.wikidata.org/wiki/Q15278644",
+            "quote": "Old Towns of Djenné: inscribed_year = 1988"
+          },
+          {
+            "source": "https://www.wikidata.org/wiki/Q9427",
+            "quote": "Timbuktu: inscribed_year = 1988"
+          }
+        ]
+      },
+      {
+        "claim": {
+          "text": "cultural",
+          "kind": "category",
+          "place_ids": [
+            "whs-116",
+            "whs-119"
+          ],
+          "value": "cultural"
+        },
+        "verdict": "supported",
+        "reason": "Old Towns of Djenné: record says category = cultural; Timbuktu: record says category = cultural",
+        "evidence": [
+          {
+            "source": "https://www.wikidata.org/wiki/Q15278644",
+            "quote": "Old Towns of Djenné: category = cultural"
+          },
+          {
+            "source": "https://www.wikidata.org/wiki/Q9427",
+            "quote": "Timbuktu: category = cultural"
+          }
+        ]
+      },
+      {
+        "claim": {
+          "text": "trade routes",
+          "kind": "relation",
+          "place_ids": [
+            "whs-116",
+            "whs-119"
+          ],
+          "value": "trans-Saharan trade routes for gold, salt, and Islamic texts"
+        },
+        "verdict": "unsupported",
+        "reason": "The claim 'trade routes' is too broad and not specifically addressed in the provided evidence. While the text mentions trade in salt, gold, and ivory and references the city's role in the trans-Saharan trade, it does not directly support, contradict, or provide specific information about 'trade routes' as a standalone claim. Therefore, the evidence does not settle the claim.",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "Islamic scholarship",
+          "kind": "relation",
+          "place_ids": [
+            "whs-116",
+            "whs-119"
+          ],
+          "value": "shared Islamic scholarly traditions and institutions"
+        },
+        "verdict": "unsupported",
+        "reason": "The provided evidence does not contain any information about Islamic scholarship in general or its relationship to the locations mentioned (Djenné or Timbuktu). While the text mentions Islamic scholars and the Sankoré Madrasah in Timbuktu, it does not establish a claim about 'Islamic scholarship' as a subject or field of study, nor does it provide evidence to support or contradict the claim as stated.",
+        "evidence": []
+      }
+    ]
+  },
+  {
+    "source_id": "whs-116",
+    "target_id": "whs-1139",
+    "theme": "Mali Empire-era architecture and governance",
+    "summary": "Both Djenné and the Tomb of Askia were built during the height of the Mali Empire (1279–1492), under the rule of Mansa Musa. The tomb marks the burial site of Askia Muhammad I, a key ruler of the Mali Empire, and reflects the architectural and political continuity of the empire. The shared political and architectural traditions of the 13th–15th centuries link these sites.",
+    "claims": [
+      {
+        "text": "1279: Mali",
+        "kind": "polity",
+        "place_ids": [
+          "whs-116",
+          "whs-1139"
+        ],
+        "value": "Mali"
+      },
+      {
+        "text": "1495",
+        "kind": "start_year",
+        "place_ids": [
+          "whs-1139"
+        ],
+        "value": 1495
+      },
+      {
+        "text": "1988",
+        "kind": "inscribed_year",
+        "place_ids": [
+          "whs-116"
+        ],
+        "value": 1988
+      },
+      {
+        "text": "cultural",
+        "kind": "category",
+        "place_ids": [
+          "whs-116",
+          "whs-1139"
+        ],
+        "value": "cultural"
+      },
+      {
+        "text": "Mansa Musa",
+        "kind": "relation",
+        "place_ids": [
+          "whs-116",
+          "whs-1139"
+        ],
+        "value": "both sites were prominent during the reign of Mansa Musa (1312–1337)"
+      },
+      {
+        "text": "Mali Empire architecture",
+        "kind": "relation",
+        "place_ids": [
+          "whs-116",
+          "whs-1139"
+        ],
+        "value": "shared architectural styles and royal burial traditions"
+      }
+    ],
+    "verdict": "unsupported",
+    "results": [
+      {
+        "claim": {
+          "text": "1279: Mali",
+          "kind": "polity",
+          "place_ids": [
+            "whs-116",
+            "whs-1139"
+          ],
+          "value": "Mali"
+        },
+        "verdict": "uncertain",
+        "reason": "Old Towns of Djenné: value not in the expected form for a polity claim: 'Mali'; Tomb of Askia: value not in the expected form for a polity claim: 'Mali'",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "1495",
+          "kind": "start_year",
+          "place_ids": [
+            "whs-1139"
+          ],
+          "value": 1495
+        },
+        "verdict": "supported",
+        "reason": "within 25 years of the record",
+        "evidence": [
+          {
+            "source": "https://www.wikidata.org/wiki/Q503823",
+            "quote": "Tomb of Askia: start_year (wikidata:P571) = 1495"
+          }
+        ]
+      },
+      {
+        "claim": {
+          "text": "1988",
+          "kind": "inscribed_year",
+          "place_ids": [
+            "whs-116"
+          ],
+          "value": 1988
+        },
+        "verdict": "supported",
+        "reason": "record says inscribed_year = 1988",
+        "evidence": [
+          {
+            "source": "https://www.wikidata.org/wiki/Q15278644",
+            "quote": "Old Towns of Djenné: inscribed_year = 1988"
+          }
+        ]
+      },
+      {
+        "claim": {
+          "text": "cultural",
+          "kind": "category",
+          "place_ids": [
+            "whs-116",
+            "whs-1139"
+          ],
+          "value": "cultural"
+        },
+        "verdict": "supported",
+        "reason": "Old Towns of Djenné: record says category = cultural; Tomb of Askia: record says category = cultural",
+        "evidence": [
+          {
+            "source": "https://www.wikidata.org/wiki/Q15278644",
+            "quote": "Old Towns of Djenné: category = cultural"
+          },
+          {
+            "source": "https://www.wikidata.org/wiki/Q503823",
+            "quote": "Tomb of Askia: category = cultural"
+          }
+        ]
+      },
+      {
+        "claim": {
+          "text": "Mansa Musa",
+          "kind": "relation",
+          "place_ids": [
+            "whs-116",
+            "whs-1139"
+          ],
+          "value": "both sites were prominent during the reign of Mansa Musa (1312–1337)"
+        },
+        "verdict": "unsupported",
+        "reason": "The provided evidence does not mention Mansa Musa at all. The text discusses the Old Towns of Djenné and the Tomb of Askia, but neither source references Mansa Musa or any claim about him.",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "Mali Empire architecture",
+          "kind": "relation",
+          "place_ids": [
+            "whs-116",
+            "whs-1139"
+          ],
+          "value": "shared architectural styles and royal burial traditions"
+        },
+        "verdict": "unsupported",
+        "reason": "The provided evidence does not contain any information about the architecture of the Mali Empire specifically. While it mentions the Tomb of Askia in Gao, Mali, and the Old Towns of Djenné, these references pertain to the Songhai Empire and later periods, not the Mali Empire. There is no direct mention of architectural features, styles, or structures associated with the Mali Empire in the provided texts.",
+        "evidence": []
+      }
+    ]
+  },
+  {
+    "source_id": "whs-116",
+    "target_id": "whs-750",
+    "theme": "Saharan trade and Berber cultural influence",
+    "summary": "Djenné and the Ancient Ksour of Ouadane, Chinguetti, and Tichitt were influenced by Saharan pastoralist and Berber traditions. Both sites reflect the presence of Saharan nomadic and trade networks, with shared architectural styles (e.g., mud-brick, circular structures) and historical ties to Berber tribes (900–1200 CE). The Ksour were built by Berber and Tuareg communities, and Djenné was influenced by similar Saharan traditions.",
+    "claims": [
+      {
+        "text": "900: Berbers",
+        "kind": "polity",
+        "place_ids": [
+          "whs-116",
+          "whs-750"
+        ],
+        "value": "Berbers"
+      },
+      {
+        "text": "1200: Berber Tribes",
+        "kind": "polity",
+        "place_ids": [
+          "whs-116",
+          "whs-750"
+        ],
+        "value": "Berber Tribes"
+      },
+      {
+        "text": "1279: Mali",
+        "kind": "polity",
+        "place_ids": [
+          "whs-116",
+          "whs-750"
+        ],
+        "value": "Mali"
+      },
+      {
+        "text": "1996",
+        "kind": "inscribed_year",
+        "place_ids": [
+          "whs-750"
+        ],
+        "value": 1996
+      },
+      {
+        "text": "cultural",
+        "kind": "category",
+        "place_ids": [
+          "whs-116",
+          "whs-750"
+        ],
+        "value": "cultural"
+      },
+      {
+        "text": "mud-brick architecture",
+        "kind": "relation",
+        "place_ids": [
+          "whs-116",
+          "whs-750"
+        ],
+        "value": "shared use of mud-brick and circular structures in Saharan architecture"
+      },
+      {
+        "text": "Saharan pastoralism",
+        "kind": "relation",
+        "place_ids": [
+          "whs-116",
+          "whs-750"
+        ],
+        "value": "shared historical and cultural roots in Saharan nomadic traditions"
+      }
+    ],
+    "verdict": "unsupported",
+    "results": [
+      {
+        "claim": {
+          "text": "900: Berbers",
+          "kind": "polity",
+          "place_ids": [
+            "whs-116",
+            "whs-750"
+          ],
+          "value": "Berbers"
+        },
+        "verdict": "uncertain",
+        "reason": "Old Towns of Djenné: value not in the expected form for a polity claim: 'Berbers'; Ancient Ksour of Ouadane, Chinguetti, Tichitt and Oualata: value not in the expected form for a polity claim: 'Berbers'",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "1200: Berber Tribes",
+          "kind": "polity",
+          "place_ids": [
+            "whs-116",
+            "whs-750"
+          ],
+          "value": "Berber Tribes"
+        },
+        "verdict": "uncertain",
+        "reason": "Old Towns of Djenné: value not in the expected form for a polity claim: 'Berber Tribes'; Ancient Ksour of Ouadane, Chinguetti, Tichitt and Oualata: value not in the expected form for a polity claim: 'Berber Tribes'",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "1279: Mali",
+          "kind": "polity",
+          "place_ids": [
+            "whs-116",
+            "whs-750"
+          ],
+          "value": "Mali"
+        },
+        "verdict": "uncertain",
+        "reason": "Old Towns of Djenné: value not in the expected form for a polity claim: 'Mali'; Ancient Ksour of Ouadane, Chinguetti, Tichitt and Oualata: value not in the expected form for a polity claim: 'Mali'",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "1996",
+          "kind": "inscribed_year",
+          "place_ids": [
+            "whs-750"
+          ],
+          "value": 1996
+        },
+        "verdict": "supported",
+        "reason": "record says inscribed_year = 1996",
+        "evidence": [
+          {
+            "source": "https://www.wikidata.org/wiki/Q2845953",
+            "quote": "Ancient Ksour of Ouadane, Chinguetti, Tichitt and Oualata: inscribed_year = 1996"
+          }
+        ]
+      },
+      {
+        "claim": {
+          "text": "cultural",
+          "kind": "category",
+          "place_ids": [
+            "whs-116",
+            "whs-750"
+          ],
+          "value": "cultural"
+        },
+        "verdict": "supported",
+        "reason": "Old Towns of Djenné: record says category = cultural; Ancient Ksour of Ouadane, Chinguetti, Tichitt and Oualata: record says category = cultural",
+        "evidence": [
+          {
+            "source": "https://www.wikidata.org/wiki/Q15278644",
+            "quote": "Old Towns of Djenné: category = cultural"
+          },
+          {
+            "source": "https://www.wikidata.org/wiki/Q2845953",
+            "quote": "Ancient Ksour of Ouadane, Chinguetti, Tichitt and Oualata: category = cultural"
+          }
+        ]
+      },
+      {
+        "claim": {
+          "text": "mud-brick architecture",
+          "kind": "relation",
+          "place_ids": [
+            "whs-116",
+            "whs-750"
+          ],
+          "value": "shared use of mud-brick and circular structures in Saharan architecture"
+        },
+        "verdict": "unsupported",
+        "reason": "The provided evidence does not mention 'mud-brick architecture' explicitly or implicitly. While the text references traditional houses in Djenné and the use of adobe (which may be related), there is no direct or indirect claim about mud-brick architecture being present or described in the passages.",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "Saharan pastoralism",
+          "kind": "relation",
+          "place_ids": [
+            "whs-116",
+            "whs-750"
+          ],
+          "value": "shared historical and cultural roots in Saharan nomadic traditions"
+        },
+        "verdict": "unsupported",
+        "reason": "The provided evidence does not mention 'Saharan pastoralism' at all. The texts discuss the Old Towns of Djenné and the ancient ksour in Mauritania, focusing on trade, urban development, and desertification, but there is no information about pastoralism or related practices in the Sahara.",
+        "evidence": []
+      }
+    ]
+  },
+  {
+    "source_id": "whs-116",
+    "target_id": "whs-1648",
+    "theme": "Islamic architectural influence across West Africa",
+    "summary": "The Sudanese-style mosques in northern Ivory Coast reflect the spread of Islamic architecture and religious practices from the Sahel into the Niger River basin. These mosques share architectural features (e.g., pointed arches, domes) and religious traditions with Mali, where Djenné and Timbuktu were centers of Islamic learning. The influence of the Mali Empire (1279–1492) and the spread of Islam through trade and migration links these sites.",
+    "claims": [
+      {
+        "text": "1279: Mali",
+        "kind": "polity",
+        "place_ids": [
+          "whs-116",
+          "whs-1648"
+        ],
+        "value": "Mali"
+      },
+      {
+        "text": "1815: Kaarta",
+        "kind": "polity",
+        "place_ids": [
+          "whs-1648"
+        ],
+        "value": "Kaarta"
+      },
+      {
+        "text": "1914: French West Africa",
+        "kind": "polity",
+        "place_ids": [
+          "whs-116",
+          "whs-1648"
+        ],
+        "value": "French West Africa"
+      },
+      {
+        "text": "2021",
+        "kind": "inscribed_year",
+        "place_ids": [
+          "whs-1648"
+        ],
+        "value": 2021
+      },
+      {
+        "text": "cultural",
+        "kind": "category",
+        "place_ids": [
+          "whs-116",
+          "whs-1648"
+        ],
+        "value": "cultural"
+      },
+      {
+        "text": "Sudanese-style mosques",
+        "kind": "relation",
+        "place_ids": [
+          "whs-116",
+          "whs-1648"
+        ],
+        "value": "shared architectural and religious traditions from the Sahel to the Ivory Coast"
+      },
+      {
+        "text": "Islamic architecture",
+        "kind": "relation",
+        "place_ids": [
+          "whs-116",
+          "whs-1648"
+        ],
+        "value": "influence of Islamic mosque design from Mali to northern Ivory Coast"
+      }
+    ],
+    "verdict": "unsupported",
+    "results": [
+      {
+        "claim": {
+          "text": "1279: Mali",
+          "kind": "polity",
+          "place_ids": [
+            "whs-116",
+            "whs-1648"
+          ],
+          "value": "Mali"
+        },
+        "verdict": "uncertain",
+        "reason": "Old Towns of Djenné: value not in the expected form for a polity claim: 'Mali'; Sudanese style mosques in northern Côte d'Ivoire: value not in the expected form for a polity claim: 'Mali'",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "1815: Kaarta",
+          "kind": "polity",
+          "place_ids": [
+            "whs-1648"
+          ],
+          "value": "Kaarta"
+        },
+        "verdict": "uncertain",
+        "reason": "value not in the expected form for a polity claim: 'Kaarta'",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "1914: French West Africa",
+          "kind": "polity",
+          "place_ids": [
+            "whs-116",
+            "whs-1648"
+          ],
+          "value": "French West Africa"
+        },
+        "verdict": "uncertain",
+        "reason": "Old Towns of Djenné: value not in the expected form for a polity claim: 'French West Africa'; Sudanese style mosques in northern Côte d'Ivoire: value not in the expected form for a polity claim: 'French West Africa'",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "2021",
+          "kind": "inscribed_year",
+          "place_ids": [
+            "whs-1648"
+          ],
+          "value": 2021
+        },
+        "verdict": "supported",
+        "reason": "record says inscribed_year = 2021",
+        "evidence": [
+          {
+            "source": "https://www.wikidata.org/wiki/Q65725484",
+            "quote": "Sudanese style mosques in northern Côte d'Ivoire: inscribed_year = 2021"
+          }
+        ]
+      },
+      {
+        "claim": {
+          "text": "cultural",
+          "kind": "category",
+          "place_ids": [
+            "whs-116",
+            "whs-1648"
+          ],
+          "value": "cultural"
+        },
+        "verdict": "supported",
+        "reason": "Old Towns of Djenné: record says category = cultural; Sudanese style mosques in northern Côte d'Ivoire: record says category = cultural",
+        "evidence": [
+          {
+            "source": "https://www.wikidata.org/wiki/Q15278644",
+            "quote": "Old Towns of Djenné: category = cultural"
+          },
+          {
+            "source": "https://www.wikidata.org/wiki/Q65725484",
+            "quote": "Sudanese style mosques in northern Côte d'Ivoire: category = cultural"
+          }
+        ]
+      },
+      {
+        "claim": {
+          "text": "Sudanese-style mosques",
+          "kind": "relation",
+          "place_ids": [
+            "whs-116",
+            "whs-1648"
+          ],
+          "value": "shared architectural and religious traditions from the Sahel to the Ivory Coast"
+        },
+        "verdict": "supported",
+        "reason": "",
+        "evidence": [
+          {
+            "source": "https://en.wikipedia.org/wiki/Sudanese_style_mosques_in_northern_C%C3%B4te_d%27Ivoire",
+            "quote": "The Sudanese style mosques in northern Côte d’Ivoire are a collection of eight mosques in northern Côte d'Ivoire (also known as Ivory Coast) that were built between the 17th and 19th centuries in a Sudanese style first brought to the Empire of Mali in the 14th century."
+          }
+        ]
+      },
+      {
+        "claim": {
+          "text": "Islamic architecture",
+          "kind": "relation",
+          "place_ids": [
+            "whs-116",
+            "whs-1648"
+          ],
+          "value": "influence of Islamic mosque design from Mali to northern Ivory Coast"
+        },
+        "verdict": "unsupported",
+        "reason": "The claim 'Islamic architecture' is general and not specifically addressed in the provided evidence. While the evidence mentions Sudanese-style mosques and Islamic influence in Mali, it does not provide direct support, contradiction, or even a relevant discussion of 'Islamic architecture' as a broad category. Therefore, the claim is unsupported by the evidence as presented.",
+        "evidence": []
+      }
+    ]
+  },
+  {
+    "source_id": "whs-116",
+    "target_id": "ich-RL-00849",
+    "theme": "Shared intangible heritage and regional traditions",
+    "summary": "The 'djéguélé' is a traditional musical and ritual practice recognized in Mali, Burkina Faso, and Ivory Coast. This shared intangible heritage element reflects cross-border cultural exchange and traditional performance practices across the Sahel. The presence of djéguélé in three countries indicates a regional cultural network that links Mali to neighboring West African nations.",
+    "claims": [
+      {
+        "text": "Burkina Faso, Ivory Coast, Mali",
+        "kind": "country",
+        "place_ids": [
+          "ich-RL-00849"
+        ],
+        "value": "Burkina Faso, Ivory Coast, Mali"
+      },
+      {
+        "text": "Representative List",
+        "kind": "list",
+        "place_ids": [
+          "ich-RL-00849"
+        ],
+        "value": "Representative List"
+      },
+      {
+        "text": "regional musical traditions",
+        "kind": "relation",
+        "place_ids": [
+          "whs-116",
+          "ich-RL-00849"
+        ],
+        "value": "shared musical and ritual traditions across the Sahel"
+      },
+      {
+        "text": "traditional performance",
+        "kind": "relation",
+        "place_ids": [
+          "whs-116",
+          "ich-RL-00849"
+        ],
+        "value": "cross-border performance and ritual practices"
+      }
+    ],
+    "verdict": "contradicted",
+    "results": [
+      {
+        "claim": {
+          "text": "Burkina Faso, Ivory Coast, Mali",
+          "kind": "country",
+          "place_ids": [
+            "ich-RL-00849"
+          ],
+          "value": "Burkina Faso, Ivory Coast, Mali"
+        },
+        "verdict": "contradicted",
+        "reason": "record says countries = Burkina Faso, Ivory Coast, Mali",
+        "evidence": [
+          {
+            "source": "https://www.wikidata.org/wiki/Q65134253",
+            "quote": "djéguélé: countries = Burkina Faso, Ivory Coast, Mali"
+          }
+        ]
+      },
+      {
+        "claim": {
+          "text": "Representative List",
+          "kind": "list",
+          "place_ids": [
+            "ich-RL-00849"
+          ],
+          "value": "Representative List"
+        },
+        "verdict": "supported",
+        "reason": "record says list = Representative List",
+        "evidence": [
+          {
+            "source": "https://www.wikidata.org/wiki/Q65134253",
+            "quote": "djéguélé: list = Representative List"
+          }
+        ]
+      },
+      {
+        "claim": {
+          "text": "regional musical traditions",
+          "kind": "relation",
+          "place_ids": [
+            "whs-116",
+            "ich-RL-00849"
+          ],
+          "value": "shared musical and ritual traditions across the Sahel"
+        },
+        "verdict": "unsupported",
+        "reason": "The provided evidence does not mention or address regional musical traditions in any of the sources.",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "traditional performance",
+          "kind": "relation",
+          "place_ids": [
+            "whs-116",
+            "ich-RL-00849"
+          ],
+          "value": "cross-border performance and ritual practices"
+        },
+        "verdict": "unsupported",
+        "reason": "The claim 'traditional performance' is not addressed or defined in the provided evidence. Neither source offers any information related to 'traditional performance' as a concept, practice, or outcome.",
+        "evidence": []
+      }
+    ]
+  }
+]

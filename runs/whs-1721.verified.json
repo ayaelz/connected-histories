@@ -1,0 +1,575 @@
+[
+  {
+    "source_id": "whs-1721",
+    "target_id": "whs-1377",
+    "theme": "Trade and cultural exchange along desert routes",
+    "summary": "Umm el-Jimal and Wadi Rum are both located in Jordan's desert and were part of the same ancient trade and pilgrimage networks, especially during the Nabatean period. Both sites reflect the cultural and economic influence of the Nabatean Kingdom, which controlled key trade routes between Arabia, Egypt, and the Mediterranean.",
+    "claims": [
+      {
+        "text": "Nabatean Kingdom",
+        "kind": "polity",
+        "place_ids": [
+          "whs-1721",
+          "whs-1377"
+        ],
+        "value": "-300: Nabatean Kingdom"
+      },
+      {
+        "text": "shared trade routes",
+        "kind": "relation",
+        "place_ids": [
+          "whs-1721",
+          "whs-1377"
+        ],
+        "value": "desert trade routes connecting Arabia, Egypt, and the Mediterranean"
+      },
+      {
+        "text": "shared cultural practices",
+        "kind": "relation",
+        "place_ids": [
+          "whs-1721",
+          "whs-1377"
+        ],
+        "value": "Nabatean architecture, water management, and desert settlement patterns"
+      },
+      {
+        "text": "both in Jordan",
+        "kind": "country",
+        "place_ids": [
+          "whs-1721",
+          "whs-1377"
+        ],
+        "value": "Jordan"
+      }
+    ],
+    "verdict": "unsupported",
+    "results": [
+      {
+        "claim": {
+          "text": "Nabatean Kingdom",
+          "kind": "polity",
+          "place_ids": [
+            "whs-1721",
+            "whs-1377"
+          ],
+          "value": "-300: Nabatean Kingdom"
+        },
+        "verdict": "uncertain",
+        "reason": "Umm el-Jimal: snapshot -300 shows Kingdom of Antigonus, but its borders are approximate; Wadi Rum: border snapshot -300 places it in Nabatean Kingdom (borders approximate)",
+        "evidence": [
+          {
+            "source": "historical-basemaps:-300",
+            "quote": "Umm el-Jimal lies in Kingdom of Antigonus, snapshot -300, border precision 1"
+          },
+          {
+            "source": "historical-basemaps:-300",
+            "quote": "Wadi Rum lies in Nabatean Kingdom, snapshot -300, border precision 1"
+          }
+        ]
+      },
+      {
+        "claim": {
+          "text": "shared trade routes",
+          "kind": "relation",
+          "place_ids": [
+            "whs-1721",
+            "whs-1377"
+          ],
+          "value": "desert trade routes connecting Arabia, Egypt, and the Mediterranean"
+        },
+        "verdict": "supported",
+        "reason": "The evidence explicitly states that trade routes connecting Arabia to the Levant passed through Wadi Rum, which implies shared trade routes between these regions.",
+        "evidence": [
+          {
+            "source": "https://en.wikipedia.org/wiki/Wadi_Rum",
+            "quote": "Trade routes connecting Arabia to the Levant passed through the area, contributing to its prosperity."
+          }
+        ]
+      },
+      {
+        "claim": {
+          "text": "shared cultural practices",
+          "kind": "relation",
+          "place_ids": [
+            "whs-1721",
+            "whs-1377"
+          ],
+          "value": "Nabatean architecture, water management, and desert settlement patterns"
+        },
+        "verdict": "unsupported",
+        "reason": "The provided evidence does not mention or address shared cultural practices specifically. While the text references various historical and cultural elements (e.g., Nabataean inscriptions, Bedouin traditions, camel racing), there is no explicit statement or indication of shared cultural practices between groups in the locations described (Umm el-Jimal or Wadi Rum). Therefore, the claim 'shared cultural practices' is not supported by the evidence.",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "both in Jordan",
+          "kind": "country",
+          "place_ids": [
+            "whs-1721",
+            "whs-1377"
+          ],
+          "value": "Jordan"
+        },
+        "verdict": "supported",
+        "reason": "Umm el-Jimal: record says countries = Jordan; Wadi Rum: record says countries = Jordan",
+        "evidence": [
+          {
+            "source": "https://www.wikidata.org/wiki/Q3107493",
+            "quote": "Umm el-Jimal: countries = Jordan"
+          },
+          {
+            "source": "https://www.wikidata.org/wiki/Q40729",
+            "quote": "Wadi Rum: countries = Jordan"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "source_id": "whs-1721",
+    "target_id": "whs-23",
+    "theme": "Pilgrimage and religious networks",
+    "summary": "Umm el-Jimal and Palmyra were key nodes in the ancient religious and commercial networks of the Near East, particularly during the time of the Roman and Parthian empires. Both were centers of religious activity and trade, especially for the worship of Greco-Roman and local deities, and were part of the broader network of the Roman and Parthian influence in the region.",
+    "claims": [
+      {
+        "text": "Roman Empire",
+        "kind": "polity",
+        "place_ids": [
+          "whs-1721",
+          "whs-23"
+        ],
+        "value": "1: Roman Empire"
+      },
+      {
+        "text": "Parthian influence",
+        "kind": "relation",
+        "place_ids": [
+          "whs-1721",
+          "whs-23"
+        ],
+        "value": "shared religious syncretism, including Greco-Roman and local deities"
+      },
+      {
+        "text": "pilgrimage routes",
+        "kind": "relation",
+        "place_ids": [
+          "whs-1721",
+          "whs-23"
+        ],
+        "value": "routes connecting the Arabian deserts to the eastern Mediterranean"
+      },
+      {
+        "text": "both in desert regions",
+        "kind": "country",
+        "place_ids": [
+          "whs-1721",
+          "whs-23"
+        ],
+        "value": "Jordan and Syria"
+      }
+    ],
+    "verdict": "contradicted",
+    "results": [
+      {
+        "claim": {
+          "text": "Roman Empire",
+          "kind": "polity",
+          "place_ids": [
+            "whs-1721",
+            "whs-23"
+          ],
+          "value": "1: Roman Empire"
+        },
+        "verdict": "supported",
+        "reason": "Umm el-Jimal: border snapshot -1 places it in Roman Empire (borders approximate); Palmyra: border snapshot -1 places it in Roman Empire (borders approximate)",
+        "evidence": [
+          {
+            "source": "historical-basemaps:-1",
+            "quote": "Umm el-Jimal lies in Roman Empire, snapshot -1, border precision 1"
+          },
+          {
+            "source": "historical-basemaps:-1",
+            "quote": "Palmyra lies in Roman Empire, snapshot -1, border precision 1"
+          }
+        ]
+      },
+      {
+        "claim": {
+          "text": "Parthian influence",
+          "kind": "relation",
+          "place_ids": [
+            "whs-1721",
+            "whs-23"
+          ],
+          "value": "shared religious syncretism, including Greco-Roman and local deities"
+        },
+        "verdict": "unsupported",
+        "reason": "The provided evidence does not mention or address Parthian influence at Umm el-Jimal or anywhere else in the text. While the text discusses Nabataean, Roman, Byzantine, and Islamic periods, as well as Palmyra's connections to various empires, there is no reference to Parthian influence.",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "pilgrimage routes",
+          "kind": "relation",
+          "place_ids": [
+            "whs-1721",
+            "whs-23"
+          ],
+          "value": "routes connecting the Arabian deserts to the eastern Mediterranean"
+        },
+        "verdict": "unsupported",
+        "reason": "The provided evidence does not mention or address 'pilgrimage routes' at all. While the text discusses ancient cities like Umm el-Jimal and Palmyra, their historical, religious, and economic contexts do not include any information about pilgrimage routes.",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "both in desert regions",
+          "kind": "country",
+          "place_ids": [
+            "whs-1721",
+            "whs-23"
+          ],
+          "value": "Jordan and Syria"
+        },
+        "verdict": "contradicted",
+        "reason": "Umm el-Jimal: record says countries = Jordan; Palmyra: record says countries = Syria",
+        "evidence": [
+          {
+            "source": "https://www.wikidata.org/wiki/Q3107493",
+            "quote": "Umm el-Jimal: countries = Jordan"
+          },
+          {
+            "source": "https://www.wikidata.org/wiki/Q5747",
+            "quote": "Palmyra: countries = Syria"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "source_id": "whs-1721",
+    "target_id": "whs-89",
+    "theme": "Islamic architectural and religious traditions",
+    "summary": "Umm el-Jimal and Islamic Cairo share a historical and architectural link through the spread of Islamic architecture and religious practices during the early Islamic period, particularly under the Umayyad and Abbasid Caliphates. Both reflect the influence of early Islamic urban planning and mosque design.",
+    "claims": [
+      {
+        "text": "Umayyad Caliphate",
+        "kind": "polity",
+        "place_ids": [
+          "whs-1721",
+          "whs-89"
+        ],
+        "value": "700: Umayyad Caliphate"
+      },
+      {
+        "text": "Abbasid Caliphate",
+        "kind": "polity",
+        "place_ids": [
+          "whs-1721",
+          "whs-89"
+        ],
+        "value": "800: Abbasid Caliphate"
+      },
+      {
+        "text": "shared Islamic architectural styles",
+        "kind": "relation",
+        "place_ids": [
+          "whs-1721",
+          "whs-89"
+        ],
+        "value": "use of domes, courtyards, and geometric patterns in both sites"
+      },
+      {
+        "text": "both in the Islamic world",
+        "kind": "country",
+        "place_ids": [
+          "whs-1721",
+          "whs-89"
+        ],
+        "value": "Jordan and Egypt"
+      }
+    ],
+    "verdict": "contradicted",
+    "results": [
+      {
+        "claim": {
+          "text": "Umayyad Caliphate",
+          "kind": "polity",
+          "place_ids": [
+            "whs-1721",
+            "whs-89"
+          ],
+          "value": "700: Umayyad Caliphate"
+        },
+        "verdict": "supported",
+        "reason": "Umm el-Jimal: border snapshot 700 places it in Umayyad Caliphate (borders approximate); Islamic Cairo: border snapshot 700 places it in Umayyad Caliphate (borders approximate)",
+        "evidence": [
+          {
+            "source": "historical-basemaps:700",
+            "quote": "Umm el-Jimal lies in Umayyad Caliphate, snapshot 700, border precision 1"
+          },
+          {
+            "source": "historical-basemaps:700",
+            "quote": "Islamic Cairo lies in Umayyad Caliphate, snapshot 700, border precision 1"
+          }
+        ]
+      },
+      {
+        "claim": {
+          "text": "Abbasid Caliphate",
+          "kind": "polity",
+          "place_ids": [
+            "whs-1721",
+            "whs-89"
+          ],
+          "value": "800: Abbasid Caliphate"
+        },
+        "verdict": "supported",
+        "reason": "Umm el-Jimal: border snapshot 800 places it in Abbasid Caliphate (borders approximate); Islamic Cairo: border snapshot 800 places it in Abbasid Caliphate (borders approximate)",
+        "evidence": [
+          {
+            "source": "historical-basemaps:800",
+            "quote": "Umm el-Jimal lies in Abbasid Caliphate, snapshot 800, border precision 1"
+          },
+          {
+            "source": "historical-basemaps:800",
+            "quote": "Islamic Cairo lies in Abbasid Caliphate, snapshot 800, border precision 1"
+          }
+        ]
+      },
+      {
+        "claim": {
+          "text": "shared Islamic architectural styles",
+          "kind": "relation",
+          "place_ids": [
+            "whs-1721",
+            "whs-89"
+          ],
+          "value": "use of domes, courtyards, and geometric patterns in both sites"
+        },
+        "verdict": "unsupported",
+        "reason": "The provided evidence does not contain any information about shared Islamic architectural styles. While the text mentions Islamic Cairo and various Islamic-era buildings like mosques, madrasas, and fortifications, it does not discuss architectural styles being shared across different Islamic sites or regions.",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "both in the Islamic world",
+          "kind": "country",
+          "place_ids": [
+            "whs-1721",
+            "whs-89"
+          ],
+          "value": "Jordan and Egypt"
+        },
+        "verdict": "contradicted",
+        "reason": "Umm el-Jimal: record says countries = Jordan; Islamic Cairo: record says countries = Egypt",
+        "evidence": [
+          {
+            "source": "https://www.wikidata.org/wiki/Q3107493",
+            "quote": "Umm el-Jimal: countries = Jordan"
+          },
+          {
+            "source": "https://www.wikidata.org/wiki/Q1100964",
+            "quote": "Islamic Cairo: countries = Egypt"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "source_id": "whs-1721",
+    "target_id": "whs-86",
+    "theme": "Ancient Egyptian and Nabatean connections",
+    "summary": "Umm el-Jimal and the Memphis necropolis are linked through ancient trade and cultural exchange between the Nile Valley and the Arabian deserts. Both were influenced by the same ancient Egyptian and Nabatean traditions, especially in funerary practices and monumental architecture.",
+    "claims": [
+      {
+        "text": "Nabatean Kingdom",
+        "kind": "polity",
+        "place_ids": [
+          "whs-1721",
+          "whs-86"
+        ],
+        "value": "-300: Nabatean Kingdom"
+      },
+      {
+        "text": "Achaemenid Empire",
+        "kind": "polity",
+        "place_ids": [
+          "whs-1721",
+          "whs-86"
+        ],
+        "value": "-500: Achaemenid Empire"
+      },
+      {
+        "text": "shared funerary traditions",
+        "kind": "relation",
+        "place_ids": [
+          "whs-1721",
+          "whs-86"
+        ],
+        "value": "use of pyramidal and step pyramid forms in both regions"
+      },
+      {
+        "text": "both in desert regions",
+        "kind": "country",
+        "place_ids": [
+          "whs-1721",
+          "whs-86"
+        ],
+        "value": "Jordan and Egypt"
+      }
+    ],
+    "verdict": "contradicted",
+    "results": [
+      {
+        "claim": {
+          "text": "Nabatean Kingdom",
+          "kind": "polity",
+          "place_ids": [
+            "whs-1721",
+            "whs-86"
+          ],
+          "value": "-300: Nabatean Kingdom"
+        },
+        "verdict": "uncertain",
+        "reason": "Umm el-Jimal: snapshot -300 shows Kingdom of Antigonus, but its borders are approximate; Memphis and its Necropolis – the Pyramid Fields from Giza to Dahshur: snapshot -300 shows Ptolemaic Kingdom, but its borders are approximate",
+        "evidence": [
+          {
+            "source": "historical-basemaps:-300",
+            "quote": "Umm el-Jimal lies in Kingdom of Antigonus, snapshot -300, border precision 1"
+          },
+          {
+            "source": "historical-basemaps:-300",
+            "quote": "Memphis and its Necropolis – the Pyramid Fields from Giza to Dahshur lies in Ptolemaic Kingdom, snapshot -300, border precision 1"
+          }
+        ]
+      },
+      {
+        "claim": {
+          "text": "Achaemenid Empire",
+          "kind": "polity",
+          "place_ids": [
+            "whs-1721",
+            "whs-86"
+          ],
+          "value": "-500: Achaemenid Empire"
+        },
+        "verdict": "supported",
+        "reason": "Umm el-Jimal: border snapshot -500 places it in Achaemenid Empire (borders approximate); Memphis and its Necropolis – the Pyramid Fields from Giza to Dahshur: border snapshot -500 places it in Achaemenid Empire (borders approximate)",
+        "evidence": [
+          {
+            "source": "historical-basemaps:-500",
+            "quote": "Umm el-Jimal lies in Achaemenid Empire, snapshot -500, border precision 1"
+          },
+          {
+            "source": "historical-basemaps:-500",
+            "quote": "Memphis and its Necropolis – the Pyramid Fields from Giza to Dahshur lies in Achaemenid Empire, snapshot -500, border precision 1"
+          }
+        ]
+      },
+      {
+        "claim": {
+          "text": "shared funerary traditions",
+          "kind": "relation",
+          "place_ids": [
+            "whs-1721",
+            "whs-86"
+          ],
+          "value": "use of pyramidal and step pyramid forms in both regions"
+        },
+        "verdict": "unsupported",
+        "reason": "The evidence provided does not mention or address shared funerary traditions at Umm el-Jimal or in any other location discussed. While the text references religious practices and deities in the Nabataean period, it does not provide information about shared funerary traditions.",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "both in desert regions",
+          "kind": "country",
+          "place_ids": [
+            "whs-1721",
+            "whs-86"
+          ],
+          "value": "Jordan and Egypt"
+        },
+        "verdict": "contradicted",
+        "reason": "Umm el-Jimal: record says countries = Jordan; Memphis and its Necropolis – the Pyramid Fields from Giza to Dahshur: record says countries = Egypt",
+        "evidence": [
+          {
+            "source": "https://www.wikidata.org/wiki/Q3107493",
+            "quote": "Umm el-Jimal: countries = Jordan"
+          },
+          {
+            "source": "https://www.wikidata.org/wiki/Q1175856",
+            "quote": "Memphis and its Necropolis – the Pyramid Fields from Giza to Dahshur: countries = Egypt"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "source_id": "whs-1721",
+    "target_id": "ich-RL-01902",
+    "theme": "Shared agricultural and cultural practices",
+    "summary": "Umm el-Jimal and the date palm traditions are linked through the shared knowledge and practices of date palm cultivation, which spans across the Middle East, including Jordan and Egypt. This traditional knowledge is part of a wider regional heritage network involving desert agriculture and sustainable land use.",
+    "claims": [
+      {
+        "text": "date palm cultivation",
+        "kind": "relation",
+        "place_ids": [
+          "whs-1721",
+          "ich-RL-01902"
+        ],
+        "value": "shared knowledge, skills, and traditions in desert agriculture"
+      },
+      {
+        "text": "shared countries",
+        "kind": "country",
+        "place_ids": [
+          "whs-1721",
+          "ich-RL-01902"
+        ],
+        "value": "Jordan, Egypt, Iraq, Kuwait, Oman, Saudi Arabia, Sudan, Tunisia, UAE, Yemen"
+      }
+    ],
+    "verdict": "contradicted",
+    "results": [
+      {
+        "claim": {
+          "text": "date palm cultivation",
+          "kind": "relation",
+          "place_ids": [
+            "whs-1721",
+            "ich-RL-01902"
+          ],
+          "value": "shared knowledge, skills, and traditions in desert agriculture"
+        },
+        "verdict": "unsupported",
+        "reason": "The provided evidence does not mention date palm cultivation in the context of Umm el-Jimal specifically. While the evidence confirms that date palms are cultivated globally and have been cultivated since the 6th millennium BCE in Arabia, there is no direct information linking date palm cultivation to Umm el-Jimal or its agricultural practices.",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "shared countries",
+          "kind": "country",
+          "place_ids": [
+            "whs-1721",
+            "ich-RL-01902"
+          ],
+          "value": "Jordan, Egypt, Iraq, Kuwait, Oman, Saudi Arabia, Sudan, Tunisia, UAE, Yemen"
+        },
+        "verdict": "contradicted",
+        "reason": "Umm el-Jimal: record says countries = Jordan; Date palm, knowledge, skills, traditions and practices: record says countries = Bahrain, Egypt, Iraq, Jordan, Kuwait, Mauritania, Morocco, Oman, Palestine, Qatar, Saudi Arabia, Sudan, Tunisia, United Arab Emirates, Yemen",
+        "evidence": [
+          {
+            "source": "https://www.wikidata.org/wiki/Q3107493",
+            "quote": "Umm el-Jimal: countries = Jordan"
+          },
+          {
+            "source": "https://www.wikidata.org/wiki/Q113025268",
+            "quote": "Date palm, knowledge, skills, traditions and practices: countries = Bahrain, Egypt, Iraq, Jordan, Kuwait, Mauritania, Morocco, Oman, Palestine, Qatar, Saudi Arabia, Sudan, Tunisia, United Arab Emirates, Yemen"
+          }
+        ]
+      }
+    ]
+  }
+]

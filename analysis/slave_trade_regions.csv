@@ -1,0 +1,59 @@
+code,region,title,qid,lat,lon,note,placed_by
+60100,Senegambia and off shore Atlantic,Senegambia,Q3511003,13.817,-15.05,,Wikidata item of the region
+60200,Sierra Leone,Sierra Leone,Q1044,8.5,-12.1,,Wikidata item of the region
+60300,Windward Coast,Grand Cape Mount County,Q1047921,7.167,-11.0,"Windward Coast item has no coordinates; placed at Cape Mount, the region's most-used named port in the voyage records",most-used named port in the voyage records (Cape Mount)
+60400,Gold Coast,Gold Coast (region),Q1535868,5.45,-0.967,,Wikidata item of the region
+60500,Bight of Benin,Bight of Benin,Q47530,5.105,2.614,,Wikidata item of the region
+60600,Bight of Biafra and Gulf of Guinea islands,Bight of Biafra,Q999031,3.0,8.333,,Wikidata item of the region
+60700,West Central Africa and St. Helena,Luanda,Q3897,-8.815,13.23,,most-used named port in the voyage records (Luanda)
+60800,Southeast Africa and Indian Ocean islands,Island of Mozambique,Q331099,-15.037,40.733,,most-used named port in the voyage records (Mozambique)
+10100,Spain,Spain,Q29,40.2,-3.5,,Wikidata item of the region
+10200,Portugal,Portugal,Q45,38.7,-9.183,,Wikidata item of the region
+10400,England,England,Q21,53.0,-1.0,,Wikidata item of the region
+10700,France,France,Q142,47.0,2.0,,Wikidata item of the region
+10800,Netherlands,Netherlands,Q55,52.317,5.55,,Wikidata item of the region
+20100,Rhode Island,Rhode Island,Q1387,41.7,-71.5,,Wikidata item of the region
+20400,Massachusetts,Massachusetts,Q771,42.3,-71.8,,Wikidata item of the region
+20600,New York,New York (state),Q1384,43.0,-75.0,,Wikidata item of the region
+20800,New Jersey,New Jersey,Q1408,40.0,-74.5,,Wikidata item of the region
+20900,Pennsylvania,Pennsylvania,Q1400,41.0,-77.5,,Wikidata item of the region
+21000,Maryland,Maryland,Q1391,39.0,-76.7,,Wikidata item of the region
+21100,Virginia,Virginia,Q1370,37.5,-79.0,,Wikidata item of the region
+21200,North Carolina,North Carolina,Q1454,35.5,-80.0,,Wikidata item of the region
+21300,South Carolina,South Carolina,Q1456,34.0,-81.0,,Wikidata item of the region
+21400,Georgia,Georgia (U.S. state),Q1428,33.0,-83.5,,Wikidata item of the region
+21500,Florida,Florida,Q812,28.133,-81.632,,Wikidata item of the region
+21600,Gulf coast,Gulf Coast of the United States,Q55241,30.0,-90.0,,Wikidata item of the region
+31100,Hispaniola,Hispaniola,Q25277,19.0,-71.0,,Wikidata item of the region
+31200,Puerto Rico,Puerto Rico,Q1183,18.25,-66.5,,Wikidata item of the region
+31300,Cuba,Cuba,Q241,22.0,-79.5,,Wikidata item of the region
+32100,Dutch Caribbean,Curaçao,Q25279,12.2,-69.0,,most-used named port in the voyage records (Curaçao)
+32200,Dutch Guianas,Surinam (Dutch colony),Q7646305,5.821,-55.186,,Wikidata item of the region
+33200,Tortola,Tortola,Q827604,18.417,-64.583,,Wikidata item of the region
+33400,Antigua,Antigua,Q316390,17.085,-61.8,,Wikidata item of the region
+33500,St. Kitts,Saint Kitts,Q204989,17.32,-62.747,,Wikidata item of the region
+33600,Nevis,Nevis,Q207794,17.15,-62.583,,Wikidata item of the region
+33700,Montserrat,Montserrat,Q13353,16.75,-62.2,,Wikidata item of the region
+33800,Dominica,Dominica,Q784,15.417,-61.333,,Wikidata item of the region
+34100,St. Lucia,Saint Lucia,Q760,13.883,-60.967,,Wikidata item of the region
+34200,Barbados,Barbados,Q244,13.17,-59.553,,Wikidata item of the region
+34300,St. Vincent,Saint Vincent and the Grenadines,Q757,13.25,-61.2,,Wikidata item of the region
+34400,Grenada,Grenada,Q769,12.1,-61.7,,Wikidata item of the region
+34500,Trinidad,Trinidad,Q128323,10.461,-61.249,,Wikidata item of the region
+34600,Tobago,Tobago,Q185111,11.25,-60.667,,Wikidata item of the region
+35100,Jamaica,Jamaica,Q766,18.18,-77.4,,Wikidata item of the region
+35200,Bahamas,The Bahamas,Q778,25.0,-77.4,,Wikidata item of the region
+35300,British Guiana,British Guiana,Q918126,5.0,-58.75,,Wikidata item of the region
+35400,British Honduras,British Honduras,Q1643555,17.067,-88.7,,Wikidata item of the region
+36100,Martinique,Martinique,Q17054,14.65,-61.015,,Wikidata item of the region
+36200,Guadeloupe,Guadeloupe,Q17012,16.25,-61.5,,Wikidata item of the region
+36300,French Guiana,French Guiana,Q3769,4.0,-53.0,,Wikidata item of the region
+36400,Saint-Domingue,Saint-Domingue,Q861551,19.1,-72.333,,Wikidata item of the region
+37000,Danish West Indies,Danish West Indies,Q829655,18.325,-64.835,,Wikidata item of the region
+38100,St. Barthélemy (Sweden),Saint Barthélemy,Q25362,17.898,-62.834,,Wikidata item of the region
+41200,Spanish Circum-Caribbean,"Cartagena, Colombia",Q657461,10.424,-75.525,,most-used named port in the voyage records (Cartagena)
+42000,Rio de la Plata,Río de la Plata,Q35827,-34.883,-56.714,,Wikidata item of the region
+50100,Amazonia,Maranhão,Q42362,-6.183,-45.6,,most-used named port in the voyage records (Maranhão)
+50200,Bahia,Bahia,Q40430,-12.52,-41.69,,Wikidata item of the region
+50300,Pernambuco,Pernambuco,Q40942,-8.34,-37.81,,Wikidata item of the region
+50400,Southeast Brazil,"Southeast Region, Brazil",Q1088815,-19.5,-46.017,,Wikidata item of the region

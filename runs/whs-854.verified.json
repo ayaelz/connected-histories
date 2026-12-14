@@ -1,0 +1,652 @@
+[
+  {
+    "source_id": "whs-854",
+    "target_id": "whs-154",
+    "theme": "Marine ecosystems and coral reef biodiversity",
+    "summary": "East Rennell (Solomon Islands) and the Great Barrier Reef (Australia) are both located in the Indo-Pacific and share marine ecological systems, with historical and contemporary oceanic connectivity through trade and marine resource use by Pacific islander communities.",
+    "claims": [
+      {
+        "text": "shared marine environment",
+        "kind": "relation",
+        "place_ids": [
+          "whs-854",
+          "whs-154"
+        ],
+        "value": "Both sites are part of the Indo-Pacific marine ecosystem, with shared oceanic currents and coral reef biodiversity patterns."
+      },
+      {
+        "text": "distance_km",
+        "kind": "distance_km",
+        "place_ids": [
+          "whs-854",
+          "whs-154"
+        ],
+        "value": "2500"
+      },
+      {
+        "text": "category",
+        "kind": "category",
+        "place_ids": [
+          "whs-854",
+          "whs-154"
+        ],
+        "value": "natural"
+      },
+      {
+        "text": "criterion",
+        "kind": "criterion",
+        "place_ids": [
+          "whs-854",
+          "whs-154"
+        ],
+        "value": "(ix)"
+      }
+    ],
+    "verdict": "contradicted",
+    "results": [
+      {
+        "claim": {
+          "text": "shared marine environment",
+          "kind": "relation",
+          "place_ids": [
+            "whs-854",
+            "whs-154"
+          ],
+          "value": "Both sites are part of the Indo-Pacific marine ecosystem, with shared oceanic currents and coral reef biodiversity patterns."
+        },
+        "verdict": "unsupported",
+        "reason": "The claim 'shared marine environment' is not directly addressed or supported by the provided evidence. While both East Rennell and the Great Barrier Reef are described as having marine areas and ecosystems, there is no explicit mention or evidence of a shared marine environment between them. The passages describe each location separately, focusing on their individual ecological, geographical, and cultural features, without indicating any overlap or shared marine space.",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "distance_km",
+          "kind": "distance_km",
+          "place_ids": [
+            "whs-854",
+            "whs-154"
+          ],
+          "value": "2500"
+        },
+        "verdict": "contradicted",
+        "reason": "computed distance 1652 km",
+        "evidence": [
+          {
+            "source": "whs-854",
+            "quote": "East Rennell (-11.68333, 160.33333)"
+          },
+          {
+            "source": "whs-154",
+            "quote": "Great Barrier Reef (-16.4, 145.8)"
+          }
+        ]
+      },
+      {
+        "claim": {
+          "text": "category",
+          "kind": "category",
+          "place_ids": [
+            "whs-854",
+            "whs-154"
+          ],
+          "value": "natural"
+        },
+        "verdict": "supported",
+        "reason": "East Rennell: record says category = natural; Great Barrier Reef: record says category = natural",
+        "evidence": [
+          {
+            "source": "https://www.wikidata.org/wiki/Q852433",
+            "quote": "East Rennell: category = natural"
+          },
+          {
+            "source": "https://www.wikidata.org/wiki/Q7343",
+            "quote": "Great Barrier Reef: category = natural"
+          }
+        ]
+      },
+      {
+        "claim": {
+          "text": "criterion",
+          "kind": "criterion",
+          "place_ids": [
+            "whs-854",
+            "whs-154"
+          ],
+          "value": "(ix)"
+        },
+        "verdict": "supported",
+        "reason": "East Rennell: record says criteria = (ix); Great Barrier Reef: record says criteria = (ix) (vii) (viii) (x)",
+        "evidence": [
+          {
+            "source": "https://www.wikidata.org/wiki/Q852433",
+            "quote": "East Rennell: criteria = (ix)"
+          },
+          {
+            "source": "https://www.wikidata.org/wiki/Q7343",
+            "quote": "Great Barrier Reef: criteria = (ix) (vii) (viii) (x)"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "source_id": "whs-854",
+    "target_id": "whs-486",
+    "theme": "Tropical rainforest ecosystems and indigenous land use",
+    "summary": "East Rennell and the Wet Tropics of Queensland share tropical rainforest biomes and are linked through the traditional land use and ecological knowledge of Aboriginal and Melanesian peoples across the South Pacific.",
+    "claims": [
+      {
+        "text": "shared tropical rainforest biome",
+        "kind": "relation",
+        "place_ids": [
+          "whs-854",
+          "whs-486"
+        ],
+        "value": "Both are located in tropical rainforest zones with similar climate and biodiversity, shaped by traditional ecological knowledge of Pacific islander groups."
+      },
+      {
+        "text": "distance_km",
+        "kind": "distance_km",
+        "place_ids": [
+          "whs-854",
+          "whs-486"
+        ],
+        "value": "3200"
+      },
+      {
+        "text": "category",
+        "kind": "category",
+        "place_ids": [
+          "whs-854",
+          "whs-486"
+        ],
+        "value": "natural"
+      },
+      {
+        "text": "criterion",
+        "kind": "criterion",
+        "place_ids": [
+          "whs-854",
+          "whs-486"
+        ],
+        "value": "(ix)"
+      }
+    ],
+    "verdict": "contradicted",
+    "results": [
+      {
+        "claim": {
+          "text": "shared tropical rainforest biome",
+          "kind": "relation",
+          "place_ids": [
+            "whs-854",
+            "whs-486"
+          ],
+          "value": "Both are located in tropical rainforest zones with similar climate and biodiversity, shaped by traditional ecological knowledge of Pacific islander groups."
+        },
+        "verdict": "unsupported",
+        "reason": "The provided evidence does not mention or support the claim of a 'shared tropical rainforest biome' between any specific locations. While both East Rennell and the Wet Tropics of Queensland are described as having tropical rainforests with high endemism, there is no information indicating that these biomes are shared or interconnected in a way that constitutes a shared tropical rainforest biome.",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "distance_km",
+          "kind": "distance_km",
+          "place_ids": [
+            "whs-854",
+            "whs-486"
+          ],
+          "value": "3200"
+        },
+        "verdict": "contradicted",
+        "reason": "computed distance 1680 km",
+        "evidence": [
+          {
+            "source": "whs-854",
+            "quote": "East Rennell (-11.68333, 160.33333)"
+          },
+          {
+            "source": "whs-486",
+            "quote": "Wet Tropics of Queensland (-17.2, 145.8)"
+          }
+        ]
+      },
+      {
+        "claim": {
+          "text": "category",
+          "kind": "category",
+          "place_ids": [
+            "whs-854",
+            "whs-486"
+          ],
+          "value": "natural"
+        },
+        "verdict": "supported",
+        "reason": "East Rennell: record says category = natural; Wet Tropics of Queensland: record says category = natural",
+        "evidence": [
+          {
+            "source": "https://www.wikidata.org/wiki/Q852433",
+            "quote": "East Rennell: category = natural"
+          },
+          {
+            "source": "https://www.wikidata.org/wiki/Q1135808",
+            "quote": "Wet Tropics of Queensland: category = natural"
+          }
+        ]
+      },
+      {
+        "claim": {
+          "text": "criterion",
+          "kind": "criterion",
+          "place_ids": [
+            "whs-854",
+            "whs-486"
+          ],
+          "value": "(ix)"
+        },
+        "verdict": "supported",
+        "reason": "East Rennell: record says criteria = (ix); Wet Tropics of Queensland: record says criteria = (ix) (vii) (viii) (x)",
+        "evidence": [
+          {
+            "source": "https://www.wikidata.org/wiki/Q852433",
+            "quote": "East Rennell: criteria = (ix)"
+          },
+          {
+            "source": "https://www.wikidata.org/wiki/Q1135808",
+            "quote": "Wet Tropics of Queensland: criteria = (ix) (vii) (viii) (x)"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "source_id": "whs-854",
+    "target_id": "whs-955",
+    "theme": "Indigenous Pacific islander traditions and maritime networks",
+    "summary": "East Rennell (Solomon Islands) and Lorentz National Park (Indonesia) are connected through the maritime networks of pre-colonial Pacific and Melanesian islander communities, who engaged in long-distance trade and cultural exchange.",
+    "claims": [
+      {
+        "text": "shared maritime trade networks",
+        "kind": "relation",
+        "place_ids": [
+          "whs-854",
+          "whs-955"
+        ],
+        "value": "Both are part of pre-colonial Pacific maritime exchange systems involving Melanesian and Papuan peoples, including the movement of goods, knowledge, and cultural practices."
+      },
+      {
+        "text": "distance_km",
+        "kind": "distance_km",
+        "place_ids": [
+          "whs-854",
+          "whs-955"
+        ],
+        "value": "4200"
+      },
+      {
+        "text": "category",
+        "kind": "category",
+        "place_ids": [
+          "whs-854",
+          "whs-955"
+        ],
+        "value": "natural"
+      },
+      {
+        "text": "criterion",
+        "kind": "criterion",
+        "place_ids": [
+          "whs-854",
+          "whs-955"
+        ],
+        "value": "(ix)"
+      }
+    ],
+    "verdict": "contradicted",
+    "results": [
+      {
+        "claim": {
+          "text": "shared maritime trade networks",
+          "kind": "relation",
+          "place_ids": [
+            "whs-854",
+            "whs-955"
+          ],
+          "value": "Both are part of pre-colonial Pacific maritime exchange systems involving Melanesian and Papuan peoples, including the movement of goods, knowledge, and cultural practices."
+        },
+        "verdict": "unsupported",
+        "reason": "The provided evidence does not mention or address shared maritime trade networks. The texts describe ecological features, human habitation, conservation efforts, and biodiversity in East Rennell and Lorentz National Park, but there is no information about maritime trade networks or their shared nature between these regions.",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "distance_km",
+          "kind": "distance_km",
+          "place_ids": [
+            "whs-854",
+            "whs-955"
+          ],
+          "value": "4200"
+        },
+        "verdict": "contradicted",
+        "reason": "computed distance 2592 km",
+        "evidence": [
+          {
+            "source": "whs-854",
+            "quote": "East Rennell (-11.68333, 160.33333)"
+          },
+          {
+            "source": "whs-955",
+            "quote": "Lorentz National Park (-4.75, 137.83333)"
+          }
+        ]
+      },
+      {
+        "claim": {
+          "text": "category",
+          "kind": "category",
+          "place_ids": [
+            "whs-854",
+            "whs-955"
+          ],
+          "value": "natural"
+        },
+        "verdict": "supported",
+        "reason": "East Rennell: record says category = natural; Lorentz National Park: record says category = natural",
+        "evidence": [
+          {
+            "source": "https://www.wikidata.org/wiki/Q852433",
+            "quote": "East Rennell: category = natural"
+          },
+          {
+            "source": "https://www.wikidata.org/wiki/Q4516",
+            "quote": "Lorentz National Park: category = natural"
+          }
+        ]
+      },
+      {
+        "claim": {
+          "text": "criterion",
+          "kind": "criterion",
+          "place_ids": [
+            "whs-854",
+            "whs-955"
+          ],
+          "value": "(ix)"
+        },
+        "verdict": "supported",
+        "reason": "East Rennell: record says criteria = (ix); Lorentz National Park: record says criteria = (ix) (viii) (x)",
+        "evidence": [
+          {
+            "source": "https://www.wikidata.org/wiki/Q852433",
+            "quote": "East Rennell: criteria = (ix)"
+          },
+          {
+            "source": "https://www.wikidata.org/wiki/Q4516",
+            "quote": "Lorentz National Park: criteria = (ix) (viii) (x)"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "source_id": "whs-854",
+    "target_id": "whs-1115",
+    "theme": "Indigenous Pacific marine resource management",
+    "summary": "East Rennell and the New Caledonia Barrier Reef share traditional marine resource management practices, including the use of marine biodiversity and inter-island ecological knowledge systems passed through Melanesian communities.",
+    "claims": [
+      {
+        "text": "shared marine resource management traditions",
+        "kind": "relation",
+        "place_ids": [
+          "whs-854",
+          "whs-1115"
+        ],
+        "value": "Both reflect traditional Pacific islander practices of marine stewardship, including sustainable fishing and reef conservation, passed through oral and ecological knowledge systems."
+      },
+      {
+        "text": "distance_km",
+        "kind": "distance_km",
+        "place_ids": [
+          "whs-854",
+          "whs-1115"
+        ],
+        "value": "2800"
+      },
+      {
+        "text": "category",
+        "kind": "category",
+        "place_ids": [
+          "whs-854",
+          "whs-1115"
+        ],
+        "value": "natural"
+      },
+      {
+        "text": "criterion",
+        "kind": "criterion",
+        "place_ids": [
+          "whs-854",
+          "whs-1115"
+        ],
+        "value": "(ix)"
+      }
+    ],
+    "verdict": "contradicted",
+    "results": [
+      {
+        "claim": {
+          "text": "shared marine resource management traditions",
+          "kind": "relation",
+          "place_ids": [
+            "whs-854",
+            "whs-1115"
+          ],
+          "value": "Both reflect traditional Pacific islander practices of marine stewardship, including sustainable fishing and reef conservation, passed through oral and ecological knowledge systems."
+        },
+        "verdict": "unsupported",
+        "reason": "The provided evidence does not mention or address 'shared marine resource management traditions' specifically. While the text references local management committees in New Caledonia working with communities to monitor marine health and notes traditional practices in East Rennell, there is no explicit mention of shared marine resource management traditions. Thus, the claim is not supported, contradicted, or clearly addressed by the evidence.",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "distance_km",
+          "kind": "distance_km",
+          "place_ids": [
+            "whs-854",
+            "whs-1115"
+          ],
+          "value": "2800"
+        },
+        "verdict": "contradicted",
+        "reason": "computed distance 1071 km",
+        "evidence": [
+          {
+            "source": "whs-854",
+            "quote": "East Rennell (-11.68333, 160.33333)"
+          },
+          {
+            "source": "whs-1115",
+            "quote": "New Caledonia Barrier Reef (-20.41194, 164.56639)"
+          }
+        ]
+      },
+      {
+        "claim": {
+          "text": "category",
+          "kind": "category",
+          "place_ids": [
+            "whs-854",
+            "whs-1115"
+          ],
+          "value": "natural"
+        },
+        "verdict": "supported",
+        "reason": "East Rennell: record says category = natural; New Caledonia Barrier Reef: record says category = natural",
+        "evidence": [
+          {
+            "source": "https://www.wikidata.org/wiki/Q852433",
+            "quote": "East Rennell: category = natural"
+          },
+          {
+            "source": "https://www.wikidata.org/wiki/Q1330981",
+            "quote": "New Caledonia Barrier Reef: category = natural"
+          }
+        ]
+      },
+      {
+        "claim": {
+          "text": "criterion",
+          "kind": "criterion",
+          "place_ids": [
+            "whs-854",
+            "whs-1115"
+          ],
+          "value": "(ix)"
+        },
+        "verdict": "supported",
+        "reason": "East Rennell: record says criteria = (ix); New Caledonia Barrier Reef: record says criteria = (ix) (vii) (x)",
+        "evidence": [
+          {
+            "source": "https://www.wikidata.org/wiki/Q852433",
+            "quote": "East Rennell: criteria = (ix)"
+          },
+          {
+            "source": "https://www.wikidata.org/wiki/Q1330981",
+            "quote": "New Caledonia Barrier Reef: criteria = (ix) (vii) (x)"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "source_id": "whs-854",
+    "target_id": "whs-368",
+    "theme": "Aboriginal and Melanesian land-based ecological knowledge",
+    "summary": "East Rennell and the Gondwana Rainforests of Australia share ecological and cultural knowledge systems developed by Aboriginal and Melanesian peoples in response to tropical forest environments.",
+    "claims": [
+      {
+        "text": "shared traditional ecological knowledge",
+        "kind": "relation",
+        "place_ids": [
+          "whs-854",
+          "whs-368"
+        ],
+        "value": "Both sites reflect traditional knowledge systems of Aboriginal and Melanesian peoples regarding forest ecosystems, plant use, and sustainable land management."
+      },
+      {
+        "text": "distance_km",
+        "kind": "distance_km",
+        "place_ids": [
+          "whs-854",
+          "whs-368"
+        ],
+        "value": "3800"
+      },
+      {
+        "text": "category",
+        "kind": "category",
+        "place_ids": [
+          "whs-854",
+          "whs-368"
+        ],
+        "value": "natural"
+      },
+      {
+        "text": "criterion",
+        "kind": "criterion",
+        "place_ids": [
+          "whs-854",
+          "whs-368"
+        ],
+        "value": "(ix)"
+      }
+    ],
+    "verdict": "contradicted",
+    "results": [
+      {
+        "claim": {
+          "text": "shared traditional ecological knowledge",
+          "kind": "relation",
+          "place_ids": [
+            "whs-854",
+            "whs-368"
+          ],
+          "value": "Both sites reflect traditional knowledge systems of Aboriginal and Melanesian peoples regarding forest ecosystems, plant use, and sustainable land management."
+        },
+        "verdict": "unsupported",
+        "reason": "The provided evidence does not mention or address 'shared traditional ecological knowledge' directly. While the text notes that Aboriginal Australians used the rainforests for ceremonial activities, food, shelter, and as refuge, and that traditional practices were recognized in the management of the site, there is no explicit reference to 'shared traditional ecological knowledge' as a concept or practice.",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "distance_km",
+          "kind": "distance_km",
+          "place_ids": [
+            "whs-854",
+            "whs-368"
+          ],
+          "value": "3800"
+        },
+        "verdict": "contradicted",
+        "reason": "computed distance 2281 km",
+        "evidence": [
+          {
+            "source": "whs-854",
+            "quote": "East Rennell (-11.68333, 160.33333)"
+          },
+          {
+            "source": "whs-368",
+            "quote": "Gondwana Rainforests of Australia (-29.6, 149.6)"
+          }
+        ]
+      },
+      {
+        "claim": {
+          "text": "category",
+          "kind": "category",
+          "place_ids": [
+            "whs-854",
+            "whs-368"
+          ],
+          "value": "natural"
+        },
+        "verdict": "supported",
+        "reason": "East Rennell: record says category = natural; Gondwana Rainforests of Australia: record says category = natural",
+        "evidence": [
+          {
+            "source": "https://www.wikidata.org/wiki/Q852433",
+            "quote": "East Rennell: category = natural"
+          },
+          {
+            "source": "https://www.wikidata.org/wiki/Q643063",
+            "quote": "Gondwana Rainforests of Australia: category = natural"
+          }
+        ]
+      },
+      {
+        "claim": {
+          "text": "criterion",
+          "kind": "criterion",
+          "place_ids": [
+            "whs-854",
+            "whs-368"
+          ],
+          "value": "(ix)"
+        },
+        "verdict": "supported",
+        "reason": "East Rennell: record says criteria = (ix); Gondwana Rainforests of Australia: record says criteria = (ix) (viii) (x)",
+        "evidence": [
+          {
+            "source": "https://www.wikidata.org/wiki/Q852433",
+            "quote": "East Rennell: criteria = (ix)"
+          },
+          {
+            "source": "https://www.wikidata.org/wiki/Q643063",
+            "quote": "Gondwana Rainforests of Australia: criteria = (ix) (viii) (x)"
+          }
+        ]
+      }
+    ]
+  }
+]

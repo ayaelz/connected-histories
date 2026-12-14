@@ -1,0 +1,445 @@
+[
+  {
+    "source_id": "whs-91",
+    "target_id": "whs-733",
+    "theme": "Renaissance cultural exchange",
+    "summary": "Rome and Ferrara were key centers of Renaissance humanism and artistic development, linked through shared patronage, architectural styles, and intellectual networks during the 15th and 16th centuries.",
+    "claims": [
+      {
+        "text": "Rome and Ferrara were both centers of Renaissance humanism and artistic patronage in the 15th and 16th centuries.",
+        "kind": "relation",
+        "place_ids": [
+          "whs-91",
+          "whs-733"
+        ],
+        "value": "shared Renaissance humanist and artistic patronage"
+      },
+      {
+        "text": "Both sites reflect the influence of the Renaissance humanism promoted by the Papal States and the Venetian Republic.",
+        "kind": "relation",
+        "place_ids": [
+          "whs-91",
+          "whs-733"
+        ],
+        "value": "shared Renaissance humanist ideals"
+      },
+      {
+        "text": "The political and cultural influence of the Papal States extended to Ferrara, which was a key city in the Papal-controlled region of Emilia-Romagna.",
+        "kind": "relation",
+        "place_ids": [
+          "whs-91",
+          "whs-733"
+        ],
+        "value": "Papal influence in Emilia-Romagna"
+      },
+      {
+        "text": "Both sites are linked through the spread of Renaissance architectural styles, including classical revival and symmetry.",
+        "kind": "relation",
+        "place_ids": [
+          "whs-91",
+          "whs-733"
+        ],
+        "value": "shared Renaissance architectural styles"
+      }
+    ],
+    "verdict": "unsupported",
+    "results": [
+      {
+        "claim": {
+          "text": "Rome and Ferrara were both centers of Renaissance humanism and artistic patronage in the 15th and 16th centuries.",
+          "kind": "relation",
+          "place_ids": [
+            "whs-91",
+            "whs-733"
+          ],
+          "value": "shared Renaissance humanist and artistic patronage"
+        },
+        "verdict": "supported",
+        "reason": "The evidence states that Ferrara grew into an international cultural centre during the late 15th and early 16th centuries, renowned for its architecture, music, literature, and visual arts, indicating its role as a center of Renaissance humanism and artistic patronage.",
+        "evidence": [
+          {
+            "source": "https://en.wikipedia.org/wiki/Ferrara",
+            "quote": "During this time, Ferrara grew into an international cultural centre, renowned for its architecture, music, literature and visual arts."
+          }
+        ]
+      },
+      {
+        "claim": {
+          "text": "Both sites reflect the influence of the Renaissance humanism promoted by the Papal States and the Venetian Republic.",
+          "kind": "relation",
+          "place_ids": [
+            "whs-91",
+            "whs-733"
+          ],
+          "value": "shared Renaissance humanist ideals"
+        },
+        "verdict": "unsupported",
+        "reason": "The provided evidence does not mention either the Venetian Republic or the influence of Renaissance humanism promoted by the Papal States and the Venetian Republic on both sites (Rome and Ferrara) in a way that directly supports the claim. While the text notes that Ferrara was a cultural center during the Renaissance and that the Papal States were involved in its governance, and that Renaissance humanism was present in Ferrara through patronage, there is no explicit or direct statement linking both sites to the influence of Renaissance humanism promoted by both the Papal States and the Venetian Republic. Thus, the claim is not supported by the evidence provided.",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "The political and cultural influence of the Papal States extended to Ferrara, which was a key city in the Papal-controlled region of Emilia-Romagna.",
+          "kind": "relation",
+          "place_ids": [
+            "whs-91",
+            "whs-733"
+          ],
+          "value": "Papal influence in Emilia-Romagna"
+        },
+        "verdict": "supported",
+        "reason": "The evidence explicitly states that Ferrara remained a part of the Papal States for almost 300 years, confirming its inclusion within the Papal-controlled region of Emilia-Romagna.",
+        "evidence": [
+          {
+            "source": "https://en.wikipedia.org/wiki/Ferrara",
+            "quote": "Ferrara, a university city second only to Bologna, remained a part of the Papal States for almost 300 years, an era marked by a steady decline; in 1792 the population of the town was only 27,000, less than in the 17th century."
+          }
+        ]
+      },
+      {
+        "claim": {
+          "text": "Both sites are linked through the spread of Renaissance architectural styles, including classical revival and symmetry.",
+          "kind": "relation",
+          "place_ids": [
+            "whs-91",
+            "whs-733"
+          ],
+          "value": "shared Renaissance architectural styles"
+        },
+        "verdict": "unsupported",
+        "reason": "The provided evidence does not mention a connection between Rome and Ferrara through the spread of Renaissance architectural styles, including classical revival and symmetry. While both cities are noted for Renaissance architecture and cultural significance (e.g., Ferrara's Renaissance urban planning and Rome's Baroque and Renaissance landmarks), there is no explicit statement or evidence linking the two sites through the spread of such architectural styles.",
+        "evidence": []
+      }
+    ]
+  },
+  {
+    "source_id": "whs-91",
+    "target_id": "whs-1650",
+    "theme": "Roman and Bolognese civic traditions",
+    "summary": "Rome and Bologna shared a legacy of Roman civic architecture and republican traditions, with Bologna's porticoes reflecting Roman influence in civic design and urban planning.",
+    "claims": [
+      {
+        "text": "Bologna's porticoes reflect Roman civic design principles, including the use of colonnaded walkways for public life and social interaction.",
+        "kind": "relation",
+        "place_ids": [
+          "whs-91",
+          "whs-1650"
+        ],
+        "value": "Roman civic architectural influence"
+      },
+      {
+        "text": "Both cities were centers of Roman Republican traditions and civic governance in early medieval Italy.",
+        "kind": "relation",
+        "place_ids": [
+          "whs-91",
+          "whs-1650"
+        ],
+        "value": "shared Roman Republican civic traditions"
+      },
+      {
+        "text": "The Roman Empire's administrative and urban planning legacy influenced both cities' development.",
+        "kind": "relation",
+        "place_ids": [
+          "whs-91",
+          "whs-1650"
+        ],
+        "value": "Roman urban planning legacy"
+      }
+    ],
+    "verdict": "unsupported",
+    "results": [
+      {
+        "claim": {
+          "text": "Bologna's porticoes reflect Roman civic design principles, including the use of colonnaded walkways for public life and social interaction.",
+          "kind": "relation",
+          "place_ids": [
+            "whs-91",
+            "whs-1650"
+          ],
+          "value": "Roman civic architectural influence"
+        },
+        "verdict": "unsupported",
+        "reason": "The evidence does not mention Roman civic design principles, colonnaded walkways, or public life and social interaction in relation to Bologna's porticoes. The text describes the porticoes' construction, historical development, and architectural similarities to other structures, but provides no link to Roman civic design principles.",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "Both cities were centers of Roman Republican traditions and civic governance in early medieval Italy.",
+          "kind": "relation",
+          "place_ids": [
+            "whs-91",
+            "whs-1650"
+          ],
+          "value": "shared Roman Republican civic traditions"
+        },
+        "verdict": "uncertain",
+        "reason": "judge said contradicted but its quote is not in the cited source",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "The Roman Empire's administrative and urban planning legacy influenced both cities' development.",
+          "kind": "relation",
+          "place_ids": [
+            "whs-91",
+            "whs-1650"
+          ],
+          "value": "Roman urban planning legacy"
+        },
+        "verdict": "unsupported",
+        "reason": "The provided evidence does not mention the Roman Empire's administrative or urban planning legacy influencing the development of either Rome or Bologna's cities. While the text discusses the historic and architectural features of Rome and Bologna, including their UNESCO status and specific urban elements like porticoes and public squares, there is no explicit claim or evidence linking the Roman Empire's administrative or urban planning legacy to the development of these cities' modern forms.",
+        "evidence": []
+      }
+    ]
+  },
+  {
+    "source_id": "whs-91",
+    "target_id": "whs-825",
+    "theme": "Early Christian and Roman religious heritage",
+    "summary": "Rome and Aquileia were key early Christian centers, with Aquileia hosting one of the earliest Christian basilicas and a significant ecclesiastical presence during the Roman Empire.",
+    "claims": [
+      {
+        "text": "Aquileia and Rome were both centers of early Christian ecclesiastical activity during the 4th and 5th centuries.",
+        "kind": "relation",
+        "place_ids": [
+          "whs-91",
+          "whs-825"
+        ],
+        "value": "shared early Christian ecclesiastical activity"
+      },
+      {
+        "text": "Both sites reflect Roman imperial religious policies, including the institutionalization of Christianity under the Roman Empire.",
+        "kind": "relation",
+        "place_ids": [
+          "whs-91",
+          "whs-825"
+        ],
+        "value": "Roman imperial religious policies"
+      },
+      {
+        "text": "The Patriarchal Basilica of Aquileia was established as a key ecclesiastical center under the Roman Empire's Christianization efforts.",
+        "kind": "relation",
+        "place_ids": [
+          "whs-91",
+          "whs-825"
+        ],
+        "value": "shared ecclesiastical authority under Roman Empire"
+      }
+    ],
+    "verdict": "contradicted",
+    "results": [
+      {
+        "claim": {
+          "text": "Aquileia and Rome were both centers of early Christian ecclesiastical activity during the 4th and 5th centuries.",
+          "kind": "relation",
+          "place_ids": [
+            "whs-91",
+            "whs-825"
+          ],
+          "value": "shared early Christian ecclesiastical activity"
+        },
+        "verdict": "uncertain",
+        "reason": "judge said supported but its quote is not in the cited source",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "Both sites reflect Roman imperial religious policies, including the institutionalization of Christianity under the Roman Empire.",
+          "kind": "relation",
+          "place_ids": [
+            "whs-91",
+            "whs-825"
+          ],
+          "value": "Roman imperial religious policies"
+        },
+        "verdict": "contradicted",
+        "reason": "The claim states that both sites reflect Roman imperial religious policies, including the institutionalization of Christianity under the Roman Empire. However, the evidence shows that Aquileia was a metropolitan center for early Christianity, which implies a role in the early spread of Christianity, not necessarily the institutionalization of Christianity under Roman imperial policy. Moreover, the evidence does not mention any connection between the historic district of Rome and the institutionalization of Christianity under the Roman Empire, nor does it support the idea that both sites reflect such policies. Thus, the claim is not supported by the provided evidence and is contradicted by the lack of explicit support for institutionalization at either site.",
+        "evidence": [
+          {
+            "source": "https://en.wikipedia.org/wiki/Aquileia",
+            "quote": "Aquileia became the capital of the Augustan X region and a metropolitan center for early Christianity."
+          }
+        ]
+      },
+      {
+        "claim": {
+          "text": "The Patriarchal Basilica of Aquileia was established as a key ecclesiastical center under the Roman Empire's Christianization efforts.",
+          "kind": "relation",
+          "place_ids": [
+            "whs-91",
+            "whs-825"
+          ],
+          "value": "shared ecclesiastical authority under Roman Empire"
+        },
+        "verdict": "uncertain",
+        "reason": "judge said supported but its quote is not in the cited source",
+        "evidence": []
+      }
+    ]
+  },
+  {
+    "source_id": "whs-91",
+    "target_id": "whs-1318",
+    "theme": "Longobard and Roman political continuity",
+    "summary": "Rome and the Longobard power centers in Italy shared a period of political transition during the 6th to 8th centuries, when the Lombards established control over much of Italy after the fall of the Western Roman Empire.",
+    "claims": [
+      {
+        "text": "The Longobards established political control in Italy after the fall of the Western Roman Empire, with key centers in northern Italy.",
+        "kind": "relation",
+        "place_ids": [
+          "whs-91",
+          "whs-1318"
+        ],
+        "value": "post-Roman political transition"
+      },
+      {
+        "text": "Both Rome and the Longobard centers were influenced by Roman administrative and legal traditions during the early medieval period.",
+        "kind": "relation",
+        "place_ids": [
+          "whs-91",
+          "whs-1318"
+        ],
+        "value": "shared Roman legal and administrative traditions"
+      },
+      {
+        "text": "The Longobard period (6th–8th centuries) saw a blending of Roman and Germanic political systems in Italy.",
+        "kind": "relation",
+        "place_ids": [
+          "whs-91",
+          "whs-1318"
+        ],
+        "value": "blending of Roman and Germanic political systems"
+      }
+    ],
+    "verdict": "unsupported",
+    "results": [
+      {
+        "claim": {
+          "text": "The Longobards established political control in Italy after the fall of the Western Roman Empire, with key centers in northern Italy.",
+          "kind": "relation",
+          "place_ids": [
+            "whs-91",
+            "whs-1318"
+          ],
+          "value": "post-Roman political transition"
+        },
+        "verdict": "supported",
+        "reason": "The passage confirms that the Longobards established a Lombard Kingdom in Italy during the 6th to 8th centuries, with key centers including monasteries, church buildings, and fortresses, and that these sites reflect their political and cultural influence. This directly supports the claim that the Longobards established political control in Italy after the fall of the Western Roman Empire, with key centers in northern Italy.",
+        "evidence": [
+          {
+            "source": "https://en.wikipedia.org/wiki/Longobards_in_Italy:_Places_of_Power_(568%E2%80%93774_A.D.)",
+            "quote": "The groups comprise monasteries, church buildings, and fortresses and became UNESCO World Heritage Sites in June 2011 as they testify \"to the Lombards' major role in the spiritual and cultural development of Medieval European Christianity\"."
+          }
+        ]
+      },
+      {
+        "claim": {
+          "text": "Both Rome and the Longobard centers were influenced by Roman administrative and legal traditions during the early medieval period.",
+          "kind": "relation",
+          "place_ids": [
+            "whs-91",
+            "whs-1318"
+          ],
+          "value": "shared Roman legal and administrative traditions"
+        },
+        "verdict": "unsupported",
+        "reason": "The provided evidence does not contain any direct information about whether the Longobard centers were influenced by Roman administrative and legal traditions during the early medieval period. While the text mentions Roman architectural and religious elements coexisting with Longobard structures (e.g., in Brescia, Spoleto, and Castelseprio), and references continuity in religious and artistic styles, there is no mention of administrative or legal traditions. Therefore, the claim cannot be supported or contradicted based on the evidence.",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "The Longobard period (6th–8th centuries) saw a blending of Roman and Germanic political systems in Italy.",
+          "kind": "relation",
+          "place_ids": [
+            "whs-91",
+            "whs-1318"
+          ],
+          "value": "blending of Roman and Germanic political systems"
+        },
+        "verdict": "unsupported",
+        "reason": "The provided evidence discusses the architectural and religious achievements of the Longobards in Italy, including monasteries, churches, and fortresses, and highlights their cultural and spiritual contributions. However, it does not provide any direct information about the blending of Roman and Germanic political systems during the Longobard period (6th–8th centuries). Therefore, the claim cannot be supported or contradicted based on the evidence.",
+        "evidence": []
+      }
+    ]
+  },
+  {
+    "source_id": "whs-91",
+    "target_id": "whs-394",
+    "theme": "Venetian and Roman maritime and commercial networks",
+    "summary": "Rome and Venice were linked through shared Mediterranean trade networks and the spread of Renaissance commercial and maritime practices.",
+    "claims": [
+      {
+        "text": "Venice and Rome were connected through Mediterranean trade routes and the movement of goods, ideas, and people during the 15th century.",
+        "kind": "relation",
+        "place_ids": [
+          "whs-91",
+          "whs-394"
+        ],
+        "value": "shared Mediterranean trade networks"
+      },
+      {
+        "text": "Both cities were centers of Renaissance commercial and maritime activity, with Venice as a hub and Rome as a political and cultural center.",
+        "kind": "relation",
+        "place_ids": [
+          "whs-91",
+          "whs-394"
+        ],
+        "value": "shared Renaissance commercial and maritime activity"
+      },
+      {
+        "text": "Venice and Rome shared a network of diplomatic and economic relations during the 15th and 16th centuries.",
+        "kind": "relation",
+        "place_ids": [
+          "whs-91",
+          "whs-394"
+        ],
+        "value": "shared diplomatic and economic relations"
+      }
+    ],
+    "verdict": "unsupported",
+    "results": [
+      {
+        "claim": {
+          "text": "Venice and Rome were connected through Mediterranean trade routes and the movement of goods, ideas, and people during the 15th century.",
+          "kind": "relation",
+          "place_ids": [
+            "whs-91",
+            "whs-394"
+          ],
+          "value": "shared Mediterranean trade networks"
+        },
+        "verdict": "uncertain",
+        "reason": "judge said supported but its quote is not in the cited source",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "Both cities were centers of Renaissance commercial and maritime activity, with Venice as a hub and Rome as a political and cultural center.",
+          "kind": "relation",
+          "place_ids": [
+            "whs-91",
+            "whs-394"
+          ],
+          "value": "shared Renaissance commercial and maritime activity"
+        },
+        "verdict": "uncertain",
+        "reason": "judge said supported but its quote is not in the cited source",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "Venice and Rome shared a network of diplomatic and economic relations during the 15th and 16th centuries.",
+          "kind": "relation",
+          "place_ids": [
+            "whs-91",
+            "whs-394"
+          ],
+          "value": "shared diplomatic and economic relations"
+        },
+        "verdict": "unsupported",
+        "reason": "The provided evidence does not contain any information about diplomatic or economic relations between Venice and Rome during the 15th and 16th centuries. While both cities are described in terms of their historical roles, economic power, and cultural significance, there is no explicit mention of a shared network of diplomatic and economic relations during the specified time period.",
+        "evidence": []
+      }
+    ]
+  }
+]

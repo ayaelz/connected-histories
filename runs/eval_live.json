@@ -1,0 +1,962 @@
+{
+  "summary": {
+    "relation": {
+      "reviewed": {
+        "cases": 15,
+        "exact_match": 0.6,
+        "false_pass_rate": 0.0,
+        "false_alarm_rate": 0.333,
+        "confusion": {
+          "supported->supported": 6,
+          "contradicted->contradicted": 2,
+          "supported->uncertain": 3,
+          "contradicted->uncertain": 2,
+          "unsupported->unsupported": 1,
+          "unsupported->uncertain": 1
+        }
+      },
+      "all_including_unreviewed": {
+        "cases": 15,
+        "exact_match": 0.6,
+        "false_pass_rate": 0.0,
+        "false_alarm_rate": 0.333,
+        "confusion": {
+          "supported->supported": 6,
+          "contradicted->contradicted": 2,
+          "supported->uncertain": 3,
+          "contradicted->uncertain": 2,
+          "unsupported->unsupported": 1,
+          "unsupported->uncertain": 1
+        }
+      }
+    },
+    "story": {
+      "reviewed": {
+        "cases": 18,
+        "exact_match": 1.0,
+        "false_pass_rate": 0.0,
+        "false_alarm_rate": 0.0,
+        "confusion": {
+          "supported->supported": 8,
+          "contradicted->contradicted": 5,
+          "uncertain->uncertain": 5
+        }
+      },
+      "all_including_unreviewed": {
+        "cases": 18,
+        "exact_match": 1.0,
+        "false_pass_rate": 0.0,
+        "false_alarm_rate": 0.0,
+        "confusion": {
+          "supported->supported": 8,
+          "contradicted->contradicted": 5,
+          "uncertain->uncertain": 5
+        }
+      }
+    },
+    "structured": {
+      "reviewed": {
+        "cases": 76,
+        "exact_match": 1.0,
+        "false_pass_rate": 0.0,
+        "false_alarm_rate": 0.0,
+        "confusion": {
+          "supported->supported": 36,
+          "contradicted->contradicted": 36,
+          "unsupported->unsupported": 4
+        }
+      },
+      "all_including_unreviewed": {
+        "cases": 76,
+        "exact_match": 1.0,
+        "false_pass_rate": 0.0,
+        "false_alarm_rate": 0.0,
+        "confusion": {
+          "supported->supported": 36,
+          "contradicted->contradicted": 36,
+          "unsupported->unsupported": 4
+        }
+      }
+    }
+  },
+  "rows": [
+    {
+      "id": "s001",
+      "set": "structured",
+      "reviewed": true,
+      "expected": "supported",
+      "got": "supported",
+      "reason": "record says inscribed_year = 1985"
+    },
+    {
+      "id": "s002",
+      "set": "structured",
+      "reviewed": true,
+      "expected": "contradicted",
+      "got": "contradicted",
+      "reason": "record says inscribed_year = 1985"
+    },
+    {
+      "id": "s003",
+      "set": "structured",
+      "reviewed": true,
+      "expected": "supported",
+      "got": "supported",
+      "reason": "record says inscribed_year = 2015"
+    },
+    {
+      "id": "s004",
+      "set": "structured",
+      "reviewed": true,
+      "expected": "contradicted",
+      "got": "contradicted",
+      "reason": "record says inscribed_year = 2015"
+    },
+    {
+      "id": "s005",
+      "set": "structured",
+      "reviewed": true,
+      "expected": "supported",
+      "got": "supported",
+      "reason": "record says inscribed_year = 1994"
+    },
+    {
+      "id": "s006",
+      "set": "structured",
+      "reviewed": true,
+      "expected": "contradicted",
+      "got": "contradicted",
+      "reason": "record says inscribed_year = 1994"
+    },
+    {
+      "id": "s007",
+      "set": "structured",
+      "reviewed": true,
+      "expected": "supported",
+      "got": "supported",
+      "reason": "record says inscribed_year = 2011"
+    },
+    {
+      "id": "s008",
+      "set": "structured",
+      "reviewed": true,
+      "expected": "contradicted",
+      "got": "contradicted",
+      "reason": "record says inscribed_year = 2011"
+    },
+    {
+      "id": "s009",
+      "set": "structured",
+      "reviewed": true,
+      "expected": "supported",
+      "got": "supported",
+      "reason": "record says inscribed_year = 1980"
+    },
+    {
+      "id": "s010",
+      "set": "structured",
+      "reviewed": true,
+      "expected": "contradicted",
+      "got": "contradicted",
+      "reason": "record says inscribed_year = 1980"
+    },
+    {
+      "id": "s011",
+      "set": "structured",
+      "reviewed": true,
+      "expected": "supported",
+      "got": "supported",
+      "reason": "record says inscribed_year = 2003"
+    },
+    {
+      "id": "s012",
+      "set": "structured",
+      "reviewed": true,
+      "expected": "contradicted",
+      "got": "contradicted",
+      "reason": "record says inscribed_year = 2003"
+    },
+    {
+      "id": "s013",
+      "set": "structured",
+      "reviewed": true,
+      "expected": "supported",
+      "got": "supported",
+      "reason": "record says inscribed_year = 1980"
+    },
+    {
+      "id": "s014",
+      "set": "structured",
+      "reviewed": true,
+      "expected": "contradicted",
+      "got": "contradicted",
+      "reason": "record says inscribed_year = 1980"
+    },
+    {
+      "id": "s015",
+      "set": "structured",
+      "reviewed": true,
+      "expected": "supported",
+      "got": "supported",
+      "reason": "record says inscribed_year = 1987"
+    },
+    {
+      "id": "s016",
+      "set": "structured",
+      "reviewed": true,
+      "expected": "contradicted",
+      "got": "contradicted",
+      "reason": "record says inscribed_year = 1987"
+    },
+    {
+      "id": "s017",
+      "set": "structured",
+      "reviewed": true,
+      "expected": "supported",
+      "got": "supported",
+      "reason": "record says countries = Honduras"
+    },
+    {
+      "id": "s018",
+      "set": "structured",
+      "reviewed": true,
+      "expected": "contradicted",
+      "got": "contradicted",
+      "reason": "record says countries = Honduras"
+    },
+    {
+      "id": "s019",
+      "set": "structured",
+      "reviewed": true,
+      "expected": "supported",
+      "got": "supported",
+      "reason": "record says countries = Spain"
+    },
+    {
+      "id": "s020",
+      "set": "structured",
+      "reviewed": true,
+      "expected": "contradicted",
+      "got": "contradicted",
+      "reason": "record says countries = Spain"
+    },
+    {
+      "id": "s021",
+      "set": "structured",
+      "reviewed": true,
+      "expected": "supported",
+      "got": "supported",
+      "reason": "record says countries = Nicaragua"
+    },
+    {
+      "id": "s022",
+      "set": "structured",
+      "reviewed": true,
+      "expected": "contradicted",
+      "got": "contradicted",
+      "reason": "record says countries = Nicaragua"
+    },
+    {
+      "id": "s023",
+      "set": "structured",
+      "reviewed": true,
+      "expected": "supported",
+      "got": "supported",
+      "reason": "record says countries = Japan"
+    },
+    {
+      "id": "s024",
+      "set": "structured",
+      "reviewed": true,
+      "expected": "contradicted",
+      "got": "contradicted",
+      "reason": "record says countries = Japan"
+    },
+    {
+      "id": "s025",
+      "set": "structured",
+      "reviewed": true,
+      "expected": "supported",
+      "got": "supported",
+      "reason": "record says countries = Sweden"
+    },
+    {
+      "id": "s026",
+      "set": "structured",
+      "reviewed": true,
+      "expected": "contradicted",
+      "got": "contradicted",
+      "reason": "record says countries = Sweden"
+    },
+    {
+      "id": "s027",
+      "set": "structured",
+      "reviewed": true,
+      "expected": "supported",
+      "got": "supported",
+      "reason": "record says countries = People's Republic of China"
+    },
+    {
+      "id": "s028",
+      "set": "structured",
+      "reviewed": true,
+      "expected": "contradicted",
+      "got": "contradicted",
+      "reason": "record says countries = People's Republic of China"
+    },
+    {
+      "id": "s029",
+      "set": "structured",
+      "reviewed": true,
+      "expected": "supported",
+      "got": "supported",
+      "reason": "record says criteria = (i) (ii) (iv) (vi)"
+    },
+    {
+      "id": "s030",
+      "set": "structured",
+      "reviewed": true,
+      "expected": "contradicted",
+      "got": "contradicted",
+      "reason": "record says criteria = (i) (ii) (iv) (vi)"
+    },
+    {
+      "id": "s031",
+      "set": "structured",
+      "reviewed": true,
+      "expected": "supported",
+      "got": "supported",
+      "reason": "record says criteria = (iii) (v)"
+    },
+    {
+      "id": "s032",
+      "set": "structured",
+      "reviewed": true,
+      "expected": "contradicted",
+      "got": "contradicted",
+      "reason": "record says criteria = (iii) (v)"
+    },
+    {
+      "id": "s033",
+      "set": "structured",
+      "reviewed": true,
+      "expected": "supported",
+      "got": "supported",
+      "reason": "record says criteria = (ii) (iii) (vi)"
+    },
+    {
+      "id": "s034",
+      "set": "structured",
+      "reviewed": true,
+      "expected": "contradicted",
+      "got": "contradicted",
+      "reason": "record says criteria = (ii) (iii) (vi)"
+    },
+    {
+      "id": "s035",
+      "set": "structured",
+      "reviewed": true,
+      "expected": "supported",
+      "got": "supported",
+      "reason": "record says criteria = (v)"
+    },
+    {
+      "id": "s036",
+      "set": "structured",
+      "reviewed": true,
+      "expected": "contradicted",
+      "got": "contradicted",
+      "reason": "record says criteria = (v)"
+    },
+    {
+      "id": "s037",
+      "set": "structured",
+      "reviewed": true,
+      "expected": "supported",
+      "got": "supported",
+      "reason": "record says criteria = (ii) (v)"
+    },
+    {
+      "id": "s038",
+      "set": "structured",
+      "reviewed": true,
+      "expected": "contradicted",
+      "got": "contradicted",
+      "reason": "record says criteria = (ii) (v)"
+    },
+    {
+      "id": "s039",
+      "set": "structured",
+      "reviewed": true,
+      "expected": "supported",
+      "got": "supported",
+      "reason": "record says criteria = (iii) (iv)"
+    },
+    {
+      "id": "s040",
+      "set": "structured",
+      "reviewed": true,
+      "expected": "contradicted",
+      "got": "contradicted",
+      "reason": "record says criteria = (iii) (iv)"
+    },
+    {
+      "id": "s041",
+      "set": "structured",
+      "reviewed": true,
+      "expected": "supported",
+      "got": "supported",
+      "reason": "within 25 years of the record"
+    },
+    {
+      "id": "s042",
+      "set": "structured",
+      "reviewed": true,
+      "expected": "contradicted",
+      "got": "contradicted",
+      "reason": "400 years from the record"
+    },
+    {
+      "id": "s043",
+      "set": "structured",
+      "reviewed": true,
+      "expected": "supported",
+      "got": "supported",
+      "reason": "within 25 years of the record"
+    },
+    {
+      "id": "s044",
+      "set": "structured",
+      "reviewed": true,
+      "expected": "contradicted",
+      "got": "contradicted",
+      "reason": "400 years from the record"
+    },
+    {
+      "id": "s045",
+      "set": "structured",
+      "reviewed": true,
+      "expected": "supported",
+      "got": "supported",
+      "reason": "within 25 years of the record"
+    },
+    {
+      "id": "s046",
+      "set": "structured",
+      "reviewed": true,
+      "expected": "contradicted",
+      "got": "contradicted",
+      "reason": "400 years from the record"
+    },
+    {
+      "id": "s047",
+      "set": "structured",
+      "reviewed": true,
+      "expected": "supported",
+      "got": "supported",
+      "reason": "within 25 years of the record"
+    },
+    {
+      "id": "s048",
+      "set": "structured",
+      "reviewed": true,
+      "expected": "contradicted",
+      "got": "contradicted",
+      "reason": "400 years from the record"
+    },
+    {
+      "id": "s049",
+      "set": "structured",
+      "reviewed": true,
+      "expected": "supported",
+      "got": "supported",
+      "reason": "within 25 years of the record"
+    },
+    {
+      "id": "s050",
+      "set": "structured",
+      "reviewed": true,
+      "expected": "contradicted",
+      "got": "contradicted",
+      "reason": "400 years from the record"
+    },
+    {
+      "id": "s051",
+      "set": "structured",
+      "reviewed": true,
+      "expected": "supported",
+      "got": "supported",
+      "reason": "within 25 years of the record"
+    },
+    {
+      "id": "s052",
+      "set": "structured",
+      "reviewed": true,
+      "expected": "contradicted",
+      "got": "contradicted",
+      "reason": "400 years from the record"
+    },
+    {
+      "id": "s053",
+      "set": "structured",
+      "reviewed": true,
+      "expected": "unsupported",
+      "got": "unsupported",
+      "reason": "no start year on record for Kuk Swamp"
+    },
+    {
+      "id": "s054",
+      "set": "structured",
+      "reviewed": true,
+      "expected": "unsupported",
+      "got": "unsupported",
+      "reason": "no start year on record for Fray Bentos Industrial Landscape"
+    },
+    {
+      "id": "s055",
+      "set": "structured",
+      "reviewed": true,
+      "expected": "unsupported",
+      "got": "unsupported",
+      "reason": "no start year on record for Great Living Chola Temples"
+    },
+    {
+      "id": "s056",
+      "set": "structured",
+      "reviewed": true,
+      "expected": "supported",
+      "got": "supported",
+      "reason": "computed distance 16081 km"
+    },
+    {
+      "id": "s057",
+      "set": "structured",
+      "reviewed": true,
+      "expected": "contradicted",
+      "got": "contradicted",
+      "reason": "computed distance 16081 km"
+    },
+    {
+      "id": "s058",
+      "set": "structured",
+      "reviewed": true,
+      "expected": "supported",
+      "got": "supported",
+      "reason": "computed distance 1850 km"
+    },
+    {
+      "id": "s059",
+      "set": "structured",
+      "reviewed": true,
+      "expected": "contradicted",
+      "got": "contradicted",
+      "reason": "computed distance 1850 km"
+    },
+    {
+      "id": "s060",
+      "set": "structured",
+      "reviewed": true,
+      "expected": "supported",
+      "got": "supported",
+      "reason": "computed distance 12563 km"
+    },
+    {
+      "id": "s061",
+      "set": "structured",
+      "reviewed": true,
+      "expected": "contradicted",
+      "got": "contradicted",
+      "reason": "computed distance 12563 km"
+    },
+    {
+      "id": "s062",
+      "set": "structured",
+      "reviewed": true,
+      "expected": "supported",
+      "got": "supported",
+      "reason": "computed distance 8438 km"
+    },
+    {
+      "id": "s063",
+      "set": "structured",
+      "reviewed": true,
+      "expected": "contradicted",
+      "got": "contradicted",
+      "reason": "computed distance 8438 km"
+    },
+    {
+      "id": "s064",
+      "set": "structured",
+      "reviewed": true,
+      "expected": "supported",
+      "got": "supported",
+      "reason": "border snapshot 1920 places it in Mesopotamia (GB)"
+    },
+    {
+      "id": "s065",
+      "set": "structured",
+      "reviewed": true,
+      "expected": "contradicted",
+      "got": "contradicted",
+      "reason": "border snapshot 1920 places it in Mesopotamia (GB), and Greece is elsewhere on that map"
+    },
+    {
+      "id": "s066",
+      "set": "structured",
+      "reviewed": true,
+      "expected": "supported",
+      "got": "supported",
+      "reason": "border snapshot 1920 places it in Austria"
+    },
+    {
+      "id": "s067",
+      "set": "structured",
+      "reviewed": true,
+      "expected": "contradicted",
+      "got": "contradicted",
+      "reason": "border snapshot 1920 places it in Austria, and Georgia is elsewhere on that map"
+    },
+    {
+      "id": "s068",
+      "set": "structured",
+      "reviewed": true,
+      "expected": "supported",
+      "got": "supported",
+      "reason": "border snapshot 1878 places it in France"
+    },
+    {
+      "id": "s069",
+      "set": "structured",
+      "reviewed": true,
+      "expected": "contradicted",
+      "got": "contradicted",
+      "reason": "border snapshot 1878 places it in France, and Kong Empire is elsewhere on that map"
+    },
+    {
+      "id": "s070",
+      "set": "structured",
+      "reviewed": true,
+      "expected": "supported",
+      "got": "supported",
+      "reason": "border snapshot 1920 places it in Libya (IT)"
+    },
+    {
+      "id": "s071",
+      "set": "structured",
+      "reviewed": true,
+      "expected": "contradicted",
+      "got": "contradicted",
+      "reason": "border snapshot 1920 places it in Libya (IT), and Union of South Africa is elsewhere on that map"
+    },
+    {
+      "id": "s072",
+      "set": "structured",
+      "reviewed": true,
+      "expected": "supported",
+      "got": "supported",
+      "reason": "border snapshot 1920 places it in Chinese Warlords"
+    },
+    {
+      "id": "s073",
+      "set": "structured",
+      "reviewed": true,
+      "expected": "contradicted",
+      "got": "contradicted",
+      "reason": "border snapshot 1920 places it in Chinese Warlords, and Eritrea is elsewhere on that map"
+    },
+    {
+      "id": "s074",
+      "set": "structured",
+      "reviewed": true,
+      "expected": "supported",
+      "got": "supported",
+      "reason": "border snapshot 1914 places it in Russian Empire"
+    },
+    {
+      "id": "s075",
+      "set": "structured",
+      "reviewed": true,
+      "expected": "contradicted",
+      "got": "contradicted",
+      "reason": "border snapshot 1914 places it in Russian Empire, and Puerto Rico is elsewhere on that map"
+    },
+    {
+      "id": "s076",
+      "set": "structured",
+      "reviewed": true,
+      "expected": "unsupported",
+      "got": "unsupported",
+      "reason": "unknown place id(s): whs-999999"
+    },
+    {
+      "id": "t01",
+      "set": "story",
+      "reviewed": true,
+      "expected": "supported",
+      "got": "supported",
+      "reason": "the largest state on the 1279 map is Great Khanate"
+    },
+    {
+      "id": "t02",
+      "set": "story",
+      "reviewed": true,
+      "expected": "contradicted",
+      "got": "contradicted",
+      "reason": "the largest state on the 1279 map is Great Khanate"
+    },
+    {
+      "id": "t03",
+      "set": "story",
+      "reviewed": true,
+      "expected": "uncertain",
+      "got": "uncertain",
+      "reason": "no state named 'Yuan dynasty' on the 1279 map; the largest is Great Khanate"
+    },
+    {
+      "id": "t04",
+      "set": "story",
+      "reviewed": true,
+      "expected": "supported",
+      "got": "supported",
+      "reason": "COLDAT counts 54 present-day countries ruled by britain in 1914"
+    },
+    {
+      "id": "t05",
+      "set": "story",
+      "reviewed": true,
+      "expected": "contradicted",
+      "got": "contradicted",
+      "reason": "COLDAT counts 54 present-day countries ruled by britain in 1914"
+    },
+    {
+      "id": "t06",
+      "set": "story",
+      "reviewed": true,
+      "expected": "uncertain",
+      "got": "uncertain",
+      "reason": "Ottoman Empire is outside COLDAT's 8 European powers"
+    },
+    {
+      "id": "t07",
+      "set": "story",
+      "reviewed": true,
+      "expected": "supported",
+      "got": "supported",
+      "reason": "COLDAT dates the end of colonial rule over 44 countries in 1960–1969"
+    },
+    {
+      "id": "t08",
+      "set": "story",
+      "reviewed": true,
+      "expected": "contradicted",
+      "got": "contradicted",
+      "reason": "COLDAT dates the end of colonial rule over 44 countries in 1960–1969"
+    },
+    {
+      "id": "t09",
+      "set": "story",
+      "reviewed": true,
+      "expected": "supported",
+      "got": "supported",
+      "reason": "the voyage records document 670,772 arrivals"
+    },
+    {
+      "id": "t10",
+      "set": "story",
+      "reviewed": true,
+      "expected": "supported",
+      "got": "supported",
+      "reason": "the voyage records document 670,772 arrivals"
+    },
+    {
+      "id": "t11",
+      "set": "story",
+      "reviewed": true,
+      "expected": "contradicted",
+      "got": "contradicted",
+      "reason": "the voyage records document 670,772 arrivals"
+    },
+    {
+      "id": "t12",
+      "set": "story",
+      "reviewed": true,
+      "expected": "uncertain",
+      "got": "uncertain",
+      "reason": "'Brazil' does not name exactly one region of the voyage database"
+    },
+    {
+      "id": "t13",
+      "set": "story",
+      "reviewed": true,
+      "expected": "supported",
+      "got": "supported",
+      "reason": "the voyage records document 509,931 arrivals in the decades 1790–1790"
+    },
+    {
+      "id": "t14",
+      "set": "story",
+      "reviewed": true,
+      "expected": "supported",
+      "got": "supported",
+      "reason": "the UN counts 11,279,561 people born in Mexico living in United States of America in 2024"
+    },
+    {
+      "id": "t15",
+      "set": "story",
+      "reviewed": true,
+      "expected": "uncertain",
+      "got": "uncertain",
+      "reason": "Mexico to Canada is not among the corridors kept for 2024"
+    },
+    {
+      "id": "t16",
+      "set": "story",
+      "reviewed": true,
+      "expected": "supported",
+      "got": "supported",
+      "reason": "the UN counts 304,021,813 international migrants in 2024"
+    },
+    {
+      "id": "t17",
+      "set": "story",
+      "reviewed": true,
+      "expected": "contradicted",
+      "got": "contradicted",
+      "reason": "the UN counts 304,021,813 international migrants in 2024"
+    },
+    {
+      "id": "t18",
+      "set": "story",
+      "reviewed": true,
+      "expected": "uncertain",
+      "got": "uncertain",
+      "reason": "the UN reports migrant stock for [1990, 1995, 2000, 2005, 2010, 2015, 2020, 2024], not 2023"
+    },
+    {
+      "id": "r01",
+      "set": "relation",
+      "reviewed": true,
+      "expected": "supported",
+      "got": "supported",
+      "reason": "The Wikipedia source explicitly states that Persepolis was the ceremonial capital of the Achaemenid Empire, directly supporting the claim."
+    },
+    {
+      "id": "r02",
+      "set": "relation",
+      "reviewed": true,
+      "expected": "supported",
+      "got": "supported",
+      "reason": ""
+    },
+    {
+      "id": "r03",
+      "set": "relation",
+      "reviewed": true,
+      "expected": "contradicted",
+      "got": "contradicted",
+      "reason": "The claim states that Chichen Itza was built by the Aztecs, but the evidence explicitly states it was built by the Maya people."
+    },
+    {
+      "id": "r04",
+      "set": "relation",
+      "reviewed": true,
+      "expected": "supported",
+      "got": "uncertain",
+      "reason": "judge said supported but its quote is not in the cited source"
+    },
+    {
+      "id": "r05",
+      "set": "relation",
+      "reviewed": true,
+      "expected": "contradicted",
+      "got": "uncertain",
+      "reason": "judge said contradicted but its quote is not in the cited source"
+    },
+    {
+      "id": "r06",
+      "set": "relation",
+      "reviewed": true,
+      "expected": "supported",
+      "got": "uncertain",
+      "reason": "judge said supported but its quote is not in the cited source"
+    },
+    {
+      "id": "r07",
+      "set": "relation",
+      "reviewed": true,
+      "expected": "supported",
+      "got": "supported",
+      "reason": ""
+    },
+    {
+      "id": "r08",
+      "set": "relation",
+      "reviewed": true,
+      "expected": "contradicted",
+      "got": "uncertain",
+      "reason": "judge said contradicted but its quote is not in the cited source"
+    },
+    {
+      "id": "r09",
+      "set": "relation",
+      "reviewed": true,
+      "expected": "supported",
+      "got": "supported",
+      "reason": "The provided evidence explicitly states that Petra became the capital city of the Nabataean Kingdom in the second century BC, directly supporting the claim."
+    },
+    {
+      "id": "r10",
+      "set": "relation",
+      "reviewed": true,
+      "expected": "supported",
+      "got": "supported",
+      "reason": ""
+    },
+    {
+      "id": "r11",
+      "set": "relation",
+      "reviewed": true,
+      "expected": "contradicted",
+      "got": "contradicted",
+      "reason": ""
+    },
+    {
+      "id": "r12",
+      "set": "relation",
+      "reviewed": true,
+      "expected": "supported",
+      "got": "uncertain",
+      "reason": "judge said supported but its quote is not in the cited source"
+    },
+    {
+      "id": "r13",
+      "set": "relation",
+      "reviewed": true,
+      "expected": "unsupported",
+      "got": "unsupported",
+      "reason": "The provided evidence does not mention anything about craftsmen being trained in the same school for Persepolis and the Taj Mahal. While it details the architects and artisans involved in both projects, there is no information indicating a shared training school or educational background among them."
+    },
+    {
+      "id": "r14",
+      "set": "relation",
+      "reviewed": true,
+      "expected": "supported",
+      "got": "supported",
+      "reason": ""
+    },
+    {
+      "id": "r15",
+      "set": "relation",
+      "reviewed": true,
+      "expected": "unsupported",
+      "got": "uncertain",
+      "reason": "judge answer could not be read"
+    }
+  ],
+  "meta": {
+    "provider": "local",
+    "model": "qwen/qwen3-4b-2507",
+    "finished": "2026-12-06T13:14:10+00:00",
+    "live": true
+  }
+}

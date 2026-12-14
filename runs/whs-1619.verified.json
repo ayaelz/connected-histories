@@ -1,0 +1,516 @@
+[
+  {
+    "source_id": "whs-1619",
+    "target_id": "whs-1329",
+    "theme": "Rock art traditions and shared pastoral nomad heritage",
+    "summary": "Both sites feature pre-Islamic rock art and are located in the Arabian Desert, with overlapping polities and cultural traditions of Arabian pastoral nomads from -1500 to -200 CE. The shared artistic and nomadic heritage links them through pre-Islamic Arabian traditions.",
+    "claims": [
+      {
+        "text": "shared rock art traditions",
+        "kind": "relation",
+        "place_ids": [
+          "whs-1619",
+          "whs-1329"
+        ],
+        "value": "rock art traditions of Arabian pastoral nomads from -1500 to -200 CE"
+      },
+      {
+        "text": "polity: -1500: Arabian pastoral nomads",
+        "kind": "polity",
+        "place_ids": [
+          "whs-1619",
+          "whs-1329"
+        ],
+        "value": "Arabian pastoral nomads"
+      },
+      {
+        "text": "distance_km: 1200",
+        "kind": "distance_km",
+        "place_ids": [
+          "whs-1619",
+          "whs-1329"
+        ],
+        "value": 1200
+      }
+    ],
+    "verdict": "contradicted",
+    "results": [
+      {
+        "claim": {
+          "text": "shared rock art traditions",
+          "kind": "relation",
+          "place_ids": [
+            "whs-1619",
+            "whs-1329"
+          ],
+          "value": "rock art traditions of Arabian pastoral nomads from -1500 to -200 CE"
+        },
+        "verdict": "unsupported",
+        "reason": "The provided evidence does not mention or support the claim of 'shared rock art traditions' between any regions or cultures. While Bir Hima is described as having rock petroglyphs with similarities from North Arabia to Yemen, and mentions of various inscriptions and artistic depictions, there is no explicit statement or evidence indicating shared traditions or intercultural connections in rock art. Thus, the claim cannot be supported or contradicted based on the information given.",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "polity: -1500: Arabian pastoral nomads",
+          "kind": "polity",
+          "place_ids": [
+            "whs-1619",
+            "whs-1329"
+          ],
+          "value": "Arabian pastoral nomads"
+        },
+        "verdict": "uncertain",
+        "reason": "Bir Hima Rock Petroglyphs and Inscriptions: value not in the expected form for a polity claim: 'Arabian pastoral nomads'; At-Turaif District: value not in the expected form for a polity claim: 'Arabian pastoral nomads'",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "distance_km: 1200",
+          "kind": "distance_km",
+          "place_ids": [
+            "whs-1619",
+            "whs-1329"
+          ],
+          "value": 1200
+        },
+        "verdict": "contradicted",
+        "reason": "computed distance 754 km",
+        "evidence": [
+          {
+            "source": "whs-1619",
+            "quote": "Bir Hima Rock Petroglyphs and Inscriptions (18.24924, 44.45184)"
+          },
+          {
+            "source": "whs-1329",
+            "quote": "At-Turaif District (24.73333, 46.57556)"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "source_id": "whs-1619",
+    "target_id": "whs-385",
+    "theme": "Shared Himyarite and Sabaean religious and cultural influence",
+    "summary": "Both sites are located in the Arabian Peninsula and share historical polities such as the Himyarite Kingdom and Saba, with religious and cultural continuity through ancient Semitic traditions and trade networks connecting the Yemeni and Saudi highlands.",
+    "claims": [
+      {
+        "text": "shared Himyarite Kingdom polity",
+        "kind": "relation",
+        "place_ids": [
+          "whs-1619",
+          "whs-385"
+        ],
+        "value": "Himyarite Kingdom (1st century BCE to 525 CE)"
+      },
+      {
+        "text": "polity: -1: Himyarite Kingdom",
+        "kind": "polity",
+        "place_ids": [
+          "whs-1619",
+          "whs-385"
+        ],
+        "value": "Himyarite Kingdom"
+      },
+      {
+        "text": "polity: -1500: Saba",
+        "kind": "polity",
+        "place_ids": [
+          "whs-1619",
+          "whs-385"
+        ],
+        "value": "Saba"
+      },
+      {
+        "text": "distance_km: 1800",
+        "kind": "distance_km",
+        "place_ids": [
+          "whs-1619",
+          "whs-385"
+        ],
+        "value": 1800
+      }
+    ],
+    "verdict": "contradicted",
+    "results": [
+      {
+        "claim": {
+          "text": "shared Himyarite Kingdom polity",
+          "kind": "relation",
+          "place_ids": [
+            "whs-1619",
+            "whs-385"
+          ],
+          "value": "Himyarite Kingdom (1st century BCE to 525 CE)"
+        },
+        "verdict": "unsupported",
+        "reason": "The evidence does not mention a shared Himyarite Kingdom polity. While the text references the Himyarite King Dhu Nuwas and inscriptions from Najran, there is no indication of a shared polity with any other entity or kingdom.",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "polity: -1: Himyarite Kingdom",
+          "kind": "polity",
+          "place_ids": [
+            "whs-1619",
+            "whs-385"
+          ],
+          "value": "Himyarite Kingdom"
+        },
+        "verdict": "uncertain",
+        "reason": "Bir Hima Rock Petroglyphs and Inscriptions: value not in the expected form for a polity claim: 'Himyarite Kingdom'; Old Sana'a: value not in the expected form for a polity claim: 'Himyarite Kingdom'",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "polity: -1500: Saba",
+          "kind": "polity",
+          "place_ids": [
+            "whs-1619",
+            "whs-385"
+          ],
+          "value": "Saba"
+        },
+        "verdict": "uncertain",
+        "reason": "Bir Hima Rock Petroglyphs and Inscriptions: value not in the expected form for a polity claim: 'Saba'; Old Sana'a: value not in the expected form for a polity claim: 'Saba'",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "distance_km: 1800",
+          "kind": "distance_km",
+          "place_ids": [
+            "whs-1619",
+            "whs-385"
+          ],
+          "value": 1800
+        },
+        "verdict": "contradicted",
+        "reason": "computed distance 323 km",
+        "evidence": [
+          {
+            "source": "whs-1619",
+            "quote": "Bir Hima Rock Petroglyphs and Inscriptions (18.24924, 44.45184)"
+          },
+          {
+            "source": "whs-385",
+            "quote": "Old Sana'a (15.35556, 44.20806)"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "source_id": "whs-1619",
+    "target_id": "whs-1472",
+    "theme": "Shared pre-Islamic rock art and nomadic traditions",
+    "summary": "Both sites contain pre-Islamic rock art and are located in Saudi Arabia, with overlapping historical periods and nomadic polities. The shared artistic and cultural traditions reflect the movement of pastoralist communities across the Arabian Peninsula.",
+    "claims": [
+      {
+        "text": "shared rock art traditions",
+        "kind": "relation",
+        "place_ids": [
+          "whs-1619",
+          "whs-1472"
+        ],
+        "value": "pre-Islamic rock art traditions of Arabian pastoral nomads"
+      },
+      {
+        "text": "polity: -1500: Arabian pastoral nomads",
+        "kind": "polity",
+        "place_ids": [
+          "whs-1619",
+          "whs-1472"
+        ],
+        "value": "Arabian pastoral nomads"
+      },
+      {
+        "text": "distance_km: 800",
+        "kind": "distance_km",
+        "place_ids": [
+          "whs-1619",
+          "whs-1472"
+        ],
+        "value": 800
+      }
+    ],
+    "verdict": "contradicted",
+    "results": [
+      {
+        "claim": {
+          "text": "shared rock art traditions",
+          "kind": "relation",
+          "place_ids": [
+            "whs-1619",
+            "whs-1472"
+          ],
+          "value": "pre-Islamic rock art traditions of Arabian pastoral nomads"
+        },
+        "verdict": "unsupported",
+        "reason": "The provided evidence describes rock art sites in Saudi Arabia, including Bir Hima and the Ha'il Region, and notes the presence of various petroglyphs and inscriptions over time. However, there is no explicit mention or implication of shared rock art traditions across these sites or between them and other regions. While the text notes similarities in imagery (e.g., camels, hunting scenes, animals), it does not assert, imply, or provide evidence for a 'shared rock art tradition' as a cultural or artistic continuity. Thus, the claim cannot be supported by the evidence.",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "polity: -1500: Arabian pastoral nomads",
+          "kind": "polity",
+          "place_ids": [
+            "whs-1619",
+            "whs-1472"
+          ],
+          "value": "Arabian pastoral nomads"
+        },
+        "verdict": "uncertain",
+        "reason": "Bir Hima Rock Petroglyphs and Inscriptions: value not in the expected form for a polity claim: 'Arabian pastoral nomads'; Rock Art in the Hail Region of Saudi Arabia: value not in the expected form for a polity claim: 'Arabian pastoral nomads'",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "distance_km: 800",
+          "kind": "distance_km",
+          "place_ids": [
+            "whs-1619",
+            "whs-1472"
+          ],
+          "value": 800
+        },
+        "verdict": "contradicted",
+        "reason": "computed distance 1143 km",
+        "evidence": [
+          {
+            "source": "whs-1619",
+            "quote": "Bir Hima Rock Petroglyphs and Inscriptions (18.24924, 44.45184)"
+          },
+          {
+            "source": "whs-1472",
+            "quote": "Rock Art in the Hail Region of Saudi Arabia (28.0, 40.9)"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "source_id": "whs-1619",
+    "target_id": "whs-1700",
+    "theme": "Shared ancient Semitic and Sabaean heritage",
+    "summary": "Both sites are located in the Arabian Peninsula and reflect ancient Semitic and Sabaean cultural traditions, with overlapping polities such as the Saba and Himyarite Kingdoms. The shared historical and religious context links them through ancient trade and religious networks.",
+    "claims": [
+      {
+        "text": "shared Sabaean heritage",
+        "kind": "relation",
+        "place_ids": [
+          "whs-1619",
+          "whs-1700"
+        ],
+        "value": "Sabaean and Semitic cultural and religious traditions"
+      },
+      {
+        "text": "polity: -3000: Semites",
+        "kind": "polity",
+        "place_ids": [
+          "whs-1619",
+          "whs-1700"
+        ],
+        "value": "Semites"
+      },
+      {
+        "text": "polity: -1500: Arabian pastoral nomads",
+        "kind": "polity",
+        "place_ids": [
+          "whs-1619",
+          "whs-1700"
+        ],
+        "value": "Arabian pastoral nomads"
+      },
+      {
+        "text": "distance_km: 1500",
+        "kind": "distance_km",
+        "place_ids": [
+          "whs-1619",
+          "whs-1700"
+        ],
+        "value": 1500
+      }
+    ],
+    "verdict": "contradicted",
+    "results": [
+      {
+        "claim": {
+          "text": "shared Sabaean heritage",
+          "kind": "relation",
+          "place_ids": [
+            "whs-1619",
+            "whs-1700"
+          ],
+          "value": "Sabaean and Semitic cultural and religious traditions"
+        },
+        "verdict": "unsupported",
+        "reason": "The provided evidence does not mention or imply any shared Sabaean heritage in relation to Bir Hima or any other site. While the text references Sabaean inscriptions and the ancient Kingdom of Saba, it does not establish a connection between Sabaean heritage and the site of Bir Hima or any shared heritage between Saba and the region. Thus, the claim of 'shared Sabaean heritage' is not supported by the evidence.",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "polity: -3000: Semites",
+          "kind": "polity",
+          "place_ids": [
+            "whs-1619",
+            "whs-1700"
+          ],
+          "value": "Semites"
+        },
+        "verdict": "uncertain",
+        "reason": "Bir Hima Rock Petroglyphs and Inscriptions: value not in the expected form for a polity claim: 'Semites'; Landmarks of the Ancient Kingdom of Saba: value not in the expected form for a polity claim: 'Semites'",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "polity: -1500: Arabian pastoral nomads",
+          "kind": "polity",
+          "place_ids": [
+            "whs-1619",
+            "whs-1700"
+          ],
+          "value": "Arabian pastoral nomads"
+        },
+        "verdict": "uncertain",
+        "reason": "Bir Hima Rock Petroglyphs and Inscriptions: value not in the expected form for a polity claim: 'Arabian pastoral nomads'; Landmarks of the Ancient Kingdom of Saba: value not in the expected form for a polity claim: 'Arabian pastoral nomads'",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "distance_km: 1500",
+          "kind": "distance_km",
+          "place_ids": [
+            "whs-1619",
+            "whs-1700"
+          ],
+          "value": 1500
+        },
+        "verdict": "contradicted",
+        "reason": "computed distance 328 km",
+        "evidence": [
+          {
+            "source": "whs-1619",
+            "quote": "Bir Hima Rock Petroglyphs and Inscriptions (18.24924, 44.45184)"
+          },
+          {
+            "source": "whs-1700",
+            "quote": "Landmarks of the Ancient Kingdom of Saba (15.42677, 45.33523)"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "source_id": "whs-1619",
+    "target_id": "whs-1293",
+    "theme": "Shared Nabataean and pre-Islamic rock art traditions",
+    "summary": "Both sites are located in Saudi Arabia and reflect pre-Islamic rock art and cultural continuity from the Nabataean and Semitic periods. The shared artistic and historical context links them through ancient trade and desert cultural networks.",
+    "claims": [
+      {
+        "text": "shared Nabataean and Semitic rock art",
+        "kind": "relation",
+        "place_ids": [
+          "whs-1619",
+          "whs-1293"
+        ],
+        "value": "Nabataean and Semitic rock art traditions from -500 to -300 CE"
+      },
+      {
+        "text": "polity: -500: Achaemenid Empire",
+        "kind": "polity",
+        "place_ids": [
+          "whs-1619",
+          "whs-1293"
+        ],
+        "value": "Achaemenid Empire"
+      },
+      {
+        "text": "polity: -300: Nabataean Kingdom",
+        "kind": "polity",
+        "place_ids": [
+          "whs-1619",
+          "whs-1293"
+        ],
+        "value": "Nabataean Kingdom"
+      },
+      {
+        "text": "distance_km: 1000",
+        "kind": "distance_km",
+        "place_ids": [
+          "whs-1619",
+          "whs-1293"
+        ],
+        "value": 1000
+      }
+    ],
+    "verdict": "contradicted",
+    "results": [
+      {
+        "claim": {
+          "text": "shared Nabataean and Semitic rock art",
+          "kind": "relation",
+          "place_ids": [
+            "whs-1619",
+            "whs-1293"
+          ],
+          "value": "Nabataean and Semitic rock art traditions from -500 to -300 CE"
+        },
+        "verdict": "uncertain",
+        "reason": "judge said supported but its quote is not in the cited source",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "polity: -500: Achaemenid Empire",
+          "kind": "polity",
+          "place_ids": [
+            "whs-1619",
+            "whs-1293"
+          ],
+          "value": "Achaemenid Empire"
+        },
+        "verdict": "uncertain",
+        "reason": "Bir Hima Rock Petroglyphs and Inscriptions: value not in the expected form for a polity claim: 'Achaemenid Empire'; Hegra: value not in the expected form for a polity claim: 'Achaemenid Empire'",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "polity: -300: Nabataean Kingdom",
+          "kind": "polity",
+          "place_ids": [
+            "whs-1619",
+            "whs-1293"
+          ],
+          "value": "Nabataean Kingdom"
+        },
+        "verdict": "uncertain",
+        "reason": "Bir Hima Rock Petroglyphs and Inscriptions: value not in the expected form for a polity claim: 'Nabataean Kingdom'; Hegra: value not in the expected form for a polity claim: 'Nabataean Kingdom'",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "distance_km: 1000",
+          "kind": "distance_km",
+          "place_ids": [
+            "whs-1619",
+            "whs-1293"
+          ],
+          "value": 1000
+        },
+        "verdict": "contradicted",
+        "reason": "computed distance 1163 km",
+        "evidence": [
+          {
+            "source": "whs-1619",
+            "quote": "Bir Hima Rock Petroglyphs and Inscriptions (18.24924, 44.45184)"
+          },
+          {
+            "source": "whs-1293",
+            "quote": "Hegra (26.81417, 37.9475)"
+          }
+        ]
+      }
+    ]
+  }
+]

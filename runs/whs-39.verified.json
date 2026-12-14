@@ -1,0 +1,597 @@
+[
+  {
+    "source_id": "whs-39",
+    "target_id": "whs-144",
+    "theme": "Trade and cultural exchange through Islamic networks",
+    "summary": "Both sites are located in Tanzania and reflect the influence of Islamic trade networks and urbanization during the 10th to 18th centuries. The Ruins of Kilwa and Songo Mnara were centers of Islamic trade and maritime exchange, connected to the Indian Ocean trade routes. The Ngorongoro Conservation Area, while primarily natural, lies within a broader region influenced by these same trade and religious networks, especially during the period of Islamic city-states (1000 CE).",
+    "claims": [
+      {
+        "text": "shared polity: 1000: Islamic city-states",
+        "kind": "polity",
+        "place_ids": [
+          "whs-39",
+          "whs-144"
+        ],
+        "value": "1000: Islamic city-states"
+      },
+      {
+        "text": "relation: Islamic trade and maritime networks",
+        "kind": "relation",
+        "place_ids": [
+          "whs-39",
+          "whs-144"
+        ],
+        "value": "Islamic trade and maritime networks connecting coastal and inland regions of Tanzania"
+      },
+      {
+        "text": "category: cultural",
+        "kind": "category",
+        "place_ids": [
+          "whs-144"
+        ],
+        "value": "cultural"
+      },
+      {
+        "text": "category: mixed",
+        "kind": "category",
+        "place_ids": [
+          "whs-39"
+        ],
+        "value": "mixed"
+      }
+    ],
+    "verdict": "unsupported",
+    "results": [
+      {
+        "claim": {
+          "text": "shared polity: 1000: Islamic city-states",
+          "kind": "polity",
+          "place_ids": [
+            "whs-39",
+            "whs-144"
+          ],
+          "value": "1000: Islamic city-states"
+        },
+        "verdict": "uncertain",
+        "reason": "Ngorongoro Conservation Area: snapshot 1000 shows Bantu peoples, but its borders are approximate; Ruins of Kilwa Kisiwani and Ruins of Songo Mnara: border snapshot 1000 places it in Islamic city-states (borders approximate)",
+        "evidence": [
+          {
+            "source": "historical-basemaps:1000",
+            "quote": "Ngorongoro Conservation Area lies in Bantu peoples, snapshot 1000, border precision 1"
+          },
+          {
+            "source": "historical-basemaps:1000",
+            "quote": "Ruins of Kilwa Kisiwani and Ruins of Songo Mnara lies in Islamic city-states, snapshot 1000, border precision 1"
+          }
+        ]
+      },
+      {
+        "claim": {
+          "text": "relation: Islamic trade and maritime networks",
+          "kind": "relation",
+          "place_ids": [
+            "whs-39",
+            "whs-144"
+          ],
+          "value": "Islamic trade and maritime networks connecting coastal and inland regions of Tanzania"
+        },
+        "verdict": "unsupported",
+        "reason": "The provided evidence does not mention Islamic trade or maritime networks in relation to Islamic trade and maritime networks. While the evidence discusses the Kilwa Sultanate and its trade connections with the Arabian Peninsula, India, and China, and mentions Islamic words and customs, it does not establish a direct link to Islamic trade and maritime networks as a systemic or historical phenomenon. Therefore, the claim cannot be supported or contradicted based on the provided information.",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "category: cultural",
+          "kind": "category",
+          "place_ids": [
+            "whs-144"
+          ],
+          "value": "cultural"
+        },
+        "verdict": "supported",
+        "reason": "record says category = cultural",
+        "evidence": [
+          {
+            "source": "https://www.wikidata.org/wiki/Q15726282",
+            "quote": "Ruins of Kilwa Kisiwani and Ruins of Songo Mnara: category = cultural"
+          }
+        ]
+      },
+      {
+        "claim": {
+          "text": "category: mixed",
+          "kind": "category",
+          "place_ids": [
+            "whs-39"
+          ],
+          "value": "mixed"
+        },
+        "verdict": "supported",
+        "reason": "record says category = mixed",
+        "evidence": [
+          {
+            "source": "https://www.wikidata.org/wiki/Q1217726",
+            "quote": "Ngorongoro Conservation Area: category = mixed"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "source_id": "whs-39",
+    "target_id": "whs-1060",
+    "theme": "Transboundary wildlife and ecological connectivity",
+    "summary": "The Ngorongoro Conservation Area and Kenya Lake System are part of a larger Rift Valley ecosystem where migratory wildlife and ecological patterns link Tanzania and Kenya. Both are inscribed for their natural values and share a history of conservation efforts tied to the Great Rift Valley's biodiversity.",
+    "claims": [
+      {
+        "text": "shared polity: 800: Bantu peoples",
+        "kind": "polity",
+        "place_ids": [
+          "whs-39",
+          "whs-1060"
+        ],
+        "value": "800: Bantu peoples"
+      },
+      {
+        "text": "relation: Rift Valley ecological connectivity",
+        "kind": "relation",
+        "place_ids": [
+          "whs-39",
+          "whs-1060"
+        ],
+        "value": "Rift Valley ecological connectivity supporting migratory species and shared biodiversity"
+      },
+      {
+        "text": "category: natural",
+        "kind": "category",
+        "place_ids": [
+          "whs-1060"
+        ],
+        "value": "natural"
+      },
+      {
+        "text": "category: natural",
+        "kind": "category",
+        "place_ids": [
+          "whs-39"
+        ],
+        "value": "mixed"
+      }
+    ],
+    "verdict": "unsupported",
+    "results": [
+      {
+        "claim": {
+          "text": "shared polity: 800: Bantu peoples",
+          "kind": "polity",
+          "place_ids": [
+            "whs-39",
+            "whs-1060"
+          ],
+          "value": "800: Bantu peoples"
+        },
+        "verdict": "supported",
+        "reason": "Ngorongoro Conservation Area: border snapshot 800 places it in Bantu peoples (borders approximate); Kenya Lake System in the Great Rift Valley: border snapshot 800 places it in Bantu peoples (borders approximate)",
+        "evidence": [
+          {
+            "source": "historical-basemaps:800",
+            "quote": "Ngorongoro Conservation Area lies in Bantu peoples, snapshot 800, border precision 1"
+          },
+          {
+            "source": "historical-basemaps:800",
+            "quote": "Kenya Lake System in the Great Rift Valley lies in Bantu peoples, snapshot 800, border precision 1"
+          }
+        ]
+      },
+      {
+        "claim": {
+          "text": "relation: Rift Valley ecological connectivity",
+          "kind": "relation",
+          "place_ids": [
+            "whs-39",
+            "whs-1060"
+          ],
+          "value": "Rift Valley ecological connectivity supporting migratory species and shared biodiversity"
+        },
+        "verdict": "unsupported",
+        "reason": "The provided evidence does not address the specific claim of 'Rift Valley ecological connectivity'. While the evidence mentions the Great Rift Valley and its features, lakes, and ecosystems, there is no information provided about ecological connectivity between regions within the Rift Valley.",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "category: natural",
+          "kind": "category",
+          "place_ids": [
+            "whs-1060"
+          ],
+          "value": "natural"
+        },
+        "verdict": "supported",
+        "reason": "record says category = natural",
+        "evidence": [
+          {
+            "source": "https://www.wikidata.org/wiki/Q2384313",
+            "quote": "Kenya Lake System in the Great Rift Valley: category = natural"
+          }
+        ]
+      },
+      {
+        "claim": {
+          "text": "category: natural",
+          "kind": "category",
+          "place_ids": [
+            "whs-39"
+          ],
+          "value": "mixed"
+        },
+        "verdict": "supported",
+        "reason": "record says category = mixed",
+        "evidence": [
+          {
+            "source": "https://www.wikidata.org/wiki/Q1217726",
+            "quote": "Ngorongoro Conservation Area: category = mixed"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "source_id": "whs-39",
+    "target_id": "whs-302",
+    "theme": "Cross-border wildlife migration and conservation efforts",
+    "summary": "The Ngorongoro Conservation Area and the Mana Pools National Park are linked through shared wildlife migration patterns, particularly for large mammals like elephants and buffalo, which move across the border between Tanzania and Zimbabwe. Both are part of the broader African savanna ecosystem and share conservation practices developed through regional cooperation.",
+    "claims": [
+      {
+        "text": "relation: shared wildlife migration patterns",
+        "kind": "relation",
+        "place_ids": [
+          "whs-39",
+          "whs-302"
+        ],
+        "value": "shared wildlife migration patterns across the Great Rift and southern African savannas"
+      },
+      {
+        "text": "shared polity: 800: Bantu peoples",
+        "kind": "polity",
+        "place_ids": [
+          "whs-39",
+          "whs-302"
+        ],
+        "value": "800: Bantu peoples"
+      },
+      {
+        "text": "category: natural",
+        "kind": "category",
+        "place_ids": [
+          "whs-302"
+        ],
+        "value": "natural"
+      },
+      {
+        "text": "category: natural",
+        "kind": "category",
+        "place_ids": [
+          "whs-39"
+        ],
+        "value": "mixed"
+      }
+    ],
+    "verdict": "supported",
+    "results": [
+      {
+        "claim": {
+          "text": "relation: shared wildlife migration patterns",
+          "kind": "relation",
+          "place_ids": [
+            "whs-39",
+            "whs-302"
+          ],
+          "value": "shared wildlife migration patterns across the Great Rift and southern African savannas"
+        },
+        "verdict": "supported",
+        "reason": "",
+        "evidence": [
+          {
+            "source": "https://en.wikipedia.org/wiki/Ngorongoro_Conservation_Area",
+            "quote": "The area comprising the NCA, SNP, and Kenya's Maasai Mara game reserve is home to Great Migration, a massive annual migration of millions of wildebeest, zebras, gazelles, and other animals."
+          }
+        ]
+      },
+      {
+        "claim": {
+          "text": "shared polity: 800: Bantu peoples",
+          "kind": "polity",
+          "place_ids": [
+            "whs-39",
+            "whs-302"
+          ],
+          "value": "800: Bantu peoples"
+        },
+        "verdict": "supported",
+        "reason": "Ngorongoro Conservation Area: border snapshot 800 places it in Bantu peoples (borders approximate); Mana Pools National Park, Sapi and Chewore Safari Areas: border snapshot 800 places it in Bantu peoples (borders approximate)",
+        "evidence": [
+          {
+            "source": "historical-basemaps:800",
+            "quote": "Ngorongoro Conservation Area lies in Bantu peoples, snapshot 800, border precision 1"
+          },
+          {
+            "source": "historical-basemaps:800",
+            "quote": "Mana Pools National Park, Sapi and Chewore Safari Areas lies in Bantu peoples, snapshot 800, border precision 1"
+          }
+        ]
+      },
+      {
+        "claim": {
+          "text": "category: natural",
+          "kind": "category",
+          "place_ids": [
+            "whs-302"
+          ],
+          "value": "natural"
+        },
+        "verdict": "supported",
+        "reason": "record says category = natural",
+        "evidence": [
+          {
+            "source": "https://www.wikidata.org/wiki/Q15728398",
+            "quote": "Mana Pools National Park, Sapi and Chewore Safari Areas: category = natural"
+          }
+        ]
+      },
+      {
+        "claim": {
+          "text": "category: natural",
+          "kind": "category",
+          "place_ids": [
+            "whs-39"
+          ],
+          "value": "mixed"
+        },
+        "verdict": "supported",
+        "reason": "record says category = mixed",
+        "evidence": [
+          {
+            "source": "https://www.wikidata.org/wiki/Q1217726",
+            "quote": "Ngorongoro Conservation Area: category = mixed"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "source_id": "whs-39",
+    "target_id": "whs-682",
+    "theme": "Shared biodiversity and conservation history in the Great Rift Valley",
+    "summary": "Both Ngorongoro and Bwindi Impenetrable National Park are located in the Great Rift Valley and share a history of biodiversity conservation, particularly for endangered species like the mountain gorilla and chimpanzees. The region has long been a focus for ecological research and protected area management.",
+    "claims": [
+      {
+        "text": "relation: Great Rift Valley biodiversity and conservation",
+        "kind": "relation",
+        "place_ids": [
+          "whs-39",
+          "whs-682"
+        ],
+        "value": "Great Rift Valley biodiversity and conservation efforts"
+      },
+      {
+        "text": "shared polity: 800: Bantu peoples",
+        "kind": "polity",
+        "place_ids": [
+          "whs-39",
+          "whs-682"
+        ],
+        "value": "800: Bantu peoples"
+      },
+      {
+        "text": "category: natural",
+        "kind": "category",
+        "place_ids": [
+          "whs-682"
+        ],
+        "value": "natural"
+      },
+      {
+        "text": "category: natural",
+        "kind": "category",
+        "place_ids": [
+          "whs-39"
+        ],
+        "value": "mixed"
+      }
+    ],
+    "verdict": "unsupported",
+    "results": [
+      {
+        "claim": {
+          "text": "relation: Great Rift Valley biodiversity and conservation",
+          "kind": "relation",
+          "place_ids": [
+            "whs-39",
+            "whs-682"
+          ],
+          "value": "Great Rift Valley biodiversity and conservation efforts"
+        },
+        "verdict": "unsupported",
+        "reason": "The provided evidence does not address the biodiversity and conservation of the Great Rift Valley specifically. While the evidence mentions the Bwindi Impenetrable National Park and Ngorongoro Conservation Area, which are located in regions related to the Rift Valley, there is no direct information linking the Great Rift Valley as a whole to its biodiversity and conservation efforts. The claim lacks specific, direct support in the given passages.",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "shared polity: 800: Bantu peoples",
+          "kind": "polity",
+          "place_ids": [
+            "whs-39",
+            "whs-682"
+          ],
+          "value": "800: Bantu peoples"
+        },
+        "verdict": "supported",
+        "reason": "Ngorongoro Conservation Area: border snapshot 800 places it in Bantu peoples (borders approximate); Bwindi Impenetrable National Park: border snapshot 800 places it in Bantu peoples (borders approximate)",
+        "evidence": [
+          {
+            "source": "historical-basemaps:800",
+            "quote": "Ngorongoro Conservation Area lies in Bantu peoples, snapshot 800, border precision 1"
+          },
+          {
+            "source": "historical-basemaps:800",
+            "quote": "Bwindi Impenetrable National Park lies in Bantu peoples, snapshot 800, border precision 1"
+          }
+        ]
+      },
+      {
+        "claim": {
+          "text": "category: natural",
+          "kind": "category",
+          "place_ids": [
+            "whs-682"
+          ],
+          "value": "natural"
+        },
+        "verdict": "supported",
+        "reason": "record says category = natural",
+        "evidence": [
+          {
+            "source": "https://www.wikidata.org/wiki/Q500397",
+            "quote": "Bwindi Impenetrable National Park: category = natural"
+          }
+        ]
+      },
+      {
+        "claim": {
+          "text": "category: natural",
+          "kind": "category",
+          "place_ids": [
+            "whs-39"
+          ],
+          "value": "mixed"
+        },
+        "verdict": "supported",
+        "reason": "record says category = mixed",
+        "evidence": [
+          {
+            "source": "https://www.wikidata.org/wiki/Q1217726",
+            "quote": "Ngorongoro Conservation Area: category = mixed"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "source_id": "whs-39",
+    "target_id": "whs-1380",
+    "theme": "Transnational conservation and shared ecological zones",
+    "summary": "The Ngorongoro Conservation Area and the Sangha Trinational are linked through shared ecological zones and transnational conservation efforts in the Central African Rift. Both are inscribed for their natural values and represent efforts to protect large-scale wetland and forest ecosystems across borders.",
+    "claims": [
+      {
+        "text": "relation: transnational conservation in Central African Rift",
+        "kind": "relation",
+        "place_ids": [
+          "whs-39",
+          "whs-1380"
+        ],
+        "value": "transnational conservation in Central African Rift"
+      },
+      {
+        "text": "shared polity: 800: Bantu peoples",
+        "kind": "polity",
+        "place_ids": [
+          "whs-39",
+          "whs-1380"
+        ],
+        "value": "800: Bantu peoples"
+      },
+      {
+        "text": "category: natural",
+        "kind": "category",
+        "place_ids": [
+          "whs-1380"
+        ],
+        "value": "natural"
+      },
+      {
+        "text": "category: natural",
+        "kind": "category",
+        "place_ids": [
+          "whs-39"
+        ],
+        "value": "mixed"
+      }
+    ],
+    "verdict": "unsupported",
+    "results": [
+      {
+        "claim": {
+          "text": "relation: transnational conservation in Central African Rift",
+          "kind": "relation",
+          "place_ids": [
+            "whs-39",
+            "whs-1380"
+          ],
+          "value": "transnational conservation in Central African Rift"
+        },
+        "verdict": "unsupported",
+        "reason": "The provided evidence does not mention the Central African Rift or any transnational conservation efforts specifically within that geological region. While the Sangha Trinational is discussed as a transnational conservation effort in Central Africa, it is located in the Congo Basin and not directly tied to the Central African Rift. There is no explicit or implicit connection between transnational conservation and the Central African Rift in the provided texts.",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "shared polity: 800: Bantu peoples",
+          "kind": "polity",
+          "place_ids": [
+            "whs-39",
+            "whs-1380"
+          ],
+          "value": "800: Bantu peoples"
+        },
+        "verdict": "supported",
+        "reason": "Ngorongoro Conservation Area: border snapshot 800 places it in Bantu peoples (borders approximate); Sangha Trinational: border snapshot 800 places it in Bantu peoples (borders approximate)",
+        "evidence": [
+          {
+            "source": "historical-basemaps:800",
+            "quote": "Ngorongoro Conservation Area lies in Bantu peoples, snapshot 800, border precision 1"
+          },
+          {
+            "source": "historical-basemaps:800",
+            "quote": "Sangha Trinational lies in Bantu peoples, snapshot 800, border precision 1"
+          }
+        ]
+      },
+      {
+        "claim": {
+          "text": "category: natural",
+          "kind": "category",
+          "place_ids": [
+            "whs-1380"
+          ],
+          "value": "natural"
+        },
+        "verdict": "supported",
+        "reason": "record says category = natural",
+        "evidence": [
+          {
+            "source": "https://www.wikidata.org/wiki/Q2580451",
+            "quote": "Sangha Trinational: category = natural"
+          }
+        ]
+      },
+      {
+        "claim": {
+          "text": "category: natural",
+          "kind": "category",
+          "place_ids": [
+            "whs-39"
+          ],
+          "value": "mixed"
+        },
+        "verdict": "supported",
+        "reason": "record says category = mixed",
+        "evidence": [
+          {
+            "source": "https://www.wikidata.org/wiki/Q1217726",
+            "quote": "Ngorongoro Conservation Area: category = mixed"
+          }
+        ]
+      }
+    ]
+  }
+]

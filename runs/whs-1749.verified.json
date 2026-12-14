@@ -1,0 +1,770 @@
+[
+  {
+    "source_id": "whs-1749",
+    "target_id": "whs-295",
+    "theme": "Shared ancient Semitic and Canaanite heritage",
+    "summary": "Tell Umm el-'Amr and Byblos are both located in the Levantine region and were part of the ancient Canaanite and Semitic cultural sphere, with overlapping polities from -3000 to -2000 BCE. Both sites reflect early urban centers of the Canaanite period, with shared religious practices, architectural styles, and trade networks.",
+    "claims": [
+      {
+        "text": "Shared polity: -3000: Semites",
+        "kind": "polity",
+        "place_ids": [
+          "whs-1749",
+          "whs-295"
+        ],
+        "value": "Semites"
+      },
+      {
+        "text": "Shared polity: -2000: Canaan",
+        "kind": "polity",
+        "place_ids": [
+          "whs-1749",
+          "whs-295"
+        ],
+        "value": "Canaan"
+      },
+      {
+        "text": "Shared polity: -1500: Kingdom of David and Solomon",
+        "kind": "polity",
+        "place_ids": [
+          "whs-1749",
+          "whs-295"
+        ],
+        "value": "Kingdom of David and Solomon"
+      },
+      {
+        "text": "Shared polity: -500: Achaemenid Empire",
+        "kind": "polity",
+        "place_ids": [
+          "whs-1749",
+          "whs-295"
+        ],
+        "value": "Achaemenid Empire"
+      },
+      {
+        "text": "Shared polity: -323: Empire of Alexander",
+        "kind": "polity",
+        "place_ids": [
+          "whs-1749",
+          "whs-295"
+        ],
+        "value": "Empire of Alexander"
+      },
+      {
+        "text": "Shared polity: -300: Kingdom of Antigonus",
+        "kind": "polity",
+        "place_ids": [
+          "whs-1749",
+          "whs-295"
+        ],
+        "value": "Kingdom of Antigonus"
+      },
+      {
+        "text": "Shared polity: -200: Ptolemaic Kingdom",
+        "kind": "polity",
+        "place_ids": [
+          "whs-1749",
+          "whs-295"
+        ],
+        "value": "Ptolemaic Kingdom"
+      },
+      {
+        "text": "Shared polity: 100: Roman Empire",
+        "kind": "polity",
+        "place_ids": [
+          "whs-1749",
+          "whs-295"
+        ],
+        "value": "Roman Empire"
+      },
+      {
+        "text": "Relation: Shared Canaanite religious and architectural traditions, including temple construction and urban planning, dating to the 2nd millennium BCE",
+        "kind": "relation",
+        "place_ids": [
+          "whs-1749",
+          "whs-295"
+        ],
+        "value": "Shared Canaanite religious and architectural traditions, including temple construction and urban planning, dating to the 2nd millennium BCE"
+      }
+    ],
+    "verdict": "unsupported",
+    "results": [
+      {
+        "claim": {
+          "text": "Shared polity: -3000: Semites",
+          "kind": "polity",
+          "place_ids": [
+            "whs-1749",
+            "whs-295"
+          ],
+          "value": "Semites"
+        },
+        "verdict": "uncertain",
+        "reason": "Tell Umm el-'Amr: value not in the expected form for a polity claim: 'Semites'; Byblos: value not in the expected form for a polity claim: 'Semites'",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "Shared polity: -2000: Canaan",
+          "kind": "polity",
+          "place_ids": [
+            "whs-1749",
+            "whs-295"
+          ],
+          "value": "Canaan"
+        },
+        "verdict": "uncertain",
+        "reason": "Tell Umm el-'Amr: value not in the expected form for a polity claim: 'Canaan'; Byblos: value not in the expected form for a polity claim: 'Canaan'",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "Shared polity: -1500: Kingdom of David and Solomon",
+          "kind": "polity",
+          "place_ids": [
+            "whs-1749",
+            "whs-295"
+          ],
+          "value": "Kingdom of David and Solomon"
+        },
+        "verdict": "uncertain",
+        "reason": "Tell Umm el-'Amr: value not in the expected form for a polity claim: 'Kingdom of David and Solomon'; Byblos: value not in the expected form for a polity claim: 'Kingdom of David and Solomon'",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "Shared polity: -500: Achaemenid Empire",
+          "kind": "polity",
+          "place_ids": [
+            "whs-1749",
+            "whs-295"
+          ],
+          "value": "Achaemenid Empire"
+        },
+        "verdict": "uncertain",
+        "reason": "Tell Umm el-'Amr: value not in the expected form for a polity claim: 'Achaemenid Empire'; Byblos: value not in the expected form for a polity claim: 'Achaemenid Empire'",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "Shared polity: -323: Empire of Alexander",
+          "kind": "polity",
+          "place_ids": [
+            "whs-1749",
+            "whs-295"
+          ],
+          "value": "Empire of Alexander"
+        },
+        "verdict": "uncertain",
+        "reason": "Tell Umm el-'Amr: value not in the expected form for a polity claim: 'Empire of Alexander'; Byblos: value not in the expected form for a polity claim: 'Empire of Alexander'",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "Shared polity: -300: Kingdom of Antigonus",
+          "kind": "polity",
+          "place_ids": [
+            "whs-1749",
+            "whs-295"
+          ],
+          "value": "Kingdom of Antigonus"
+        },
+        "verdict": "uncertain",
+        "reason": "Tell Umm el-'Amr: value not in the expected form for a polity claim: 'Kingdom of Antigonus'; Byblos: value not in the expected form for a polity claim: 'Kingdom of Antigonus'",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "Shared polity: -200: Ptolemaic Kingdom",
+          "kind": "polity",
+          "place_ids": [
+            "whs-1749",
+            "whs-295"
+          ],
+          "value": "Ptolemaic Kingdom"
+        },
+        "verdict": "uncertain",
+        "reason": "Tell Umm el-'Amr: value not in the expected form for a polity claim: 'Ptolemaic Kingdom'; Byblos: value not in the expected form for a polity claim: 'Ptolemaic Kingdom'",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "Shared polity: 100: Roman Empire",
+          "kind": "polity",
+          "place_ids": [
+            "whs-1749",
+            "whs-295"
+          ],
+          "value": "Roman Empire"
+        },
+        "verdict": "uncertain",
+        "reason": "Tell Umm el-'Amr: value not in the expected form for a polity claim: 'Roman Empire'; Byblos: value not in the expected form for a polity claim: 'Roman Empire'",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "Relation: Shared Canaanite religious and architectural traditions, including temple construction and urban planning, dating to the 2nd millennium BCE",
+          "kind": "relation",
+          "place_ids": [
+            "whs-1749",
+            "whs-295"
+          ],
+          "value": "Shared Canaanite religious and architectural traditions, including temple construction and urban planning, dating to the 2nd millennium BCE"
+        },
+        "verdict": "unsupported",
+        "reason": "The provided evidence does not mention or support the claim of shared Canaanite religious and architectural traditions, including temple construction and urban planning, dating to the 2nd millennium BCE. While Byblos is noted as an ancient city with Neolithic and Chalcolithic settlements and some details about early urban development, there is no explicit reference to shared Canaanite religious or architectural traditions, temple construction, or urban planning specifically in the 2nd millennium BCE.",
+        "evidence": []
+      }
+    ]
+  },
+  {
+    "source_id": "whs-1749",
+    "target_id": "whs-294",
+    "theme": "Shared Hellenistic and Roman-era urban and religious architecture",
+    "summary": "Tell Umm el-'Amr and Baalbek both reflect significant Hellenistic and Roman influence, with Baalbek housing some of the largest Roman-era stone structures in the region. Both were under Roman rule and shared religious and architectural practices during the 1st century BCE to 4th century CE.",
+    "claims": [
+      {
+        "text": "Shared polity: -1: Roman Empire",
+        "kind": "polity",
+        "place_ids": [
+          "whs-1749",
+          "whs-294"
+        ],
+        "value": "Roman Empire"
+      },
+      {
+        "text": "Shared polity: 300: Rome (Diocletianus)",
+        "kind": "polity",
+        "place_ids": [
+          "whs-1749",
+          "whs-294"
+        ],
+        "value": "Rome (Diocletianus)"
+      },
+      {
+        "text": "Shared polity: 400: Eastern Roman Empire",
+        "kind": "polity",
+        "place_ids": [
+          "whs-1749",
+          "whs-294"
+        ],
+        "value": "Eastern Roman Empire"
+      },
+      {
+        "text": "Shared polity: 700: Umayyad Caliphate",
+        "kind": "polity",
+        "place_ids": [
+          "whs-1749",
+          "whs-294"
+        ],
+        "value": "Umayyad Caliphate"
+      },
+      {
+        "text": "Shared polity: 800: Abbasid Caliphate",
+        "kind": "polity",
+        "place_ids": [
+          "whs-1749",
+          "whs-294"
+        ],
+        "value": "Abbasid Caliphate"
+      },
+      {
+        "text": "Relation: Shared Roman architectural style, including use of stone and monumental design, and shared religious syncretism during the Roman and early Islamic periods",
+        "kind": "relation",
+        "place_ids": [
+          "whs-1749",
+          "whs-294"
+        ],
+        "value": "Shared Roman architectural style, including use of stone and monumental design, and shared religious syncretism during the Roman and early Islamic periods"
+      }
+    ],
+    "verdict": "unsupported",
+    "results": [
+      {
+        "claim": {
+          "text": "Shared polity: -1: Roman Empire",
+          "kind": "polity",
+          "place_ids": [
+            "whs-1749",
+            "whs-294"
+          ],
+          "value": "Roman Empire"
+        },
+        "verdict": "uncertain",
+        "reason": "Tell Umm el-'Amr: value not in the expected form for a polity claim: 'Roman Empire'; Baalbek: value not in the expected form for a polity claim: 'Roman Empire'",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "Shared polity: 300: Rome (Diocletianus)",
+          "kind": "polity",
+          "place_ids": [
+            "whs-1749",
+            "whs-294"
+          ],
+          "value": "Rome (Diocletianus)"
+        },
+        "verdict": "uncertain",
+        "reason": "Tell Umm el-'Amr: value not in the expected form for a polity claim: 'Rome (Diocletianus)'; Baalbek: value not in the expected form for a polity claim: 'Rome (Diocletianus)'",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "Shared polity: 400: Eastern Roman Empire",
+          "kind": "polity",
+          "place_ids": [
+            "whs-1749",
+            "whs-294"
+          ],
+          "value": "Eastern Roman Empire"
+        },
+        "verdict": "uncertain",
+        "reason": "Tell Umm el-'Amr: value not in the expected form for a polity claim: 'Eastern Roman Empire'; Baalbek: value not in the expected form for a polity claim: 'Eastern Roman Empire'",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "Shared polity: 700: Umayyad Caliphate",
+          "kind": "polity",
+          "place_ids": [
+            "whs-1749",
+            "whs-294"
+          ],
+          "value": "Umayyad Caliphate"
+        },
+        "verdict": "uncertain",
+        "reason": "Tell Umm el-'Amr: value not in the expected form for a polity claim: 'Umayyad Caliphate'; Baalbek: value not in the expected form for a polity claim: 'Umayyad Caliphate'",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "Shared polity: 800: Abbasid Caliphate",
+          "kind": "polity",
+          "place_ids": [
+            "whs-1749",
+            "whs-294"
+          ],
+          "value": "Abbasid Caliphate"
+        },
+        "verdict": "uncertain",
+        "reason": "Tell Umm el-'Amr: value not in the expected form for a polity claim: 'Abbasid Caliphate'; Baalbek: value not in the expected form for a polity claim: 'Abbasid Caliphate'",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "Relation: Shared Roman architectural style, including use of stone and monumental design, and shared religious syncretism during the Roman and early Islamic periods",
+          "kind": "relation",
+          "place_ids": [
+            "whs-1749",
+            "whs-294"
+          ],
+          "value": "Shared Roman architectural style, including use of stone and monumental design, and shared religious syncretism during the Roman and early Islamic periods"
+        },
+        "verdict": "unsupported",
+        "reason": "The provided evidence does not mention any shared Roman architectural style, use of stone and monumental design, or shared religious syncretism between the Roman and early Islamic periods in relation to Tell Umm el-'Amr or Baalbek. While Baalbek is noted for Roman temple ruins and some religious syncretism in temple planning (e.g., local influences in temple layout), there is no explicit or implicit support for a shared Roman architectural style or religious syncretism during the Roman and early Islamic periods as claimed.",
+        "evidence": []
+      }
+    ]
+  },
+  {
+    "source_id": "whs-1749",
+    "target_id": "whs-86",
+    "theme": "Shared ancient Egyptian and Mediterranean trade networks",
+    "summary": "Tell Umm el-'Amr and the Memphis Pyramid Fields were connected through ancient trade and cultural exchange, particularly during the New Kingdom and Ptolemaic periods, when Egypt maintained strong economic and religious ties with the Levant and the Mediterranean.",
+    "claims": [
+      {
+        "text": "Shared polity: -3000: Egypt",
+        "kind": "polity",
+        "place_ids": [
+          "whs-1749",
+          "whs-86"
+        ],
+        "value": "Egypt"
+      },
+      {
+        "text": "Shared polity: -500: Achaemenid Empire",
+        "kind": "polity",
+        "place_ids": [
+          "whs-1749",
+          "whs-86"
+        ],
+        "value": "Achaemenid Empire"
+      },
+      {
+        "text": "Shared polity: -323: Empire of Alexander",
+        "kind": "polity",
+        "place_ids": [
+          "whs-1749",
+          "whs-86"
+        ],
+        "value": "Empire of Alexander"
+      },
+      {
+        "text": "Shared polity: -300: Ptolemaic Kingdom",
+        "kind": "polity",
+        "place_ids": [
+          "whs-1749",
+          "whs-86"
+        ],
+        "value": "Ptolemaic Kingdom"
+      },
+      {
+        "text": "Shared polity: -1: Roman Empire",
+        "kind": "polity",
+        "place_ids": [
+          "whs-1749",
+          "whs-86"
+        ],
+        "value": "Roman Empire"
+      },
+      {
+        "text": "Relation: Shared trade routes and religious practices, including the movement of goods and religious texts between Egypt and the Levant during the Ptolemaic and Roman periods",
+        "kind": "relation",
+        "place_ids": [
+          "whs-1749",
+          "whs-86"
+        ],
+        "value": "Shared trade routes and religious practices, including the movement of goods and religious texts between Egypt and the Levant during the Ptolemaic and Roman periods"
+      }
+    ],
+    "verdict": "unsupported",
+    "results": [
+      {
+        "claim": {
+          "text": "Shared polity: -3000: Egypt",
+          "kind": "polity",
+          "place_ids": [
+            "whs-1749",
+            "whs-86"
+          ],
+          "value": "Egypt"
+        },
+        "verdict": "uncertain",
+        "reason": "Tell Umm el-'Amr: value not in the expected form for a polity claim: 'Egypt'; Memphis and its Necropolis – the Pyramid Fields from Giza to Dahshur: value not in the expected form for a polity claim: 'Egypt'",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "Shared polity: -500: Achaemenid Empire",
+          "kind": "polity",
+          "place_ids": [
+            "whs-1749",
+            "whs-86"
+          ],
+          "value": "Achaemenid Empire"
+        },
+        "verdict": "uncertain",
+        "reason": "Tell Umm el-'Amr: value not in the expected form for a polity claim: 'Achaemenid Empire'; Memphis and its Necropolis – the Pyramid Fields from Giza to Dahshur: value not in the expected form for a polity claim: 'Achaemenid Empire'",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "Shared polity: -323: Empire of Alexander",
+          "kind": "polity",
+          "place_ids": [
+            "whs-1749",
+            "whs-86"
+          ],
+          "value": "Empire of Alexander"
+        },
+        "verdict": "uncertain",
+        "reason": "Tell Umm el-'Amr: value not in the expected form for a polity claim: 'Empire of Alexander'; Memphis and its Necropolis – the Pyramid Fields from Giza to Dahshur: value not in the expected form for a polity claim: 'Empire of Alexander'",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "Shared polity: -300: Ptolemaic Kingdom",
+          "kind": "polity",
+          "place_ids": [
+            "whs-1749",
+            "whs-86"
+          ],
+          "value": "Ptolemaic Kingdom"
+        },
+        "verdict": "uncertain",
+        "reason": "Tell Umm el-'Amr: value not in the expected form for a polity claim: 'Ptolemaic Kingdom'; Memphis and its Necropolis – the Pyramid Fields from Giza to Dahshur: value not in the expected form for a polity claim: 'Ptolemaic Kingdom'",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "Shared polity: -1: Roman Empire",
+          "kind": "polity",
+          "place_ids": [
+            "whs-1749",
+            "whs-86"
+          ],
+          "value": "Roman Empire"
+        },
+        "verdict": "uncertain",
+        "reason": "Tell Umm el-'Amr: value not in the expected form for a polity claim: 'Roman Empire'; Memphis and its Necropolis – the Pyramid Fields from Giza to Dahshur: value not in the expected form for a polity claim: 'Roman Empire'",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "Relation: Shared trade routes and religious practices, including the movement of goods and religious texts between Egypt and the Levant during the Ptolemaic and Roman periods",
+          "kind": "relation",
+          "place_ids": [
+            "whs-1749",
+            "whs-86"
+          ],
+          "value": "Shared trade routes and religious practices, including the movement of goods and religious texts between Egypt and the Levant during the Ptolemaic and Roman periods"
+        },
+        "verdict": "unsupported",
+        "reason": "The provided evidence does not mention any shared trade routes or religious practices between Egypt and the Levant during the Ptolemaic and Roman periods. The text discusses Tell Umm el-'Amr as a Christian monastery site from the 4th to 8th century, its location, and preservation efforts, but it does not address trade routes, movement of goods, or religious texts between Egypt and the Levant during the specified periods.",
+        "evidence": []
+      }
+    ]
+  },
+  {
+    "source_id": "whs-1749",
+    "target_id": "whs-89",
+    "theme": "Shared Islamic architectural and religious heritage",
+    "summary": "Tell Umm el-'Amr and Islamic Cairo both reflect Islamic architectural traditions, particularly during the Fatimid and Mamluk periods, with shared religious practices, mosque design, and urban planning influenced by early Islamic rule in Egypt and the Levant.",
+    "claims": [
+      {
+        "text": "Shared polity: 800: Abbasid Caliphate",
+        "kind": "polity",
+        "place_ids": [
+          "whs-1749",
+          "whs-89"
+        ],
+        "value": "Abbasid Caliphate"
+      },
+      {
+        "text": "Shared polity: 1000: Fatimid Caliphate",
+        "kind": "polity",
+        "place_ids": [
+          "whs-1749",
+          "whs-89"
+        ],
+        "value": "Fatimid Caliphate"
+      },
+      {
+        "text": "Shared polity: 1279: Mamluke Sultanate",
+        "kind": "polity",
+        "place_ids": [
+          "whs-1749",
+          "whs-89"
+        ],
+        "value": "Mamluke Sultanate"
+      },
+      {
+        "text": "Shared polity: 1530: Ottoman Empire",
+        "kind": "polity",
+        "place_ids": [
+          "whs-1749",
+          "whs-89"
+        ],
+        "value": "Ottoman Empire"
+      },
+      {
+        "text": "Relation: Shared Islamic architectural styles, including mosque design, use of domes, and religious practices during the Fatimid and Mamluk periods",
+        "kind": "relation",
+        "place_ids": [
+          "whs-1749",
+          "whs-89"
+        ],
+        "value": "Shared Islamic architectural styles, including mosque design, use of domes, and religious practices during the Fatimid and Mamluk periods"
+      }
+    ],
+    "verdict": "unsupported",
+    "results": [
+      {
+        "claim": {
+          "text": "Shared polity: 800: Abbasid Caliphate",
+          "kind": "polity",
+          "place_ids": [
+            "whs-1749",
+            "whs-89"
+          ],
+          "value": "Abbasid Caliphate"
+        },
+        "verdict": "uncertain",
+        "reason": "Tell Umm el-'Amr: value not in the expected form for a polity claim: 'Abbasid Caliphate'; Islamic Cairo: value not in the expected form for a polity claim: 'Abbasid Caliphate'",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "Shared polity: 1000: Fatimid Caliphate",
+          "kind": "polity",
+          "place_ids": [
+            "whs-1749",
+            "whs-89"
+          ],
+          "value": "Fatimid Caliphate"
+        },
+        "verdict": "uncertain",
+        "reason": "Tell Umm el-'Amr: value not in the expected form for a polity claim: 'Fatimid Caliphate'; Islamic Cairo: value not in the expected form for a polity claim: 'Fatimid Caliphate'",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "Shared polity: 1279: Mamluke Sultanate",
+          "kind": "polity",
+          "place_ids": [
+            "whs-1749",
+            "whs-89"
+          ],
+          "value": "Mamluke Sultanate"
+        },
+        "verdict": "uncertain",
+        "reason": "Tell Umm el-'Amr: value not in the expected form for a polity claim: 'Mamluke Sultanate'; Islamic Cairo: value not in the expected form for a polity claim: 'Mamluke Sultanate'",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "Shared polity: 1530: Ottoman Empire",
+          "kind": "polity",
+          "place_ids": [
+            "whs-1749",
+            "whs-89"
+          ],
+          "value": "Ottoman Empire"
+        },
+        "verdict": "uncertain",
+        "reason": "Tell Umm el-'Amr: value not in the expected form for a polity claim: 'Ottoman Empire'; Islamic Cairo: value not in the expected form for a polity claim: 'Ottoman Empire'",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "Relation: Shared Islamic architectural styles, including mosque design, use of domes, and religious practices during the Fatimid and Mamluk periods",
+          "kind": "relation",
+          "place_ids": [
+            "whs-1749",
+            "whs-89"
+          ],
+          "value": "Shared Islamic architectural styles, including mosque design, use of domes, and religious practices during the Fatimid and Mamluk periods"
+        },
+        "verdict": "unsupported",
+        "reason": "The provided evidence does not mention the Fatimid or Mamluk periods, nor does it discuss shared Islamic architectural styles, mosque design, use of domes, or religious practices during those periods. The text refers to Islamic Cairo, its history, and architectural elements like mosques and madrasas, but does not address the specific claim about shared architectural styles or religious practices during the Fatimid and Mamluk periods.",
+        "evidence": []
+      }
+    ]
+  },
+  {
+    "source_id": "whs-1749",
+    "target_id": "whs-190",
+    "theme": "Shared Ptolemaic and Roman-era Mediterranean trade and urbanism",
+    "summary": "Tell Umm el-'Amr and Cyrene were both key urban centers in the ancient Mediterranean world, linked through trade, military, and cultural exchange during the Ptolemaic and Roman periods, with shared urban planning and economic systems.",
+    "claims": [
+      {
+        "text": "Shared polity: -300: Ptolemaic Kingdom",
+        "kind": "polity",
+        "place_ids": [
+          "whs-1749",
+          "whs-190"
+        ],
+        "value": "Ptolemaic Kingdom"
+      },
+      {
+        "text": "Shared polity: -1: Roman Empire",
+        "kind": "polity",
+        "place_ids": [
+          "whs-1749",
+          "whs-190"
+        ],
+        "value": "Roman Empire"
+      },
+      {
+        "text": "Shared polity: 300: Rome (Diocletianus)",
+        "kind": "polity",
+        "place_ids": [
+          "whs-1749",
+          "whs-190"
+        ],
+        "value": "Rome (Diocletianus)"
+      },
+      {
+        "text": "Shared polity: 400: Eastern Roman Empire",
+        "kind": "polity",
+        "place_ids": [
+          "whs-1749",
+          "whs-190"
+        ],
+        "value": "Eastern Roman Empire"
+      },
+      {
+        "text": "Relation: Shared urban and economic networks, including trade in grain, textiles, and luxury goods, during the Hellenistic and Roman periods",
+        "kind": "relation",
+        "place_ids": [
+          "whs-1749",
+          "whs-190"
+        ],
+        "value": "Shared urban and economic networks, including trade in grain, textiles, and luxury goods, during the Hellenistic and Roman periods"
+      }
+    ],
+    "verdict": "unsupported",
+    "results": [
+      {
+        "claim": {
+          "text": "Shared polity: -300: Ptolemaic Kingdom",
+          "kind": "polity",
+          "place_ids": [
+            "whs-1749",
+            "whs-190"
+          ],
+          "value": "Ptolemaic Kingdom"
+        },
+        "verdict": "uncertain",
+        "reason": "Tell Umm el-'Amr: value not in the expected form for a polity claim: 'Ptolemaic Kingdom'; Cyrene: value not in the expected form for a polity claim: 'Ptolemaic Kingdom'",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "Shared polity: -1: Roman Empire",
+          "kind": "polity",
+          "place_ids": [
+            "whs-1749",
+            "whs-190"
+          ],
+          "value": "Roman Empire"
+        },
+        "verdict": "uncertain",
+        "reason": "Tell Umm el-'Amr: value not in the expected form for a polity claim: 'Roman Empire'; Cyrene: value not in the expected form for a polity claim: 'Roman Empire'",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "Shared polity: 300: Rome (Diocletianus)",
+          "kind": "polity",
+          "place_ids": [
+            "whs-1749",
+            "whs-190"
+          ],
+          "value": "Rome (Diocletianus)"
+        },
+        "verdict": "uncertain",
+        "reason": "Tell Umm el-'Amr: value not in the expected form for a polity claim: 'Rome (Diocletianus)'; Cyrene: value not in the expected form for a polity claim: 'Rome (Diocletianus)'",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "Shared polity: 400: Eastern Roman Empire",
+          "kind": "polity",
+          "place_ids": [
+            "whs-1749",
+            "whs-190"
+          ],
+          "value": "Eastern Roman Empire"
+        },
+        "verdict": "uncertain",
+        "reason": "Tell Umm el-'Amr: value not in the expected form for a polity claim: 'Eastern Roman Empire'; Cyrene: value not in the expected form for a polity claim: 'Eastern Roman Empire'",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "Relation: Shared urban and economic networks, including trade in grain, textiles, and luxury goods, during the Hellenistic and Roman periods",
+          "kind": "relation",
+          "place_ids": [
+            "whs-1749",
+            "whs-190"
+          ],
+          "value": "Shared urban and economic networks, including trade in grain, textiles, and luxury goods, during the Hellenistic and Roman periods"
+        },
+        "verdict": "unsupported",
+        "reason": "The provided evidence does not mention shared urban and economic networks involving trade in grain, textiles, and luxury goods during the Hellenistic and Roman periods. While Cyrene is noted as a Greek colony and Roman city with trade connections (e.g., export of horses and silphium), and the text references trade in silphium and the city's role as a hub for Jewish communities, there is no explicit mention or support for shared urban and economic networks involving grain, textiles, and luxury goods across Hellenistic and Roman periods. Thus, the claim is not addressed directly or supported by the evidence.",
+        "evidence": []
+      }
+    ]
+  }
+]

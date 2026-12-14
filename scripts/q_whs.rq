@@ -1,0 +1,13 @@
+SELECT ?item ?itemLabel ?whsid ?lat ?lon ?countryLabel ?inception ?inscribed (GROUP_CONCAT(DISTINCT ?critLabel; separator="|") AS ?criteria) (GROUP_CONCAT(DISTINCT ?typeLabel; separator="|") AS ?types) ?article WHERE {
+  ?item wdt:P757 ?whsid .
+  FILTER(REGEX(?whsid, "^[0-9]+(bis|ter|quater)?$"))
+  OPTIONAL { ?item p:P625/psv:P625 [ wikibase:geoLatitude ?lat ; wikibase:geoLongitude ?lon ] . }
+  OPTIONAL { ?item wdt:P17 ?country . }
+  OPTIONAL { ?item wdt:P571 ?inception . }
+  OPTIONAL { ?item p:P1435 ?st . ?st ps:P1435 wd:Q9259 . OPTIONAL { ?st pq:P580 ?inscribed . } }
+  OPTIONAL { ?item wdt:P2614 ?crit . }
+  OPTIONAL { ?item wdt:P31 ?type . }
+  OPTIONAL { ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . }
+  SERVICE wikibase:label { bd:serviceParam wikibase:language "en". ?item rdfs:label ?itemLabel . ?country rdfs:label ?countryLabel . ?crit rdfs:label ?critLabel . ?type rdfs:label ?typeLabel . }
+}
+GROUP BY ?item ?itemLabel ?whsid ?lat ?lon ?countryLabel ?inception ?inscribed ?article

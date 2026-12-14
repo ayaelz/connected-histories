@@ -1,0 +1,662 @@
+[
+  {
+    "source_id": "whs-660",
+    "target_id": "whs-776",
+    "theme": "Buddhist pilgrimage and religious architecture",
+    "summary": "Both sites are Buddhist in origin and reflect the development of Japanese Buddhism during the Nara and Heian periods. The Hōryū-ji area represents early Buddhist temple construction, while Itsukushima Shrine, though Shinto in origin, is deeply integrated into Buddhist ritual practices and is a site of pilgrimage. Shared religious syncretism and the influence of Buddhist aesthetics in Shinto sites link them.",
+    "claims": [
+      {
+        "text": "shared religious context: Buddhist and Shinto syncretism",
+        "kind": "relation",
+        "place_ids": [
+          "whs-660",
+          "whs-776"
+        ],
+        "value": "Buddhist and Shinto traditions influenced each other, especially during the Heian period, with Buddhist elements in Shinto shrines and Shinto practices in Buddhist temples."
+      },
+      {
+        "text": "period of influence: 800-1200 CE",
+        "kind": "start_year",
+        "place_ids": [
+          "whs-660",
+          "whs-776"
+        ],
+        "value": "800"
+      },
+      {
+        "text": "category: cultural",
+        "kind": "category",
+        "place_ids": [
+          "whs-660",
+          "whs-776"
+        ],
+        "value": "cultural"
+      },
+      {
+        "text": "criterion: (i), (iv), (vi)",
+        "kind": "criterion",
+        "place_ids": [
+          "whs-660",
+          "whs-776"
+        ],
+        "value": "(i), (iv), (vi)"
+      },
+      {
+        "text": "both located in Japan",
+        "kind": "country",
+        "place_ids": [
+          "whs-660",
+          "whs-776"
+        ],
+        "value": "Japan"
+      }
+    ],
+    "verdict": "contradicted",
+    "results": [
+      {
+        "claim": {
+          "text": "shared religious context: Buddhist and Shinto syncretism",
+          "kind": "relation",
+          "place_ids": [
+            "whs-660",
+            "whs-776"
+          ],
+          "value": "Buddhist and Shinto traditions influenced each other, especially during the Heian period, with Buddhist elements in Shinto shrines and Shinto practices in Buddhist temples."
+        },
+        "verdict": "unsupported",
+        "reason": "The evidence provided does not mention or address any form of syncretism between Buddhism and Shinto. While both Buddhist and Shinto elements are present in the descriptions (e.g., Buddhist sculptures and sutras in the Hōryū-ji area, and Shinto deities in Itsukushima Shrine), there is no explicit reference to a shared religious context or syncretism between the two traditions. Therefore, the claim cannot be supported or contradicted based on the provided information.",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "period of influence: 800-1200 CE",
+          "kind": "start_year",
+          "place_ids": [
+            "whs-660",
+            "whs-776"
+          ],
+          "value": "800"
+        },
+        "verdict": "contradicted",
+        "reason": "Buddhist Monuments in the Hōryū-ji Area: no start year on record for Buddhist Monuments in the Hōryū-ji Area; Itsukushima Shrine: 207 years from the record",
+        "evidence": [
+          {
+            "source": "https://www.wikidata.org/wiki/Q191763",
+            "quote": "Itsukushima Shrine: start_year (wikidata:P571) = 593"
+          }
+        ]
+      },
+      {
+        "claim": {
+          "text": "category: cultural",
+          "kind": "category",
+          "place_ids": [
+            "whs-660",
+            "whs-776"
+          ],
+          "value": "cultural"
+        },
+        "verdict": "supported",
+        "reason": "Buddhist Monuments in the Hōryū-ji Area: record says category = cultural; Itsukushima Shrine: record says category = cultural",
+        "evidence": [
+          {
+            "source": "https://www.wikidata.org/wiki/Q1333799",
+            "quote": "Buddhist Monuments in the Hōryū-ji Area: category = cultural"
+          },
+          {
+            "source": "https://www.wikidata.org/wiki/Q191763",
+            "quote": "Itsukushima Shrine: category = cultural"
+          }
+        ]
+      },
+      {
+        "claim": {
+          "text": "criterion: (i), (iv), (vi)",
+          "kind": "criterion",
+          "place_ids": [
+            "whs-660",
+            "whs-776"
+          ],
+          "value": "(i), (iv), (vi)"
+        },
+        "verdict": "uncertain",
+        "reason": "Buddhist Monuments in the Hōryū-ji Area: value not in the expected form for a criterion claim: '(i), (iv), (vi)'; Itsukushima Shrine: value not in the expected form for a criterion claim: '(i), (iv), (vi)'",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "both located in Japan",
+          "kind": "country",
+          "place_ids": [
+            "whs-660",
+            "whs-776"
+          ],
+          "value": "Japan"
+        },
+        "verdict": "supported",
+        "reason": "Buddhist Monuments in the Hōryū-ji Area: record says countries = Japan; Itsukushima Shrine: record says countries = Japan",
+        "evidence": [
+          {
+            "source": "https://www.wikidata.org/wiki/Q1333799",
+            "quote": "Buddhist Monuments in the Hōryū-ji Area: countries = Japan"
+          },
+          {
+            "source": "https://www.wikidata.org/wiki/Q191763",
+            "quote": "Itsukushima Shrine: countries = Japan"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "source_id": "whs-660",
+    "target_id": "whs-1246",
+    "theme": "Buddhist monastic economy and resource extraction",
+    "summary": "The Hōryū-ji area and Iwami Ginzan Silver Mine are linked through the economic and spiritual networks of medieval Japan. Monasteries like Hōryū-ji were involved in trade and resource management, and the silver from Iwami was used to fund temple construction and religious activities, especially during the Kamakura period.",
+    "claims": [
+      {
+        "text": "shared economic and religious network: monastic and mining economies",
+        "kind": "relation",
+        "place_ids": [
+          "whs-660",
+          "whs-1246"
+        ],
+        "value": "Monasteries and mining operations were linked through the flow of silver used for temple construction and religious offerings."
+      },
+      {
+        "text": "period of activity: 1527–1873",
+        "kind": "start_year",
+        "place_ids": [
+          "whs-1246"
+        ],
+        "value": "1527"
+      },
+      {
+        "text": "criterion: (ii), (iii), (v)",
+        "kind": "criterion",
+        "place_ids": [
+          "whs-1246"
+        ],
+        "value": "(ii), (iii), (v)"
+      },
+      {
+        "text": "both in Japan",
+        "kind": "country",
+        "place_ids": [
+          "whs-660",
+          "whs-1246"
+        ],
+        "value": "Japan"
+      },
+      {
+        "text": "shared polity: Shogun Japan (Kamakura)",
+        "kind": "polity",
+        "place_ids": [
+          "whs-660",
+          "whs-1246"
+        ],
+        "value": "1279"
+      }
+    ],
+    "verdict": "unsupported",
+    "results": [
+      {
+        "claim": {
+          "text": "shared economic and religious network: monastic and mining economies",
+          "kind": "relation",
+          "place_ids": [
+            "whs-660",
+            "whs-1246"
+          ],
+          "value": "Monasteries and mining operations were linked through the flow of silver used for temple construction and religious offerings."
+        },
+        "verdict": "unsupported",
+        "reason": "The provided evidence discusses the Buddhist Monuments in the Hōryū-ji Area and the Iwami Ginzan Silver Mine separately. While both involve religious and economic elements—monastic (Buddhist) and mining (economic)—there is no explicit mention or indication of a shared economic and religious network between monastic and mining economies. The evidence does not establish a connection between the two systems, nor does it describe an interlinked network. Therefore, the claim cannot be supported or contradicted based on the available information.",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "period of activity: 1527–1873",
+          "kind": "start_year",
+          "place_ids": [
+            "whs-1246"
+          ],
+          "value": "1527"
+        },
+        "verdict": "supported",
+        "reason": "within 25 years of the record",
+        "evidence": [
+          {
+            "source": "https://www.wikidata.org/wiki/Q174139",
+            "quote": "Iwami Ginzan Silver Mine: start_year (wikidata:P571) = 1527"
+          }
+        ]
+      },
+      {
+        "claim": {
+          "text": "criterion: (ii), (iii), (v)",
+          "kind": "criterion",
+          "place_ids": [
+            "whs-1246"
+          ],
+          "value": "(ii), (iii), (v)"
+        },
+        "verdict": "uncertain",
+        "reason": "value not in the expected form for a criterion claim: '(ii), (iii), (v)'",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "both in Japan",
+          "kind": "country",
+          "place_ids": [
+            "whs-660",
+            "whs-1246"
+          ],
+          "value": "Japan"
+        },
+        "verdict": "supported",
+        "reason": "Buddhist Monuments in the Hōryū-ji Area: record says countries = Japan; Iwami Ginzan Silver Mine: record says countries = Japan",
+        "evidence": [
+          {
+            "source": "https://www.wikidata.org/wiki/Q1333799",
+            "quote": "Buddhist Monuments in the Hōryū-ji Area: countries = Japan"
+          },
+          {
+            "source": "https://www.wikidata.org/wiki/Q174139",
+            "quote": "Iwami Ginzan Silver Mine: countries = Japan"
+          }
+        ]
+      },
+      {
+        "claim": {
+          "text": "shared polity: Shogun Japan (Kamakura)",
+          "kind": "polity",
+          "place_ids": [
+            "whs-660",
+            "whs-1246"
+          ],
+          "value": "1279"
+        },
+        "verdict": "uncertain",
+        "reason": "Buddhist Monuments in the Hōryū-ji Area: value not in the expected form for a polity claim: '1279'; Iwami Ginzan Silver Mine: value not in the expected form for a polity claim: '1279'",
+        "evidence": []
+      }
+    ]
+  },
+  {
+    "source_id": "whs-660",
+    "target_id": "whs-913",
+    "theme": "Buddhist temple architecture and landscape design",
+    "summary": "Both the Hōryū-ji area and the Nikkō shrines reflect the development of Japanese Buddhist temple architecture and landscape integration. The Hōryū-ji complex is early Buddhist, while Nikkō features temples built in the Pure Land Buddhist style, emphasizing natural harmony and spiritual symbolism.",
+    "claims": [
+      {
+        "text": "shared architectural style: Buddhist Pure Land design",
+        "kind": "relation",
+        "place_ids": [
+          "whs-660",
+          "whs-913"
+        ],
+        "value": "Both sites reflect the influence of Pure Land Buddhism, with emphasis on natural integration and spiritual symbolism."
+      },
+      {
+        "text": "period of influence: 12th–16th century",
+        "kind": "start_year",
+        "place_ids": [
+          "whs-913"
+        ],
+        "value": "600"
+      },
+      {
+        "text": "criterion: (i), (iv), (vi)",
+        "kind": "criterion",
+        "place_ids": [
+          "whs-913"
+        ],
+        "value": "(i), (iv), (vi)"
+      },
+      {
+        "text": "both in Japan",
+        "kind": "country",
+        "place_ids": [
+          "whs-660",
+          "whs-913"
+        ],
+        "value": "Japan"
+      },
+      {
+        "text": "shared polity: Tokugawa shogunate",
+        "kind": "polity",
+        "place_ids": [
+          "whs-660",
+          "whs-913"
+        ],
+        "value": "1650"
+      }
+    ],
+    "verdict": "unsupported",
+    "results": [
+      {
+        "claim": {
+          "text": "shared architectural style: Buddhist Pure Land design",
+          "kind": "relation",
+          "place_ids": [
+            "whs-660",
+            "whs-913"
+          ],
+          "value": "Both sites reflect the influence of Pure Land Buddhism, with emphasis on natural integration and spiritual symbolism."
+        },
+        "verdict": "unsupported",
+        "reason": "The provided evidence does not mention or imply a shared architectural style of 'Buddhist Pure Land design' among any of the listed sites. The texts describe architectural features of Hōryū-ji and Nikkō sites, such as hip-and-gable roofs, Buddhist and Shinto structures, and their historical significance, but there is no reference to a 'Buddhist Pure Land design' or any indication of such a shared architectural style.",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "period of influence: 12th–16th century",
+          "kind": "start_year",
+          "place_ids": [
+            "whs-913"
+          ],
+          "value": "600"
+        },
+        "verdict": "unsupported",
+        "reason": "no start year on record for Shrines and Temples of Nikkō",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "criterion: (i), (iv), (vi)",
+          "kind": "criterion",
+          "place_ids": [
+            "whs-913"
+          ],
+          "value": "(i), (iv), (vi)"
+        },
+        "verdict": "uncertain",
+        "reason": "value not in the expected form for a criterion claim: '(i), (iv), (vi)'",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "both in Japan",
+          "kind": "country",
+          "place_ids": [
+            "whs-660",
+            "whs-913"
+          ],
+          "value": "Japan"
+        },
+        "verdict": "supported",
+        "reason": "Buddhist Monuments in the Hōryū-ji Area: record says countries = Japan; Shrines and Temples of Nikkō: record says countries = Japan",
+        "evidence": [
+          {
+            "source": "https://www.wikidata.org/wiki/Q1333799",
+            "quote": "Buddhist Monuments in the Hōryū-ji Area: countries = Japan"
+          },
+          {
+            "source": "https://www.wikidata.org/wiki/Q1063133",
+            "quote": "Shrines and Temples of Nikkō: countries = Japan"
+          }
+        ]
+      },
+      {
+        "claim": {
+          "text": "shared polity: Tokugawa shogunate",
+          "kind": "polity",
+          "place_ids": [
+            "whs-660",
+            "whs-913"
+          ],
+          "value": "1650"
+        },
+        "verdict": "uncertain",
+        "reason": "Buddhist Monuments in the Hōryū-ji Area: value not in the expected form for a polity claim: '1650'; Shrines and Temples of Nikkō: value not in the expected form for a polity claim: '1650'",
+        "evidence": []
+      }
+    ]
+  },
+  {
+    "source_id": "whs-660",
+    "target_id": "whs-1449",
+    "theme": "Buddhist and industrial heritage of silk production",
+    "summary": "The Hōryū-ji area and the Tomioka Silk Mill reflect the historical integration of Buddhist monastic life with industrial production. Silk was a key export and religious offering, and the mill represents the industrialization of traditional Buddhist practices, such as the production of silk for sutra and ritual use.",
+    "claims": [
+      {
+        "text": "shared production context: silk for religious and economic use",
+        "kind": "relation",
+        "place_ids": [
+          "whs-660",
+          "whs-1449"
+        ],
+        "value": "Silk was used in Buddhist rituals and as a trade good, linking monastic and industrial heritage."
+      },
+      {
+        "text": "period of industrialization: 1870–1945",
+        "kind": "start_year",
+        "place_ids": [
+          "whs-1449"
+        ],
+        "value": "1914"
+      },
+      {
+        "text": "criterion: (ii), (iv)",
+        "kind": "criterion",
+        "place_ids": [
+          "whs-1449"
+        ],
+        "value": "(ii), (iv)"
+      },
+      {
+        "text": "both in Japan",
+        "kind": "country",
+        "place_ids": [
+          "whs-660",
+          "whs-1449"
+        ],
+        "value": "Japan"
+      },
+      {
+        "text": "shared polity: Imperial Japan (Fujiwara)",
+        "kind": "polity",
+        "place_ids": [
+          "whs-660",
+          "whs-1449"
+        ],
+        "value": "1000"
+      }
+    ],
+    "verdict": "unsupported",
+    "results": [
+      {
+        "claim": {
+          "text": "shared production context: silk for religious and economic use",
+          "kind": "relation",
+          "place_ids": [
+            "whs-660",
+            "whs-1449"
+          ],
+          "value": "Silk was used in Buddhist rituals and as a trade good, linking monastic and industrial heritage."
+        },
+        "verdict": "unsupported",
+        "reason": "The evidence does not mention any shared production context for silk used in both religious and economic purposes. While the Tomioka Silk Mill and related sites are discussed in the context of sericulture and industrialization, and the Buddhist Monuments in the Hōryū-ji Area highlight religious use of silk (implied through decorative elements), there is no explicit statement or direct evidence of a shared production context where silk serves both religious and economic functions.",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "period of industrialization: 1870–1945",
+          "kind": "start_year",
+          "place_ids": [
+            "whs-1449"
+          ],
+          "value": "1914"
+        },
+        "verdict": "unsupported",
+        "reason": "no start year on record for The Tomioka Silk Mill and Related Industrial Heritage",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "criterion: (ii), (iv)",
+          "kind": "criterion",
+          "place_ids": [
+            "whs-1449"
+          ],
+          "value": "(ii), (iv)"
+        },
+        "verdict": "uncertain",
+        "reason": "value not in the expected form for a criterion claim: '(ii), (iv)'",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "both in Japan",
+          "kind": "country",
+          "place_ids": [
+            "whs-660",
+            "whs-1449"
+          ],
+          "value": "Japan"
+        },
+        "verdict": "supported",
+        "reason": "Buddhist Monuments in the Hōryū-ji Area: record says countries = Japan; The Tomioka Silk Mill and Related Industrial Heritage: record says countries = Japan",
+        "evidence": [
+          {
+            "source": "https://www.wikidata.org/wiki/Q1333799",
+            "quote": "Buddhist Monuments in the Hōryū-ji Area: countries = Japan"
+          },
+          {
+            "source": "https://www.wikidata.org/wiki/Q7769551",
+            "quote": "The Tomioka Silk Mill and Related Industrial Heritage: countries = Japan"
+          }
+        ]
+      },
+      {
+        "claim": {
+          "text": "shared polity: Imperial Japan (Fujiwara)",
+          "kind": "polity",
+          "place_ids": [
+            "whs-660",
+            "whs-1449"
+          ],
+          "value": "1000"
+        },
+        "verdict": "uncertain",
+        "reason": "Buddhist Monuments in the Hōryū-ji Area: value not in the expected form for a polity claim: '1000'; The Tomioka Silk Mill and Related Industrial Heritage: value not in the expected form for a polity claim: '1000'",
+        "evidence": []
+      }
+    ]
+  },
+  {
+    "source_id": "whs-660",
+    "target_id": "ich-RL-00012",
+    "theme": "Buddhist performance and ritual traditions",
+    "summary": "The Buddhist Monuments at Hōryū-ji and the nōgaku (traditional Japanese drama) share a common cultural and religious foundation. Nōgaku emerged in the 15th century as a form of Buddhist devotional performance, and the Hōryū-ji complex represents early Buddhist monastic life that influenced the development of such arts.",
+    "claims": [
+      {
+        "text": "shared cultural practice: Buddhist devotional performance",
+        "kind": "relation",
+        "place_ids": [
+          "whs-660",
+          "ich-RL-00012"
+        ],
+        "value": "Nōgaku developed as a Buddhist devotional art form, with roots in monastic and ritual traditions."
+      },
+      {
+        "text": "cultural context: Japan",
+        "kind": "country",
+        "place_ids": [
+          "whs-660",
+          "ich-RL-00012"
+        ],
+        "value": "Japan"
+      },
+      {
+        "text": "intangible heritage: nōgaku",
+        "kind": "list",
+        "place_ids": [
+          "ich-RL-00012"
+        ],
+        "value": "Representative List"
+      },
+      {
+        "text": "shared period: 15th century onward",
+        "kind": "start_year",
+        "place_ids": [
+          "ich-RL-00012"
+        ],
+        "value": "1400"
+      }
+    ],
+    "verdict": "unsupported",
+    "results": [
+      {
+        "claim": {
+          "text": "shared cultural practice: Buddhist devotional performance",
+          "kind": "relation",
+          "place_ids": [
+            "whs-660",
+            "ich-RL-00012"
+          ],
+          "value": "Nōgaku developed as a Buddhist devotional art form, with roots in monastic and ritual traditions."
+        },
+        "verdict": "unsupported",
+        "reason": "The provided evidence does not mention or support a 'shared cultural practice: Buddhist devotional performance' in a general or specific context beyond the description of Buddhist worship in the Hōryū-ji Kondo and related elements. While the text references Buddhist worship and devotional sculptures (e.g., Shaka Triad, Kannon), it does not describe a shared cultural practice of Buddhist devotional performance as a collective or societal activity. The focus is on individual structures and sculptures, not on a shared practice.",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "cultural context: Japan",
+          "kind": "country",
+          "place_ids": [
+            "whs-660",
+            "ich-RL-00012"
+          ],
+          "value": "Japan"
+        },
+        "verdict": "supported",
+        "reason": "Buddhist Monuments in the Hōryū-ji Area: record says countries = Japan; nōgaku: record says countries = Japan",
+        "evidence": [
+          {
+            "source": "https://www.wikidata.org/wiki/Q1333799",
+            "quote": "Buddhist Monuments in the Hōryū-ji Area: countries = Japan"
+          },
+          {
+            "source": "https://www.wikidata.org/wiki/Q1037119",
+            "quote": "nōgaku: countries = Japan"
+          }
+        ]
+      },
+      {
+        "claim": {
+          "text": "intangible heritage: nōgaku",
+          "kind": "list",
+          "place_ids": [
+            "ich-RL-00012"
+          ],
+          "value": "Representative List"
+        },
+        "verdict": "supported",
+        "reason": "record says list = Representative List",
+        "evidence": [
+          {
+            "source": "https://www.wikidata.org/wiki/Q1037119",
+            "quote": "nōgaku: list = Representative List"
+          }
+        ]
+      },
+      {
+        "claim": {
+          "text": "shared period: 15th century onward",
+          "kind": "start_year",
+          "place_ids": [
+            "ich-RL-00012"
+          ],
+          "value": "1400"
+        },
+        "verdict": "unsupported",
+        "reason": "no start year on record for nōgaku",
+        "evidence": []
+      }
+    ]
+  }
+]

@@ -1,0 +1,13 @@
+world heritage properties: 1254 (dropped without coordinates: 19)
+  with inscription year: 1228
+  with criteria: 1254
+  with start year (Wikidata P571): 213 (P571 dropped on natural/mixed: 138)
+  with a former state in Wikidata: 8
+  categories: {'cultural': 974, 'natural': 238, 'mixed': 42}
+  inside a mapped polity in at least one snapshot: 1199
+  under more than one polity across snapshots: 1189 (coastline snap 0.3 degrees)
+intangible heritage elements: 854 (malformed ids skipped: 2)  with country: 797  with inscription year: 714
+  by list: {'Representative List': 722, 'Urgent Safeguarding List': 91, 'Register of Good Safeguarding Practices': 41}
+border label corrections applied: [(1930, 'White Russia', 'USSR'), (1960, 'West Bank moved from Israel to Jordan, Gaza Strip to Egypt', 'Jordan'), (1994, 'Palestinian territories cut out of Israel', 'Palestinian territories'), (2000, 'Palestinian territories cut out of Israel', 'Palestinian territories')]
+polities: 2955 (name groups: 17)
+border snapshots: 48 (-3000 to 2000), 4797 KB

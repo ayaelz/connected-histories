@@ -1,0 +1,19 @@
+.cache/
+__pycache__/
+viewer/node_modules/
+viewer/dist/
+viewer/src/verified.generated.json
+viewer/test-fixtures/*.png
+.pytest_cache/
+raw/slavevoyages/
+raw/icow/
+viewer/src/evals.generated.json
+viewer/src/story.generated.json
+raw/cshapes/*.csv
+viewer/src/ideas.generated.json
+.DS_Store
+*.pyc
+# fetched source data: rebuild with the scripts in README ("Rebuild the data"); some sources do not allow redistribution
+raw/
+viewer/src/*.generated.json
+runs/*.error.txt

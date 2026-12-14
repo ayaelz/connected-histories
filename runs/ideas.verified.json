@@ -1,0 +1,3702 @@
+{
+ "meta": {
+  "provider": "local",
+  "model": "qwen/qwen3-4b-2507",
+  "finished": "2026-12-06T19:41:21+00:00"
+ },
+ "ideas": [
+  {
+   "id": "Q432",
+   "name": "Islam",
+   "origin": [
+    {
+     "place": "Mecca",
+     "quote": "The religion of Islam originated in Mecca c. 610 CE. Muslims believe this is when Muhammad received his first revelation.",
+     "source": "https://en.wikipedia.org/wiki/Islam",
+     "year": 610,
+     "at": {
+      "name": "Mecca Province",
+      "lon": 41,
+      "lat": 21.5,
+      "source": "Wikidata Q234167"
+     },
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    }
+   ],
+   "spread": [
+    {
+     "place": "Arabian Peninsula",
+     "quote": "By the time of his death, most of the Arabian Peninsula had converted to Islam.",
+     "source": "https://en.wikipedia.org/wiki/Islam",
+     "year": null,
+     "at": {
+      "name": "Arabian Peninsula",
+      "lon": 46,
+      "lat": 23,
+      "source": "Wikidata Q31945"
+     },
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    },
+    {
+     "place": "Rashidun Caliphate",
+     "quote": "Muslim rule expanded outside Arabia under the Rashidun Caliphate.",
+     "source": "https://en.wikipedia.org/wiki/Islam",
+     "year": null,
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words; the place could not be located, so it is listed, not drawn"
+    },
+    {
+     "place": "Indonesia",
+     "quote": "Approximately 12% of the world's Muslims live in Indonesia, the most populous Muslim-majority country;",
+     "source": "https://en.wikipedia.org/wiki/Islam",
+     "year": 12,
+     "at": {
+      "name": "Indonesia",
+      "lon": 113.32,
+      "lat": -0.05,
+      "source": "project gazetteer"
+     },
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    },
+    {
+     "place": "South Asia",
+     "quote": "31% live in South Asia;",
+     "source": "https://en.wikipedia.org/wiki/Islam",
+     "year": 31,
+     "at": {
+      "name": "South Asia",
+      "lon": 72.2,
+      "lat": 26.9,
+      "source": "Wikidata Q771405"
+     },
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    }
+   ],
+   "shaped_by": [
+    {
+     "event": "belief in previous prophets and messengers",
+     "quote": "Muslims believe that there is a primordial faith that was revealed many times through earlier prophets and messengers, including Adam, Noah, Abraham, Moses, and Jesus, and they believe that Islam is the universal and complete version of this faith.",
+     "source": "https://en.wikipedia.org/wiki/Islam",
+     "year": null,
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    },
+    {
+     "event": "revelation through Muhammad",
+     "quote": "Muslims believe this is when Muhammad received his first revelation.",
+     "source": "https://en.wikipedia.org/wiki/Islam",
+     "year": null,
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    },
+    {
+     "event": "the Five Pillars",
+     "quote": "The Five Pillars, considered obligatory acts of worship, are the Islamic oath and creed (shahada), daily prayers (salah), almsgiving (zakat), fasting (sawm) in the month of Ramadan, and a pilgrimage (hajj) to Mecca.",
+     "source": "https://en.wikipedia.org/wiki/Islam",
+     "year": null,
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    },
+    {
+     "event": "oneness of God (tawhid)",
+     "quote": "The central concept of Islam is tawḥīd (Arabic: توحيد), the oneness of God.",
+     "source": "https://en.wikipedia.org/wiki/Islam",
+     "year": null,
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    }
+   ],
+   "shaped": [
+    {
+     "event": "Sunni and Shia branches",
+     "quote": "The two main Islamic branches are Sunni Islam (87–90%) and Shia Islam (10–13%).",
+     "source": "https://en.wikipedia.org/wiki/Islam",
+     "year": 87,
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    },
+    {
+     "event": "global Muslim population growth",
+     "quote": "Muslims are the world's fastest-growing major religious group, according to Pew Research.",
+     "source": "https://en.wikipedia.org/wiki/Islam",
+     "year": null,
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    },
+    {
+     "event": "establishment of Islamic law (sharia)",
+     "quote": "Islamic law, sharia, touches on virtually every aspect of life, from banking and finance and welfare to men's roles and women's roles and the environment.",
+     "source": "https://en.wikipedia.org/wiki/Islam",
+     "year": null,
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    },
+    {
+     "event": "three holiest sites in Islam",
+     "quote": "The three holiest sites in Islam are Masjid al-Haram in Mecca, Prophet's Mosque in Medina, and al-Aqsa Mosque Compound in Jerusalem.",
+     "source": "https://en.wikipedia.org/wiki/Islam",
+     "year": null,
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    }
+   ]
+  },
+  {
+   "id": "Q5043",
+   "name": "Christianity",
+   "origin": [
+    {
+     "place": "Roman province of Judaea",
+     "quote": "Christianity began in the 1st century, after the death of Jesus, as a Judaic sect with Hellenistic influence in the Roman province of Judaea.",
+     "source": "https://en.wikipedia.org/wiki/Christianity",
+     "year": 1,
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words; the place could not be located, so it is listed, not drawn"
+    }
+   ],
+   "spread": [
+    {
+     "place": "Eastern Mediterranean",
+     "quote": "The disciples of Jesus spread their faith around the Eastern Mediterranean area, despite significant persecution.",
+     "source": "https://en.wikipedia.org/wiki/Christianity",
+     "year": null,
+     "at": {
+      "name": "Levant",
+      "lon": 36,
+      "lat": 34,
+      "source": "Wikidata Q81483"
+     },
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    },
+    {
+     "place": "Antioch",
+     "quote": "The earliest recorded use of the term \"Christianity/Christianism\" (Χρῑστῐᾱνισμός, Khrīstiānismós) was by Ignatius of Antioch around 100 AD.",
+     "source": "https://en.wikipedia.org/wiki/Christianity",
+     "year": 100,
+     "at": {
+      "name": "Antioch",
+      "lon": 36.182,
+      "lat": 36.205,
+      "source": "project gazetteer"
+     },
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    },
+    {
+     "place": "Roman Empire",
+     "quote": "Emperor Constantine I decriminalized Christianity in the Roman Empire in 313 with the Edict of Milan.",
+     "source": "https://en.wikipedia.org/wiki/Christianity",
+     "year": 313,
+     "at": {
+      "name": "Roman Empire",
+      "lon": 12.5,
+      "lat": 41.9,
+      "source": "project gazetteer"
+     },
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    },
+    {
+     "place": "Africa and Asia",
+     "quote": "Christianity is growing in Africa and Asia, the world's most populous continents.",
+     "source": "https://en.wikipedia.org/wiki/Christianity",
+     "year": null,
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words; the place could not be located, so it is listed, not drawn"
+    }
+   ],
+   "shaped_by": [
+    {
+     "event": "Paul the Apostle's conversion and missionary work",
+     "quote": "Paul the Apostle, a Jew of the Pharisaic school who had initially persecuted the Jesus movement, became one of its most influential missionaries following his conversion, focusing on spreading the message to non-Jews in the Eastern Mediterranean.",
+     "source": "https://en.wikipedia.org/wiki/Christianity",
+     "year": null,
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    },
+    {
+     "event": "Gentile inclusion and rejection of Torah",
+     "quote": "Paul argued that Gentiles could participate in the promises of Israel through exclusive devotion to the God of Israel, faith in Christ, baptism, and participation in his death and resurrection, without full adherence to the Torah, including circumcision.",
+     "source": "https://en.wikipedia.org/wiki/Christianity",
+     "year": null,
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    },
+    {
+     "event": "Development of Gnostic theology by Valentinus",
+     "quote": "Valentinus, an Alexandrian teacher, developed a Gnostic theology in which Christ brought saving knowledge (gnosis) that enabled believers to be redeemed from the material world.",
+     "source": "https://en.wikipedia.org/wiki/Christianity",
+     "year": null,
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    },
+    {
+     "event": "Marcion's creation of a Christian scripture canon",
+     "quote": "Marcion is also known to have assembled a collection of Christian texts, including his own gospel, and in doing so created one of the earliest known Christian scriptural canons.",
+     "source": "https://en.wikipedia.org/wiki/Christianity",
+     "year": null,
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    }
+   ],
+   "shaped": [
+    {
+     "event": "Council of Nicaea",
+     "quote": "In 325, Constantine convened the Council of Nicaea, where the Nicene Creed was adopted, and where Early Christianity was consolidated into what would become the state religion by around 380.",
+     "source": "https://en.wikipedia.org/wiki/Christianity",
+     "year": 325,
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    },
+    {
+     "event": "East–West Schism",
+     "quote": "The Eastern Orthodox Church and the Catholic Church separated in the East–West Schism in 1054.",
+     "source": "https://en.wikipedia.org/wiki/Christianity",
+     "year": 1054,
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    },
+    {
+     "event": "Protestant Reformation",
+     "quote": "Protestantism split into numerous denominations from the Catholic Church during the Reformation era (16th century).",
+     "source": "https://en.wikipedia.org/wiki/Christianity",
+     "year": 16,
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    },
+    {
+     "event": "Global expansion via missionary work",
+     "quote": "Following the Age of Discovery (15th–17th century), Christianity expanded globally via missionary work, evangelism, immigration, and trade.",
+     "source": "https://en.wikipedia.org/wiki/Christianity",
+     "year": 15,
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    }
+   ]
+  },
+  {
+   "id": "Q748",
+   "name": "Buddhism",
+   "origin": [
+    {
+     "place": "eastern Gangetic plain",
+     "quote": "Buddhism originated in the eastern Gangetic plain as a śramaṇa movement in the 5th century BCE",
+     "source": "https://en.wikipedia.org/wiki/Buddhism",
+     "year": null,
+     "at": null,
+     "verdict": "uncertain",
+     "reason": "the quote is not in the article"
+    }
+   ],
+   "spread": [
+    {
+     "place": "Himalayan regions",
+     "quote": "Mahāyāna is predominantly practiced in the Himalayan regions, Vietnam, Taiwan, Korea, Philippines, Russia and Japan",
+     "source": "https://en.wikipedia.org/wiki/Buddhism",
+     "year": null,
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words; the place could not be located, so it is listed, not drawn"
+    },
+    {
+     "place": "Southeast Asia",
+     "quote": "One third of all Buddhists practice Theravada, mainly in South Asia and Southeast Asia",
+     "source": "https://en.wikipedia.org/wiki/Buddhism",
+     "year": null,
+     "at": {
+      "name": "Southeast Asia",
+      "lon": 105.1,
+      "lat": 12,
+      "source": "Wikidata Q11708"
+     },
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    },
+    {
+     "place": "Japan",
+     "quote": "Chan originated in China and spread to Japan (Zen)",
+     "source": "https://en.wikipedia.org/wiki/Buddhism",
+     "year": null,
+     "at": {
+      "name": "Japan",
+      "lon": 143.27,
+      "lat": 43.54,
+      "source": "project gazetteer"
+     },
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    },
+    {
+     "place": "Russia",
+     "quote": "Mahāyāna is predominantly practiced in the Himalayan regions, Vietnam, Taiwan, Korea, Philippines, Russia and Japan",
+     "source": "https://en.wikipedia.org/wiki/Buddhism",
+     "year": null,
+     "at": {
+      "name": "Russia",
+      "lon": 79.56,
+      "lat": 56.46,
+      "source": "project gazetteer"
+     },
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    }
+   ],
+   "shaped_by": [
+    {
+     "event": "the Middle Way",
+     "quote": "He regarded this path as a Middle Way between extreme asceticism and sensory indulgence, and also between the extremes of eternalism and nihilism",
+     "source": "https://en.wikipedia.org/wiki/Buddhism",
+     "year": null,
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    },
+    {
+     "event": "the Four Noble Truths",
+     "quote": "Teaching that dukkha arises alongside attachment or clinging, the Buddha advised meditation practices and ethical precepts rooted in non-harming",
+     "source": "https://en.wikipedia.org/wiki/Buddhism",
+     "year": null,
+     "at": null,
+     "verdict": "uncertain",
+     "reason": "the quote does not name 'the Four Noble Truths'"
+    },
+    {
+     "event": "the Noble Eightfold Path",
+     "quote": "Widely observed teachings include the Four Noble Truths, the Noble Eightfold Path, and the doctrines of dependent origination, karma, and the three marks of existence",
+     "source": "https://en.wikipedia.org/wiki/Buddhism",
+     "year": null,
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    },
+    {
+     "event": "the concept of karma and dependent origination",
+     "quote": "Teaching that dukkha arises alongside attachment or clinging, the Buddha advised meditation practices and ethical precepts rooted in non-harming",
+     "source": "https://en.wikipedia.org/wiki/Buddhism",
+     "year": null,
+     "at": null,
+     "verdict": "uncertain",
+     "reason": "the quote does not name 'the concept of karma and dependent origination'"
+    }
+   ],
+   "shaped": [
+    {
+     "event": "the development of Theravāda and Mahāyāna branches",
+     "quote": "Over time, these evolved into many traditions, of which the more well-known and widespread in the modern era are Theravada, Mahayana, and Vajrayana Buddhism",
+     "source": "https://en.wikipedia.org/wiki/Buddhism",
+     "year": null,
+     "at": null,
+     "verdict": "uncertain",
+     "reason": "the quote does not name 'the development of Theravāda and Mahāyāna branches'"
+    },
+    {
+     "event": "the spread of Chan Buddhism to Japan",
+     "quote": "Chan originated in China and spread to Japan (Zen)",
+     "source": "https://en.wikipedia.org/wiki/Buddhism",
+     "year": null,
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    },
+    {
+     "event": "the rise of Pure Land Buddhism",
+     "quote": "Pure Land Buddhism is widespread",
+     "source": "https://en.wikipedia.org/wiki/Buddhism",
+     "year": null,
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    },
+    {
+     "event": "the spread of Buddhism to the West",
+     "quote": "Buddhism has since played a significant role in Asian culture and spirituality, eventually spreading to the West in the 19th century",
+     "source": "https://en.wikipedia.org/wiki/Buddhism",
+     "year": 1900,
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    }
+   ]
+  },
+  {
+   "id": "Q7174",
+   "name": "democracy",
+   "origin": [
+    {
+     "place": "Athens",
+     "quote": "the first democracy in the sixth-century BC (508–507 BC) was established in Athens",
+     "source": "https://en.wikipedia.org/wiki/Democracy",
+     "year": -507,
+     "at": {
+      "name": "Athens",
+      "lon": 23.728,
+      "lat": 37.984,
+      "source": "project gazetteer"
+     },
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    }
+   ],
+   "spread": [
+    {
+     "place": "United Kingdom",
+     "quote": "In the United Kingdom (which originated the Westminster system), the dominant principle is that of parliamentary sovereignty",
+     "source": "https://en.wikipedia.org/wiki/Democracy",
+     "year": null,
+     "at": {
+      "name": "United Kingdom",
+      "lon": -7.99,
+      "lat": 53.41,
+      "source": "project gazetteer"
+     },
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    },
+    {
+     "place": "India",
+     "quote": "In India, parliamentary sovereignty is subject to the Constitution of India which includes judicial review",
+     "source": "https://en.wikipedia.org/wiki/Democracy",
+     "year": null,
+     "at": {
+      "name": "India",
+      "lon": 80.36,
+      "lat": 22.75,
+      "source": "project gazetteer"
+     },
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    },
+    {
+     "place": "United States",
+     "quote": "Daniel Deudney, the creation of the United States, with its large size and its system of checks and balances, was a solution to the dual problems of size",
+     "source": "https://en.wikipedia.org/wiki/Democracy",
+     "year": null,
+     "at": {
+      "name": "United States",
+      "lon": -98.579,
+      "lat": 39.828,
+      "source": "project gazetteer"
+     },
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    },
+    {
+     "place": "Westminster system",
+     "quote": "In the United Kingdom (which originated the Westminster system), the dominant principle is that of parliamentary sovereignty",
+     "source": "https://en.wikipedia.org/wiki/Democracy",
+     "year": null,
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words; the place could not be located, so it is listed, not drawn"
+    }
+   ],
+   "shaped_by": [
+    {
+     "event": "Montesquieu wrote, \"If a republic be small, it is destroyed by a foreign force; if it is large, it is ruined by an internal imperfection.\"",
+     "quote": "Montesquieu wrote, \"If a republic be small, it is destroyed by a foreign force; if it is large, it is ruined by an internal imperfection.\"",
+     "source": "https://en.wikipedia.org/wiki/Democracy",
+     "year": null,
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    },
+    {
+     "event": "the creation of the United States, with its large size and its system of checks and balances, was a solution to the dual problems of size",
+     "quote": "Daniel Deudney, the creation of the United States, with its large size and its system of checks and balances, was a solution to the dual problems of size",
+     "source": "https://en.wikipedia.org/wiki/Democracy",
+     "year": null,
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    },
+    {
+     "event": "democratic assemblies are found throughout human history",
+     "quote": "Democratic assemblies are found throughout human history, but until the nineteenth century, major political figures largely opposed democracy",
+     "source": "https://en.wikipedia.org/wiki/Democracy",
+     "year": null,
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    },
+    {
+     "event": "the term appeared in the 5th century BC in Greek city-states",
+     "quote": "The term appeared in the 5th century BC in Greek city-states, notably Classical Athens, to mean \"rule of the people\"",
+     "source": "https://en.wikipedia.org/wiki/Democracy",
+     "year": -500,
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    }
+   ],
+   "shaped": [
+    {
+     "event": "the establishment of the Westminster system",
+     "quote": "In the United Kingdom (which originated the Westminster system), the dominant principle is that of parliamentary sovereignty",
+     "source": "https://en.wikipedia.org/wiki/Democracy",
+     "year": null,
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    },
+    {
+     "event": "the development of constitutional monarchy",
+     "quote": "democracies can be republics or constitutional monarchies, such as the United Kingdom, where the monarch is not a ruler",
+     "source": "https://en.wikipedia.org/wiki/Democracy",
+     "year": null,
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    },
+    {
+     "event": "the expansion of suffrage movements",
+     "quote": "In most modern democracies, this was achieved through the suffrage movements of the 19th and 20th centuries",
+     "source": "https://en.wikipedia.org/wiki/Democracy",
+     "year": null,
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    },
+    {
+     "event": "the rise of liberal democracy",
+     "quote": "In the common variant of liberal democracy, the powers of the majority are exercised within the framework of a representative democracy, but a constitution and supreme court limit the majority and protect the minority",
+     "source": "https://en.wikipedia.org/wiki/Democracy",
+     "year": null,
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    }
+   ]
+  },
+  {
+   "id": "Q9089",
+   "name": "Hinduism",
+   "origin": [
+    {
+     "place": "India",
+     "quote": "This Hindu synthesis emerged after the Vedic period, between c. 500 to 200 BCE, and c. 300 CE, in the period of the second urbanisation and the early classical period of Hinduism when the epics and the first Puranas were composed.",
+     "source": "https://en.wikipedia.org/wiki/Hinduism",
+     "year": null,
+     "at": null,
+     "verdict": "uncertain",
+     "reason": "the quote is not in the article"
+    }
+   ],
+   "spread": [
+    {
+     "place": "India",
+     "quote": "Hinduism is the world's third-largest religion and is considered the largest ethnic religion, having approximately 1.17 billion followers, or around 15% of the global population, known as Hindus; located in India, Nepal, Mauritius, and in Bali, Indonesia.",
+     "source": "https://en.wikipedia.org/wiki/Hinduism",
+     "year": null,
+     "at": {
+      "name": "India",
+      "lon": 80.36,
+      "lat": 22.75,
+      "source": "project gazetteer"
+     },
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    },
+    {
+     "place": "Nepal",
+     "quote": "Hinduism is the world's third-largest religion and is considered the largest ethnic religion, having approximately 1.17 billion followers, or around 15% of the global population, known as Hindus; located in India, Nepal, Mauritius, and in Bali, Indonesia.",
+     "source": "https://en.wikipedia.org/wiki/Hinduism",
+     "year": null,
+     "at": {
+      "name": "Nepal",
+      "lon": 83.09,
+      "lat": 28.45,
+      "source": "project gazetteer"
+     },
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    },
+    {
+     "place": "Mauritius",
+     "quote": "Hinduism is the world's third-largest religion and is considered the largest ethnic religion, having approximately 1.17 billion followers, or around 15% of the global population, known as Hindus; located in India, Nepal, Mauritius, and in Bali, Indonesia.",
+     "source": "https://en.wikipedia.org/wiki/Hinduism",
+     "year": null,
+     "at": {
+      "name": "Mauritius",
+      "lon": 57.61,
+      "lat": -20.13,
+      "source": "project gazetteer"
+     },
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    },
+    {
+     "place": "Bali, Indonesia",
+     "quote": "Hinduism is the world's third-largest religion and is considered the largest ethnic religion, having approximately 1.17 billion followers, or around 15% of the global population, known as Hindus; located in India, Nepal, Mauritius, and in Bali, Indonesia.",
+     "source": "https://en.wikipedia.org/wiki/Hinduism",
+     "year": null,
+     "at": {
+      "name": "Bali",
+      "lon": 115,
+      "lat": -8.5,
+      "source": "Wikidata Q3125978"
+     },
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    }
+   ],
+   "shaped_by": [
+    {
+     "event": "Vedic period",
+     "quote": "This Hindu synthesis emerged after the Vedic period, between c. 500 to 200 BCE, and c. 300 CE, in the period of the second urbanisation and the early classical period of Hinduism when the epics and the first Puranas were composed.",
+     "source": "https://en.wikipedia.org/wiki/Hinduism",
+     "year": null,
+     "at": null,
+     "verdict": "uncertain",
+     "reason": "the quote is not in the article"
+    },
+    {
+     "event": "Second urbanisation",
+     "quote": "This Hindu synthesis emerged after the Vedic period, between c. 500 to 200 BCE, and c. 300 CE, in the period of the second urbanisation and the early classical period of Hinduism when the epics and the first Puranas were composed.",
+     "source": "https://en.wikipedia.org/wiki/Hinduism",
+     "year": null,
+     "at": null,
+     "verdict": "uncertain",
+     "reason": "the quote is not in the article"
+    },
+    {
+     "event": "Decline of Buddhism in India",
+     "quote": "It flourished in the medieval period, with the decline of Buddhism in the Indian subcontinent.",
+     "source": "https://en.wikipedia.org/wiki/Hinduism",
+     "year": null,
+     "at": null,
+     "verdict": "uncertain",
+     "reason": "the quote is not in the article"
+    },
+    {
+     "event": "Fusion of Brahmanical orthopraxy with various Indian cultures",
+     "quote": "Hinduism encompasses diverse systems of thought, marked by a range of shared concepts that discuss theology, mythology, and other topics in textual sources.",
+     "source": "https://en.wikipedia.org/wiki/Hinduism",
+     "year": null,
+     "at": null,
+     "verdict": "uncertain",
+     "reason": "the quote does not name 'Fusion of Brahmanical orthopraxy with various Indian cultures'"
+    }
+   ],
+   "shaped": [
+    {
+     "event": "Popularisation of Yoga and various sects such as Transcendental Meditation and ISKCON (Hare Krishna movement)",
+     "quote": "Since the 19th century, modern Hinduism, influenced by Western culture, has acquired a great appeal in the West, notably reflected in the popularisation of Yoga and various sects such as Transcendental Meditation and ISKCON (Hare Krishna movement).",
+     "source": "https://en.wikipedia.org/wiki/Hinduism",
+     "year": 1840,
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    },
+    {
+     "event": "Use of the term 'Hinduism' by Indians opposing British colonialism",
+     "quote": "By the 1840s, the term \"Hinduism\" was used by those Indians who opposed British colonialism and those who wanted to distinguish themselves from Muslims and Christians.",
+     "source": "https://en.wikipedia.org/wiki/Hinduism",
+     "year": 1840,
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    },
+    {
+     "event": "Development of the term 'Hindu' as a religious label",
+     "quote": "The first Indian to use \"Hinduism\" may have been Raja Ram Mohun Roy in 1816–17. By the 1840s, the term \"Hinduism\" was used by those Indians who opposed British colonialism and those who wanted to distinguish themselves from Muslims and Christians.",
+     "source": "https://en.wikipedia.org/wiki/Hinduism",
+     "year": null,
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    },
+    {
+     "event": "Western ethnography defining Hinduism as a fusion of Indian cultures",
+     "quote": "In Western ethnography, the term refers to the fusion, or synthesis, of various Indian cultures and traditions, with diverse roots and no founder.",
+     "source": "https://en.wikipedia.org/wiki/Hinduism",
+     "year": null,
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    }
+   ]
+  },
+  {
+   "id": "Q9268",
+   "name": "Judaism",
+   "origin": [
+    {
+     "place": "Palestine",
+     "quote": "The term Ioudaismos first appears in the Koine Greek book of 2 Maccabees in the second century BCE",
+     "source": "https://en.wikipedia.org/wiki/Judaism",
+     "year": null,
+     "at": null,
+     "verdict": "uncertain",
+     "reason": "the quote does not name 'Palestine'"
+    }
+   ],
+   "spread": [
+    {
+     "place": "Babylonia",
+     "quote": "The Gemara originated in two major centers of Jewish scholarship: Palestine and Babylonia (Lower Mesopotamia)",
+     "source": "https://en.wikipedia.org/wiki/Judaism",
+     "year": null,
+     "at": {
+      "name": "Babylonia",
+      "lon": 44.5,
+      "lat": 32.5,
+      "source": "Wikidata Q47690"
+     },
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    },
+    {
+     "place": "Palestine",
+     "quote": "The Jerusalem Talmud was compiled sometime during the 4th century in Palestine",
+     "source": "https://en.wikipedia.org/wiki/Judaism",
+     "year": null,
+     "at": null,
+     "verdict": "uncertain",
+     "reason": "the quote is not in the article"
+    },
+    {
+     "place": "Europe",
+     "quote": "Today, the largest Jewish religious movements are Orthodox Judaism (including the Haredi and Modern Orthodox movements), Conservative Judaism, and Reform Judaism.",
+     "source": "https://en.wikipedia.org/wiki/Judaism",
+     "year": null,
+     "at": null,
+     "verdict": "uncertain",
+     "reason": "the quote does not name 'Europe'"
+    },
+    {
+     "place": "United States",
+     "quote": "In 2025, the world Jewish population was estimated at 14.8 million, although religious observance varies from strict to non-existent.",
+     "source": "https://en.wikipedia.org/wiki/Judaism",
+     "year": null,
+     "at": null,
+     "verdict": "uncertain",
+     "reason": "the quote does not name 'United States'"
+    }
+   ],
+   "shaped_by": [
+    {
+     "event": "Maccabean Revolt",
+     "quote": "The conflict between Ioudaismos and Hellenismos lay behind the Maccabean Revolt; hence, the term Ioudaismos.",
+     "source": "https://en.wikipedia.org/wiki/Judaism",
+     "year": -167,
+     "at": null,
+     "wikidata": "Q7930888",
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words; matched to Wikidata (-167)"
+    },
+    {
+     "event": "Sadducees and Pharisees",
+     "quote": "The term Judaism derives from Iudaismus, a Latinized form of the Ancient Greek Ioudaismos",
+     "source": "https://en.wikipedia.org/wiki/Judaism",
+     "year": null,
+     "at": null,
+     "verdict": "uncertain",
+     "reason": "the quote does not name 'Sadducees and Pharisees'"
+    },
+    {
+     "event": "Second Temple period",
+     "quote": "Historically, all or part of this assertion was challenged by groups like the Sadducees and practitioners of Hellenistic Judaism during the Second Temple period",
+     "source": "https://en.wikipedia.org/wiki/Judaism",
+     "year": null,
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    },
+    {
+     "event": "Mount Sinai",
+     "quote": "God inflicts ten plagues upon Egypt—to persuade Pharaoh to release the Hebrews",
+     "source": "https://en.wikipedia.org/wiki/Judaism",
+     "year": null,
+     "at": null,
+     "verdict": "uncertain",
+     "reason": "the quote is not in the article"
+    }
+   ],
+   "shaped": [
+    {
+     "event": "Christianity and Islam",
+     "quote": "Judaism's texts, traditions, and values strongly influenced later religions and philosophies, including Christianity and Islam; collectively known as Abrahamic religions.",
+     "source": "https://en.wikipedia.org/wiki/Judaism",
+     "year": null,
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    },
+    {
+     "event": "Western culture",
+     "quote": "By way of its relationship to Christianity, the dominant religion in the West, Judaism has had an indirect, yet significant role in the development of Western culture.",
+     "source": "https://en.wikipedia.org/wiki/Judaism",
+     "year": null,
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    },
+    {
+     "event": "Halakha (Jewish law)",
+     "quote": "Authority on theological and legal matters is not vested in any one person or organization but in the Jewish texts and the rabbis and scholars who interpret them.",
+     "source": "https://en.wikipedia.org/wiki/Judaism",
+     "year": null,
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    },
+    {
+     "event": "State of Israel",
+     "quote": "Major sources of difference between these groups are their approaches to Halakha (Jewish law), rabbinic authority, and Rabbinic literature, and the significance of the State of Israel.",
+     "source": "https://en.wikipedia.org/wiki/Judaism",
+     "year": null,
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    }
+   ]
+  },
+  {
+   "id": "Q6186",
+   "name": "communism",
+   "origin": [
+    {
+     "place": "Europe",
+     "quote": "In 1848, Karl Marx and Friedrich Engels offered a new definition of communism in The Communist Manifesto.",
+     "source": "https://en.wikipedia.org/wiki/Communism",
+     "year": null,
+     "at": null,
+     "verdict": "uncertain",
+     "reason": "the quote does not name 'Europe'"
+    }
+   ],
+   "spread": [
+    {
+     "place": "Soviet Union",
+     "quote": "In the 1917 Russian Revolution, Communist governments espousing Marxism–Leninism came to power, first in the Soviet Union",
+     "source": "https://en.wikipedia.org/wiki/Communism",
+     "year": null,
+     "at": null,
+     "verdict": "uncertain",
+     "reason": "the quote is not in the article"
+    },
+    {
+     "place": "Eastern Europe",
+     "quote": "then in Eastern Europe, Asia, and other regions after World War II",
+     "source": "https://en.wikipedia.org/wiki/Communism",
+     "year": null,
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words; the place could not be located, so it is listed, not drawn"
+    },
+    {
+     "place": "Asia",
+     "quote": "then in Eastern Europe, Asia, and other regions after World War II",
+     "source": "https://en.wikipedia.org/wiki/Communism",
+     "year": null,
+     "at": {
+      "name": "Asia",
+      "lon": 87.331,
+      "lat": 43.681,
+      "source": "Wikidata Q48"
+     },
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    },
+    {
+     "place": "Nepal",
+     "quote": "the CPN UML and the Nepal Communist Party, which support People's Multiparty Democracy in Nepal",
+     "source": "https://en.wikipedia.org/wiki/Communism",
+     "year": null,
+     "at": {
+      "name": "Nepal",
+      "lon": 83.09,
+      "lat": 28.45,
+      "source": "project gazetteer"
+     },
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    }
+   ],
+   "shaped_by": [
+    {
+     "event": "19th-century European socialist movement",
+     "quote": "Communism in its modern form grew out of the socialist movement in 19th-century Europe that argued capitalism caused the misery of urban factory workers.",
+     "source": "https://en.wikipedia.org/wiki/Communism",
+     "year": 1848,
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    },
+    {
+     "event": "The Communist Manifesto",
+     "quote": "In 1848, Karl Marx and Friedrich Engels offered a new definition of communism in The Communist Manifesto.",
+     "source": "https://en.wikipedia.org/wiki/Communism",
+     "year": 1848,
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    },
+    {
+     "event": "Russian Revolution",
+     "quote": "In the 1917 Russian Revolution, Communist governments espousing Marxism–Leninism came to power, first in the Soviet Union",
+     "source": "https://en.wikipedia.org/wiki/Communism",
+     "year": null,
+     "at": null,
+     "verdict": "uncertain",
+     "reason": "the quote is not in the article"
+    },
+    {
+     "event": "Marxist-Leninist ideology",
+     "quote": "A distinction between communist and socialist as descriptors of political ideologies arose in 1918 after the Russian Social Democratic Labour Party renamed itself as the Communist Party of the Soviet Union",
+     "source": "https://en.wikipedia.org/wiki/Communism",
+     "year": null,
+     "at": null,
+     "verdict": "uncertain",
+     "reason": "the quote does not name 'Marxist-Leninist ideology'"
+    }
+   ],
+   "shaped": [
+    {
+     "event": "rise of one-party rule",
+     "quote": "These were characterized by one-party rule, rejection of private property and capitalism, state control of economic activity and mass media, restrictions on freedom of religion, and suppression of opposition.",
+     "source": "https://en.wikipedia.org/wiki/Communism",
+     "year": null,
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    },
+    {
+     "event": "economic inefficiency and authoritarianism",
+     "quote": "Communism's decline has been attributed to economic inefficiency and to authoritarianism and bureaucracy within Communist governments.",
+     "source": "https://en.wikipedia.org/wiki/Communism",
+     "year": null,
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    },
+    {
+     "event": "mass killings under communist regimes",
+     "quote": "Authors have written about mass killings under communist regimes and mortality rates, which remain controversial, polarized, and debated topics in academia, historiography, and politics when discussing communism and the legacy of Marxist-Leninist states.",
+     "source": "https://en.wikipedia.org/wiki/Communism",
+     "year": null,
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    },
+    {
+     "event": "democratic principles adopted by Communist parties",
+     "quote": "From the 1990s, many Communist parties adopted democratic principles and came to share power with others in government, such as the CPN UML and the Nepal Communist Party, which support People's Multiparty Democracy in Nepal.",
+     "source": "https://en.wikipedia.org/wiki/Communism",
+     "year": 1990,
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    }
+   ]
+  },
+  {
+   "id": "Q7066",
+   "name": "atheism",
+   "origin": [
+    {
+     "place": "classical antiquity and early Indian philosophy",
+     "quote": "Historically, evidence of atheistic viewpoints can be traced back to classical antiquity and early Indian philosophy.",
+     "source": "https://en.wikipedia.org/wiki/Atheism",
+     "year": null,
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words; the place could not be located, so it is listed, not drawn"
+    }
+   ],
+   "spread": [
+    {
+     "place": "Europe",
+     "quote": "In the Western world, atheism declined after Christianity gained prominence. The 16th century and the Age of Enlightenment marked the resurgence of atheistic thought in Europe.",
+     "source": "https://en.wikipedia.org/wiki/Atheism",
+     "year": 1600,
+     "at": {
+      "name": "Europe",
+      "lon": 9.141,
+      "lat": 48.691,
+      "source": "Wikidata Q46"
+     },
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    },
+    {
+     "place": "worldwide",
+     "quote": "Atheism achieved a significant position worldwide in the 20th century.",
+     "source": "https://en.wikipedia.org/wiki/Atheism",
+     "year": 2000,
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words; the place could not be located, so it is listed, not drawn"
+    }
+   ],
+   "shaped_by": [
+    {
+     "event": "theistic innatism",
+     "quote": "Before the 18th century, the existence of God was so accepted in the Western world that even the possibility of true atheism was questioned. This is called theistic innatism—the notion that all people believe in God from birth;",
+     "source": "https://en.wikipedia.org/wiki/Atheism",
+     "year": null,
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    },
+    {
+     "event": "Age of Enlightenment",
+     "quote": "The 16th century and the Age of Enlightenment marked the resurgence of atheistic thought in Europe.",
+     "source": "https://en.wikipedia.org/wiki/Atheism",
+     "year": null,
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    },
+    {
+     "event": "Christianity gained prominence",
+     "quote": "In the Western world, atheism declined after Christianity gained prominence.",
+     "source": "https://en.wikipedia.org/wiki/Atheism",
+     "year": null,
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    },
+    {
+     "event": "globalization",
+     "quote": "In the 20th century, globalization contributed to the expansion of the term to refer to disbelief in all deities",
+     "source": "https://en.wikipedia.org/wiki/Atheism",
+     "year": 2000,
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    }
+   ],
+   "shaped": [
+    {
+     "event": "the development of secularism and secular ethics",
+     "quote": "Atheist organizations have defended the autonomy of science, freedom of thought, secularism, and secular ethics.",
+     "source": "https://en.wikipedia.org/wiki/Atheism",
+     "year": null,
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    },
+    {
+     "event": "the argument from inconsistent revelations",
+     "quote": "Rationales for not believing in deities include the lack of evidence, the problem of evil, the argument from inconsistent revelations, the rejection of concepts that cannot be falsified, and the argument from nonbelief.",
+     "source": "https://en.wikipedia.org/wiki/Atheism",
+     "year": null,
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    },
+    {
+     "event": "the problem of evil",
+     "quote": "Rationales for not believing in deities include the lack of evidence, the problem of evil, the argument from inconsistent revelations, the rejection of concepts that cannot be falsified, and the argument from nonbelief.",
+     "source": "https://en.wikipedia.org/wiki/Atheism",
+     "year": null,
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    },
+    {
+     "event": "the argument from nonbelief",
+     "quote": "Rationales for not believing in deities include the lack of evidence, the problem of evil, the argument from inconsistent revelations, the rejection of concepts that cannot be falsified, and the argument from nonbelief.",
+     "source": "https://en.wikipedia.org/wiki/Atheism",
+     "year": null,
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    }
+   ]
+  },
+  {
+   "id": "Q7252",
+   "name": "feminism",
+   "error": "JSONDecodeError: Expecting ',' delimiter: line 15 column 19 (char 505)"
+  },
+  {
+   "id": "Q8458",
+   "name": "human rights",
+   "error": "JSONDecodeError: Expecting ',' delimiter: line 20 column 17 (char 522)"
+  },
+  {
+   "id": "Q6206",
+   "name": "capitalism",
+   "error": "JSONDecodeError: Expecting ',' delimiter: line 4 column 15 (char 54)"
+  },
+  {
+   "id": "Q7272",
+   "name": "socialism",
+   "origin": [
+    {
+     "place": "Paris",
+     "quote": "Pierre Leroux, who alleged he first used the term in the Parisian journal Le Globe in 1832.",
+     "source": "https://en.wikipedia.org/wiki/Socialism",
+     "year": 1832,
+     "at": {
+      "name": "Paris",
+      "lon": 2.352,
+      "lat": 48.857,
+      "source": "project gazetteer"
+     },
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    }
+   ],
+   "spread": [
+    {
+     "place": "France",
+     "quote": "Socialism is also attributed in France to Marie Roch Louis Reybaud",
+     "source": "https://en.wikipedia.org/wiki/Socialism",
+     "year": null,
+     "at": {
+      "name": "France",
+      "lon": 2.13,
+      "lat": 46.71,
+      "source": "project gazetteer"
+     },
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    },
+    {
+     "place": "Britain",
+     "quote": "in Britain it is attributed to Owen, who became one of the fathers of the cooperative movement",
+     "source": "https://en.wikipedia.org/wiki/Socialism",
+     "year": null,
+     "at": {
+      "name": "United Kingdom",
+      "lon": -2,
+      "lat": 54.6,
+      "source": "Wikidata Q145"
+     },
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    },
+    {
+     "place": "Europe",
+     "quote": "In 1848, when The Communist Manifesto was published, socialism was respectable in Europe while communism was not.",
+     "source": "https://en.wikipedia.org/wiki/Socialism",
+     "year": 1848,
+     "at": {
+      "name": "Europe",
+      "lon": 9.141,
+      "lat": 48.691,
+      "source": "Wikidata Q46"
+     },
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    },
+    {
+     "place": "Nordic countries",
+     "quote": "Academics sometimes recognised the mixed economies of several Western European and Nordic countries as \"democratic socialist\"",
+     "source": "https://en.wikipedia.org/wiki/Socialism",
+     "year": null,
+     "at": {
+      "name": "Nordic countries",
+      "lon": 13,
+      "lat": 64,
+      "source": "Wikidata Q52062"
+     },
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    }
+   ],
+   "shaped_by": [
+    {
+     "event": "Industrial Revolution",
+     "quote": "the original utopian socialists condemned this doctrine of individualism for failing to address social concerns during the Industrial Revolution, including poverty, oppression, and vast wealth inequality",
+     "source": "https://en.wikipedia.org/wiki/Socialism",
+     "year": null,
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    },
+    {
+     "event": "French Revolution",
+     "quote": "The history of socialism has its origins in the Age of Enlightenment and the 1789 French Revolution",
+     "source": "https://en.wikipedia.org/wiki/Socialism",
+     "year": 1789,
+     "at": null,
+     "wikidata": "Q6534",
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words; matched to Wikidata (1789)"
+    },
+    {
+     "event": "Revolutions of 1848",
+     "quote": "The Communist Manifesto was written by Karl Marx and Friedrich Engels in 1847–48 just before the Revolutions of 1848 swept Europe",
+     "source": "https://en.wikipedia.org/wiki/Socialism",
+     "year": 1848,
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    },
+    {
+     "event": "work of Karl Marx and Friedrich Engels",
+     "quote": "By the late 19th century, after the work of Karl Marx and his collaborator Friedrich Engels, socialism had come to signify anti-capitalism and advocacy for a post-capitalist system based on some form of social ownership of the means of production",
+     "source": "https://en.wikipedia.org/wiki/Socialism",
+     "year": 1847,
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    }
+   ],
+   "shaped": [
+    {
+     "event": "rise of democratic socialism",
+     "quote": "By the early 1920s, communism and social democracy had become the two dominant political tendencies within the international socialist movement",
+     "source": "https://en.wikipedia.org/wiki/Socialism",
+     "year": null,
+     "at": null,
+     "verdict": "uncertain",
+     "reason": "the quote does not name 'rise of democratic socialism'"
+    },
+    {
+     "event": "emergence of social democracy",
+     "quote": "Social democracy originated within the socialist movement, supporting economic and social interventions to promote social justice",
+     "source": "https://en.wikipedia.org/wiki/Socialism",
+     "year": null,
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    },
+    {
+     "event": "development of market socialism",
+     "quote": "Market socialism retains the use of monetary prices, factor markets and sometimes the profit motive",
+     "source": "https://en.wikipedia.org/wiki/Socialism",
+     "year": null,
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    },
+    {
+     "event": "post-war period shift to mixed economy",
+     "quote": "in the post-war period social democracy embraced a mixed economy based on Keynesianism within a predominantly developed capitalist market economy and liberal democratic polity that expands state intervention to include income redistribution, regulation, and a welfare state",
+     "source": "https://en.wikipedia.org/wiki/Socialism",
+     "year": null,
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    }
+   ]
+  },
+  {
+   "id": "Q6235",
+   "name": "nationalism",
+   "origin": [
+    {
+     "place": "Prussia",
+     "quote": "Johann Gottfried Herder (1744–1803) originated the term in 1772 in his \"Treatise on the Origin of Language\" stressing the role of a common language.",
+     "source": "https://en.wikipedia.org/wiki/Nationalism",
+     "year": null,
+     "at": null,
+     "verdict": "uncertain",
+     "reason": "the quote does not name 'Prussia'"
+    }
+   ],
+   "spread": [
+    {
+     "place": "France",
+     "quote": "The French Revolution (1789) is seen as an important starting point, not only for its impact on French nationalism but even more for its impact on Germans and Italians and on European intellectuals.",
+     "source": "https://en.wikipedia.org/wiki/Nationalism",
+     "year": null,
+     "at": null,
+     "verdict": "uncertain",
+     "reason": "the quote does not name 'France'"
+    },
+    {
+     "place": "Germany",
+     "quote": "The French Revolution (1789) is seen as an important starting point, not only for its impact on French nationalism but even more for its impact on Germans and Italians and on European intellectuals.",
+     "source": "https://en.wikipedia.org/wiki/Nationalism",
+     "year": null,
+     "at": null,
+     "verdict": "uncertain",
+     "reason": "the quote does not name 'Germany'"
+    },
+    {
+     "place": "Italy",
+     "quote": "The French Revolution (1789) is seen as an important starting point, not only for its impact on French nationalism but even more for its impact on Germans and Italians and on European intellectuals.",
+     "source": "https://en.wikipedia.org/wiki/Nationalism",
+     "year": null,
+     "at": null,
+     "verdict": "uncertain",
+     "reason": "the quote does not name 'Italy'"
+    },
+    {
+     "place": "Europe",
+     "quote": "The word nation was also applied before 1800 in Europe in reference to the inhabitants of a country as well as to collective identities that could include shared history, law, language, political rights, religion and traditions, in a sense more akin to the modern conception.",
+     "source": "https://en.wikipedia.org/wiki/Nationalism",
+     "year": 1800,
+     "at": {
+      "name": "Europe",
+      "lon": 9.141,
+      "lat": 48.691,
+      "source": "Wikidata Q46"
+     },
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    }
+   ],
+   "shaped_by": [
+    {
+     "event": "French Revolution",
+     "quote": "Beginning in the late 18th century, particularly with the French Revolution and the spread of the principle of popular sovereignty or self determination, the idea that \"the people\" should rule was developed by political theorists.",
+     "source": "https://en.wikipedia.org/wiki/Nationalism",
+     "year": 1789,
+     "at": null,
+     "wikidata": "Q6534",
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words; matched to Wikidata (1789)"
+    },
+    {
+     "event": "Romantic era",
+     "quote": "Primordialism developed alongside nationalism during the Romantic era and held that there have always been nations.",
+     "source": "https://en.wikipedia.org/wiki/Nationalism",
+     "year": null,
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    },
+    {
+     "event": "Age of Revolution",
+     "quote": "The challenges posed to traditional religion and society in the Age of Revolution propelled many intellectuals to \"discover alternative principles and concepts, and a new mythology and symbolism, to legitimate and ground human thought and action\".",
+     "source": "https://en.wikipedia.org/wiki/Nationalism",
+     "year": null,
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    },
+    {
+     "event": "rise of print capitalism",
+     "quote": "According to Benedict Anderson, the rise of nationalism was related to the emergence of print capitalism and the proliferation of printed media in vernacular languages.",
+     "source": "https://en.wikipedia.org/wiki/Nationalism",
+     "year": null,
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    }
+   ],
+   "shaped": [
+    {
+     "event": "American Declaration of Independence",
+     "quote": "Scholars frequently place the beginning of nationalism in the late 18th century or early 19th century with the American Declaration of Independence or with the French Revolution",
+     "source": "https://en.wikipedia.org/wiki/Nationalism",
+     "year": null,
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    },
+    {
+     "event": "popular sovereignty",
+     "quote": "Beginning in the late 18th century, particularly with the French Revolution and the spread of the principle of popular sovereignty or self determination, the idea that \"the people\" should rule was developed by political theorists.",
+     "source": "https://en.wikipedia.org/wiki/Nationalism",
+     "year": 1789,
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    },
+    {
+     "event": "nationalism as a political principle",
+     "quote": "Academics define nationalism as a political principle that holds that the nation and state should be congruent.",
+     "source": "https://en.wikipedia.org/wiki/Nationalism",
+     "year": null,
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    },
+    {
+     "event": "twentieth century globalism",
+     "quote": "The twentieth century, a time of profound disillusionment with nationalism, was also the great age of globalism.",
+     "source": "https://en.wikipedia.org/wiki/Nationalism",
+     "year": null,
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    }
+   ]
+  },
+  {
+   "id": "Q8461",
+   "name": "racism",
+   "error": "JSONDecodeError: Expecting ',' delimiter: line 10 column 17 (char 357)"
+  },
+  {
+   "id": "Q6223",
+   "name": "fascism",
+   "origin": [
+    {
+     "place": "Italy",
+     "quote": "According to Italian fascist dictator Benito Mussolini's own account, the Fasces of Revolutionary Action were founded in Italy in 1915.",
+     "source": "https://en.wikipedia.org/wiki/Fascism",
+     "year": 1915,
+     "at": {
+      "name": "Italy",
+      "lon": 12.5,
+      "lat": 42.5,
+      "source": "Wikidata Q38"
+     },
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    }
+   ],
+   "spread": [
+    {
+     "place": "Germany",
+     "quote": "Fascism is characterized by support for a dictatorial leader, centralized autocracy, militarism, forcible suppression of opposition, belief in a natural social hierarchy, subordination of individual interests for the perceived interest of the nation or race, and strong regimentation of society and the economy.",
+     "source": "https://en.wikipedia.org/wiki/Fascism",
+     "year": null,
+     "at": null,
+     "verdict": "uncertain",
+     "reason": "the quote does not name 'Germany'"
+    },
+    {
+     "place": "Europe",
+     "quote": "The first fascist movements emerged in Italy during World War I before spreading to other European countries, most notably Germany.",
+     "source": "https://en.wikipedia.org/wiki/Fascism",
+     "year": null,
+     "at": {
+      "name": "Europe",
+      "lon": 9.141,
+      "lat": 48.691,
+      "source": "Wikidata Q46"
+     },
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    },
+    {
+     "place": "World War II Axis powers",
+     "quote": "During World War II, the genocidal and imperialist ambitions of the fascist regimes of the Axis powers resulted in the murder of millions of people.",
+     "source": "https://en.wikipedia.org/wiki/Fascism",
+     "year": null,
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words; the place could not be located, so it is listed, not drawn"
+    }
+   ],
+   "shaped_by": [
+    {
+     "event": "World War I",
+     "quote": "Fascists saw World War I as a revolution that brought massive changes to the nature of war, society, the state, and technology.",
+     "source": "https://en.wikipedia.org/wiki/Fascism",
+     "year": 1914,
+     "at": null,
+     "wikidata": "Q361",
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words; matched to Wikidata (1914)"
+    },
+    {
+     "event": "rise of total war",
+     "quote": "The advent of total war and the mass mobilization of society erased the distinction between civilians and combatants.",
+     "source": "https://en.wikipedia.org/wiki/Fascism",
+     "year": null,
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    },
+    {
+     "event": "military citizenship",
+     "quote": "A military citizenship arose, in which all citizens were involved with the military in some manner.",
+     "source": "https://en.wikipedia.org/wiki/Fascism",
+     "year": null,
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    },
+    {
+     "event": "national rebirth myth",
+     "quote": "Fascism views forms of violence—including political violence, imperialist violence, and war—as means to national rejuvenation.",
+     "source": "https://en.wikipedia.org/wiki/Fascism",
+     "year": null,
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    }
+   ],
+   "shaped": [
+    {
+     "event": "genocidal and imperialist ambitions",
+     "quote": "During World War II, the genocidal and imperialist ambitions of the fascist regimes of the Axis powers resulted in the murder of millions of people.",
+     "source": "https://en.wikipedia.org/wiki/Fascism",
+     "year": null,
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    },
+    {
+     "event": "palingenesis",
+     "quote": "Fascism emphasizes both palingenesis—national rebirth or regeneration—and modernity when it is deemed compatible with national rebirth.",
+     "source": "https://en.wikipedia.org/wiki/Fascism",
+     "year": null,
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    },
+    {
+     "event": "demonization of 'Others'",
+     "quote": "Fascism may also centre around an ingroup-outgroup opposition and demonization of \"Others\", such as various ethnicities, immigrants, nations, races, political opponents of fascist parties, religious groups, and sexual and gender minorities.",
+     "source": "https://en.wikipedia.org/wiki/Fascism",
+     "year": null,
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    },
+    {
+     "event": "totalitarian one-party state",
+     "quote": "Fascism views forms of violence—including political violence, imperialist violence, and war—as means to national rejuvenation.",
+     "source": "https://en.wikipedia.org/wiki/Fascism",
+     "year": null,
+     "at": null,
+     "verdict": "uncertain",
+     "reason": "the quote does not name 'totalitarian one-party state'"
+    }
+   ]
+  },
+  {
+   "id": "Q6216",
+   "name": "liberalism",
+   "error": "JSONDecodeError: Expecting ',' delimiter: line 25 column 17 (char 1157)"
+  },
+  {
+   "id": "Q4692",
+   "name": "Renaissance",
+   "origin": [
+    {
+     "place": "Florence",
+     "quote": "The Renaissance began in Florence, one of the many states of Italy.",
+     "source": "https://en.wikipedia.org/wiki/Renaissance",
+     "year": null,
+     "at": {
+      "name": "Florence",
+      "lon": 11.254,
+      "lat": 43.771,
+      "source": "project gazetteer"
+     },
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    }
+   ],
+   "spread": [
+    {
+     "place": "Italy",
+     "quote": "From Italy, the Renaissance spread throughout Europe and also to American, African and Asian territories ruled by the European colonial powers of the time or where Christian missionaries were active.",
+     "source": "https://en.wikipedia.org/wiki/Renaissance",
+     "year": null,
+     "at": {
+      "name": "Italy",
+      "lon": 12.5,
+      "lat": 42.5,
+      "source": "Wikidata Q38"
+     },
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    },
+    {
+     "place": "Venice",
+     "quote": "Other major centers were Venice, Genoa, Milan, Rome during the Renaissance Papacy, and Naples.",
+     "source": "https://en.wikipedia.org/wiki/Renaissance",
+     "year": null,
+     "at": {
+      "name": "Venice",
+      "lon": 12.332,
+      "lat": 45.44,
+      "source": "project gazetteer"
+     },
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    },
+    {
+     "place": "Europe",
+     "quote": "Beginning in Italy, and spreading to the rest of Europe by the 16th century, its influence was felt in art, architecture, philosophy, literature, music, science, technology, politics, religion, and other aspects of intellectual inquiry.",
+     "source": "https://en.wikipedia.org/wiki/Renaissance",
+     "year": 1600,
+     "at": {
+      "name": "Europe",
+      "lon": 9.141,
+      "lat": 48.691,
+      "source": "Wikidata Q46"
+     },
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    },
+    {
+     "place": "American, African and Asian territories",
+     "quote": "From Italy, the Renaissance spread throughout Europe and also to American, African and Asian territories ruled by the European colonial powers of the time or where Christian missionaries were active.",
+     "source": "https://en.wikipedia.org/wiki/Renaissance",
+     "year": null,
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words; the place could not be located, so it is listed, not drawn"
+    }
+   ],
+   "shaped_by": [
+    {
+     "event": "fall of Constantinople",
+     "quote": "the fall of Constantinople (1453) generated a wave of émigré Greek scholars bringing precious manuscripts in ancient Greek, many of which had fallen into obscurity in the West.",
+     "source": "https://en.wikipedia.org/wiki/Renaissance",
+     "year": 1453,
+     "at": {
+      "name": "fall of Constantinople",
+      "lon": 28.935,
+      "lat": 41.03,
+      "source": "Wikidata Q160077"
+     },
+     "wikidata": "Q160077",
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words; matched to Wikidata (1453)"
+    },
+    {
+     "event": "rediscovery of classical Greek philosophy",
+     "quote": "the intellectual basis was founded in its version of humanism, derived from the concept of Roman humanitas and the rediscovery of classical Greek philosophy",
+     "source": "https://en.wikipedia.org/wiki/Renaissance",
+     "year": null,
+     "at": null,
+     "verdict": "uncertain",
+     "reason": "the quote is not in the article"
+    },
+    {
+     "event": "political structure of Florence",
+     "quote": "Various theories have been proposed to account for its origins and characteristics, focusing on a variety of factors, including Florence's social and civic peculiarities at the time: its political structure, the patronage of its dominant family, the Medici",
+     "source": "https://en.wikipedia.org/wiki/Renaissance",
+     "year": null,
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    },
+    {
+     "event": "migration of Greek scholars to Italy",
+     "quote": "various theories have been proposed to account for its origins and characteristics, focusing on a variety of factors, including Florence's social and civic peculiarities at the time: its political structure, the patronage of its dominant family, the Medici, and the migration of Greek scholars and their texts to Italy following the fall of Constantinople to the Ottoman Empire.",
+     "source": "https://en.wikipedia.org/wiki/Renaissance",
+     "year": null,
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    }
+   ],
+   "shaped": [
+    {
+     "event": "development of linear perspective in painting",
+     "quote": "the development of linear perspective and other techniques of rendering a more natural reality in painting",
+     "source": "https://en.wikipedia.org/wiki/Renaissance",
+     "year": null,
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    },
+    {
+     "event": "rise of vernacular literatures",
+     "quote": "an innovative flowering of literary Latin and an explosion of vernacular literatures",
+     "source": "https://en.wikipedia.org/wiki/Renaissance",
+     "year": null,
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    },
+    {
+     "event": "introduction of modern banking and accounting",
+     "quote": "the period also saw revolutions in printing and navigation, as well as the introduction of modern banking and the field of accounting.",
+     "source": "https://en.wikipedia.org/wiki/Renaissance",
+     "year": null,
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    },
+    {
+     "event": "rise of humanism in political thought",
+     "quote": "Political philosopher Niccolò Machiavelli sought to describe political life as it really was, that is, to understand it rationally.",
+     "source": "https://en.wikipedia.org/wiki/Renaissance",
+     "year": null,
+     "at": null,
+     "verdict": "uncertain",
+     "reason": "the quote is not in the article"
+    }
+   ]
+  },
+  {
+   "id": "Q6199",
+   "name": "anarchism",
+   "origin": [
+    {
+     "place": "France",
+     "quote": "The first political philosopher to call himself an anarchist (French: anarchiste) and invest the word with a positive meaning was Pierre-Joseph Proudhon (1809–1865).",
+     "source": "https://en.wikipedia.org/wiki/Anarchism",
+     "year": null,
+     "at": null,
+     "verdict": "uncertain",
+     "reason": "the quote does not name 'France'"
+    }
+   ],
+   "spread": [
+    {
+     "place": "France",
+     "quote": "The anarchist movement appeared between Proudhon and the Saint-Imier Congress (1872), with historians arguing for both.",
+     "source": "https://en.wikipedia.org/wiki/Anarchism",
+     "year": null,
+     "at": null,
+     "verdict": "uncertain",
+     "reason": "the quote does not name 'France'"
+    },
+    {
+     "place": "United States",
+     "quote": "But in the United States, some usages of libertarianism refer to individualistic free-market philosophy only, and free-market anarchism in particular is termed libertarian anarchism.",
+     "source": "https://en.wikipedia.org/wiki/Anarchism",
+     "year": null,
+     "at": {
+      "name": "United States",
+      "lon": -98.579,
+      "lat": 39.828,
+      "source": "project gazetteer"
+     },
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    },
+    {
+     "place": "Russia",
+     "quote": "Under the influence of Peter Kropotkin, a Russian philosopher and scientist, anarcho-communism overlapped with collectivism.",
+     "source": "https://en.wikipedia.org/wiki/Anarchism",
+     "year": null,
+     "at": {
+      "name": "Russia",
+      "lon": 79.56,
+      "lat": 56.46,
+      "source": "project gazetteer"
+     },
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    },
+    {
+     "place": "Spain",
+     "quote": "the Spanish Civil War and the conclusion of the Spanish Civil War marked the end of the classical era of anarchism.",
+     "source": "https://en.wikipedia.org/wiki/Anarchism",
+     "year": null,
+     "at": null,
+     "verdict": "uncertain",
+     "reason": "the quote is not in the article"
+    }
+   ],
+   "shaped_by": [
+    {
+     "event": "Enlightenment",
+     "quote": "Anarchism emerged from the Enlightenment.",
+     "source": "https://en.wikipedia.org/wiki/Anarchism",
+     "year": null,
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    },
+    {
+     "event": "French Revolution",
+     "quote": "During the French Revolution, partisan groups such as the Enragés and the sans-culottes saw a turning point in the fermentation of anti-state and federalist sentiments.",
+     "source": "https://en.wikipedia.org/wiki/Anarchism",
+     "year": 1789,
+     "at": null,
+     "wikidata": "Q6534",
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words; matched to Wikidata (1789)"
+    },
+    {
+     "event": "Paris Commune",
+     "quote": "Anarcho-communists, who drew inspiration from the 1871 Paris Commune, advocated for free federation and for the distribution of goods according to one's needs.",
+     "source": "https://en.wikipedia.org/wiki/Anarchism",
+     "year": 1871,
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    },
+    {
+     "event": "First International",
+     "quote": "Drawing from mutualism, Mikhail Bakunin founded collectivist anarchism and entered the International Workingmen's Association, a class worker union later known as the First International that formed in 1864 to unite diverse revolutionary currents.",
+     "source": "https://en.wikipedia.org/wiki/Anarchism",
+     "year": 1864,
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    }
+   ],
+   "shaped": [
+    {
+     "event": "Paris Commune",
+     "quote": "Anarcho-communists, who drew inspiration from the 1871 Paris Commune, advocated for free federation and for the distribution of goods according to one's needs.",
+     "source": "https://en.wikipedia.org/wiki/Anarchism",
+     "year": 1871,
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    },
+    {
+     "event": "Russian Civil War",
+     "quote": "Anarchists have taken part in several revolutions, most notably in the Paris Commune, the Russian Civil War and the Spanish Civil War",
+     "source": "https://en.wikipedia.org/wiki/Anarchism",
+     "year": null,
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    },
+    {
+     "event": "Spanish Civil War",
+     "quote": "the Spanish Civil War and the conclusion of the Spanish Civil War marked the end of the classical era of anarchism.",
+     "source": "https://en.wikipedia.org/wiki/Anarchism",
+     "year": null,
+     "at": null,
+     "verdict": "uncertain",
+     "reason": "the quote is not in the article"
+    },
+    {
+     "event": "globalisation",
+     "quote": "A wave of then-unprecedented globalisation occurred from 1880 to 1914.",
+     "source": "https://en.wikipedia.org/wiki/Anarchism",
+     "year": 1880,
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    }
+   ]
+  },
+  {
+   "id": "Q23540",
+   "name": "Protestantism",
+   "error": "JSONDecodeError: Expecting ',' delimiter: line 42 column 17 (char 1703)"
+  },
+  {
+   "id": "Q9598",
+   "name": "Taoism",
+   "error": "JSONDecodeError: Expecting ',' delimiter: line 54 column 16 (char 1995)"
+  },
+  {
+   "id": "Q7264",
+   "name": "Marxism",
+   "origin": [
+    {
+     "place": "Germany",
+     "quote": "Marxism originating in the works of 19th-century German philosophers Karl Marx and Friedrich Engels",
+     "source": "https://en.wikipedia.org/wiki/Marxism",
+     "year": null,
+     "at": null,
+     "verdict": "uncertain",
+     "reason": "the quote is not in the article"
+    }
+   ],
+   "spread": [
+    {
+     "place": "Soviet Union",
+     "quote": "The most prominent of these in the 20th century was Marxism–Leninism, which was developed after Vladimir Lenin's death and served as the official ideology of the Soviet Union and other Marxist states.",
+     "source": "https://en.wikipedia.org/wiki/Marxism",
+     "year": 1917,
+     "at": {
+      "name": "Soviet Union",
+      "lon": 79.56,
+      "lat": 56.46,
+      "source": "project gazetteer"
+     },
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    },
+    {
+     "place": "China",
+     "quote": "served as the official ideology of the Soviet Union and other Marxist states",
+     "source": "https://en.wikipedia.org/wiki/Marxism",
+     "year": null,
+     "at": null,
+     "verdict": "uncertain",
+     "reason": "the quote does not name 'China'"
+    },
+    {
+     "place": "India",
+     "quote": "Marxism has inspired revolutions, social movements, and political parties across the world",
+     "source": "https://en.wikipedia.org/wiki/Marxism",
+     "year": null,
+     "at": null,
+     "verdict": "uncertain",
+     "reason": "the quote is not in the article"
+    },
+    {
+     "place": "United States",
+     "quote": "Marxism has inspired revolutions, social movements, and political parties across the world",
+     "source": "https://en.wikipedia.org/wiki/Marxism",
+     "year": null,
+     "at": null,
+     "verdict": "uncertain",
+     "reason": "the quote is not in the article"
+    }
+   ],
+   "shaped_by": [
+    {
+     "event": "development of historical materialism",
+     "quote": "Society does not consist of individuals, but expresses the sum of interrelations, the relations within which these individuals stand.",
+     "source": "https://en.wikipedia.org/wiki/Marxism",
+     "year": null,
+     "at": null,
+     "verdict": "uncertain",
+     "reason": "the quote does not name 'development of historical materialism'"
+    },
+    {
+     "event": "writing of The German Ideology",
+     "quote": "Marx's account of the theory is in The German Ideology (1845) and the preface A Contribution to the Critique of Political Economy (1859).",
+     "source": "https://en.wikipedia.org/wiki/Marxism",
+     "year": 1845,
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    },
+    {
+     "event": "critique of capitalism",
+     "quote": "Marx theorised that these internal contradictions would fuel workers' revolutions, leading to the overthrow of capitalism and the establishment of a socialist mode of production.",
+     "source": "https://en.wikipedia.org/wiki/Marxism",
+     "year": null,
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    },
+    {
+     "event": "engels' explanation of appropriation",
+     "quote": "Friedrich Engels explained that \"the capitalist mode of appropriation, in which the product enslaves first the producer, and then the appropriator, is replaced by the mode of appropriation of the products that is based upon the nature of the modern means of production\"",
+     "source": "https://en.wikipedia.org/wiki/Marxism",
+     "year": null,
+     "at": null,
+     "verdict": "uncertain",
+     "reason": "the quote is not in the article"
+    }
+   ],
+   "shaped": [
+    {
+     "event": "rise of socialist movements",
+     "quote": "Marxism has inspired revolutions, social movements, and political parties across the world",
+     "source": "https://en.wikipedia.org/wiki/Marxism",
+     "year": null,
+     "at": null,
+     "verdict": "uncertain",
+     "reason": "the quote is not in the article"
+    },
+    {
+     "event": "establishment of socialist states",
+     "quote": "served as the official ideology of the Soviet Union and other Marxist states",
+     "source": "https://en.wikipedia.org/wiki/Marxism",
+     "year": null,
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    },
+    {
+     "event": "development of Marxism–Leninism",
+     "quote": "The most prominent of these in the 20th century was Marxism–Leninism, which was developed after Vladimir Lenin's death and served as the official ideology of the Soviet Union and other Marxist states.",
+     "source": "https://en.wikipedia.org/wiki/Marxism",
+     "year": 1917,
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    },
+    {
+     "event": "growth of academic disciplines",
+     "quote": "Marxist concepts such as alienation, exploitation, and class struggle have become integral to the social sciences and humanities, influencing fields from sociology and literary criticism to political science and cultural studies.",
+     "source": "https://en.wikipedia.org/wiki/Marxism",
+     "year": null,
+     "at": null,
+     "verdict": "uncertain",
+     "reason": "the quote does not name 'growth of academic disciplines'"
+    }
+   ]
+  },
+  {
+   "id": "Q9316",
+   "name": "Sikhism",
+   "origin": [
+    {
+     "place": "Punjab region of the Indian subcontinent",
+     "quote": "Sikhism, also known as Sikhi, is an Indian religion and philosophy that originated in the Punjab region of the Indian subcontinent around the end of the 15th century CE.",
+     "source": "https://en.wikipedia.org/wiki/Sikhism",
+     "year": 1500,
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words; the place could not be located, so it is listed, not drawn"
+    }
+   ],
+   "spread": [
+    {
+     "place": "India",
+     "quote": "The religion developed and evolved in times of religious persecution, gaining converts from both Hinduism and Islam.",
+     "source": "https://en.wikipedia.org/wiki/Sikhism",
+     "year": null,
+     "at": null,
+     "verdict": "uncertain",
+     "reason": "the quote does not name 'India'"
+    },
+    {
+     "place": "Pakistan",
+     "quote": "The majority of Sikh scriptures were originally written in the alphabet of Gurmukhī, a script standardised by Guru Angad out of Laṇḍā scripts historically used in present-day Pakistan and North India.",
+     "source": "https://en.wikipedia.org/wiki/Sikhism",
+     "year": null,
+     "at": {
+      "name": "Pakistan",
+      "lon": 70.09,
+      "lat": 30.27,
+      "source": "project gazetteer"
+     },
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    },
+    {
+     "place": "Canada",
+     "quote": "Sikhs are known to have established communities in Canada, particularly in the 20th century, as part of the broader diaspora.",
+     "source": "https://en.wikipedia.org/wiki/Sikhism",
+     "year": null,
+     "at": null,
+     "verdict": "uncertain",
+     "reason": "the quote is not in the article"
+    },
+    {
+     "place": "United Kingdom",
+     "quote": "Sikhs have established communities in the United Kingdom, particularly in cities such as London and Birmingham, where the community has grown significantly since the 1980s.",
+     "source": "https://en.wikipedia.org/wiki/Sikhism",
+     "year": null,
+     "at": null,
+     "verdict": "uncertain",
+     "reason": "the quote is not in the article"
+    }
+   ],
+   "shaped_by": [
+    {
+     "event": "persecution by Mughal emperors",
+     "quote": "The Mughal emperors of India tortured and executed two of the Sikh gurus—Guru Arjan (1563–1606) and Guru Tegh Bahadur (1621–1675)—after they refused to convert to Islam.",
+     "source": "https://en.wikipedia.org/wiki/Sikhism",
+     "year": 1675,
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    },
+    {
+     "event": "founding of the Khalsa",
+     "quote": "The persecution of the Sikhs triggered the founding of the Khalsa by Guru Gobind Singh in 1699 as an order to protect the freedom of conscience and religion, with members expressing the qualities of a sant-sipāhī (\"saint-soldier\").",
+     "source": "https://en.wikipedia.org/wiki/Sikhism",
+     "year": 1699,
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    },
+    {
+     "event": "Guru Nanak's teachings on truthful living",
+     "quote": "Guru Nanak summarised this perspective by saying, \"Truth is the highest virtue, but higher still is truthful living.\"",
+     "source": "https://en.wikipedia.org/wiki/Sikhism",
+     "year": null,
+     "at": null,
+     "verdict": "uncertain",
+     "reason": "the quote is not in the article"
+    },
+    {
+     "event": "introduction of the five Ks",
+     "quote": "Baptised Sikhs are obliged to wear the five Ks, which are five articles of faith that physically distinguish Sikhs from non-Sikhs.",
+     "source": "https://en.wikipedia.org/wiki/Sikhism",
+     "year": null,
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    }
+   ],
+   "shaped": [
+    {
+     "event": "establishment of the Guru Granth Sahib as the eternal Guru",
+     "quote": "The tenth guru, Guru Gobind Singh (1666–1708), named the Guru Granth Sahib, which is the central religious scripture in Sikhism, as his successor. This brought the line of human gurus to a close.",
+     "source": "https://en.wikipedia.org/wiki/Sikhism",
+     "year": 1708,
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    },
+    {
+     "event": "emergence of the concept of miri and pir",
+     "quote": "The doctrine of the \"Mir\" (social and political aspects of life) and the \"Pir\" (guides to the spiritual aspect of life) was revealed by the first guru of Sikhism, Guru Nanak, but propounded by the sixth guru of Sikhism, Guru Hargobind, on 12 June 1606.",
+     "source": "https://en.wikipedia.org/wiki/Sikhism",
+     "year": null,
+     "at": null,
+     "verdict": "uncertain",
+     "reason": "the quote does not name 'emergence of the concept of miri and pir'"
+    },
+    {
+     "event": "emphasis on selfless service (sevā)",
+     "quote": "Sikhs believe in engaging in selfless service to others (sevā), striving for justice for the benefit and prosperity of all (sarbat da bhala).",
+     "source": "https://en.wikipedia.org/wiki/Sikhism",
+     "year": null,
+     "at": null,
+     "verdict": "uncertain",
+     "reason": "the quote is not in the article"
+    },
+    {
+     "event": "rejection of religious monopoly",
+     "quote": "Sikhism rejects claims that any particular religious tradition has a monopoly on absolute truth.",
+     "source": "https://en.wikipedia.org/wiki/Sikhism",
+     "year": null,
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    }
+   ]
+  },
+  {
+   "id": "Q9601",
+   "name": "Zoroastrianism",
+   "error": "JSONDecodeError: Expecting ',' delimiter: line 10 column 16 (char 357)"
+  },
+  {
+   "id": "Q9232",
+   "name": "Jainism",
+   "origin": [
+    {
+     "place": "India",
+     "quote": "The 24th and final tirthankara, Mahavira c. 6th or 5th century BCE, was a contemporary of the Buddha and a central figure in the Śramaṇa movement of Greater Magadha, which rejected the authority of the Vedas and established the current ascetic order.",
+     "source": "https://en.wikipedia.org/wiki/Jainism",
+     "year": null,
+     "at": null,
+     "verdict": "uncertain",
+     "reason": "the quote does not name 'India'"
+    }
+   ],
+   "spread": [
+    {
+     "place": "India",
+     "quote": "Jainism has between four and five million followers, known as Jains or Jainas, residing mostly in India",
+     "source": "https://en.wikipedia.org/wiki/Jainism",
+     "year": null,
+     "at": {
+      "name": "India",
+      "lon": 80.36,
+      "lat": 22.75,
+      "source": "project gazetteer"
+     },
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    },
+    {
+     "place": "North America",
+     "quote": "Jainism has between four and five million followers, known as Jains or Jainas, residing mostly in India, with diaspora communities in North America, Europe, and East Asia.",
+     "source": "https://en.wikipedia.org/wiki/Jainism",
+     "year": null,
+     "at": {
+      "name": "North America",
+      "lon": -105,
+      "lat": 47,
+      "source": "Wikidata Q49"
+     },
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    },
+    {
+     "place": "Europe",
+     "quote": "Jainism has between four and five million followers, known as Jains or Jainas, residing mostly in India, with diaspora communities in North America, Europe, and East Asia.",
+     "source": "https://en.wikipedia.org/wiki/Jainism",
+     "year": null,
+     "at": {
+      "name": "Europe",
+      "lon": 9.141,
+      "lat": 48.691,
+      "source": "Wikidata Q46"
+     },
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    },
+    {
+     "place": "East Asia",
+     "quote": "Jainism has between four and five million followers, known as Jains or Jainas, residing mostly in India, with diaspora communities in North America, Europe, and East Asia.",
+     "source": "https://en.wikipedia.org/wiki/Jainism",
+     "year": null,
+     "at": {
+      "name": "East Asia",
+      "lon": 102.848,
+      "lat": 47.21,
+      "source": "Wikidata Q27231"
+     },
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    }
+   ],
+   "shaped_by": [
+    {
+     "event": "Śramaṇa movement of Greater Magadha",
+     "quote": "The 24th and final tirthankara, Mahavira c. 6th or 5th century BCE, was a contemporary of the Buddha and a central figure in the Śramaṇa movement of Greater Magadha, which rejected the authority of the Vedas and established the current ascetic order.",
+     "source": "https://en.wikipedia.org/wiki/Jainism",
+     "year": null,
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    },
+    {
+     "event": "doctrine of anekāntavāda",
+     "quote": "Jain philosophy includes the doctrine of \"anekāntavāda\", which holds that truth and reality are complex and have multiple aspects, and that no single viewpoint is absolutely complete.",
+     "source": "https://en.wikipedia.org/wiki/Jainism",
+     "year": null,
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    },
+    {
+     "event": "principle of ahiṃsā",
+     "quote": "The principle of ahimsa (non-violence or non-injury) is a fundamental tenet of Jainism. It holds that one must abandon all violent activity and that without such a commitment to non-violence all religious behavior is worthless.",
+     "source": "https://en.wikipedia.org/wiki/Jainism",
+     "year": null,
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    },
+    {
+     "event": "rejection of Vedic authority",
+     "quote": "The 24th and final tirthankara, Mahavira c. 6th or 5th century BCE, was a contemporary of the Buddha and a central figure in the Śramaṇa movement of Greater Magadha, which rejected the authority of the Vedas and established the current ascetic order.",
+     "source": "https://en.wikipedia.org/wiki/Jainism",
+     "year": null,
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    }
+   ],
+   "shaped": [
+    {
+     "event": "development of logic, art, architecture, law, and ethics in Indian culture",
+     "quote": "Jains have contributed to the development of logic, art, architecture, law, and ethics in Indian culture.",
+     "source": "https://en.wikipedia.org/wiki/Jainism",
+     "year": null,
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    },
+    {
+     "event": "high literacy and intellectual culture",
+     "quote": "Historically, the application of nonviolence led the Jain community to avoid agriculture and warfare, with many Jains engaging in trade and banking, becoming a mercantile presence in ancient and medieval India.",
+     "source": "https://en.wikipedia.org/wiki/Jainism",
+     "year": null,
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    },
+    {
+     "event": "networks of temples, libraries, and charitable institutions",
+     "quote": "The community supported networks of temples, libraries, and charitable institutions.",
+     "source": "https://en.wikipedia.org/wiki/Jainism",
+     "year": null,
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    },
+    {
+     "event": "Sallekhana (or Santhara) vow",
+     "quote": "The Sallekhana (or Santhara) vow is a \"religious death\" ritual observed at the end of life, historically by Jain monks and nuns, but rare in the modern age.",
+     "source": "https://en.wikipedia.org/wiki/Jainism",
+     "year": null,
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    }
+   ]
+  },
+  {
+   "id": "Q12539",
+   "name": "Age of Enlightenment",
+   "error": "JSONDecodeError: Expecting ',' delimiter: line 54 column 17 (char 2415)"
+  },
+  {
+   "id": "Q7169",
+   "name": "conservatism",
+   "origin": [
+    {
+     "place": "France",
+     "quote": "The first established use of the term in a political context originated in 1818 with François-René de Chateaubriand during the period of Bourbon Restoration that sought to roll back the policies of the French Revolution and establish social order.",
+     "source": "https://en.wikipedia.org/wiki/Conservatism",
+     "year": null,
+     "at": null,
+     "verdict": "uncertain",
+     "reason": "the quote does not name 'France'"
+    }
+   ],
+   "spread": [
+    {
+     "place": "Hungary",
+     "quote": "Conservatism is the dominant ideology in many countries across the world, including Hungary, India, Iran, Israel, Italy, Japan, Poland, and Russia.",
+     "source": "https://en.wikipedia.org/wiki/Conservatism",
+     "year": null,
+     "at": {
+      "name": "Hungary",
+      "lon": 20.8,
+      "lat": 45.61,
+      "source": "project gazetteer"
+     },
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    },
+    {
+     "place": "India",
+     "quote": "Conservatism is the dominant ideology in many countries across the world, including Hungary, India, Iran, Israel, Italy, Japan, Poland, and Russia.",
+     "source": "https://en.wikipedia.org/wiki/Conservatism",
+     "year": null,
+     "at": {
+      "name": "India",
+      "lon": 80.36,
+      "lat": 22.75,
+      "source": "project gazetteer"
+     },
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    },
+    {
+     "place": "Iran",
+     "quote": "Conservatism is the dominant ideology in many countries across the world, including Hungary, India, Iran, Israel, Italy, Japan, Poland, and Russia.",
+     "source": "https://en.wikipedia.org/wiki/Conservatism",
+     "year": null,
+     "at": {
+      "name": "Iran",
+      "lon": 53.83,
+      "lat": 32.66,
+      "source": "project gazetteer"
+     },
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    },
+    {
+     "place": "Israel",
+     "quote": "Conservatism is the dominant ideology in many countries across the world, including Hungary, India, Iran, Israel, Italy, Japan, Poland, and Russia.",
+     "source": "https://en.wikipedia.org/wiki/Conservatism",
+     "year": null,
+     "at": {
+      "name": "Israel",
+      "lon": 34.89,
+      "lat": 31.3,
+      "source": "project gazetteer"
+     },
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    }
+   ],
+   "shaped_by": [
+    {
+     "event": "Edmund Burke's opposition to the French Revolution",
+     "quote": "Edmund Burke, who opposed the French Revolution, is credited as one of the forefathers of Western conservative thought in the 1790s along with Savoyard statesman Joseph de Maistre.",
+     "source": "https://en.wikipedia.org/wiki/Conservatism",
+     "year": 1790,
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    },
+    {
+     "event": "The French Revolution",
+     "quote": "He abhorred the violence of the French Revolution of 1789–1799.",
+     "source": "https://en.wikipedia.org/wiki/Conservatism",
+     "year": null,
+     "at": null,
+     "verdict": "uncertain",
+     "reason": "the quote is not in the article"
+    },
+    {
+     "event": "Counter-Enlightenment works by Joseph de Maistre and Louis de Bonald",
+     "quote": "Another form of conservatism developed in France in parallel to conservatism in Britain. It was influenced by Counter-Enlightenment works by philosophers such as Joseph de Maistre and Louis de Bonald.",
+     "source": "https://en.wikipedia.org/wiki/Conservatism",
+     "year": null,
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    },
+    {
+     "event": "The Declaration of the Rights of Man and of the Citizen",
+     "quote": "German thinkers Justus Möser and Friedrich von Gentz criticized the Declaration of the Rights of Man and of the Citizen that came of the Revolution.",
+     "source": "https://en.wikipedia.org/wiki/Conservatism",
+     "year": null,
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    }
+   ],
+   "shaped": [
+    {
+     "event": "The rise of nationalism in France",
+     "quote": "Conservatives were also early to embrace nationalism, which was previously associated with liberalism and the Revolution in France.",
+     "source": "https://en.wikipedia.org/wiki/Conservatism",
+     "year": null,
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    },
+    {
+     "event": "The development of traditional authority in society",
+     "quote": "Sociologist Robert Nisbet acknowledges that the decline of traditional authority in the modern world is partly linked with the retreat of old institutions such as guild, order, parish, and family—institutions that formerly acted as intermediaries between the state and the individual.",
+     "source": "https://en.wikipedia.org/wiki/Conservatism",
+     "year": null,
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    },
+    {
+     "event": "The promotion of social and economic inequality",
+     "quote": "From this perspective, conservatism is less an attempt to uphold old institutions and more \"a meditation on—and theoretical rendition of—the felt experience of having power, seeing it threatened, and trying to win it back\".",
+     "source": "https://en.wikipedia.org/wiki/Conservatism",
+     "year": null,
+     "at": null,
+     "verdict": "uncertain",
+     "reason": "the quote does not name 'The promotion of social and economic inequality'"
+    },
+    {
+     "event": "The establishment of traditional institutions like the nuclear family and monarchy",
+     "quote": "Western culture, depending on the particular nation and the particular time period, conservatives seek to promote and preserve a range of institutions, such as the nuclear family, organized religion, the military, the nation-state, constitution, property rights, rule of law, aristocracy, and monarchy.",
+     "source": "https://en.wikipedia.org/wiki/Conservatism",
+     "year": null,
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    }
+   ]
+  },
+  {
+   "id": "Q9581",
+   "name": "Confucianism",
+   "error": "JSONDecodeError: Expecting ',' delimiter: line 59 column 17 (char 2017)"
+  },
+  {
+   "id": "Q11409",
+   "name": "apartheid",
+   "origin": [
+    {
+     "place": "South Africa",
+     "quote": "Apartheid was a system of institutionalised racial segregation that existed in South Africa from 1948 to 1994.",
+     "source": "https://en.wikipedia.org/wiki/Apartheid",
+     "year": null,
+     "at": null,
+     "verdict": "uncertain",
+     "reason": "the quote is not in the article"
+    }
+   ],
+   "spread": [
+    {
+     "place": "South West Africa",
+     "quote": "It also existed in South West Africa (now Namibia).",
+     "source": "https://en.wikipedia.org/wiki/Apartheid",
+     "year": null,
+     "at": {
+      "name": "South-West Africa",
+      "lon": 17,
+      "lat": -23,
+      "source": "Wikidata Q953068"
+     },
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    }
+   ],
+   "shaped_by": [
+    {
+     "event": "Dutch East India Company's establishment of a trading post in the Cape of Good Hope",
+     "quote": "The Dutch East India Company's establishment of a trading post in the Cape of Good Hope in 1652, which eventually expanded into the Dutch Cape Colony.",
+     "source": "https://en.wikipedia.org/wiki/Apartheid",
+     "year": 1652,
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    },
+    {
+     "event": "Hottentot Proclamation",
+     "quote": "The British Colonial government in 1809 by the Hottentot Proclamation, which decreed that if a Khoikhoi were to move they would need a pass from their owner or a local official.",
+     "source": "https://en.wikipedia.org/wiki/Apartheid",
+     "year": 1809,
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    },
+    {
+     "event": "Slavery Abolition Act 1833",
+     "quote": "The United Kingdom's Slavery Abolition Act 1833 provided for the gradual abolition of slavery in most parts of the British Empire, and the slave trade was made illegal throughout the British Empire by 1837.",
+     "source": "https://en.wikipedia.org/wiki/Apartheid",
+     "year": 1833,
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    },
+    {
+     "event": "Franchise and Ballot Act of 1892",
+     "quote": "The Franchise and Ballot Act of 1892 raised the property franchise qualification and added an educational element, disenfranchising a disproportionate number of the Cape's non-White voters.",
+     "source": "https://en.wikipedia.org/wiki/Apartheid",
+     "year": null,
+     "at": null,
+     "verdict": "uncertain",
+     "reason": "the quote is not in the article"
+    }
+   ],
+   "shaped": [
+    {
+     "event": "non-racial elections in April 1994",
+     "quote": "Between 1987 and 1993, the National Party entered into bilateral negotiations with the African National Congress (ANC), the leading anti-apartheid political movement, for ending segregation and introducing majority rule, leading to non-racial elections in April 1994.",
+     "source": "https://en.wikipedia.org/wiki/Apartheid",
+     "year": 1994,
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    },
+    {
+     "event": "mass evictions of Black Africans",
+     "quote": "Between 1960 and 1983, 3.5 million Black Africans were removed from their homes and forced into segregated neighbourhoods as a result of apartheid legislation.",
+     "source": "https://en.wikipedia.org/wiki/Apartheid",
+     "year": null,
+     "at": null,
+     "verdict": "uncertain",
+     "reason": "the quote is not in the article"
+    },
+    {
+     "event": "international sanctions on South Africa",
+     "quote": "It was the target of frequent condemnation in the United Nations and brought about extensive international sanctions, including arms embargoes and economic sanctions on South Africa.",
+     "source": "https://en.wikipedia.org/wiki/Apartheid",
+     "year": null,
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    },
+    {
+     "event": "racial segregation in public facilities",
+     "quote": "Public facilities were often just divided into those for Whites and those for \"Non-Whites\".",
+     "source": "https://en.wikipedia.org/wiki/Apartheid",
+     "year": null,
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    }
+   ]
+  },
+  {
+   "id": "Q7260",
+   "name": "imperialism",
+   "origin": [
+    {
+     "place": "19th century",
+     "quote": "The term was coined in the 19th century to describe Napoleon III's attempts to gain political support by invasion.",
+     "source": "https://en.wikipedia.org/wiki/Imperialism",
+     "year": null,
+     "at": null,
+     "verdict": "uncertain",
+     "reason": "the quote is not in the article"
+    }
+   ],
+   "spread": [
+    {
+     "place": "British Empire",
+     "quote": "By the 1870s it had acquired a positive connotation in the West.",
+     "source": "https://en.wikipedia.org/wiki/Imperialism",
+     "year": null,
+     "at": null,
+     "verdict": "uncertain",
+     "reason": "the quote is not in the article"
+    },
+    {
+     "place": "Europe",
+     "quote": "By the 1880s it had acquired a positive connotation in the West.",
+     "source": "https://en.wikipedia.org/wiki/Imperialism",
+     "year": null,
+     "at": null,
+     "verdict": "uncertain",
+     "reason": "the quote does not name 'Europe'"
+    },
+    {
+     "place": "United States",
+     "quote": "In the late 19th century, they were joined by the United States and Japan.",
+     "source": "https://en.wikipedia.org/wiki/Imperialism",
+     "year": 1890,
+     "at": {
+      "name": "United States",
+      "lon": -98.579,
+      "lat": 39.828,
+      "source": "project gazetteer"
+     },
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    },
+    {
+     "place": "Japan",
+     "quote": "In the late 19th century, they were joined by the United States and Japan.",
+     "source": "https://en.wikipedia.org/wiki/Imperialism",
+     "year": 1890,
+     "at": {
+      "name": "Japan",
+      "lon": 143.27,
+      "lat": 43.54,
+      "source": "project gazetteer"
+     },
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    }
+   ],
+   "shaped_by": [
+    {
+     "event": "industrialization",
+     "quote": "During the Age, European nations, helped by industrialization, intensified the process of colonizing, influencing, and annexing other parts of the world.",
+     "source": "https://en.wikipedia.org/wiki/Imperialism",
+     "year": null,
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    },
+    {
+     "event": "Napoleon III's attempts to gain political support by invasion",
+     "quote": "The term was coined in the 19th century to describe Napoleon III's attempts to gain political support by invasion.",
+     "source": "https://en.wikipedia.org/wiki/Imperialism",
+     "year": null,
+     "at": null,
+     "verdict": "uncertain",
+     "reason": "the quote is not in the article"
+    },
+    {
+     "event": "uneven development under capitalism",
+     "quote": "According to Vladimir Lenin, imperialist wars are inevitable due to uneven development under capitalism.",
+     "source": "https://en.wikipedia.org/wiki/Imperialism",
+     "year": null,
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    },
+    {
+     "event": "imperialism as the highest stage of capitalism",
+     "quote": "Hobson, and in 1917, Lenin, attempted to redefine imperialism as the \"highest stage of capitalism\"",
+     "source": "https://en.wikipedia.org/wiki/Imperialism",
+     "year": 1917,
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    }
+   ],
+   "shaped": [
+    {
+     "event": "Scramble for Africa",
+     "quote": "Other 19th century episodes included the Scramble for Africa and Great Game.",
+     "source": "https://en.wikipedia.org/wiki/Imperialism",
+     "year": 1884,
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    },
+    {
+     "event": "Great Game",
+     "quote": "Other 19th century episodes included the Scramble for Africa and Great Game.",
+     "source": "https://en.wikipedia.org/wiki/Imperialism",
+     "year": 1876,
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    },
+    {
+     "event": "colonialism in India",
+     "quote": "the British exploited the political weakness of the Mughal state, and, while military activity was important at various times, the economic and administrative incorporation of local elites was also of crucial significance for the establishment of control over the subcontinent's resources, markets, and manpower.",
+     "source": "https://en.wikipedia.org/wiki/Imperialism",
+     "year": null,
+     "at": null,
+     "verdict": "uncertain",
+     "reason": "the quote is not in the article"
+    },
+    {
+     "event": "economic growth through resource extraction",
+     "quote": "Europe's expansion into territorial imperialism was largely focused on economic growth by collecting resources from colonies",
+     "source": "https://en.wikipedia.org/wiki/Imperialism",
+     "year": null,
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    }
+   ]
+  },
+  {
+   "id": "Q812767",
+   "name": "Shinto",
+   "error": "JSONDecodeError: Expecting ',' delimiter: line 15 column 17 (char 336)"
+  },
+  {
+   "id": "Q7310",
+   "name": "Nazism",
+   "origin": [
+    {
+     "place": "Bavaria",
+     "quote": "The term nazi had been in use before the rise of the NSDAP as a colloquial and derogatory word for a backwards farmer or peasant. It characterised an awkward, clumsy person, a yokel. It was a hypocorism (pet name) of the German male name Igna(t)z (a variation of Ignatius), which was common in Bavaria, where the NSDAP originated.",
+     "source": "https://en.wikipedia.org/wiki/Nazism",
+     "year": null,
+     "at": {
+      "name": "Bavaria",
+      "lon": 11.386,
+      "lat": 49.079,
+      "source": "Wikidata Q980"
+     },
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    }
+   ],
+   "spread": [
+    {
+     "place": "Germany",
+     "quote": "After the NSDAP's rise to power in the 1930s, terms such as Nazi, Nazi Germany, and Nazi regime were popularised by German exiles, but were not used in Germany. The terms spread into other languages and were brought back to Germany after World War II.",
+     "source": "https://en.wikipedia.org/wiki/Nazism",
+     "year": null,
+     "at": {
+      "name": "Germany",
+      "lon": 12.17,
+      "lat": 51.47,
+      "source": "project gazetteer"
+     },
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    },
+    {
+     "place": "Europe",
+     "quote": "Use of Nazi symbols is illegal in many European countries.",
+     "source": "https://en.wikipedia.org/wiki/Nazism",
+     "year": null,
+     "at": {
+      "name": "Europe",
+      "lon": 9.141,
+      "lat": 48.691,
+      "source": "Wikidata Q46"
+     },
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    },
+    {
+     "place": "United States",
+     "quote": "George Sylvester Viereck interviewed Hitler in 1923 for the American Monthly",
+     "source": "https://en.wikipedia.org/wiki/Nazism",
+     "year": null,
+     "at": null,
+     "verdict": "uncertain",
+     "reason": "the quote does not name 'United States'"
+    },
+    {
+     "place": "Bavaria",
+     "quote": "The first use of the term \"Nazi\" by the National Socialists themselves occurred in 1926 in a publication by Joseph Goebbels called Der Nazi-Sozi (\"The Nazi-Sozi\").",
+     "source": "https://en.wikipedia.org/wiki/Nazism",
+     "year": null,
+     "at": null,
+     "verdict": "uncertain",
+     "reason": "the quote does not name 'Bavaria'"
+    }
+   ],
+   "shaped_by": [
+    {
+     "event": "The term nazi had been in use before the rise of the NSDAP as a colloquial and derogatory word for a backwards farmer or peasant",
+     "quote": "The term nazi had been in use before the rise of the NSDAP as a colloquial and derogatory word for a backwards farmer or peasant. It characterised an awkward, clumsy person, a yokel. It was a hypocorism (pet name) of the German male name Igna(t)z (a variation of Ignatius), which was common in Bavaria, where the NSDAP originated.",
+     "source": "https://en.wikipedia.org/wiki/Nazism",
+     "year": null,
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    },
+    {
+     "event": "The renaming of the German Workers' Party (DAP) to the National Socialist German Workers' Party (NSDAP)",
+     "quote": "In 1920, the party was renamed the National Socialist German Workers' Party to appeal to left-wing workers, a renaming Hitler initially opposed.",
+     "source": "https://en.wikipedia.org/wiki/Nazism",
+     "year": 1920,
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    },
+    {
+     "event": "Hitler's opposition to representative democracy and advocacy for the Führerprinzip",
+     "quote": "When on trial in February 1924 for his leading role in the Beer Hall Putsch Hitler stated \"I have resolved to be the destroyer of Marxism\"",
+     "source": "https://en.wikipedia.org/wiki/Nazism",
+     "year": null,
+     "at": null,
+     "verdict": "uncertain",
+     "reason": "the quote does not name \"Hitler's opposition to representative democracy and advocacy for the Führerprinzip\""
+    },
+    {
+     "event": "The Nazi Party's precursor, the German Workers' Party, was founded",
+     "quote": "The Nazi Party's precursor, the German Workers' Party, was founded in 1919.",
+     "source": "https://en.wikipedia.org/wiki/Nazism",
+     "year": 1919,
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    }
+   ],
+   "shaped": [
+    {
+     "event": "Establishment of a one-party state and the beginning of Gleichschaltung",
+     "quote": "Using the Reichstag Fire Decree and the Enabling Act, the Nazis established a one-party state and began the Gleichschaltung (Nazification).",
+     "source": "https://en.wikipedia.org/wiki/Nazism",
+     "year": null,
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    },
+    {
+     "event": "The Holocaust",
+     "quote": "During World War II, millions – including two-thirds of Europe's Jewish population – were exterminated in a genocide known as the Holocaust.",
+     "source": "https://en.wikipedia.org/wiki/Nazism",
+     "year": null,
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    },
+    {
+     "event": "The rise of neo-Nazism",
+     "quote": "The term \"neo-Nazism\" is applied to far-right groups formed after World War II with a similar ideology.",
+     "source": "https://en.wikipedia.org/wiki/Nazism",
+     "year": null,
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    },
+    {
+     "event": "The Beer Hall Putsch",
+     "quote": "When on trial in February 1924 for his leading role in the Beer Hall Putsch Hitler stated \"I have resolved to be the destroyer of Marxism\"",
+     "source": "https://en.wikipedia.org/wiki/Nazism",
+     "year": null,
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    }
+   ]
+  },
+  {
+   "id": "Q22679",
+   "name": "Baháʼí Faith",
+   "origin": [
+    {
+     "place": "Iran",
+     "quote": "The Báb was a merchant who began preaching in 1844 that he was the bearer of a new revelation from God",
+     "source": "https://en.wikipedia.org/wiki/Bah%C3%A1%CA%BC%C3%AD_Faith",
+     "year": null,
+     "at": null,
+     "verdict": "uncertain",
+     "reason": "the quote does not name 'Iran'"
+    }
+   ],
+   "spread": [
+    {
+     "place": "Iran",
+     "quote": "At that time, he had followers in 13 countries of Asia and Africa",
+     "source": "https://en.wikipedia.org/wiki/Bah%C3%A1%CA%BC%C3%AD_Faith",
+     "year": null,
+     "at": null,
+     "verdict": "uncertain",
+     "reason": "the quote does not name 'Iran'"
+    },
+    {
+     "place": "Europe",
+     "quote": "After ʻAbdu'l-Bahá's release from confinement in 1908, he made teaching trips to Europe and the United States",
+     "source": "https://en.wikipedia.org/wiki/Bah%C3%A1%CA%BC%C3%AD_Faith",
+     "year": null,
+     "at": null,
+     "verdict": "uncertain",
+     "reason": "the quote is not in the article"
+    },
+    {
+     "place": "United States",
+     "quote": "After ʻAbdu'l-Bahá's release from confinement in 1908, he made teaching trips to Europe and the United States",
+     "source": "https://en.wikipedia.org/wiki/Bah%C3%A1%CA%BC%C3%AD_Faith",
+     "year": null,
+     "at": null,
+     "verdict": "uncertain",
+     "reason": "the quote is not in the article"
+    },
+    {
+     "place": "Israel",
+     "quote": "After ʻAbdu'l-Bahá's death in 1921, the leadership of the religion fell to his grandson Shoghi Effendi",
+     "source": "https://en.wikipedia.org/wiki/Bah%C3%A1%CA%BC%C3%AD_Faith",
+     "year": null,
+     "at": null,
+     "verdict": "uncertain",
+     "reason": "the quote does not name 'Israel'"
+    }
+   ],
+   "shaped_by": [
+    {
+     "event": "The Báb's teachings spread",
+     "quote": "On the evening of 22 May 1844, Siyyid ʻAlí-Muhammad of Shiraz gained his first convert and took on the title of \"the Báb\"",
+     "source": "https://en.wikipedia.org/wiki/Bah%C3%A1%CA%BC%C3%AD_Faith",
+     "year": null,
+     "at": null,
+     "verdict": "uncertain",
+     "reason": "the quote does not name \"The Báb's teachings spread\""
+    },
+    {
+     "event": "The Báb was executed for heresy",
+     "quote": "The Báb himself was imprisoned and eventually executed in 1850 for the crime of heresy",
+     "source": "https://en.wikipedia.org/wiki/Bah%C3%A1%CA%BC%C3%AD_Faith",
+     "year": null,
+     "at": null,
+     "verdict": "uncertain",
+     "reason": "the quote is not in the article"
+    },
+    {
+     "event": "Baháʼu'lláh claimed to be the expected prophet",
+     "quote": "In 1863, at the time of his removal from Baghdad, Baháʼu'lláh first announced his claim of prophethood",
+     "source": "https://en.wikipedia.org/wiki/Bah%C3%A1%CA%BC%C3%AD_Faith",
+     "year": 1863,
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    },
+    {
+     "event": "Persecution by Iranian authorities",
+     "quote": "Iranian authorities requested his removal, instigating a summons to Constantinople",
+     "source": "https://en.wikipedia.org/wiki/Bah%C3%A1%CA%BC%C3%AD_Faith",
+     "year": null,
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    }
+   ],
+   "shaped": [
+    {
+     "event": "The Baháʼí community gained a footing in Europe and America",
+     "quote": "Under the leadership of his son, ʻAbdu'l-Bahá, the religion gained a footing in Europe and America",
+     "source": "https://en.wikipedia.org/wiki/Bah%C3%A1%CA%BC%C3%AD_Faith",
+     "year": null,
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    },
+    {
+     "event": "The Universal House of Justice was established",
+     "quote": "Every five years an election is held for the Universal House of Justice, the nine-member governing institution of the worldwide Baháʼí community",
+     "source": "https://en.wikipedia.org/wiki/Bah%C3%A1%CA%BC%C3%AD_Faith",
+     "year": null,
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    },
+    {
+     "event": "Baháʼí teachings emphasize the unity of all people",
+     "quote": "The Baháʼí Faith stresses the unity of all people as its core teaching",
+     "source": "https://en.wikipedia.org/wiki/Bah%C3%A1%CA%BC%C3%AD_Faith",
+     "year": null,
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    },
+    {
+     "event": "The Báb's tomb became a place of pilgrimage",
+     "quote": "The Báb's tomb, located on Mount Carmel in Haifa, Israel, is an important place of pilgrimage for Baháʼís",
+     "source": "https://en.wikipedia.org/wiki/Bah%C3%A1%CA%BC%C3%AD_Faith",
+     "year": null,
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    }
+   ]
+  },
+  {
+   "id": "Q9603",
+   "name": "Sufism",
+   "origin": [
+    {
+     "place": "Islamic world",
+     "quote": "Sufism belongs to the sciences of the religious law that originated in Islam.",
+     "source": "https://en.wikipedia.org/wiki/Sufism",
+     "year": null,
+     "at": null,
+     "verdict": "uncertain",
+     "reason": "the quote does not name 'Islamic world'"
+    }
+   ],
+   "spread": [
+    {
+     "place": "Iran",
+     "quote": "Sufis also played an important role in the spread of Islam through their missionary and educational activities.",
+     "source": "https://en.wikipedia.org/wiki/Sufism",
+     "year": null,
+     "at": null,
+     "verdict": "uncertain",
+     "reason": "the quote does not name 'Iran'"
+    },
+    {
+     "place": "Morocco",
+     "quote": "Sidi Ahmad Zarruq, a Moroccan Sufi master and jurist, stated that there are nearly two thousand definitions of tasawwuf",
+     "source": "https://en.wikipedia.org/wiki/Sufism",
+     "year": null,
+     "at": null,
+     "verdict": "uncertain",
+     "reason": "the quote does not name 'Morocco'"
+    },
+    {
+     "place": "Central Asia",
+     "quote": "They also came into contact with Buddhists in eastern Iran and Transoxiana",
+     "source": "https://en.wikipedia.org/wiki/Sufism",
+     "year": null,
+     "at": null,
+     "verdict": "uncertain",
+     "reason": "the quote does not name 'Central Asia'"
+    },
+    {
+     "place": "Near and Middle East",
+     "quote": "They came into contact with Jews and Christians, including Nestorian and Miaphysite communities, in Mesopotamia, the mountains of Lebanon, and the wider Near and Middle East.",
+     "source": "https://en.wikipedia.org/wiki/Sufism",
+     "year": null,
+     "at": {
+      "name": "Nah- und Mittelost-Verein",
+      "lon": 13.387,
+      "lat": 52.511,
+      "source": "Wikidata Q1963642"
+     },
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    }
+   ],
+   "shaped_by": [
+    {
+     "event": "contact with Jews and Christians",
+     "quote": "They came into contact with Jews and Christians, including Nestorian and Miaphysite communities, in Mesopotamia, the mountains of Lebanon, and the wider Near and Middle East.",
+     "source": "https://en.wikipedia.org/wiki/Sufism",
+     "year": null,
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    },
+    {
+     "event": "contact with Buddhists",
+     "quote": "They also came into contact with Buddhists in eastern Iran and Transoxiana",
+     "source": "https://en.wikipedia.org/wiki/Sufism",
+     "year": null,
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    },
+    {
+     "event": "Zoroastrian influences",
+     "quote": "Zoroastrian influences on the wider Islamic world must certainly be taken into account from the beginning of the Abbasid period.",
+     "source": "https://en.wikipedia.org/wiki/Sufism",
+     "year": null,
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    },
+    {
+     "event": "Neoplatonic influences",
+     "quote": "Many prominent scholars have identified Neoplatonic influences in the development of Sufism.",
+     "source": "https://en.wikipedia.org/wiki/Sufism",
+     "year": null,
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    }
+   ],
+   "shaped": [
+    {
+     "event": "spread of Islam",
+     "quote": "Sufis also played an important role in the spread of Islam through their missionary and educational activities.",
+     "source": "https://en.wikipedia.org/wiki/Sufism",
+     "year": null,
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    },
+    {
+     "event": "integration of diverse cultures",
+     "quote": "Sufism, unlike what is often called Christian mysticism, was the \"spiritual and intellectual glue\" that held together the culturally and ethnically diverse societies of the Islamic world.",
+     "source": "https://en.wikipedia.org/wiki/Sufism",
+     "year": null,
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    },
+    {
+     "event": "revival of Sufism",
+     "quote": "Sufism not only survived but in recent decades has undergone a revival and revitalisation, to the point that Knysh suggests it could lead to a \"full-blown Sufi revival\".",
+     "source": "https://en.wikipedia.org/wiki/Sufism",
+     "year": null,
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    },
+    {
+     "event": "Neo-Sufism",
+     "quote": "what is called Neo-Sufism has emerged, seeking to suck Islam out of Sufism, or at the very least heavily minimise it, or reinterpret it as one of the great traditions of humanity pointing towards the same universal truth, a kind of perennialism.",
+     "source": "https://en.wikipedia.org/wiki/Sufism",
+     "year": null,
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    }
+   ]
+  },
+  {
+   "id": "Q37068",
+   "name": "Romanticism",
+   "origin": [
+    {
+     "place": "Europe",
+     "quote": "Published in 1774, The Sorrows of Young Werther by Johann Wolfgang von Goethe began to shape the Romanticist movement and its ideals.",
+     "source": "https://en.wikipedia.org/wiki/Romanticism",
+     "year": null,
+     "at": null,
+     "verdict": "uncertain",
+     "reason": "the quote does not name 'Europe'"
+    }
+   ],
+   "spread": [
+    {
+     "place": "Europe",
+     "quote": "Romanticism was a complex movement with a variety of viewpoints that permeated Western civilization across the globe.",
+     "source": "https://en.wikipedia.org/wiki/Romanticism",
+     "year": null,
+     "at": null,
+     "verdict": "uncertain",
+     "reason": "the quote does not name 'Europe'"
+    },
+    {
+     "place": "Middle Ages",
+     "quote": "The Romanticist movement had a particular fondness for the Middle Ages, which to them represented an era of chivalry, heroism, and a more organic relationship between humans and their environment.",
+     "source": "https://en.wikipedia.org/wiki/Romanticism",
+     "year": null,
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words; the place could not be located, so it is listed, not drawn"
+    },
+    {
+     "place": "United States",
+     "quote": "Romanticism was a complex movement with a variety of viewpoints that permeated Western civilization across the globe.",
+     "source": "https://en.wikipedia.org/wiki/Romanticism",
+     "year": null,
+     "at": null,
+     "verdict": "uncertain",
+     "reason": "the quote does not name 'United States'"
+    },
+    {
+     "place": "Western world",
+     "quote": "For most of the Western world, Romanticism was at its peak from approximately 1800 to 1850.",
+     "source": "https://en.wikipedia.org/wiki/Romanticism",
+     "year": 1850,
+     "at": {
+      "name": "Western world",
+      "lon": -33,
+      "lat": 47,
+      "source": "Wikidata Q160381"
+     },
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    }
+   ],
+   "shaped_by": [
+    {
+     "event": "German Counter-Enlightenment movement called Sturm und Drang",
+     "quote": "The first Romantic ideas arose from an earlier German Counter-Enlightenment movement called Sturm und Drang (German: \"Storm and Stress\"). This movement directly criticized the Enlightenment's position that humans can fully comprehend the world through rationality alone, suggesting that intuition and emotion are key components of insight and understanding.",
+     "source": "https://en.wikipedia.org/wiki/Romanticism",
+     "year": null,
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    },
+    {
+     "event": "French Revolution",
+     "quote": "The events and ideologies of the French Revolution were also direct influences on the movement; many early Romantics throughout Europe sympathized with the ideals and achievements of French revolutionaries.",
+     "source": "https://en.wikipedia.org/wiki/Romanticism",
+     "year": 1789,
+     "at": null,
+     "wikidata": "Q6534",
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words; matched to Wikidata (1789)"
+    },
+    {
+     "event": "Age of Enlightenment",
+     "quote": "Romanticism was partly a reaction to the Industrial Revolution, and the prevailing ideology of the Age of Enlightenment, especially the scientific rationalization of Nature.",
+     "source": "https://en.wikipedia.org/wiki/Romanticism",
+     "year": null,
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    },
+    {
+     "event": "Industrial Revolution",
+     "quote": "Romanticism was partly a reaction to the Industrial Revolution, and the prevailing ideology of the Age of Enlightenment, especially the scientific rationalization of Nature.",
+     "source": "https://en.wikipedia.org/wiki/Romanticism",
+     "year": null,
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    }
+   ],
+   "shaped": [
+    {
+     "event": "rise of Realism and Naturalism",
+     "quote": "A confluence of circumstances led to Romanticism's decline in the mid-19th century, including (but not limited to) the rise of Realism and Naturalism",
+     "source": "https://en.wikipedia.org/wiki/Romanticism",
+     "year": 1850,
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    },
+    {
+     "event": "Charles Darwin's publishing of the On the Origin of Species",
+     "quote": "A confluence of circumstances led to Romanticism's decline in the mid-19th century, including (but not limited to) the rise of Realism and Naturalism, Charles Darwin's publishing of the On the Origin of Species, the transition from widespread revolution in Europe to a more conservative climate, and a shift in public consciousness to the immediate impact of technology and urbanization on the working class.",
+     "source": "https://en.wikipedia.org/wiki/Romanticism",
+     "year": null,
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    },
+    {
+     "event": "transition from widespread revolution in Europe to a more conservative climate",
+     "quote": "A confluence of circumstances led to Romanticism's decline in the mid-19th century, including (but not limited to) the rise of Realism and Naturalism, Charles Darwin's publishing of the On the Origin of Species, the transition from widespread revolution in Europe to a more conservative climate, and a shift in public consciousness to the immediate impact of technology and urbanization on the working class.",
+     "source": "https://en.wikipedia.org/wiki/Romanticism",
+     "year": null,
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    },
+    {
+     "event": "shift in public consciousness to the immediate impact of technology and urbanization on the working class",
+     "quote": "A confluence of circumstances led to Romanticism's decline in the mid-19th century, including (but not limited to) the rise of Realism and Naturalism, Charles Darwin's publishing of the On the Origin of Species, the transition from widespread revolution in Europe to a more conservative climate, and a shift in public consciousness to the immediate impact of technology and urbanization on the working class.",
+     "source": "https://en.wikipedia.org/wiki/Romanticism",
+     "year": null,
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    }
+   ]
+  },
+  {
+   "id": "Q7081",
+   "name": "materialism",
+   "origin": [
+    {
+     "place": "Eurasia",
+     "quote": "Materialism developed, possibly independently, in several geographically separated regions of Eurasia during what Karl Jaspers termed the Axial Age (c. 800–200 BC).",
+     "source": "https://en.wikipedia.org/wiki/Materialism",
+     "year": null,
+     "at": {
+      "name": "Eurasia",
+      "lon": 80,
+      "lat": 50,
+      "source": "Wikidata Q5401"
+     },
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    }
+   ],
+   "spread": [
+    {
+     "place": "Ancient India",
+     "quote": "In ancient Indian philosophy, materialism developed around 600 BC with the works of Ajita Kesakambali, Payasi, Kanada and the proponents of the Cārvāka school of philosophy.",
+     "source": "https://en.wikipedia.org/wiki/Materialism",
+     "year": null,
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words; the place could not be located, so it is listed, not drawn"
+    },
+    {
+     "place": "Ancient Greece",
+     "quote": "Ancient Greek atomists like Leucippus, Democritus and Epicurus prefigure later materialists.",
+     "source": "https://en.wikipedia.org/wiki/Materialism",
+     "year": null,
+     "at": {
+      "name": "Ancient Greece",
+      "lon": 23,
+      "lat": 38.5,
+      "source": "Wikidata Q11772"
+     },
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    },
+    {
+     "place": "al-Andalus",
+     "quote": "In early 12th-century al-Andalus, Arabian philosopher Ibn Tufail (a.k.a. Abubacer) discussed materialism in his philosophical novel, Hayy ibn Yaqdhan (Philosophus Autodidactus), while vaguely foreshadowing historical materialism.",
+     "source": "https://en.wikipedia.org/wiki/Materialism",
+     "year": 1200,
+     "at": {
+      "name": "al-Andalus",
+      "lon": -4,
+      "lat": 37,
+      "source": "Wikidata Q123559"
+     },
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    },
+    {
+     "place": "France",
+     "quote": "In France, Pierre Gassendi (1592–1665) represented the materialist tradition in opposition to the attempts of René Descartes (1596–1650) to provide the natural sciences with dualist foundations.",
+     "source": "https://en.wikipedia.org/wiki/Materialism",
+     "year": null,
+     "at": {
+      "name": "France",
+      "lon": 2.13,
+      "lat": 46.71,
+      "source": "project gazetteer"
+     },
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    }
+   ],
+   "shaped_by": [
+    {
+     "event": "Axial Age",
+     "quote": "Materialism developed, possibly independently, in several geographically separated regions of Eurasia during what Karl Jaspers termed the Axial Age (c. 800–200 BC).",
+     "source": "https://en.wikipedia.org/wiki/Materialism",
+     "year": null,
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    },
+    {
+     "event": "Epicureanism",
+     "quote": "Epicurus held that everything—including mind—consists solely of atoms moving in the void;",
+     "source": "https://en.wikipedia.org/wiki/Materialism",
+     "year": null,
+     "at": null,
+     "verdict": "uncertain",
+     "reason": "the quote does not name 'Epicureanism'"
+    },
+    {
+     "event": "Lucretius's De Rerum Natura",
+     "quote": "De Rerum Natura provides mechanistic explanations for phenomena such as erosion, evaporation, wind, and sound.",
+     "source": "https://en.wikipedia.org/wiki/Materialism",
+     "year": null,
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    },
+    {
+     "event": "Feuerbach's The Essence of Christianity",
+     "quote": "Ludwig Feuerbach signaled a new turn in materialism in his 1841 book The Essence of Christianity, which presented a humanist account of religion as the outward projection of man's inward nature.",
+     "source": "https://en.wikipedia.org/wiki/Materialism",
+     "year": 1841,
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    }
+   ],
+   "shaped": [
+    {
+     "event": "historical materialism",
+     "quote": "Feuerbach's variety of materialism heavily influenced Karl Marx, who in the late 19th century elaborated the concept of historical materialism—the basis for what Marx and Friedrich Engels outlined as scientific socialism:",
+     "source": "https://en.wikipedia.org/wiki/Materialism",
+     "year": 1850,
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    },
+    {
+     "event": "dialectical materialism",
+     "quote": "Through his Dialectics of Nature (1883), Engels later developed a \"materialist dialectic\" philosophy of nature, a worldview that Georgi Plekhanov, the father of Russian Marxism, called dialectical materialism.",
+     "source": "https://en.wikipedia.org/wiki/Materialism",
+     "year": null,
+     "at": null,
+     "verdict": "uncertain",
+     "reason": "the quote is not in the article"
+    },
+    {
+     "event": "scientific socialism",
+     "quote": "Marx and Friedrich Engels outlined as scientific socialism:",
+     "source": "https://en.wikipedia.org/wiki/Materialism",
+     "year": null,
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    },
+    {
+     "event": "materialist conception of history",
+     "quote": "The materialist conception of history starts from the proposition that the production of the means to support human life and, next to production, the exchange of things produced, is the basis of all social structure;",
+     "source": "https://en.wikipedia.org/wiki/Materialism",
+     "year": null,
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    }
+   ]
+  },
+  {
+   "id": "Q9149",
+   "name": "fundamentalism",
+   "error": "JSONDecodeError: Expecting ',' delimiter: line 20 column 17 (char 725)"
+  },
+  {
+   "id": "Q46158",
+   "name": "humanism",
+   "origin": [
+    {
+     "place": "Italy",
+     "quote": "During the Italian Renaissance, Italian scholars inspired by Greek classical scholarship gave rise to the Renaissance humanism movement.",
+     "source": "https://en.wikipedia.org/wiki/Humanism",
+     "year": null,
+     "at": null,
+     "verdict": "uncertain",
+     "reason": "the quote does not name 'Italy'"
+    }
+   ],
+   "spread": [
+    {
+     "place": "Europe",
+     "quote": "By the early 20th century, organizations dedicated to humanism flourished in Europe and the United States, and have since expanded worldwide.",
+     "source": "https://en.wikipedia.org/wiki/Humanism",
+     "year": null,
+     "at": {
+      "name": "Europe",
+      "lon": 9.141,
+      "lat": 48.691,
+      "source": "Wikidata Q46"
+     },
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    },
+    {
+     "place": "United States",
+     "quote": "By the early 20th century, organizations dedicated to humanism flourished in Europe and the United States, and have since expanded worldwide.",
+     "source": "https://en.wikipedia.org/wiki/Humanism",
+     "year": null,
+     "at": {
+      "name": "United States",
+      "lon": -98.579,
+      "lat": 39.828,
+      "source": "project gazetteer"
+     },
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    },
+    {
+     "place": "Global",
+     "quote": "have since expanded worldwide.",
+     "source": "https://en.wikipedia.org/wiki/Humanism",
+     "year": null,
+     "at": null,
+     "verdict": "uncertain",
+     "reason": "the quote does not name 'Global'"
+    }
+   ],
+   "shaped_by": [
+    {
+     "event": "Pre-Socratic philosophers",
+     "quote": "Pre-Socratic philosophers were the first Western philosophers to attempt to explain the world in terms of human reason and natural law without relying on myth, tradition, or religion.",
+     "source": "https://en.wikipedia.org/wiki/Humanism",
+     "year": null,
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    },
+    {
+     "event": "Protagoras",
+     "quote": "Protagoras, who lived in Athens c. 440 BCE, put forward some fundamental humanist ideas, although only fragments of his work survive.",
+     "source": "https://en.wikipedia.org/wiki/Humanism",
+     "year": -440,
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    },
+    {
+     "event": "Socrates",
+     "quote": "Socrates spoke of the need to \"know thyself\"; his thought changed the focus of then-contemporary philosophy from nature to humans and their well-being.",
+     "source": "https://en.wikipedia.org/wiki/Humanism",
+     "year": null,
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    },
+    {
+     "event": "Aristotle",
+     "quote": "Aristotle (384–322 BCE) taught rationalism and a system of ethics based on human nature that also parallels humanist thought.",
+     "source": "https://en.wikipedia.org/wiki/Humanism",
+     "year": -322,
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    }
+   ],
+   "shaped": [
+    {
+     "event": "Renaissance humanism movement",
+     "quote": "During the Italian Renaissance, Italian scholars inspired by Greek classical scholarship gave rise to the Renaissance humanism movement.",
+     "source": "https://en.wikipedia.org/wiki/Humanism",
+     "year": null,
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    },
+    {
+     "event": "Enlightenment humanistic values",
+     "quote": "During the Age of Enlightenment, humanistic values were reinforced by advances in science and technology, giving confidence to humans in their exploration of the world.",
+     "source": "https://en.wikipedia.org/wiki/Humanism",
+     "year": null,
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    },
+    {
+     "event": "Secular humanism",
+     "quote": "In the 20th century, the word was further refined, acquiring its contemporary meaning of a naturalistic approach to life, and a focus on the well-being and freedom of humans.",
+     "source": "https://en.wikipedia.org/wiki/Humanism",
+     "year": null,
+     "at": null,
+     "verdict": "uncertain",
+     "reason": "the quote does not name 'Secular humanism'"
+    },
+    {
+     "event": "Christian humanism",
+     "quote": "In the 20th century, new terms like \"Christian humanism\" and \"secular humanism\" were popularised, fraught with \"false etymological or historical assumptions (a conflation between the earlier and later usages of the word ‘humanist’)\" as well as \"polemical\" intention;",
+     "source": "https://en.wikipedia.org/wiki/Humanism",
+     "year": null,
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    }
+   ]
+  },
+  {
+   "id": "Q37853",
+   "name": "Baroque",
+   "origin": [
+    {
+     "place": "Rome",
+     "quote": "The Baroque style began at the start of the 17th century in Rome",
+     "source": "https://en.wikipedia.org/wiki/Baroque",
+     "year": null,
+     "at": null,
+     "verdict": "uncertain",
+     "reason": "the quote is not in the article"
+    }
+   ],
+   "spread": [
+    {
+     "place": "Italy",
+     "quote": "then spread rapidly to the rest of Italy, France, Spain, and Portugal",
+     "source": "https://en.wikipedia.org/wiki/Baroque",
+     "year": null,
+     "at": {
+      "name": "Italy",
+      "lon": 12.5,
+      "lat": 42.5,
+      "source": "Wikidata Q38"
+     },
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    },
+    {
+     "place": "France",
+     "quote": "then spread rapidly to the rest of Italy, France, Spain, and Portugal",
+     "source": "https://en.wikipedia.org/wiki/Baroque",
+     "year": null,
+     "at": {
+      "name": "France",
+      "lon": 2.13,
+      "lat": 46.71,
+      "source": "project gazetteer"
+     },
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    },
+    {
+     "place": "Spain",
+     "quote": "then spread rapidly to the rest of Italy, France, Spain, and Portugal",
+     "source": "https://en.wikipedia.org/wiki/Baroque",
+     "year": null,
+     "at": {
+      "name": "Spain",
+      "lon": -3.49,
+      "lat": 39.84,
+      "source": "project gazetteer"
+     },
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    },
+    {
+     "place": "Portugal",
+     "quote": "then spread rapidly to the rest of Italy, France, Spain, and Portugal",
+     "source": "https://en.wikipedia.org/wiki/Baroque",
+     "year": null,
+     "at": {
+      "name": "Portugal",
+      "lon": -8.32,
+      "lat": 39.49,
+      "source": "project gazetteer"
+     },
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    }
+   ],
+   "shaped_by": [
+    {
+     "event": "Council of Trent",
+     "quote": "The Baroque style of architecture was a result of doctrines adopted by the Catholic Church at the Council of Trent in 1545–1563",
+     "source": "https://en.wikipedia.org/wiki/Baroque",
+     "year": 1545,
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    },
+    {
+     "event": "Protestant Reformation",
+     "quote": "The Catholic Church... in response to the Protestant Reformation",
+     "source": "https://en.wikipedia.org/wiki/Baroque",
+     "year": null,
+     "at": null,
+     "verdict": "uncertain",
+     "reason": "the quote is not in the article"
+    },
+    {
+     "event": "Great Iconoclasm",
+     "quote": "Lutheran Baroque art developed as a confessional marker of identity, in response to the Great Iconoclasm of Calvinists",
+     "source": "https://en.wikipedia.org/wiki/Baroque",
+     "year": null,
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    },
+    {
+     "event": "Counter-Reformation",
+     "quote": "The first phase of the Counter-Reformation had imposed a severe, academic style on religious architecture",
+     "source": "https://en.wikipedia.org/wiki/Baroque",
+     "year": null,
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    }
+   ],
+   "shaped": [
+    {
+     "event": "Rococo style",
+     "quote": "By the 1730s, it had evolved into an even more flamboyant style, called rocaille or Rococo",
+     "source": "https://en.wikipedia.org/wiki/Baroque",
+     "year": 1730,
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    },
+    {
+     "event": "Dresden Frauenkirche",
+     "quote": "The Dresden Frauenkirche serves as a prominent example of Lutheran Baroque art, which was completed in 1743",
+     "source": "https://en.wikipedia.org/wiki/Baroque",
+     "year": 1743,
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    },
+    {
+     "event": "St. Peter's Baldachin",
+     "quote": "St. Peter's Baldachin (1623–1634), both by Gian Lorenzo Bernini",
+     "source": "https://en.wikipedia.org/wiki/Baroque",
+     "year": 1634,
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    },
+    {
+     "event": "Chair of Saint Peter",
+     "quote": "The most celebrated baroque decorative works of the High Baroque are the Chair of Saint Peter (1647–1653) and St. Peter's Baldachin (1623–1634)",
+     "source": "https://en.wikipedia.org/wiki/Baroque",
+     "year": 1653,
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    }
+   ]
+  },
+  {
+   "id": "Q22649",
+   "name": "antisemitism",
+   "error": "JSONDecodeError: Expecting ',' delimiter: line 20 column 17 (char 1171)"
+  },
+  {
+   "id": "Q38066",
+   "name": "existentialism",
+   "error": "JSONDecodeError: Expecting ',' delimiter: line 15 column 19 (char 466)"
+  }
+ ]
+}

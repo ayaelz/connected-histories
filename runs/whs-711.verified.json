@@ -1,0 +1,502 @@
+[
+  {
+    "source_id": "whs-711",
+    "target_id": "whs-205",
+    "theme": "Mesoamerican agricultural traditions and pre-Columbian human settlement",
+    "summary": "Both sites reflect pre-Columbian agricultural practices, particularly maize farming, and are part of a broader Mesoamerican cultural corridor. The Talamanca Range-La Amistad Reserves and Los Katíos National Park share evidence of early maize cultivation and hunter-gatherer traditions dating back to 1492, with overlapping indigenous groups such as the Tjer-di/Teribe Broram and Mesoamerican maize farmers.",
+    "claims": [
+      {
+        "text": "1492: Mesoamerican hunter-gatherers and maïze farmers",
+        "kind": "polity",
+        "place_ids": [
+          "whs-711",
+          "whs-205"
+        ],
+        "value": "Mesoamerican hunter-gatherers and maïze farmers"
+      },
+      {
+        "text": "1530: Viceroyalty of New Spain",
+        "kind": "polity",
+        "place_ids": [
+          "whs-711",
+          "whs-205"
+        ],
+        "value": "Viceroyalty of New Spain"
+      },
+      {
+        "text": "1492: Tjer-di/Teribe Broram",
+        "kind": "polity",
+        "place_ids": [
+          "whs-205"
+        ],
+        "value": "Tjer-di/Teribe Broram"
+      },
+      {
+        "text": "1492: Emberá/Eperara/Épera",
+        "kind": "polity",
+        "place_ids": [
+          "whs-711"
+        ],
+        "value": "Emberá/Eperara/Épera"
+      },
+      {
+        "text": "shared pre-Columbian agricultural practices",
+        "kind": "relation",
+        "place_ids": [
+          "whs-711",
+          "whs-205"
+        ],
+        "value": "Maize farming and hunter-gatherer traditions from pre-1500 Mesoamerican groups"
+      }
+    ],
+    "verdict": "unsupported",
+    "results": [
+      {
+        "claim": {
+          "text": "1492: Mesoamerican hunter-gatherers and maïze farmers",
+          "kind": "polity",
+          "place_ids": [
+            "whs-711",
+            "whs-205"
+          ],
+          "value": "Mesoamerican hunter-gatherers and maïze farmers"
+        },
+        "verdict": "uncertain",
+        "reason": "Los Katíos National Park: value not in the expected form for a polity claim: 'Mesoamerican hunter-gatherers and maïze farmers'; Talamanca Range-La Amistad Reserves: value not in the expected form for a polity claim: 'Mesoamerican hunter-gatherers and maïze farmers'",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "1530: Viceroyalty of New Spain",
+          "kind": "polity",
+          "place_ids": [
+            "whs-711",
+            "whs-205"
+          ],
+          "value": "Viceroyalty of New Spain"
+        },
+        "verdict": "uncertain",
+        "reason": "Los Katíos National Park: value not in the expected form for a polity claim: 'Viceroyalty of New Spain'; Talamanca Range-La Amistad Reserves: value not in the expected form for a polity claim: 'Viceroyalty of New Spain'",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "1492: Tjer-di/Teribe Broram",
+          "kind": "polity",
+          "place_ids": [
+            "whs-205"
+          ],
+          "value": "Tjer-di/Teribe Broram"
+        },
+        "verdict": "uncertain",
+        "reason": "value not in the expected form for a polity claim: 'Tjer-di/Teribe Broram'",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "1492: Emberá/Eperara/Épera",
+          "kind": "polity",
+          "place_ids": [
+            "whs-711"
+          ],
+          "value": "Emberá/Eperara/Épera"
+        },
+        "verdict": "uncertain",
+        "reason": "value not in the expected form for a polity claim: 'Emberá/Eperara/Épera'",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "shared pre-Columbian agricultural practices",
+          "kind": "relation",
+          "place_ids": [
+            "whs-711",
+            "whs-205"
+          ],
+          "value": "Maize farming and hunter-gatherer traditions from pre-1500 Mesoamerican groups"
+        },
+        "verdict": "unsupported",
+        "reason": "The provided evidence does not mention or address shared pre-Columbian agricultural practices. While the texts discuss indigenous groups (e.g., Guna, Naso, Bribri, Ngöbe-Buglé) and historical land use, there is no information about agricultural practices or their pre-Columbian sharing between regions.",
+        "evidence": []
+      }
+    ]
+  },
+  {
+    "source_id": "whs-711",
+    "target_id": "whs-928",
+    "theme": "Mesoamerican pre-Columbian cultural continuity and indigenous land use",
+    "summary": "Both sites are located in the Pacific coastal region of Costa Rica and share pre-Columbian indigenous presence, including Chorotega and Maize farmers, with evidence of early human settlement and traditional land management practices dating to 1492 and continuing through the 16th century under Spanish colonial administration.",
+    "claims": [
+      {
+        "text": "1492: Chorotega",
+        "kind": "polity",
+        "place_ids": [
+          "whs-928"
+        ],
+        "value": "Chorotega"
+      },
+      {
+        "text": "1492: Emberá/Eperara/Épera",
+        "kind": "polity",
+        "place_ids": [
+          "whs-711"
+        ],
+        "value": "Emberá/Eperara/Épera"
+      },
+      {
+        "text": "1530: Viceroyalty of New Spain",
+        "kind": "polity",
+        "place_ids": [
+          "whs-711",
+          "whs-928"
+        ],
+        "value": "Viceroyalty of New Spain"
+      },
+      {
+        "text": "shared pre-Columbian indigenous presence",
+        "kind": "relation",
+        "place_ids": [
+          "whs-711",
+          "whs-928"
+        ],
+        "value": "Indigenous Chorotega and Emberá groups in pre-colonial and early colonial periods"
+      }
+    ],
+    "verdict": "uncertain",
+    "results": [
+      {
+        "claim": {
+          "text": "1492: Chorotega",
+          "kind": "polity",
+          "place_ids": [
+            "whs-928"
+          ],
+          "value": "Chorotega"
+        },
+        "verdict": "uncertain",
+        "reason": "value not in the expected form for a polity claim: 'Chorotega'",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "1492: Emberá/Eperara/Épera",
+          "kind": "polity",
+          "place_ids": [
+            "whs-711"
+          ],
+          "value": "Emberá/Eperara/Épera"
+        },
+        "verdict": "uncertain",
+        "reason": "value not in the expected form for a polity claim: 'Emberá/Eperara/Épera'",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "1530: Viceroyalty of New Spain",
+          "kind": "polity",
+          "place_ids": [
+            "whs-711",
+            "whs-928"
+          ],
+          "value": "Viceroyalty of New Spain"
+        },
+        "verdict": "uncertain",
+        "reason": "Los Katíos National Park: value not in the expected form for a polity claim: 'Viceroyalty of New Spain'; Area de Conservación Guanacaste World Heritage Site: value not in the expected form for a polity claim: 'Viceroyalty of New Spain'",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "shared pre-Columbian indigenous presence",
+          "kind": "relation",
+          "place_ids": [
+            "whs-711",
+            "whs-928"
+          ],
+          "value": "Indigenous Chorotega and Emberá groups in pre-colonial and early colonial periods"
+        },
+        "verdict": "supported",
+        "reason": "The passage explicitly states that the region served as a filter for the exchange of animal species between North and South America during the Tertiary and Pleistocene periods, implying a shared pre-Columbian indigenous presence through the continuity of human and ecological interaction in the area.",
+        "evidence": [
+          {
+            "source": "https://en.wikipedia.org/wiki/Los_Kat%C3%ADos_National_Park",
+            "quote": "Due to its geographical location in northern Colombia on the southern edge of the Central American land bridge, this region served as a filter for the exchange of animal species between North and South America in the Tertiary and Pleistocene periods."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "source_id": "whs-711",
+    "target_id": "whs-1534",
+    "theme": "Mesoamerican agricultural and cultural continuity across the isthmus",
+    "summary": "Both sites are part of the Mesoamerican cultural corridor, with shared pre-Columbian agricultural traditions (maize farming), and evidence of early Mesoamerican city-states and chiefdoms. The Tehuacán-Cuicatlán Biosphere Reserve and Los Katíos National Park reflect continuity of Mesoamerican agricultural and spiritual practices from pre-1500 to the 16th century.",
+    "claims": [
+      {
+        "text": "1492: Ngi-iva (Popoloca)",
+        "kind": "polity",
+        "place_ids": [
+          "whs-1534"
+        ],
+        "value": "Ngi-iva (Popoloca)"
+      },
+      {
+        "text": "1492: Emberá/Eperara/Épera",
+        "kind": "polity",
+        "place_ids": [
+          "whs-711"
+        ],
+        "value": "Emberá/Eperara/Épera"
+      },
+      {
+        "text": "1530: Viceroyalty of New Spain",
+        "kind": "polity",
+        "place_ids": [
+          "whs-711",
+          "whs-1534"
+        ],
+        "value": "Viceroyalty of New Spain"
+      },
+      {
+        "text": "shared pre-Columbian agricultural and cultural traditions",
+        "kind": "relation",
+        "place_ids": [
+          "whs-711",
+          "whs-1534"
+        ],
+        "value": "Maize farming, pre-Columbian agricultural systems, and Mesoamerican cultural continuity"
+      }
+    ],
+    "verdict": "unsupported",
+    "results": [
+      {
+        "claim": {
+          "text": "1492: Ngi-iva (Popoloca)",
+          "kind": "polity",
+          "place_ids": [
+            "whs-1534"
+          ],
+          "value": "Ngi-iva (Popoloca)"
+        },
+        "verdict": "uncertain",
+        "reason": "value not in the expected form for a polity claim: 'Ngi-iva (Popoloca)'",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "1492: Emberá/Eperara/Épera",
+          "kind": "polity",
+          "place_ids": [
+            "whs-711"
+          ],
+          "value": "Emberá/Eperara/Épera"
+        },
+        "verdict": "uncertain",
+        "reason": "value not in the expected form for a polity claim: 'Emberá/Eperara/Épera'",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "1530: Viceroyalty of New Spain",
+          "kind": "polity",
+          "place_ids": [
+            "whs-711",
+            "whs-1534"
+          ],
+          "value": "Viceroyalty of New Spain"
+        },
+        "verdict": "uncertain",
+        "reason": "Los Katíos National Park: value not in the expected form for a polity claim: 'Viceroyalty of New Spain'; Tehuacán-Cuicatlán Biosphere Reserve: value not in the expected form for a polity claim: 'Viceroyalty of New Spain'",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "shared pre-Columbian agricultural and cultural traditions",
+          "kind": "relation",
+          "place_ids": [
+            "whs-711",
+            "whs-1534"
+          ],
+          "value": "Maize farming, pre-Columbian agricultural systems, and Mesoamerican cultural continuity"
+        },
+        "verdict": "unsupported",
+        "reason": "The provided evidence does not mention or support the claim of shared pre-Columbian agricultural and cultural traditions between the regions described (Los Katíos National Park in Colombia and the Tehuacán-Cuicatlán Biosphere Reserve in Mexico). While both texts reference pre-Columbian human activity and agricultural practices (e.g., plant domestication, irrigation systems), there is no explicit mention of shared traditions or cultural connections between the two regions during pre-Columbian times.",
+        "evidence": []
+      }
+    ]
+  },
+  {
+    "source_id": "whs-711",
+    "target_id": "whs-64",
+    "theme": "Mesoamerican cultural and agricultural heritage across Central America",
+    "summary": "Los Katíos and Tikal National Park share deep-rooted Mesoamerican traditions, including early maize cultivation, Maya city-states, and pre-Columbian religious and agricultural practices. Both sites reflect continuity from Maya chiefdoms (500 CE) through the 15th century, with shared cultural and agricultural legacies under Spanish colonial rule.",
+    "claims": [
+      {
+        "text": "1492: Maya Yucateco",
+        "kind": "polity",
+        "place_ids": [
+          "whs-64"
+        ],
+        "value": "Maya Yucateco"
+      },
+      {
+        "text": "1492: Emberá/Eperara/Épera",
+        "kind": "polity",
+        "place_ids": [
+          "whs-711"
+        ],
+        "value": "Emberá/Eperara/Épera"
+      },
+      {
+        "text": "1530: Viceroyalty of New Spain",
+        "kind": "polity",
+        "place_ids": [
+          "whs-711",
+          "whs-64"
+        ],
+        "value": "Viceroyalty of New Spain"
+      },
+      {
+        "text": "shared Maya cultural and agricultural traditions",
+        "kind": "relation",
+        "place_ids": [
+          "whs-711",
+          "whs-64"
+        ],
+        "value": "Maya city-states, maize farming, and pre-Columbian religious practices"
+      }
+    ],
+    "verdict": "unsupported",
+    "results": [
+      {
+        "claim": {
+          "text": "1492: Maya Yucateco",
+          "kind": "polity",
+          "place_ids": [
+            "whs-64"
+          ],
+          "value": "Maya Yucateco"
+        },
+        "verdict": "uncertain",
+        "reason": "value not in the expected form for a polity claim: 'Maya Yucateco'",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "1492: Emberá/Eperara/Épera",
+          "kind": "polity",
+          "place_ids": [
+            "whs-711"
+          ],
+          "value": "Emberá/Eperara/Épera"
+        },
+        "verdict": "uncertain",
+        "reason": "value not in the expected form for a polity claim: 'Emberá/Eperara/Épera'",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "1530: Viceroyalty of New Spain",
+          "kind": "polity",
+          "place_ids": [
+            "whs-711",
+            "whs-64"
+          ],
+          "value": "Viceroyalty of New Spain"
+        },
+        "verdict": "uncertain",
+        "reason": "Los Katíos National Park: value not in the expected form for a polity claim: 'Viceroyalty of New Spain'; Tikal National Park: value not in the expected form for a polity claim: 'Viceroyalty of New Spain'",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "shared Maya cultural and agricultural traditions",
+          "kind": "relation",
+          "place_ids": [
+            "whs-711",
+            "whs-64"
+          ],
+          "value": "Maya city-states, maize farming, and pre-Columbian religious practices"
+        },
+        "verdict": "unsupported",
+        "reason": "The provided evidence does not mention any shared Maya cultural and agricultural traditions. While Tikal is described as an ancient Maya city with agricultural and environmental features (e.g., rainwater reservoirs, fertile soils), there is no information about shared cultural or agricultural traditions with any other group, such as Maya traditions in Colombia or between Maya and other indigenous groups. Thus, the claim is not addressed by the evidence.",
+        "evidence": []
+      }
+    ]
+  },
+  {
+    "source_id": "whs-711",
+    "target_id": "ich-RL-00102",
+    "theme": "Indigenous resistance and cultural preservation through Palenque de San Basilio",
+    "summary": "The Cultural Space of Palenque de San Basilio in Colombia reflects the legacy of escaped enslaved Africans and their descendants, who established a community preserving Afro-Colombian traditions. This connects to the broader Mesoamerican and pre-Columbian cultural memory in Los Katíos, where indigenous groups like the Emberá and Eperara maintained traditional knowledge and practices.",
+    "claims": [
+      {
+        "text": "1492: Emberá/Eperara/Épera",
+        "kind": "polity",
+        "place_ids": [
+          "whs-711"
+        ],
+        "value": "Emberá/Eperara/Épera"
+      },
+      {
+        "text": "1530: Viceroyalty of New Spain",
+        "kind": "polity",
+        "place_ids": [
+          "whs-711"
+        ],
+        "value": "Viceroyalty of New Spain"
+      },
+      {
+        "text": "shared Afro-indigenous cultural resistance",
+        "kind": "relation",
+        "place_ids": [
+          "whs-711",
+          "ich-RL-00102"
+        ],
+        "value": "Indigenous and Afro-descendant communities preserving pre-colonial traditions in the Amazon and Caribbean regions"
+      }
+    ],
+    "verdict": "unsupported",
+    "results": [
+      {
+        "claim": {
+          "text": "1492: Emberá/Eperara/Épera",
+          "kind": "polity",
+          "place_ids": [
+            "whs-711"
+          ],
+          "value": "Emberá/Eperara/Épera"
+        },
+        "verdict": "uncertain",
+        "reason": "value not in the expected form for a polity claim: 'Emberá/Eperara/Épera'",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "1530: Viceroyalty of New Spain",
+          "kind": "polity",
+          "place_ids": [
+            "whs-711"
+          ],
+          "value": "Viceroyalty of New Spain"
+        },
+        "verdict": "uncertain",
+        "reason": "value not in the expected form for a polity claim: 'Viceroyalty of New Spain'",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "shared Afro-indigenous cultural resistance",
+          "kind": "relation",
+          "place_ids": [
+            "whs-711",
+            "ich-RL-00102"
+          ],
+          "value": "Indigenous and Afro-descendant communities preserving pre-colonial traditions in the Amazon and Caribbean regions"
+        },
+        "verdict": "unsupported",
+        "reason": "The provided evidence does not mention or support the claim of 'shared Afro-indigenous cultural resistance'. While the text discusses the Palenque community as a site of Afro-Colombian resistance and preservation of African traditions, and touches on indigenous ancestry being present at the borders, there is no explicit reference to a shared cultural resistance between Afro-descendants and indigenous groups. Therefore, the claim is not supported by the evidence.",
+        "evidence": []
+      }
+    ]
+  }
+]

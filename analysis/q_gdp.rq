@@ -1,0 +1,2 @@
+SELECT ?iso ?gdp ?t WHERE { ?c wdt:P31 wd:Q3624078 ; wdt:P299 ?iso . FILTER NOT EXISTS { ?c wdt:P576 ?end . }
+  ?c p:P2131 ?s . ?s ps:P2131 ?gdp . OPTIONAL { ?s pq:P585 ?t . } }

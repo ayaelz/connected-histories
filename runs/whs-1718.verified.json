@@ -1,0 +1,684 @@
+[
+  {
+    "source_id": "whs-1718",
+    "target_id": "whs-853",
+    "theme": "Christian pilgrimage and religious architecture",
+    "summary": "The Dacian Limes and the Early Christian Necropolis of Pécs share a historical and religious context of early Christian burial practices and the spread of Christianity through the Carpathian region during the late Roman and early medieval periods. Both sites reflect the transition from Roman to Christian burial customs in the Balkans.",
+    "claims": [
+      {
+        "text": "shared religious practice",
+        "kind": "relation",
+        "place_ids": [
+          "whs-1718",
+          "whs-853"
+        ],
+        "value": "Christian burial traditions and early Christian necropolis development in the Carpathian Basin"
+      },
+      {
+        "text": "start_year: 400",
+        "kind": "start_year",
+        "place_ids": [
+          "whs-1718",
+          "whs-853"
+        ],
+        "value": "400"
+      },
+      {
+        "text": "category: cultural",
+        "kind": "category",
+        "place_ids": [
+          "whs-1718",
+          "whs-853"
+        ],
+        "value": "cultural"
+      },
+      {
+        "text": "polity: Western Roman Empire",
+        "kind": "polity",
+        "place_ids": [
+          "whs-1718",
+          "whs-853"
+        ],
+        "value": "Western Roman Empire"
+      },
+      {
+        "text": "distance_km: 600",
+        "kind": "distance_km",
+        "place_ids": [
+          "whs-1718",
+          "whs-853"
+        ],
+        "value": "600"
+      }
+    ],
+    "verdict": "contradicted",
+    "results": [
+      {
+        "claim": {
+          "text": "shared religious practice",
+          "kind": "relation",
+          "place_ids": [
+            "whs-1718",
+            "whs-853"
+          ],
+          "value": "Christian burial traditions and early Christian necropolis development in the Carpathian Basin"
+        },
+        "verdict": "unsupported",
+        "reason": "The provided evidence does not mention or imply any shared religious practice between the Dacian Limes or the Early Christian Necropolis of Pécs. The texts describe military fortifications, burial sites, and religious art in Christian contexts, but there is no information about shared religious practices between these groups or locations.",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "start_year: 400",
+          "kind": "start_year",
+          "place_ids": [
+            "whs-1718",
+            "whs-853"
+          ],
+          "value": "400"
+        },
+        "verdict": "contradicted",
+        "reason": "Dacian Limes: 294 years from the record; Early Christian Necropolis of Pécs: no start year on record for Early Christian Necropolis of Pécs",
+        "evidence": [
+          {
+            "source": "https://www.wikidata.org/wiki/Q14752597",
+            "quote": "Dacian Limes: start_year (wikidata:P571) = 106"
+          }
+        ]
+      },
+      {
+        "claim": {
+          "text": "category: cultural",
+          "kind": "category",
+          "place_ids": [
+            "whs-1718",
+            "whs-853"
+          ],
+          "value": "cultural"
+        },
+        "verdict": "supported",
+        "reason": "Dacian Limes: record says category = cultural; Early Christian Necropolis of Pécs: record says category = cultural",
+        "evidence": [
+          {
+            "source": "https://www.wikidata.org/wiki/Q14752597",
+            "quote": "Dacian Limes: category = cultural"
+          },
+          {
+            "source": "https://www.wikidata.org/wiki/Q927535",
+            "quote": "Early Christian Necropolis of Pécs: category = cultural"
+          }
+        ]
+      },
+      {
+        "claim": {
+          "text": "polity: Western Roman Empire",
+          "kind": "polity",
+          "place_ids": [
+            "whs-1718",
+            "whs-853"
+          ],
+          "value": "Western Roman Empire"
+        },
+        "verdict": "uncertain",
+        "reason": "Dacian Limes: value not in the expected form for a polity claim: 'Western Roman Empire'; Early Christian Necropolis of Pécs: value not in the expected form for a polity claim: 'Western Roman Empire'",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "distance_km: 600",
+          "kind": "distance_km",
+          "place_ids": [
+            "whs-1718",
+            "whs-853"
+          ],
+          "value": "600"
+        },
+        "verdict": "contradicted",
+        "reason": "computed distance 396 km",
+        "evidence": [
+          {
+            "source": "whs-1718",
+            "quote": "Dacian Limes (47.18079, 23.15941)"
+          },
+          {
+            "source": "whs-853",
+            "quote": "Early Christian Necropolis of Pécs (46.07444, 18.22778)"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "source_id": "whs-1718",
+    "target_id": "whs-1424",
+    "theme": "Slavic wooden architecture and migration patterns",
+    "summary": "The Dacian Limes and the Wooden Tserkvas of the Carpathian Region reflect shared Slavic architectural traditions and the spread of early Slavic settlement in the Carpathian region during the 9th–10th centuries, influenced by Proto-Slavic and early Slavic tribal cultures.",
+    "claims": [
+      {
+        "text": "shared architectural style",
+        "kind": "relation",
+        "place_ids": [
+          "whs-1718",
+          "whs-1424"
+        ],
+        "value": "Wooden church construction using traditional Slavic techniques and timber framing"
+      },
+      {
+        "text": "start_year: 900",
+        "kind": "start_year",
+        "place_ids": [
+          "whs-1424"
+        ],
+        "value": "900"
+      },
+      {
+        "text": "polity: Great Moravia",
+        "kind": "polity",
+        "place_ids": [
+          "whs-1424"
+        ],
+        "value": "Great Moravia"
+      },
+      {
+        "text": "distance_km: 800",
+        "kind": "distance_km",
+        "place_ids": [
+          "whs-1718",
+          "whs-1424"
+        ],
+        "value": "800"
+      },
+      {
+        "text": "category: cultural",
+        "kind": "category",
+        "place_ids": [
+          "whs-1718",
+          "whs-1424"
+        ],
+        "value": "cultural"
+      }
+    ],
+    "verdict": "contradicted",
+    "results": [
+      {
+        "claim": {
+          "text": "shared architectural style",
+          "kind": "relation",
+          "place_ids": [
+            "whs-1718",
+            "whs-1424"
+          ],
+          "value": "Wooden church construction using traditional Slavic techniques and timber framing"
+        },
+        "verdict": "unsupported",
+        "reason": "The provided evidence does not mention or imply any shared architectural style between the Dacian Limes or the Wooden Tserkvas. The claim 'shared architectural style' is not addressed by either source, which discuss separate topics (Roman fortifications and wooden churches in Eastern Europe) without any comparative or indicative reference to architectural similarity.",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "start_year: 900",
+          "kind": "start_year",
+          "place_ids": [
+            "whs-1424"
+          ],
+          "value": "900"
+        },
+        "verdict": "unsupported",
+        "reason": "no start year on record for Wooden Tserkvas of the Carpathian Region in Poland and Ukraine",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "polity: Great Moravia",
+          "kind": "polity",
+          "place_ids": [
+            "whs-1424"
+          ],
+          "value": "Great Moravia"
+        },
+        "verdict": "uncertain",
+        "reason": "value not in the expected form for a polity claim: 'Great Moravia'",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "distance_km: 800",
+          "kind": "distance_km",
+          "place_ids": [
+            "whs-1718",
+            "whs-1424"
+          ],
+          "value": "800"
+        },
+        "verdict": "contradicted",
+        "reason": "computed distance 305 km",
+        "evidence": [
+          {
+            "source": "whs-1718",
+            "quote": "Dacian Limes (47.18079, 23.15941)"
+          },
+          {
+            "source": "whs-1424",
+            "quote": "Wooden Tserkvas of the Carpathian Region in Poland and Ukraine (49.5339, 21.0322)"
+          }
+        ]
+      },
+      {
+        "claim": {
+          "text": "category: cultural",
+          "kind": "category",
+          "place_ids": [
+            "whs-1718",
+            "whs-1424"
+          ],
+          "value": "cultural"
+        },
+        "verdict": "supported",
+        "reason": "Dacian Limes: record says category = cultural; Wooden Tserkvas of the Carpathian Region in Poland and Ukraine: record says category = cultural",
+        "evidence": [
+          {
+            "source": "https://www.wikidata.org/wiki/Q14752597",
+            "quote": "Dacian Limes: category = cultural"
+          },
+          {
+            "source": "https://www.wikidata.org/wiki/Q8032604",
+            "quote": "Wooden Tserkvas of the Carpathian Region in Poland and Ukraine: category = cultural"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "source_id": "whs-1718",
+    "target_id": "whs-1053",
+    "theme": "Slavic wooden church traditions and regional continuity",
+    "summary": "The Dacian Limes and the Wooden Churches of Southern Lesser Poland reflect shared Slavic wooden church traditions, rooted in early Slavic settlement and religious practices during the 9th–10th centuries, with continuity in building techniques and religious symbolism.",
+    "claims": [
+      {
+        "text": "shared building technique",
+        "kind": "relation",
+        "place_ids": [
+          "whs-1718",
+          "whs-1053"
+        ],
+        "value": "Use of wooden construction and traditional Slavic ecclesiastical design"
+      },
+      {
+        "text": "start_year: 900",
+        "kind": "start_year",
+        "place_ids": [
+          "whs-1053"
+        ],
+        "value": "900"
+      },
+      {
+        "text": "polity: Great Moravia",
+        "kind": "polity",
+        "place_ids": [
+          "whs-1053"
+        ],
+        "value": "Great Moravia"
+      },
+      {
+        "text": "distance_km: 1200",
+        "kind": "distance_km",
+        "place_ids": [
+          "whs-1718",
+          "whs-1053"
+        ],
+        "value": "1200"
+      },
+      {
+        "text": "category: cultural",
+        "kind": "category",
+        "place_ids": [
+          "whs-1718",
+          "whs-1053"
+        ],
+        "value": "cultural"
+      }
+    ],
+    "verdict": "contradicted",
+    "results": [
+      {
+        "claim": {
+          "text": "shared building technique",
+          "kind": "relation",
+          "place_ids": [
+            "whs-1718",
+            "whs-1053"
+          ],
+          "value": "Use of wooden construction and traditional Slavic ecclesiastical design"
+        },
+        "verdict": "unsupported",
+        "reason": "The claim 'shared building technique' is not addressed in the provided evidence. The evidence discusses wooden churches and their construction techniques (e.g., horizontal log technique), but there is no mention of a 'shared building technique' across the cited sources.",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "start_year: 900",
+          "kind": "start_year",
+          "place_ids": [
+            "whs-1053"
+          ],
+          "value": "900"
+        },
+        "verdict": "unsupported",
+        "reason": "no start year on record for Wooden churches of Southern Lesser Poland",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "polity: Great Moravia",
+          "kind": "polity",
+          "place_ids": [
+            "whs-1053"
+          ],
+          "value": "Great Moravia"
+        },
+        "verdict": "uncertain",
+        "reason": "value not in the expected form for a polity claim: 'Great Moravia'",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "distance_km: 1200",
+          "kind": "distance_km",
+          "place_ids": [
+            "whs-1718",
+            "whs-1053"
+          ],
+          "value": "1200"
+        },
+        "verdict": "contradicted",
+        "reason": "computed distance 309 km",
+        "evidence": [
+          {
+            "source": "whs-1718",
+            "quote": "Dacian Limes (47.18079, 23.15941)"
+          },
+          {
+            "source": "whs-1053",
+            "quote": "Wooden churches of Southern Lesser Poland (49.63059, 21.18605)"
+          }
+        ]
+      },
+      {
+        "claim": {
+          "text": "category: cultural",
+          "kind": "category",
+          "place_ids": [
+            "whs-1718",
+            "whs-1053"
+          ],
+          "value": "cultural"
+        },
+        "verdict": "supported",
+        "reason": "Dacian Limes: record says category = cultural; Wooden churches of Southern Lesser Poland: record says category = cultural",
+        "evidence": [
+          {
+            "source": "https://www.wikidata.org/wiki/Q14752597",
+            "quote": "Dacian Limes: category = cultural"
+          },
+          {
+            "source": "https://www.wikidata.org/wiki/Q854267",
+            "quote": "Wooden churches of Southern Lesser Poland: category = cultural"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "source_id": "whs-1718",
+    "target_id": "whs-400",
+    "theme": "Medieval Hungarian state formation and Christianization",
+    "summary": "The Dacian Limes and the Budapest Danube banks reflect the historical development of the Hungarian state and its Christianization under the Magyar tribes, with shared political and religious trajectories from the 10th century onward.",
+    "claims": [
+      {
+        "text": "shared political history",
+        "kind": "relation",
+        "place_ids": [
+          "whs-1718",
+          "whs-400"
+        ],
+        "value": "Magyar settlement and Christianization of the Carpathian Basin in the 10th century"
+      },
+      {
+        "text": "ruled_from: Hungary, 1000",
+        "kind": "ruled_from",
+        "place_ids": [
+          "whs-1718",
+          "whs-400"
+        ],
+        "value": "{\"ruler\": \"Hungary\", \"year\": 1000}"
+      },
+      {
+        "text": "polity: Kingdom of Hungary",
+        "kind": "polity",
+        "place_ids": [
+          "whs-1718",
+          "whs-400"
+        ],
+        "value": "Kingdom of Hungary"
+      },
+      {
+        "text": "distance_km: 1100",
+        "kind": "distance_km",
+        "place_ids": [
+          "whs-1718",
+          "whs-400"
+        ],
+        "value": "1100"
+      },
+      {
+        "text": "category: cultural",
+        "kind": "category",
+        "place_ids": [
+          "whs-1718",
+          "whs-400"
+        ],
+        "value": "cultural"
+      }
+    ],
+    "verdict": "contradicted",
+    "results": [
+      {
+        "claim": {
+          "text": "shared political history",
+          "kind": "relation",
+          "place_ids": [
+            "whs-1718",
+            "whs-400"
+          ],
+          "value": "Magyar settlement and Christianization of the Carpathian Basin in the 10th century"
+        },
+        "verdict": "unsupported",
+        "reason": "The provided evidence does not mention or address any shared political history. The text discusses the Dacian Limes, Roman fortifications, and the history of Budapest, but none of these passages reference a shared political history between any entities.",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "ruled_from: Hungary, 1000",
+          "kind": "ruled_from",
+          "place_ids": [
+            "whs-1718",
+            "whs-400"
+          ],
+          "value": "{\"ruler\": \"Hungary\", \"year\": 1000}"
+        },
+        "verdict": "uncertain",
+        "reason": "Dacian Limes: this ruler is outside COLDAT, which covers Belgium, Britain, France, Germany, Italy, the Netherlands, Portugal and Spain; Budapest, including the Banks of the Danube, the Buda Castle Quarter and Andrássy Avenue: this ruler is outside COLDAT, which covers Belgium, Britain, France, Germany, Italy, the Netherlands, Portugal and Spain",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "polity: Kingdom of Hungary",
+          "kind": "polity",
+          "place_ids": [
+            "whs-1718",
+            "whs-400"
+          ],
+          "value": "Kingdom of Hungary"
+        },
+        "verdict": "uncertain",
+        "reason": "Dacian Limes: value not in the expected form for a polity claim: 'Kingdom of Hungary'; Budapest, including the Banks of the Danube, the Buda Castle Quarter and Andrássy Avenue: value not in the expected form for a polity claim: 'Kingdom of Hungary'",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "distance_km: 1100",
+          "kind": "distance_km",
+          "place_ids": [
+            "whs-1718",
+            "whs-400"
+          ],
+          "value": "1100"
+        },
+        "verdict": "contradicted",
+        "reason": "computed distance 310 km",
+        "evidence": [
+          {
+            "source": "whs-1718",
+            "quote": "Dacian Limes (47.18079, 23.15941)"
+          },
+          {
+            "source": "whs-400",
+            "quote": "Budapest, including the Banks of the Danube, the Buda Castle Quarter and Andrássy Avenue (47.48242, 19.07067)"
+          }
+        ]
+      },
+      {
+        "claim": {
+          "text": "category: cultural",
+          "kind": "category",
+          "place_ids": [
+            "whs-1718",
+            "whs-400"
+          ],
+          "value": "cultural"
+        },
+        "verdict": "supported",
+        "reason": "Dacian Limes: record says category = cultural; Budapest, including the Banks of the Danube, the Buda Castle Quarter and Andrássy Avenue: record says category = cultural",
+        "evidence": [
+          {
+            "source": "https://www.wikidata.org/wiki/Q14752597",
+            "quote": "Dacian Limes: category = cultural"
+          },
+          {
+            "source": "https://www.wikidata.org/wiki/Q851122",
+            "quote": "Budapest, including the Banks of the Danube, the Buda Castle Quarter and Andrássy Avenue: category = cultural"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "source_id": "whs-1718",
+    "target_id": "ich-RL-00090",
+    "theme": "Intangible heritage and regional folk traditions",
+    "summary": "The Dacian Limes and the Căluşari intangible heritage reflect shared folk traditions and regional music, dance, and ritual practices among the Romanian, Moldovan, and North Macedonian populations, rooted in the broader Balkan folk culture.",
+    "claims": [
+      {
+        "text": "shared folk tradition",
+        "kind": "relation",
+        "place_ids": [
+          "whs-1718",
+          "ich-RL-00090"
+        ],
+        "value": "Folk music and ritual practices in the Balkan region"
+      },
+      {
+        "text": "countries: Romania, Moldova, North Macedonia",
+        "kind": "country",
+        "place_ids": [
+          "ich-RL-00090"
+        ],
+        "value": "Romania, Moldova, North Macedonia"
+      },
+      {
+        "text": "list: Representative List",
+        "kind": "list",
+        "place_ids": [
+          "ich-RL-00090"
+        ],
+        "value": "Representative List"
+      },
+      {
+        "text": "distance_km: 1300",
+        "kind": "distance_km",
+        "place_ids": [
+          "whs-1718",
+          "ich-RL-00090"
+        ],
+        "value": "1300"
+      }
+    ],
+    "verdict": "contradicted",
+    "results": [
+      {
+        "claim": {
+          "text": "shared folk tradition",
+          "kind": "relation",
+          "place_ids": [
+            "whs-1718",
+            "ich-RL-00090"
+          ],
+          "value": "Folk music and ritual practices in the Balkan region"
+        },
+        "verdict": "unsupported",
+        "reason": "The claim 'shared folk tradition' is too broad and vague to be evaluated as supported, contradicted, or uncertain based on the provided evidence. While the text discusses the Călușari and their traditional dance, and notes similarities with other folk dances (e.g., Morris dance), there is no explicit mention or evidence of a 'shared folk tradition' among the groups or regions described. The evidence addresses specific traditions and their elements, but does not establish a 'shared folk tradition' as a collective or intergroup phenomenon.",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "countries: Romania, Moldova, North Macedonia",
+          "kind": "country",
+          "place_ids": [
+            "ich-RL-00090"
+          ],
+          "value": "Romania, Moldova, North Macedonia"
+        },
+        "verdict": "contradicted",
+        "reason": "record says countries = Bulgaria, Moldova, North Macedonia, Romania",
+        "evidence": [
+          {
+            "source": "https://www.wikidata.org/wiki/Q369261",
+            "quote": "Căluşari: countries = Bulgaria, Moldova, North Macedonia, Romania"
+          }
+        ]
+      },
+      {
+        "claim": {
+          "text": "list: Representative List",
+          "kind": "list",
+          "place_ids": [
+            "ich-RL-00090"
+          ],
+          "value": "Representative List"
+        },
+        "verdict": "supported",
+        "reason": "record says list = Representative List",
+        "evidence": [
+          {
+            "source": "https://www.wikidata.org/wiki/Q369261",
+            "quote": "Căluşari: list = Representative List"
+          }
+        ]
+      },
+      {
+        "claim": {
+          "text": "distance_km: 1300",
+          "kind": "distance_km",
+          "place_ids": [
+            "whs-1718",
+            "ich-RL-00090"
+          ],
+          "value": "1300"
+        },
+        "verdict": "unsupported",
+        "reason": "missing coordinates",
+        "evidence": []
+      }
+    ]
+  }
+]

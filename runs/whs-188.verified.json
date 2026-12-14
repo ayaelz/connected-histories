@@ -1,0 +1,425 @@
+[
+  {
+    "source_id": "whs-188",
+    "target_id": "whs-194",
+    "theme": "Roman and Berber influences in North African urbanism",
+    "summary": "M'zab and Timgad both reflect Roman-era urban planning and Berber cultural integration, with Timgad as a Roman city and M'zab as a fortified Berber settlement. Both were influenced by Roman administrative structures and local Berber traditions, especially during the Roman and early post-Roman periods.",
+    "claims": [
+      {
+        "text": "shared polity: Roman Empire",
+        "kind": "polity",
+        "place_ids": [
+          "whs-188",
+          "whs-194"
+        ],
+        "value": "1st century AD"
+      },
+      {
+        "text": "shared polity: Aghlabid Emirate",
+        "kind": "polity",
+        "place_ids": [
+          "whs-188",
+          "whs-194"
+        ],
+        "value": "800"
+      },
+      {
+        "text": "shared polity: Fatimid Caliphate",
+        "kind": "polity",
+        "place_ids": [
+          "whs-188",
+          "whs-194"
+        ],
+        "value": "1000"
+      },
+      {
+        "text": "relation: Roman urban design and Berber adaptation",
+        "kind": "relation",
+        "place_ids": [
+          "whs-188",
+          "whs-194"
+        ],
+        "value": "Both sites reflect Roman urban planning (e.g., grid layout, public baths) adapted by local Berber communities, especially during the Roman and post-Roman periods."
+      }
+    ],
+    "verdict": "unsupported",
+    "results": [
+      {
+        "claim": {
+          "text": "shared polity: Roman Empire",
+          "kind": "polity",
+          "place_ids": [
+            "whs-188",
+            "whs-194"
+          ],
+          "value": "1st century AD"
+        },
+        "verdict": "uncertain",
+        "reason": "M'zab: value not in the expected form for a polity claim: '1st century AD'; Timgad: value not in the expected form for a polity claim: '1st century AD'",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "shared polity: Aghlabid Emirate",
+          "kind": "polity",
+          "place_ids": [
+            "whs-188",
+            "whs-194"
+          ],
+          "value": "800"
+        },
+        "verdict": "uncertain",
+        "reason": "M'zab: value not in the expected form for a polity claim: '800'; Timgad: value not in the expected form for a polity claim: '800'",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "shared polity: Fatimid Caliphate",
+          "kind": "polity",
+          "place_ids": [
+            "whs-188",
+            "whs-194"
+          ],
+          "value": "1000"
+        },
+        "verdict": "uncertain",
+        "reason": "M'zab: value not in the expected form for a polity claim: '1000'; Timgad: value not in the expected form for a polity claim: '1000'",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "relation: Roman urban design and Berber adaptation",
+          "kind": "relation",
+          "place_ids": [
+            "whs-188",
+            "whs-194"
+          ],
+          "value": "Both sites reflect Roman urban planning (e.g., grid layout, public baths) adapted by local Berber communities, especially during the Roman and post-Roman periods."
+        },
+        "verdict": "unsupported",
+        "reason": "The provided evidence does not contain any information about a direct relation between Roman urban design and Berber adaptation. While both Roman urban design (e.g., grid plan in Timgad) and Berber cultural elements (e.g., in the M'zab) are described, there is no explicit mention or evidence of interaction, adaptation, or influence between the two. Thus, the claim cannot be supported or contradicted based on the given texts.",
+        "evidence": []
+      }
+    ]
+  },
+  {
+    "source_id": "whs-188",
+    "target_id": "whs-565",
+    "theme": "Shared Islamic and Berber architectural traditions",
+    "summary": "M'zab and the Casbah of Algiers both showcase Islamic architecture with Berber influences, including fortified structures, courtyard houses, and communal spaces, reflecting the spread of Islamic and Berber cultural practices in 16th–19th century Algeria.",
+    "claims": [
+      {
+        "text": "shared polity: Ottoman Empire",
+        "kind": "polity",
+        "place_ids": [
+          "whs-188",
+          "whs-565"
+        ],
+        "value": "1530"
+      },
+      {
+        "text": "shared polity: Hafsid Caliphate",
+        "kind": "polity",
+        "place_ids": [
+          "whs-188",
+          "whs-565"
+        ],
+        "value": "1279"
+      },
+      {
+        "text": "relation: shared Islamic architectural style and Berber domestic design",
+        "kind": "relation",
+        "place_ids": [
+          "whs-188",
+          "whs-565"
+        ],
+        "value": "Both feature courtyard houses, mud-brick construction, and communal spaces reflecting Islamic and Berber domestic traditions, especially under the Hafsid and Ottoman periods."
+      }
+    ],
+    "verdict": "unsupported",
+    "results": [
+      {
+        "claim": {
+          "text": "shared polity: Ottoman Empire",
+          "kind": "polity",
+          "place_ids": [
+            "whs-188",
+            "whs-565"
+          ],
+          "value": "1530"
+        },
+        "verdict": "uncertain",
+        "reason": "M'zab: value not in the expected form for a polity claim: '1530'; Casbah of Algiers: value not in the expected form for a polity claim: '1530'",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "shared polity: Hafsid Caliphate",
+          "kind": "polity",
+          "place_ids": [
+            "whs-188",
+            "whs-565"
+          ],
+          "value": "1279"
+        },
+        "verdict": "uncertain",
+        "reason": "M'zab: value not in the expected form for a polity claim: '1279'; Casbah of Algiers: value not in the expected form for a polity claim: '1279'",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "relation: shared Islamic architectural style and Berber domestic design",
+          "kind": "relation",
+          "place_ids": [
+            "whs-188",
+            "whs-565"
+          ],
+          "value": "Both feature courtyard houses, mud-brick construction, and communal spaces reflecting Islamic and Berber domestic traditions, especially under the Hafsid and Ottoman periods."
+        },
+        "verdict": "unsupported",
+        "reason": "The provided evidence does not contain any direct information about a shared Islamic architectural style and Berber domestic design. While the text mentions Berber domestic design in the M'zab (e.g., 'Berber style' and 'functional purism of the Ibāḍī faith') and references Islamic architecture in the Casbah of Algiers, there is no explicit claim or evidence of a shared architectural style between Islamic and Berber domestic design in the context of the M'zab or elsewhere. Thus, the claim is not supported by the evidence.",
+        "evidence": []
+      }
+    ]
+  },
+  {
+    "source_id": "whs-188",
+    "target_id": "whs-102",
+    "theme": "Saharan nomadic and pre-Islamic Saharan architecture",
+    "summary": "M'zab and Qal'at Bani Hammad both reflect Saharan architectural traditions, with fortified towers and mud-brick construction, linked through the influence of pre-Islamic Saharan pastoralists and early Islamic Saharan tribes.",
+    "claims": [
+      {
+        "text": "shared polity: Saharan pastoral nomads",
+        "kind": "polity",
+        "place_ids": [
+          "whs-188",
+          "whs-102"
+        ],
+        "value": "-2000"
+      },
+      {
+        "text": "shared polity: Berbers",
+        "kind": "polity",
+        "place_ids": [
+          "whs-188",
+          "whs-102"
+        ],
+        "value": "-1500"
+      },
+      {
+        "text": "relation: shared Saharan architectural techniques and nomadic settlement patterns",
+        "kind": "relation",
+        "place_ids": [
+          "whs-188",
+          "whs-102"
+        ],
+        "value": "Both sites use mud-brick, terraced design, and defensive towers, reflecting the architectural traditions of Saharan pastoralists and early Berber tribes."
+      }
+    ],
+    "verdict": "unsupported",
+    "results": [
+      {
+        "claim": {
+          "text": "shared polity: Saharan pastoral nomads",
+          "kind": "polity",
+          "place_ids": [
+            "whs-188",
+            "whs-102"
+          ],
+          "value": "-2000"
+        },
+        "verdict": "uncertain",
+        "reason": "M'zab: value not in the expected form for a polity claim: '-2000'; Qal'at Bani Hammad: value not in the expected form for a polity claim: '-2000'",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "shared polity: Berbers",
+          "kind": "polity",
+          "place_ids": [
+            "whs-188",
+            "whs-102"
+          ],
+          "value": "-1500"
+        },
+        "verdict": "uncertain",
+        "reason": "M'zab: value not in the expected form for a polity claim: '-1500'; Qal'at Bani Hammad: value not in the expected form for a polity claim: '-1500'",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "relation: shared Saharan architectural techniques and nomadic settlement patterns",
+          "kind": "relation",
+          "place_ids": [
+            "whs-188",
+            "whs-102"
+          ],
+          "value": "Both sites use mud-brick, terraced design, and defensive towers, reflecting the architectural traditions of Saharan pastoralists and early Berber tribes."
+        },
+        "verdict": "unsupported",
+        "reason": "The provided evidence does not mention or address a relation between shared Saharan architectural techniques and nomadic settlement patterns. While the text describes architectural features in the M'zab and Qal'at Bani Hammad, including styles and settlement organization, there is no explicit or implicit reference to shared Saharan architectural techniques or nomadic settlement patterns as a connected phenomenon.",
+        "evidence": []
+      }
+    ]
+  },
+  {
+    "source_id": "whs-188",
+    "target_id": "whs-191",
+    "theme": "Roman and pre-Islamic urban development in Algeria",
+    "summary": "Djemila and M'zab both reflect Roman-era urban development and later Berber reoccupation, with Djemila as a Roman city and M'zab as a later Berber settlement, showing continuity in settlement patterns and civic design.",
+    "claims": [
+      {
+        "text": "shared polity: Roman Empire",
+        "kind": "polity",
+        "place_ids": [
+          "whs-188",
+          "whs-191"
+        ],
+        "value": "300"
+      },
+      {
+        "text": "shared polity: Western Roman Empire",
+        "kind": "polity",
+        "place_ids": [
+          "whs-188",
+          "whs-191"
+        ],
+        "value": "400"
+      },
+      {
+        "text": "relation: Roman urban planning and post-Roman Berber reoccupation",
+        "kind": "relation",
+        "place_ids": [
+          "whs-188",
+          "whs-191"
+        ],
+        "value": "Djemila's Roman civic layout and M'zab's later Berber settlement show continuity in urban form, with Berber communities reoccupying and adapting Roman infrastructure."
+      }
+    ],
+    "verdict": "unsupported",
+    "results": [
+      {
+        "claim": {
+          "text": "shared polity: Roman Empire",
+          "kind": "polity",
+          "place_ids": [
+            "whs-188",
+            "whs-191"
+          ],
+          "value": "300"
+        },
+        "verdict": "uncertain",
+        "reason": "M'zab: value not in the expected form for a polity claim: '300'; Djemila: value not in the expected form for a polity claim: '300'",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "shared polity: Western Roman Empire",
+          "kind": "polity",
+          "place_ids": [
+            "whs-188",
+            "whs-191"
+          ],
+          "value": "400"
+        },
+        "verdict": "uncertain",
+        "reason": "M'zab: value not in the expected form for a polity claim: '400'; Djemila: value not in the expected form for a polity claim: '400'",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "relation: Roman urban planning and post-Roman Berber reoccupation",
+          "kind": "relation",
+          "place_ids": [
+            "whs-188",
+            "whs-191"
+          ],
+          "value": "Djemila's Roman civic layout and M'zab's later Berber settlement show continuity in urban form, with Berber communities reoccupying and adapting Roman infrastructure."
+        },
+        "verdict": "unsupported",
+        "reason": "The provided evidence does not address any direct relation between Roman urban planning and post-Roman Berber reoccupation. While it mentions Roman urban planning in Djémila and the later abandonment of the site after the fall of the Roman Empire, and references the Berber (Mozabite) presence in the M'zab region, there is no information connecting these two phenomena—specifically, no evidence of post-Roman Berber reoccupation of Roman sites or a direct link between Roman urban planning and such reoccupation.",
+        "evidence": []
+      }
+    ]
+  },
+  {
+    "source_id": "whs-188",
+    "target_id": "whs-179",
+    "theme": "Tuareg nomadic and Saharan cultural exchange",
+    "summary": "M'zab and Tassili n'Ajjer both reflect the cultural and environmental influence of the Tuareg people, with Tassili as a natural site and M'zab as a cultural site, linked through shared Tuareg traditions and Saharan pastoralism.",
+    "claims": [
+      {
+        "text": "shared polity: Tuaregs",
+        "kind": "polity",
+        "place_ids": [
+          "whs-188",
+          "whs-179"
+        ],
+        "value": "900"
+      },
+      {
+        "text": "shared polity: Tuareg Nomadic Tribes",
+        "kind": "polity",
+        "place_ids": [
+          "whs-188",
+          "whs-179"
+        ],
+        "value": "1200"
+      },
+      {
+        "text": "relation: shared Tuareg cultural and environmental practices",
+        "kind": "relation",
+        "place_ids": [
+          "whs-188",
+          "whs-179"
+        ],
+        "value": "Both sites reflect Tuareg traditions of desert survival, including rock art, nomadic mobility, and adaptation to arid environments."
+      }
+    ],
+    "verdict": "unsupported",
+    "results": [
+      {
+        "claim": {
+          "text": "shared polity: Tuaregs",
+          "kind": "polity",
+          "place_ids": [
+            "whs-188",
+            "whs-179"
+          ],
+          "value": "900"
+        },
+        "verdict": "uncertain",
+        "reason": "M'zab: value not in the expected form for a polity claim: '900'; Tassili n'Ajjer: value not in the expected form for a polity claim: '900'",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "shared polity: Tuareg Nomadic Tribes",
+          "kind": "polity",
+          "place_ids": [
+            "whs-188",
+            "whs-179"
+          ],
+          "value": "1200"
+        },
+        "verdict": "uncertain",
+        "reason": "M'zab: value not in the expected form for a polity claim: '1200'; Tassili n'Ajjer: value not in the expected form for a polity claim: '1200'",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "relation: shared Tuareg cultural and environmental practices",
+          "kind": "relation",
+          "place_ids": [
+            "whs-188",
+            "whs-179"
+          ],
+          "value": "Both sites reflect Tuareg traditions of desert survival, including rock art, nomadic mobility, and adaptation to arid environments."
+        },
+        "verdict": "unsupported",
+        "reason": "The provided evidence does not mention any shared Tuareg cultural and environmental practices with the M'zab region or any other group. While the text references the Tuareg Shield and Tuareg cultural elements in the broader Sahara, there is no explicit information about shared cultural or environmental practices between the Tuareg and the M'zabites (Mozabites). Therefore, the claim cannot be supported or contradicted based on the evidence.",
+        "evidence": []
+      }
+    ]
+  }
+]

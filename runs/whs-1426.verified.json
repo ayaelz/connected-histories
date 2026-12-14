@@ -1,0 +1,625 @@
+[
+  {
+    "source_id": "whs-1426",
+    "target_id": "whs-165",
+    "theme": "Religious pilgrimage and monastic influence",
+    "summary": "Chauvet Cave, dating to the Upper Paleolithic, reflects early human artistic expression, while Abbey of Fontenay (1118–present) is a key example of Cistercian monasticism. Both are linked through the spread of monastic ideals and religious art in medieval France, with Chauvet representing prehistoric spiritual expression and Fontenay representing medieval monastic practice.",
+    "claims": [
+      {
+        "text": "Chauvet Cave is associated with prehistoric human artistic expression",
+        "kind": "category",
+        "place_ids": [
+          "whs-1426"
+        ],
+        "value": "cultural"
+      },
+      {
+        "text": "Abbey of Fontenay was founded in 1118",
+        "kind": "start_year",
+        "place_ids": [
+          "whs-165"
+        ],
+        "value": "1118"
+      },
+      {
+        "text": "Both sites are located in France",
+        "kind": "country",
+        "place_ids": [
+          "whs-1426",
+          "whs-165"
+        ],
+        "value": "France"
+      },
+      {
+        "text": "Both are cultural heritage sites",
+        "kind": "category",
+        "place_ids": [
+          "whs-1426",
+          "whs-165"
+        ],
+        "value": "cultural"
+      },
+      {
+        "text": "Both are linked through the spread of monastic and religious traditions in medieval France",
+        "kind": "relation",
+        "place_ids": [
+          "whs-1426",
+          "whs-165"
+        ],
+        "value": "shared religious traditions and monastic influence"
+      }
+    ],
+    "verdict": "unsupported",
+    "results": [
+      {
+        "claim": {
+          "text": "Chauvet Cave is associated with prehistoric human artistic expression",
+          "kind": "category",
+          "place_ids": [
+            "whs-1426"
+          ],
+          "value": "cultural"
+        },
+        "verdict": "supported",
+        "reason": "record says category = cultural",
+        "evidence": [
+          {
+            "source": "https://www.wikidata.org/wiki/Q374096",
+            "quote": "Chauvet Cave: category = cultural"
+          }
+        ]
+      },
+      {
+        "claim": {
+          "text": "Abbey of Fontenay was founded in 1118",
+          "kind": "start_year",
+          "place_ids": [
+            "whs-165"
+          ],
+          "value": "1118"
+        },
+        "verdict": "supported",
+        "reason": "within 25 years of the record",
+        "evidence": [
+          {
+            "source": "https://www.wikidata.org/wiki/Q464918",
+            "quote": "Abbey of Fontenay: start_year (wikidata:P571) = 1118"
+          }
+        ]
+      },
+      {
+        "claim": {
+          "text": "Both sites are located in France",
+          "kind": "country",
+          "place_ids": [
+            "whs-1426",
+            "whs-165"
+          ],
+          "value": "France"
+        },
+        "verdict": "supported",
+        "reason": "Chauvet Cave: record says countries = France; Abbey of Fontenay: record says countries = France",
+        "evidence": [
+          {
+            "source": "https://www.wikidata.org/wiki/Q374096",
+            "quote": "Chauvet Cave: countries = France"
+          },
+          {
+            "source": "https://www.wikidata.org/wiki/Q464918",
+            "quote": "Abbey of Fontenay: countries = France"
+          }
+        ]
+      },
+      {
+        "claim": {
+          "text": "Both are cultural heritage sites",
+          "kind": "category",
+          "place_ids": [
+            "whs-1426",
+            "whs-165"
+          ],
+          "value": "cultural"
+        },
+        "verdict": "supported",
+        "reason": "Chauvet Cave: record says category = cultural; Abbey of Fontenay: record says category = cultural",
+        "evidence": [
+          {
+            "source": "https://www.wikidata.org/wiki/Q374096",
+            "quote": "Chauvet Cave: category = cultural"
+          },
+          {
+            "source": "https://www.wikidata.org/wiki/Q464918",
+            "quote": "Abbey of Fontenay: category = cultural"
+          }
+        ]
+      },
+      {
+        "claim": {
+          "text": "Both are linked through the spread of monastic and religious traditions in medieval France",
+          "kind": "relation",
+          "place_ids": [
+            "whs-1426",
+            "whs-165"
+          ],
+          "value": "shared religious traditions and monastic influence"
+        },
+        "verdict": "unsupported",
+        "reason": "The claim states that 'Both are linked through the spread of monastic and religious traditions in medieval France.' However, the provided evidence only discusses the Chauvet Cave (a prehistoric site from the Upper Paleolithic, around 32,000–30,000 years ago) and the Abbey of Fontenay (a medieval Cistercian abbey founded in 1118). There is no mention of a connection between these two sites through the spread of monastic or religious traditions. The Chauvet Cave predates monastic traditions by tens of thousands of years, and the evidence does not support any link between the two in terms of religious or monastic spread. Therefore, the claim is unsupported by the provided information.",
+        "evidence": []
+      }
+    ]
+  },
+  {
+    "source_id": "whs-1426",
+    "target_id": "whs-230",
+    "theme": "Medieval religious architecture and artistic style",
+    "summary": "Chauvet Cave represents early human artistic traditions, while the Abbey Church of Saint-Savin-sur-Gartempe (from 1001) reflects early medieval church architecture. Both are tied to the development of Christian religious art and architecture in France during the early medieval period.",
+    "claims": [
+      {
+        "text": "Abbey Church of Saint-Savin-sur-Gartempe was founded in 1001",
+        "kind": "start_year",
+        "place_ids": [
+          "whs-230"
+        ],
+        "value": "1001"
+      },
+      {
+        "text": "Both sites are in France",
+        "kind": "country",
+        "place_ids": [
+          "whs-1426",
+          "whs-230"
+        ],
+        "value": "France"
+      },
+      {
+        "text": "Both are cultural heritage sites",
+        "kind": "category",
+        "place_ids": [
+          "whs-1426",
+          "whs-230"
+        ],
+        "value": "cultural"
+      },
+      {
+        "text": "Both reflect early Christian religious architecture and artistic expression in France",
+        "kind": "relation",
+        "place_ids": [
+          "whs-1426",
+          "whs-230"
+        ],
+        "value": "shared early Christian artistic and architectural traditions"
+      }
+    ],
+    "verdict": "contradicted",
+    "results": [
+      {
+        "claim": {
+          "text": "Abbey Church of Saint-Savin-sur-Gartempe was founded in 1001",
+          "kind": "start_year",
+          "place_ids": [
+            "whs-230"
+          ],
+          "value": "1001"
+        },
+        "verdict": "supported",
+        "reason": "within 25 years of the record",
+        "evidence": [
+          {
+            "source": "https://www.wikidata.org/wiki/Q1774129",
+            "quote": "Abbey Church of Saint-Savin-sur-Gartempe: start_year (wikidata:P571) = 1001"
+          }
+        ]
+      },
+      {
+        "claim": {
+          "text": "Both sites are in France",
+          "kind": "country",
+          "place_ids": [
+            "whs-1426",
+            "whs-230"
+          ],
+          "value": "France"
+        },
+        "verdict": "supported",
+        "reason": "Chauvet Cave: record says countries = France; Abbey Church of Saint-Savin-sur-Gartempe: record says countries = France",
+        "evidence": [
+          {
+            "source": "https://www.wikidata.org/wiki/Q374096",
+            "quote": "Chauvet Cave: countries = France"
+          },
+          {
+            "source": "https://www.wikidata.org/wiki/Q1774129",
+            "quote": "Abbey Church of Saint-Savin-sur-Gartempe: countries = France"
+          }
+        ]
+      },
+      {
+        "claim": {
+          "text": "Both are cultural heritage sites",
+          "kind": "category",
+          "place_ids": [
+            "whs-1426",
+            "whs-230"
+          ],
+          "value": "cultural"
+        },
+        "verdict": "supported",
+        "reason": "Chauvet Cave: record says category = cultural; Abbey Church of Saint-Savin-sur-Gartempe: record says category = cultural",
+        "evidence": [
+          {
+            "source": "https://www.wikidata.org/wiki/Q374096",
+            "quote": "Chauvet Cave: category = cultural"
+          },
+          {
+            "source": "https://www.wikidata.org/wiki/Q1774129",
+            "quote": "Abbey Church of Saint-Savin-sur-Gartempe: category = cultural"
+          }
+        ]
+      },
+      {
+        "claim": {
+          "text": "Both reflect early Christian religious architecture and artistic expression in France",
+          "kind": "relation",
+          "place_ids": [
+            "whs-1426",
+            "whs-230"
+          ],
+          "value": "shared early Christian artistic and architectural traditions"
+        },
+        "verdict": "contradicted",
+        "reason": "The claim states that both Chauvet Cave and the Abbey Church of Saint-Savin-sur-Gartempe represent early Christian religious architecture and artistic expression. However, the Chauvet Cave paintings date back to approximately 32,000–30,000 years ago (Aurignacian period), long before the advent of Christianity, and depict prehistoric art, not Christian religious themes. The Abbey Church, while containing Christian murals, is a Romanesque structure from the 11th–12th century, which is consistent with early Christian art. Since Chauvet Cave predates Christianity and does not reflect Christian religious expression, the claim that both reflect early Christian religious architecture and artistic expression is contradicted.",
+        "evidence": [
+          {
+            "source": "https://en.wikipedia.org/wiki/Abbey_Church_of_Saint-Savin-sur-Gartempe",
+            "quote": "The paintings in the main church are believed to have been painted between 1095 and 1115."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "source_id": "whs-1426",
+    "target_id": "whs-80",
+    "theme": "Medieval religious architecture and monasticism",
+    "summary": "Chauvet Cave (prehistoric) and Mont-Saint-Michel (medieval) both reflect the evolution of religious architecture and spiritual significance in France, with Mont-Saint-Michel as a key example of fortified monasticism and Chauvet as a prehistoric spiritual expression.",
+    "claims": [
+      {
+        "text": "Mont-Saint-Michel and its Bay was inscribed in 1979",
+        "kind": "inscribed_year",
+        "place_ids": [
+          "whs-80"
+        ],
+        "value": "1979"
+      },
+      {
+        "text": "Both are located in France",
+        "kind": "country",
+        "place_ids": [
+          "whs-1426",
+          "whs-80"
+        ],
+        "value": "France"
+      },
+      {
+        "text": "Both are cultural heritage sites",
+        "kind": "category",
+        "place_ids": [
+          "whs-1426",
+          "whs-80"
+        ],
+        "value": "cultural"
+      },
+      {
+        "text": "Both reflect religious and spiritual significance in French history, with Mont-Saint-Michel as a monastic stronghold and Chauvet as a prehistoric spiritual site",
+        "kind": "relation",
+        "place_ids": [
+          "whs-1426",
+          "whs-80"
+        ],
+        "value": "shared religious and spiritual significance in French heritage"
+      }
+    ],
+    "verdict": "supported",
+    "results": [
+      {
+        "claim": {
+          "text": "Mont-Saint-Michel and its Bay was inscribed in 1979",
+          "kind": "inscribed_year",
+          "place_ids": [
+            "whs-80"
+          ],
+          "value": "1979"
+        },
+        "verdict": "supported",
+        "reason": "record says inscribed_year = 1979",
+        "evidence": [
+          {
+            "source": "https://www.wikidata.org/wiki/Q17117964",
+            "quote": "Mont-Saint-Michel and its Bay: inscribed_year = 1979"
+          }
+        ]
+      },
+      {
+        "claim": {
+          "text": "Both are located in France",
+          "kind": "country",
+          "place_ids": [
+            "whs-1426",
+            "whs-80"
+          ],
+          "value": "France"
+        },
+        "verdict": "supported",
+        "reason": "Chauvet Cave: record says countries = France; Mont-Saint-Michel and its Bay: record says countries = France",
+        "evidence": [
+          {
+            "source": "https://www.wikidata.org/wiki/Q374096",
+            "quote": "Chauvet Cave: countries = France"
+          },
+          {
+            "source": "https://www.wikidata.org/wiki/Q17117964",
+            "quote": "Mont-Saint-Michel and its Bay: countries = France"
+          }
+        ]
+      },
+      {
+        "claim": {
+          "text": "Both are cultural heritage sites",
+          "kind": "category",
+          "place_ids": [
+            "whs-1426",
+            "whs-80"
+          ],
+          "value": "cultural"
+        },
+        "verdict": "supported",
+        "reason": "Chauvet Cave: record says category = cultural; Mont-Saint-Michel and its Bay: record says category = cultural",
+        "evidence": [
+          {
+            "source": "https://www.wikidata.org/wiki/Q374096",
+            "quote": "Chauvet Cave: category = cultural"
+          },
+          {
+            "source": "https://www.wikidata.org/wiki/Q17117964",
+            "quote": "Mont-Saint-Michel and its Bay: category = cultural"
+          }
+        ]
+      },
+      {
+        "claim": {
+          "text": "Both reflect religious and spiritual significance in French history, with Mont-Saint-Michel as a monastic stronghold and Chauvet as a prehistoric spiritual site",
+          "kind": "relation",
+          "place_ids": [
+            "whs-1426",
+            "whs-80"
+          ],
+          "value": "shared religious and spiritual significance in French heritage"
+        },
+        "verdict": "supported",
+        "reason": "The passage explicitly states that Mont-Saint-Michel Bay was listed as a UNESCO World Heritage site for its importance to the Christian tradition, indicating religious significance. Additionally, the Chauvet Cave is described as a prehistoric spiritual site with evidence of ritual, shamanic, or magical aspects, supporting the claim of spiritual significance. Both sites are linked to religious or spiritual contexts as per the evidence provided.",
+        "evidence": [
+          {
+            "source": "https://en.wikipedia.org/wiki/Mont-Saint-Michel_Bay",
+            "quote": "The bay was listed as a UNESCO world heritage site in 1979 for its aesthetic quality and its importance to the Christian tradition."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "source_id": "whs-1426",
+    "target_id": "whs-635",
+    "theme": "Medieval cathedral architecture and religious development",
+    "summary": "Chauvet Cave (prehistoric) and Bourges Cathedral (1195 onward) represent the evolution of religious expression in France—from prehistoric cave art to medieval cathedral construction—showing continuity in religious symbolism and architectural ambition.",
+    "claims": [
+      {
+        "text": "Bourges Cathedral began construction in 1195",
+        "kind": "start_year",
+        "place_ids": [
+          "whs-635"
+        ],
+        "value": "1195"
+      },
+      {
+        "text": "Both are in France",
+        "kind": "country",
+        "place_ids": [
+          "whs-1426",
+          "whs-635"
+        ],
+        "value": "France"
+      },
+      {
+        "text": "Both are cultural heritage sites",
+        "kind": "category",
+        "place_ids": [
+          "whs-1426",
+          "whs-635"
+        ],
+        "value": "cultural"
+      },
+      {
+        "text": "Both reflect the development of religious architecture and symbolic expression in medieval France",
+        "kind": "relation",
+        "place_ids": [
+          "whs-1426",
+          "whs-635"
+        ],
+        "value": "shared development of religious symbolism and architectural ambition"
+      }
+    ],
+    "verdict": "contradicted",
+    "results": [
+      {
+        "claim": {
+          "text": "Bourges Cathedral began construction in 1195",
+          "kind": "start_year",
+          "place_ids": [
+            "whs-635"
+          ],
+          "value": "1195"
+        },
+        "verdict": "supported",
+        "reason": "within 25 years of the record",
+        "evidence": [
+          {
+            "source": "https://www.wikidata.org/wiki/Q207985",
+            "quote": "Bourges Cathedral: start_year (wikidata:P571) = 1195"
+          }
+        ]
+      },
+      {
+        "claim": {
+          "text": "Both are in France",
+          "kind": "country",
+          "place_ids": [
+            "whs-1426",
+            "whs-635"
+          ],
+          "value": "France"
+        },
+        "verdict": "supported",
+        "reason": "Chauvet Cave: record says countries = France; Bourges Cathedral: record says countries = France",
+        "evidence": [
+          {
+            "source": "https://www.wikidata.org/wiki/Q374096",
+            "quote": "Chauvet Cave: countries = France"
+          },
+          {
+            "source": "https://www.wikidata.org/wiki/Q207985",
+            "quote": "Bourges Cathedral: countries = France"
+          }
+        ]
+      },
+      {
+        "claim": {
+          "text": "Both are cultural heritage sites",
+          "kind": "category",
+          "place_ids": [
+            "whs-1426",
+            "whs-635"
+          ],
+          "value": "cultural"
+        },
+        "verdict": "supported",
+        "reason": "Chauvet Cave: record says category = cultural; Bourges Cathedral: record says category = cultural",
+        "evidence": [
+          {
+            "source": "https://www.wikidata.org/wiki/Q374096",
+            "quote": "Chauvet Cave: category = cultural"
+          },
+          {
+            "source": "https://www.wikidata.org/wiki/Q207985",
+            "quote": "Bourges Cathedral: category = cultural"
+          }
+        ]
+      },
+      {
+        "claim": {
+          "text": "Both reflect the development of religious architecture and symbolic expression in medieval France",
+          "kind": "relation",
+          "place_ids": [
+            "whs-1426",
+            "whs-635"
+          ],
+          "value": "shared development of religious symbolism and architectural ambition"
+        },
+        "verdict": "contradicted",
+        "reason": "The claim refers to 'religious architecture and symbolic expression in medieval France'. However, the Chauvet Cave dates back to the Upper Paleolithic (around 32,000–30,000 years ago), long before the medieval period, and contains prehistoric art, not religious architecture as developed in medieval France. The evidence provided does not support a connection between Chauvet Cave and medieval religious architecture. Moreover, Bourges Cathedral, which is medieval and religious in nature, is mentioned, but the claim links both sites to 'medieval France' and 'religious architecture'—yet Chauvet is prehistoric, not medieval. Thus, the claim is contradicted by the evidence that Chauvet Cave predates medieval times and lacks a medieval religious context.",
+        "evidence": [
+          {
+            "source": "https://en.wikipedia.org/wiki/Chauvet_Cave",
+            "quote": "The cave was first explored by a group of three speleologists: Eliette Brunel-Deschamps, Christian Hillaire, and Jean-Marie Chauvet (for whom the cave was named) six months after an aperture now known as \"Le Trou de Baba\" ('Baba's Hole') was discovered by Michel Rosa (Baba)."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "source_id": "whs-1426",
+    "target_id": "ich-RL-00153",
+    "theme": "Shared intangible cultural practices",
+    "summary": "Chauvet Cave (as a prehistoric site of symbolic expression) and the Processional giants and dragons (in Belgium and France) share a cultural context of ritual and symbolic performance, reflecting a broader tradition of folk religious practices in Western Europe.",
+    "claims": [
+      {
+        "text": "Processional giants and dragons are practiced in Belgium and France",
+        "kind": "country",
+        "place_ids": [
+          "ich-RL-00153"
+        ],
+        "value": "Belgium, France"
+      },
+      {
+        "text": "Chauvet Cave is located in France",
+        "kind": "country",
+        "place_ids": [
+          "whs-1426"
+        ],
+        "value": "France"
+      },
+      {
+        "text": "Both are linked through shared folk religious traditions and ritual performance",
+        "kind": "relation",
+        "place_ids": [
+          "whs-1426",
+          "ich-RL-00153"
+        ],
+        "value": "shared folk religious and ritual traditions"
+      }
+    ],
+    "verdict": "contradicted",
+    "results": [
+      {
+        "claim": {
+          "text": "Processional giants and dragons are practiced in Belgium and France",
+          "kind": "country",
+          "place_ids": [
+            "ich-RL-00153"
+          ],
+          "value": "Belgium, France"
+        },
+        "verdict": "contradicted",
+        "reason": "record says countries = Belgium, France",
+        "evidence": [
+          {
+            "source": "https://www.wikidata.org/wiki/Q1025375",
+            "quote": "Processional giants and dragons in Belgium and France: countries = Belgium, France"
+          }
+        ]
+      },
+      {
+        "claim": {
+          "text": "Chauvet Cave is located in France",
+          "kind": "country",
+          "place_ids": [
+            "whs-1426"
+          ],
+          "value": "France"
+        },
+        "verdict": "supported",
+        "reason": "record says countries = France",
+        "evidence": [
+          {
+            "source": "https://www.wikidata.org/wiki/Q374096",
+            "quote": "Chauvet Cave: countries = France"
+          }
+        ]
+      },
+      {
+        "claim": {
+          "text": "Both are linked through shared folk religious traditions and ritual performance",
+          "kind": "relation",
+          "place_ids": [
+            "whs-1426",
+            "ich-RL-00153"
+          ],
+          "value": "shared folk religious and ritual traditions"
+        },
+        "verdict": "unsupported",
+        "reason": "The provided evidence does not mention any link between the Chauvet Cave paintings and folk religious traditions or ritual performance in Belgium and France. The evidence discusses processional giants and dragons as folkloric manifestations with ritual and cultural significance, but there is no information connecting these to shared folk religious traditions or ritual performance with the Chauvet Cave art. Therefore, the claim cannot be supported or contradicted based on the given evidence.",
+        "evidence": []
+      }
+    ]
+  }
+]

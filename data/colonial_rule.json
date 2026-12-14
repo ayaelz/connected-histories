@@ -1,0 +1,1547 @@
+{
+"source": "COLDAT (Becker 2019), Harvard Dataverse doi:10.7910/DVN/T9SDEW, CC0",
+"countries": {
+"burundi": [
+{
+"country": "Burundi",
+"ruler": "belgium",
+"start": 1923,
+"end": 1962,
+"start_mean": 1922,
+"end_mean": 1962
+},
+{
+"country": "Burundi",
+"ruler": "germany",
+"start": 1899,
+"end": 1922,
+"start_mean": 1894,
+"end_mean": 1922
+}
+],
+"democratic republic of the congo": [
+{
+"country": "Democratic Republic of the Congo",
+"ruler": "belgium",
+"start": 1885,
+"end": 1960,
+"start_mean": 1885,
+"end_mean": 1960
+}
+],
+"rwanda": [
+{
+"country": "Rwanda",
+"ruler": "belgium",
+"start": 1922,
+"end": 1962,
+"start_mean": 1919,
+"end_mean": 1962
+},
+{
+"country": "Rwanda",
+"ruler": "germany",
+"start": 1899,
+"end": 1915,
+"start_mean": 1894,
+"end_mean": 1915
+}
+],
+"antigua and barbuda": [
+{
+"country": "Antigua and Barbuda",
+"ruler": "britain",
+"start": 1632,
+"end": 1981,
+"start_mean": 1632,
+"end_mean": 1974
+}
+],
+"australia": [
+{
+"country": "Australia",
+"ruler": "britain",
+"start": 1829,
+"end": 1919,
+"start_mean": 1798,
+"end_mean": 1904
+}
+],
+"the bahamas": [
+{
+"country": "The Bahamas",
+"ruler": "britain",
+"start": 1783,
+"end": 1973,
+"start_mean": 1738,
+"end_mean": 1973
+}
+],
+"bahrain": [
+{
+"country": "Bahrain",
+"ruler": "britain",
+"start": 1861,
+"end": 1971,
+"start_mean": 1861,
+"end_mean": 1971
+}
+],
+"bangladesh": [
+{
+"country": "Bangladesh",
+"ruler": "britain",
+"start": 1857,
+"end": 1947,
+"start_mean": 1796,
+"end_mean": 1947
+}
+],
+"barbados": [
+{
+"country": "Barbados",
+"ruler": "britain",
+"start": 1627,
+"end": 1966,
+"start_mean": 1627,
+"end_mean": 1966
+}
+],
+"belize": [
+{
+"country": "Belize",
+"ruler": "britain",
+"start": 1798,
+"end": 1981,
+"start_mean": 1798,
+"end_mean": 1980
+},
+{
+"country": "Belize",
+"ruler": "spain",
+"start": 1524,
+"end": 1862,
+"start_mean": 1524,
+"end_mean": 1862
+}
+],
+"bhutan": [
+{
+"country": "Bhutan",
+"ruler": "britain",
+"start": 1910,
+"end": 1949,
+"start_mean": 1888,
+"end_mean": 1949
+}
+],
+"botswana": [
+{
+"country": "Botswana",
+"ruler": "britain",
+"start": 1895,
+"end": 1966,
+"start_mean": 1887,
+"end_mean": 1966
+}
+],
+"brunei": [
+{
+"country": "Brunei",
+"ruler": "britain",
+"start": 1888,
+"end": 1984,
+"start_mean": 1888,
+"end_mean": 1984
+}
+],
+"canada": [
+{
+"country": "Canada",
+"ruler": "britain",
+"start": 1763,
+"end": 1919,
+"start_mean": 1737,
+"end_mean": 1877
+},
+{
+"country": "Canada",
+"ruler": "france",
+"start": 1608,
+"end": 1763,
+"start_mean": 1608,
+"end_mean": 1763
+}
+],
+"cyprus": [
+{
+"country": "Cyprus",
+"ruler": "britain",
+"start": 1914,
+"end": 1960,
+"start_mean": 1887,
+"end_mean": 1960
+}
+],
+"dominica": [
+{
+"country": "Dominica",
+"ruler": "britain",
+"start": 1805,
+"end": 1978,
+"start_mean": 1805,
+"end_mean": 1972
+},
+{
+"country": "Dominica",
+"ruler": "france",
+"start": 1632,
+"end": 1763,
+"start_mean": 1632,
+"end_mean": 1763
+}
+],
+"egypt": [
+{
+"country": "Egypt",
+"ruler": "britain",
+"start": 1882,
+"end": 1935,
+"start_mean": 1882,
+"end_mean": 1926
+}
+],
+"equatorial guinea": [
+{
+"country": "Equatorial Guinea",
+"ruler": "britain",
+"start": 1827,
+"end": 1857,
+"start_mean": 1827,
+"end_mean": 1857
+},
+{
+"country": "Equatorial Guinea",
+"ruler": "portugal",
+"start": 1778,
+"end": 1778,
+"start_mean": 1778,
+"end_mean": 1778
+},
+{
+"country": "Equatorial Guinea",
+"ruler": "spain",
+"start": 1858,
+"end": 1968,
+"start_mean": 1858,
+"end_mean": 1968
+}
+],
+"eritrea": [
+{
+"country": "Eritrea",
+"ruler": "britain",
+"start": 1941,
+"end": 1951,
+"start_mean": 1941,
+"end_mean": 1951
+},
+{
+"country": "Eritrea",
+"ruler": "italy",
+"start": 1890,
+"end": 1941,
+"start_mean": 1885,
+"end_mean": 1940
+}
+],
+"eswatini": [
+{
+"country": "Eswatini",
+"ruler": "britain",
+"start": 1903,
+"end": 1968,
+"start_mean": 1897,
+"end_mean": 1968
+}
+],
+"fiji": [
+{
+"country": "Fiji",
+"ruler": "britain",
+"start": 1874,
+"end": 1970,
+"start_mean": 1872,
+"end_mean": 1970
+}
+],
+"the gambia": [
+{
+"country": "The Gambia",
+"ruler": "britain",
+"start": 1888,
+"end": 1965,
+"start_mean": 1852,
+"end_mean": 1965
+}
+],
+"ghana": [
+{
+"country": "Ghana",
+"ruler": "britain",
+"start": 1874,
+"end": 1957,
+"start_mean": 1874,
+"end_mean": 1957
+},
+{
+"country": "Ghana",
+"ruler": "germany",
+"start": 1884,
+"end": 1916,
+"start_mean": 1884,
+"end_mean": 1916
+},
+{
+"country": "Ghana",
+"ruler": "portugal",
+"start": 1482,
+"end": 1823,
+"start_mean": 1476,
+"end_mean": 1823
+}
+],
+"grenada": [
+{
+"country": "Grenada",
+"ruler": "britain",
+"start": 1762,
+"end": 1974,
+"start_mean": 1762,
+"end_mean": 1970
+},
+{
+"country": "Grenada",
+"ruler": "france",
+"start": 1650,
+"end": 1762,
+"start_mean": 1650,
+"end_mean": 1762
+}
+],
+"guyana": [
+{
+"country": "Guyana",
+"ruler": "britain",
+"start": 1814,
+"end": 1966,
+"start_mean": 1814,
+"end_mean": 1966
+},
+{
+"country": "Guyana",
+"ruler": "netherlands",
+"start": 1580,
+"end": 1815,
+"start_mean": 1580,
+"end_mean": 1815
+}
+],
+"india": [
+{
+"country": "India",
+"ruler": "britain",
+"start": 1857,
+"end": 1947,
+"start_mean": 1803,
+"end_mean": 1947
+}
+],
+"iraq": [
+{
+"country": "Iraq",
+"ruler": "britain",
+"start": 1920,
+"end": 1932,
+"start_mean": 1917,
+"end_mean": 1932
+}
+],
+"israel": [
+{
+"country": "Israel",
+"ruler": "britain",
+"start": 1923,
+"end": 1948,
+"start_mean": 1920,
+"end_mean": 1948
+}
+],
+"jamaica": [
+{
+"country": "Jamaica",
+"ruler": "britain",
+"start": 1655,
+"end": 1962,
+"start_mean": 1655,
+"end_mean": 1962
+},
+{
+"country": "Jamaica",
+"ruler": "spain",
+"start": 1509,
+"end": 1655,
+"start_mean": 1509,
+"end_mean": 1655
+}
+],
+"jordan": [
+{
+"country": "Jordan",
+"ruler": "britain",
+"start": 1923,
+"end": 1946,
+"start_mean": 1923,
+"end_mean": 1946
+}
+],
+"kenya": [
+{
+"country": "Kenya",
+"ruler": "britain",
+"start": 1895,
+"end": 1963,
+"start_mean": 1891,
+"end_mean": 1963
+}
+],
+"kiribati": [
+{
+"country": "Kiribati",
+"ruler": "britain",
+"start": 1892,
+"end": 1979,
+"start_mean": 1892,
+"end_mean": 1979
+}
+],
+"kuwait": [
+{
+"country": "Kuwait",
+"ruler": "britain",
+"start": 1914,
+"end": 1961,
+"start_mean": 1914,
+"end_mean": 1961
+}
+],
+"lesotho": [
+{
+"country": "Lesotho",
+"ruler": "britain",
+"start": 1884,
+"end": 1966,
+"start_mean": 1874,
+"end_mean": 1966
+}
+],
+"libya": [
+{
+"country": "Libya",
+"ruler": "britain",
+"start": 1946,
+"end": 1952,
+"start_mean": 1946,
+"end_mean": 1952
+},
+{
+"country": "Libya",
+"ruler": "italy",
+"start": 1912,
+"end": 1942,
+"start_mean": 1912,
+"end_mean": 1942
+}
+],
+"malawi": [
+{
+"country": "Malawi",
+"ruler": "britain",
+"start": 1891,
+"end": 1964,
+"start_mean": 1891,
+"end_mean": 1964
+}
+],
+"malaysia": [
+{
+"country": "Malaysia",
+"ruler": "britain",
+"start": 1888,
+"end": 1963,
+"start_mean": 1847,
+"end_mean": 1958
+},
+{
+"country": "Malaysia",
+"ruler": "portugal",
+"start": 1511,
+"end": 1641,
+"start_mean": 1511,
+"end_mean": 1641
+}
+],
+"maldives": [
+{
+"country": "Maldives",
+"ruler": "britain",
+"start": 1887,
+"end": 1965,
+"start_mean": 1887,
+"end_mean": 1965
+}
+],
+"mauritius": [
+{
+"country": "Mauritius",
+"ruler": "britain",
+"start": 1810,
+"end": 1968,
+"start_mean": 1810,
+"end_mean": 1968
+},
+{
+"country": "Mauritius",
+"ruler": "france",
+"start": 1715,
+"end": 1810,
+"start_mean": 1715,
+"end_mean": 1810
+}
+],
+"myanmar": [
+{
+"country": "Myanmar",
+"ruler": "britain",
+"start": 1886,
+"end": 1948,
+"start_mean": 1879,
+"end_mean": 1948
+}
+],
+"namibia": [
+{
+"country": "Namibia",
+"ruler": "britain",
+"start": 1915,
+"end": 1920,
+"start_mean": 1915,
+"end_mean": 1920
+},
+{
+"country": "Namibia",
+"ruler": "germany",
+"start": 1885,
+"end": 1915,
+"start_mean": 1882,
+"end_mean": 1914
+}
+],
+"nauru": [
+{
+"country": "Nauru",
+"ruler": "britain",
+"start": 1914,
+"end": 1968,
+"start_mean": 1914,
+"end_mean": 1944
+},
+{
+"country": "Nauru",
+"ruler": "germany",
+"start": 1888,
+"end": 1914,
+"start_mean": 1888,
+"end_mean": 1914
+}
+],
+"new zealand": [
+{
+"country": "New Zealand",
+"ruler": "britain",
+"start": 1840,
+"end": 1920,
+"start_mean": 1840,
+"end_mean": 1909
+}
+],
+"nigeria": [
+{
+"country": "Nigeria",
+"ruler": "britain",
+"start": 1899,
+"end": 1960,
+"start_mean": 1874,
+"end_mean": 1960
+}
+],
+"pakistan": [
+{
+"country": "Pakistan",
+"ruler": "britain",
+"start": 1857,
+"end": 1947,
+"start_mean": 1830,
+"end_mean": 1947
+}
+],
+"papua new guinea": [
+{
+"country": "Papua New Guinea",
+"ruler": "britain",
+"start": 1884,
+"end": 1920,
+"start_mean": 1884,
+"end_mean": 1912
+}
+],
+"qatar": [
+{
+"country": "Qatar",
+"ruler": "britain",
+"start": 1916,
+"end": 1971,
+"start_mean": 1914,
+"end_mean": 1970
+}
+],
+"samoa": [
+{
+"country": "Samoa",
+"ruler": "britain",
+"start": 1914,
+"end": 1920,
+"start_mean": 1914,
+"end_mean": 1920
+},
+{
+"country": "Samoa",
+"ruler": "germany",
+"start": 1900,
+"end": 1914,
+"start_mean": 1900,
+"end_mean": 1914
+}
+],
+"senegal": [
+{
+"country": "Senegal",
+"ruler": "britain",
+"start": 1693,
+"end": 1817,
+"start_mean": 1693,
+"end_mean": 1817
+},
+{
+"country": "Senegal",
+"ruler": "france",
+"start": 1854,
+"end": 1960,
+"start_mean": 1770,
+"end_mean": 1960
+}
+],
+"seychelles": [
+{
+"country": "Seychelles",
+"ruler": "britain",
+"start": 1814,
+"end": 1976,
+"start_mean": 1814,
+"end_mean": 1976
+},
+{
+"country": "Seychelles",
+"ruler": "france",
+"start": 1756,
+"end": 1794,
+"start_mean": 1756,
+"end_mean": 1794
+}
+],
+"sierra leone": [
+{
+"country": "Sierra Leone",
+"ruler": "britain",
+"start": 1896,
+"end": 1961,
+"start_mean": 1838,
+"end_mean": 1961
+}
+],
+"singapore": [
+{
+"country": "Singapore",
+"ruler": "britain",
+"start": 1826,
+"end": 1963,
+"start_mean": 1821,
+"end_mean": 1961
+}
+],
+"solomon islands": [
+{
+"country": "Solomon Islands",
+"ruler": "britain",
+"start": 1893,
+"end": 1978,
+"start_mean": 1893,
+"end_mean": 1978
+},
+{
+"country": "Solomon Islands",
+"ruler": "germany",
+"start": 1885,
+"end": 1918,
+"start_mean": 1885,
+"end_mean": 1918
+}
+],
+"somalia": [
+{
+"country": "Somalia",
+"ruler": "britain",
+"start": 1888,
+"end": 1960,
+"start_mean": 1885,
+"end_mean": 1956
+},
+{
+"country": "Somalia",
+"ruler": "italy",
+"start": 1905,
+"end": 1936,
+"start_mean": 1905,
+"end_mean": 1936
+}
+],
+"south africa": [
+{
+"country": "South Africa",
+"ruler": "britain",
+"start": 1814,
+"end": 1920,
+"start_mean": 1801,
+"end_mean": 1912
+},
+{
+"country": "South Africa",
+"ruler": "netherlands",
+"start": 1652,
+"end": 1806,
+"start_mean": 1652,
+"end_mean": 1806
+}
+],
+"sri lanka": [
+{
+"country": "Sri Lanka",
+"ruler": "britain",
+"start": 1798,
+"end": 1948,
+"start_mean": 1797,
+"end_mean": 1948
+},
+{
+"country": "Sri Lanka",
+"ruler": "portugal",
+"start": 1619,
+"end": 1656,
+"start_mean": 1619,
+"end_mean": 1656
+}
+],
+"saint kitts and nevis": [
+{
+"country": "Saint Kitts and Nevis",
+"ruler": "britain",
+"start": 1623,
+"end": 1983,
+"start_mean": 1623,
+"end_mean": 1975
+}
+],
+"saint lucia": [
+{
+"country": "Saint Lucia",
+"ruler": "britain",
+"start": 1814,
+"end": 1979,
+"start_mean": 1814,
+"end_mean": 1973
+},
+{
+"country": "Saint Lucia",
+"ruler": "france",
+"start": 1650,
+"end": 1814,
+"start_mean": 1650,
+"end_mean": 1814
+}
+],
+"saint vincent and the grenadines": [
+{
+"country": "Saint Vincent and the Grenadines",
+"ruler": "britain",
+"start": 1762,
+"end": 1979,
+"start_mean": 1762,
+"end_mean": 1974
+}
+],
+"sudan": [
+{
+"country": "Sudan",
+"ruler": "britain",
+"start": 1898,
+"end": 1956,
+"start_mean": 1898,
+"end_mean": 1956
+}
+],
+"tanzania": [
+{
+"country": "Tanzania",
+"ruler": "britain",
+"start": 1918,
+"end": 1963,
+"start_mean": 1912,
+"end_mean": 1961
+},
+{
+"country": "Tanzania",
+"ruler": "germany",
+"start": 1891,
+"end": 1917,
+"start_mean": 1888,
+"end_mean": 1916
+}
+],
+"tonga": [
+{
+"country": "Tonga",
+"ruler": "britain",
+"start": 1900,
+"end": 1970,
+"start_mean": 1900,
+"end_mean": 1970
+}
+],
+"trinidad and tobago": [
+{
+"country": "Trinidad and Tobago",
+"ruler": "britain",
+"start": 1797,
+"end": 1962,
+"start_mean": 1797,
+"end_mean": 1962
+},
+{
+"country": "Trinidad and Tobago",
+"ruler": "spain",
+"start": 1592,
+"end": 1797,
+"start_mean": 1592,
+"end_mean": 1797
+}
+],
+"tuvalu": [
+{
+"country": "Tuvalu",
+"ruler": "britain",
+"start": 1892,
+"end": 1979,
+"start_mean": 1892,
+"end_mean": 1978
+}
+],
+"uganda": [
+{
+"country": "Uganda",
+"ruler": "britain",
+"start": 1894,
+"end": 1962,
+"start_mean": 1892,
+"end_mean": 1962
+}
+],
+"united arab emirates": [
+{
+"country": "United Arab Emirates",
+"ruler": "britain",
+"start": 1892,
+"end": 1971,
+"start_mean": 1892,
+"end_mean": 1971
+}
+],
+"united states": [
+{
+"country": "United States",
+"ruler": "britain",
+"start": 1607,
+"end": 1783,
+"start_mean": 1607,
+"end_mean": 1781
+}
+],
+"vanuatu": [
+{
+"country": "Vanuatu",
+"ruler": "britain",
+"start": 1906,
+"end": 1980,
+"start_mean": 1906,
+"end_mean": 1980
+},
+{
+"country": "Vanuatu",
+"ruler": "france",
+"start": 1887,
+"end": 1980,
+"start_mean": 1887,
+"end_mean": 1980
+}
+],
+"yemen": [
+{
+"country": "Yemen",
+"ruler": "britain",
+"start": 1959,
+"end": 1967,
+"start_mean": 1879,
+"end_mean": 1967
+}
+],
+"zambia": [
+{
+"country": "Zambia",
+"ruler": "britain",
+"start": 1923,
+"end": 1964,
+"start_mean": 1900,
+"end_mean": 1964
+}
+],
+"zimbabwe": [
+{
+"country": "Zimbabwe",
+"ruler": "britain",
+"start": 1923,
+"end": 1980,
+"start_mean": 1900,
+"end_mean": 1975
+}
+],
+"algeria": [
+{
+"country": "Algeria",
+"ruler": "france",
+"start": 1848,
+"end": 1962,
+"start_mean": 1836,
+"end_mean": 1962
+}
+],
+"benin": [
+{
+"country": "Benin",
+"ruler": "france",
+"start": 1894,
+"end": 1960,
+"start_mean": 1873,
+"end_mean": 1960
+}
+],
+"burkina faso": [
+{
+"country": "Burkina Faso",
+"ruler": "france",
+"start": 1895,
+"end": 1960,
+"start_mean": 1895,
+"end_mean": 1960
+}
+],
+"cambodia": [
+{
+"country": "Cambodia",
+"ruler": "france",
+"start": 1884,
+"end": 1953,
+"start_mean": 1868,
+"end_mean": 1952
+}
+],
+"cameroon": [
+{
+"country": "Cameroon",
+"ruler": "france",
+"start": 1922,
+"end": 1960,
+"start_mean": 1922,
+"end_mean": 1960
+},
+{
+"country": "Cameroon",
+"ruler": "germany",
+"start": 1884,
+"end": 1916,
+"start_mean": 1884,
+"end_mean": 1915
+}
+],
+"central african republic": [
+{
+"country": "Central African Republic",
+"ruler": "france",
+"start": 1906,
+"end": 1960,
+"start_mean": 1898,
+"end_mean": 1960
+}
+],
+"chad": [
+{
+"country": "Chad",
+"ruler": "france",
+"start": 1910,
+"end": 1960,
+"start_mean": 1899,
+"end_mean": 1960
+}
+],
+"comoros": [
+{
+"country": "Comoros",
+"ruler": "france",
+"start": 1914,
+"end": 1975,
+"start_mean": 1878,
+"end_mean": 1975
+}
+],
+"republic of the congo": [
+{
+"country": "Republic of the Congo",
+"ruler": "france",
+"start": 1882,
+"end": 1960,
+"start_mean": 1881,
+"end_mean": 1960
+}
+],
+"ivory coast": [
+{
+"country": "Ivory Coast",
+"ruler": "france",
+"start": 1889,
+"end": 1960,
+"start_mean": 1869,
+"end_mean": 1960
+}
+],
+"djibouti": [
+{
+"country": "Djibouti",
+"ruler": "france",
+"start": 1884,
+"end": 1977,
+"start_mean": 1869,
+"end_mean": 1977
+}
+],
+"gabon": [
+{
+"country": "Gabon",
+"ruler": "france",
+"start": 1886,
+"end": 1960,
+"start_mean": 1855,
+"end_mean": 1960
+}
+],
+"guinea": [
+{
+"country": "Guinea",
+"ruler": "france",
+"start": 1881,
+"end": 1958,
+"start_mean": 1858,
+"end_mean": 1958
+}
+],
+"haiti": [
+{
+"country": "Haiti",
+"ruler": "france",
+"start": 1665,
+"end": 1804,
+"start_mean": 1665,
+"end_mean": 1804
+}
+],
+"laos": [
+{
+"country": "Laos",
+"ruler": "france",
+"start": 1893,
+"end": 1954,
+"start_mean": 1892,
+"end_mean": 1952
+}
+],
+"lebanon": [
+{
+"country": "Lebanon",
+"ruler": "france",
+"start": 1923,
+"end": 1946,
+"start_mean": 1921,
+"end_mean": 1946
+}
+],
+"madagascar": [
+{
+"country": "Madagascar",
+"ruler": "france",
+"start": 1895,
+"end": 1960,
+"start_mean": 1890,
+"end_mean": 1960
+}
+],
+"mali": [
+{
+"country": "Mali",
+"ruler": "france",
+"start": 1904,
+"end": 1960,
+"start_mean": 1897,
+"end_mean": 1960
+}
+],
+"mauritania": [
+{
+"country": "Mauritania",
+"ruler": "france",
+"start": 1903,
+"end": 1960,
+"start_mean": 1882,
+"end_mean": 1960
+}
+],
+"morocco": [
+{
+"country": "Morocco",
+"ruler": "france",
+"start": 1912,
+"end": 1956,
+"start_mean": 1912,
+"end_mean": 1956
+},
+{
+"country": "Morocco",
+"ruler": "spain",
+"start": 1884,
+"end": 1975,
+"start_mean": 1884,
+"end_mean": 1975
+}
+],
+"niger": [
+{
+"country": "Niger",
+"ruler": "france",
+"start": 1922,
+"end": 1960,
+"start_mean": 1910,
+"end_mean": 1960
+}
+],
+"syria": [
+{
+"country": "Syria",
+"ruler": "france",
+"start": 1923,
+"end": 1946,
+"start_mean": 1922,
+"end_mean": 1944
+}
+],
+"togo": [
+{
+"country": "Togo",
+"ruler": "france",
+"start": 1922,
+"end": 1960,
+"start_mean": 1922,
+"end_mean": 1960
+},
+{
+"country": "Togo",
+"ruler": "germany",
+"start": 1885,
+"end": 1916,
+"start_mean": 1884,
+"end_mean": 1914
+}
+],
+"tunisia": [
+{
+"country": "Tunisia",
+"ruler": "france",
+"start": 1881,
+"end": 1956,
+"start_mean": 1877,
+"end_mean": 1956
+}
+],
+"vietnam": [
+{
+"country": "Vietnam",
+"ruler": "france",
+"start": 1887,
+"end": 1954,
+"start_mean": 1869,
+"end_mean": 1951
+}
+],
+"marshall islands": [
+{
+"country": "Marshall Islands",
+"ruler": "germany",
+"start": 1885,
+"end": 1914,
+"start_mean": 1885,
+"end_mean": 1914
+}
+],
+"palau": [
+{
+"country": "Palau",
+"ruler": "germany",
+"start": 1885,
+"end": 1914,
+"start_mean": 1885,
+"end_mean": 1914
+},
+{
+"country": "Palau",
+"ruler": "spain",
+"start": 1886,
+"end": 1899,
+"start_mean": 1886,
+"end_mean": 1899
+}
+],
+"indonesia": [
+{
+"country": "Indonesia",
+"ruler": "netherlands",
+"start": 1623,
+"end": 1962,
+"start_mean": 1621,
+"end_mean": 1952
+}
+],
+"suriname": [
+{
+"country": "Suriname",
+"ruler": "netherlands",
+"start": 1667,
+"end": 1974,
+"start_mean": 1642,
+"end_mean": 1964
+}
+],
+"angola": [
+{
+"country": "Angola",
+"ruler": "portugal",
+"start": 1576,
+"end": 1975,
+"start_mean": 1576,
+"end_mean": 1974
+}
+],
+"brazil": [
+{
+"country": "Brazil",
+"ruler": "portugal",
+"start": 1533,
+"end": 1822,
+"start_mean": 1533,
+"end_mean": 1822
+}
+],
+"cape verde": [
+{
+"country": "Cape Verde",
+"ruler": "portugal",
+"start": 1462,
+"end": 1975,
+"start_mean": 1462,
+"end_mean": 1975
+}
+],
+"guinea-bissau": [
+{
+"country": "Guinea-Bissau",
+"ruler": "portugal",
+"start": 1879,
+"end": 1974,
+"start_mean": 1879,
+"end_mean": 1973
+}
+],
+"mozambique": [
+{
+"country": "Mozambique",
+"ruler": "portugal",
+"start": 1885,
+"end": 1975,
+"start_mean": 1695,
+"end_mean": 1974
+}
+],
+"são tomé and príncipe": [
+{
+"country": "São Tomé and Príncipe",
+"ruler": "portugal",
+"start": 1522,
+"end": 1975,
+"start_mean": 1522,
+"end_mean": 1975
+}
+],
+"timor-leste": [
+{
+"country": "Timor-Leste",
+"ruler": "portugal",
+"start": 1642,
+"end": 1975,
+"start_mean": 1642,
+"end_mean": 1975
+}
+],
+"uruguay": [
+{
+"country": "Uruguay",
+"ruler": "portugal",
+"start": 1680,
+"end": 1822,
+"start_mean": 1680,
+"end_mean": 1822
+},
+{
+"country": "Uruguay",
+"ruler": "spain",
+"start": 1625,
+"end": 1828,
+"start_mean": 1590,
+"end_mean": 1823
+}
+],
+"argentina": [
+{
+"country": "Argentina",
+"ruler": "spain",
+"start": 1580,
+"end": 1819,
+"start_mean": 1565,
+"end_mean": 1818
+}
+],
+"bolivia": [
+{
+"country": "Bolivia",
+"ruler": "spain",
+"start": 1559,
+"end": 1825,
+"start_mean": 1545,
+"end_mean": 1825
+}
+],
+"chile": [
+{
+"country": "Chile",
+"ruler": "spain",
+"start": 1541,
+"end": 1818,
+"start_mean": 1541,
+"end_mean": 1817
+}
+],
+"colombia": [
+{
+"country": "Colombia",
+"ruler": "spain",
+"start": 1525,
+"end": 1820,
+"start_mean": 1518,
+"end_mean": 1819
+}
+],
+"costa rica": [
+{
+"country": "Costa Rica",
+"ruler": "spain",
+"start": 1524,
+"end": 1821,
+"start_mean": 1516,
+"end_mean": 1821
+}
+],
+"cuba": [
+{
+"country": "Cuba",
+"ruler": "spain",
+"start": 1511,
+"end": 1899,
+"start_mean": 1511,
+"end_mean": 1898
+}
+],
+"dominican republic": [
+{
+"country": "Dominican Republic",
+"ruler": "spain",
+"start": 1495,
+"end": 1865,
+"start_mean": 1493,
+"end_mean": 1839
+}
+],
+"ecuador": [
+{
+"country": "Ecuador",
+"ruler": "spain",
+"start": 1535,
+"end": 1829,
+"start_mean": 1534,
+"end_mean": 1823
+}
+],
+"el salvador": [
+{
+"country": "El Salvador",
+"ruler": "spain",
+"start": 1528,
+"end": 1821,
+"start_mean": 1525,
+"end_mean": 1821
+}
+],
+"guatemala": [
+{
+"country": "Guatemala",
+"ruler": "spain",
+"start": 1524,
+"end": 1821,
+"start_mean": 1524,
+"end_mean": 1821
+}
+],
+"honduras": [
+{
+"country": "Honduras",
+"ruler": "spain",
+"start": 1524,
+"end": 1821,
+"start_mean": 1524,
+"end_mean": 1821
+}
+],
+"mexico": [
+{
+"country": "Mexico",
+"ruler": "spain",
+"start": 1521,
+"end": 1821,
+"start_mean": 1520,
+"end_mean": 1821
+}
+],
+"federated states of micronesia": [
+{
+"country": "Federated States of Micronesia",
+"ruler": "spain",
+"start": 1650,
+"end": 1899,
+"start_mean": 1650,
+"end_mean": 1899
+}
+],
+"nicaragua": [
+{
+"country": "Nicaragua",
+"ruler": "spain",
+"start": 1524,
+"end": 1821,
+"start_mean": 1523,
+"end_mean": 1821
+}
+],
+"panama": [
+{
+"country": "Panama",
+"ruler": "spain",
+"start": 1519,
+"end": 1821,
+"start_mean": 1514,
+"end_mean": 1820
+}
+],
+"paraguay": [
+{
+"country": "Paraguay",
+"ruler": "spain",
+"start": 1537,
+"end": 1811,
+"start_mean": 1537,
+"end_mean": 1811
+}
+],
+"peru": [
+{
+"country": "Peru",
+"ruler": "spain",
+"start": 1533,
+"end": 1824,
+"start_mean": 1532,
+"end_mean": 1823
+}
+],
+"philippines": [
+{
+"country": "Philippines",
+"ruler": "spain",
+"start": 1565,
+"end": 1898,
+"start_mean": 1565,
+"end_mean": 1898
+}
+],
+"venezuela": [
+{
+"country": "Venezuela",
+"ruler": "spain",
+"start": 1556,
+"end": 1821,
+"start_mean": 1534,
+"end_mean": 1820
+}
+]
+}
+}

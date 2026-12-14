@@ -1,0 +1,827 @@
+[
+  {
+    "source_id": "whs-1007",
+    "target_id": "whs-914",
+    "theme": "transboundary conservation and shared ecosystems",
+    "summary": "The Cape Floristic Region and iSimangaliso Wetland Park share a transboundary ecological connection across South Africa and Mozambique, linked by shared wetland and biodiversity conservation efforts involving Khoisan and other indigenous communities.",
+    "claims": [
+      {
+        "text": "shared wetland ecosystems",
+        "kind": "relation",
+        "place_ids": [
+          "whs-1007",
+          "whs-914"
+        ],
+        "value": "The Cape Floristic Region and iSimangaliso Wetland Park are connected through shared wetland and biodiversity conservation, with overlapping ecological zones and transboundary management efforts."
+      },
+      {
+        "text": "inscribed_year",
+        "kind": "inscribed_year",
+        "place_ids": [
+          "whs-1007",
+          "whs-914"
+        ],
+        "value": 2004
+      },
+      {
+        "text": "category",
+        "kind": "category",
+        "place_ids": [
+          "whs-1007",
+          "whs-914"
+        ],
+        "value": "natural"
+      },
+      {
+        "text": "countries",
+        "kind": "country",
+        "place_ids": [
+          "whs-1007",
+          "whs-914"
+        ],
+        "value": "South Africa, Mozambique"
+      },
+      {
+        "text": "criterion",
+        "kind": "criterion",
+        "place_ids": [
+          "whs-1007",
+          "whs-914"
+        ],
+        "value": "(ix), (vii), (x)"
+      }
+    ],
+    "verdict": "contradicted",
+    "results": [
+      {
+        "claim": {
+          "text": "shared wetland ecosystems",
+          "kind": "relation",
+          "place_ids": [
+            "whs-1007",
+            "whs-914"
+          ],
+          "value": "The Cape Floristic Region and iSimangaliso Wetland Park are connected through shared wetland and biodiversity conservation, with overlapping ecological zones and transboundary management efforts."
+        },
+        "verdict": "unsupported",
+        "reason": "The provided evidence does not mention or support the claim of 'shared wetland ecosystems' between any regions. While the iSimangaliso Wetland Park contains various wetland ecosystems and is described as having diverse ecosystems including wetlands, coral reefs, and dune forests, there is no explicit reference to shared wetland ecosystems with another region or system.",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "inscribed_year",
+          "kind": "inscribed_year",
+          "place_ids": [
+            "whs-1007",
+            "whs-914"
+          ],
+          "value": 2004
+        },
+        "verdict": "contradicted",
+        "reason": "Cape Floristic Region: record says inscribed_year = 2004; iSimangaliso Wetland Park: record says inscribed_year = 1999",
+        "evidence": [
+          {
+            "source": "https://www.wikidata.org/wiki/Q1974274",
+            "quote": "Cape Floristic Region: inscribed_year = 2004"
+          },
+          {
+            "source": "https://www.wikidata.org/wiki/Q310719",
+            "quote": "iSimangaliso Wetland Park: inscribed_year = 1999"
+          }
+        ]
+      },
+      {
+        "claim": {
+          "text": "category",
+          "kind": "category",
+          "place_ids": [
+            "whs-1007",
+            "whs-914"
+          ],
+          "value": "natural"
+        },
+        "verdict": "supported",
+        "reason": "Cape Floristic Region: record says category = natural; iSimangaliso Wetland Park: record says category = natural",
+        "evidence": [
+          {
+            "source": "https://www.wikidata.org/wiki/Q1974274",
+            "quote": "Cape Floristic Region: category = natural"
+          },
+          {
+            "source": "https://www.wikidata.org/wiki/Q310719",
+            "quote": "iSimangaliso Wetland Park: category = natural"
+          }
+        ]
+      },
+      {
+        "claim": {
+          "text": "countries",
+          "kind": "country",
+          "place_ids": [
+            "whs-1007",
+            "whs-914"
+          ],
+          "value": "South Africa, Mozambique"
+        },
+        "verdict": "contradicted",
+        "reason": "Cape Floristic Region: record says countries = South Africa; iSimangaliso Wetland Park: record says countries = Mozambique, South Africa",
+        "evidence": [
+          {
+            "source": "https://www.wikidata.org/wiki/Q1974274",
+            "quote": "Cape Floristic Region: countries = South Africa"
+          },
+          {
+            "source": "https://www.wikidata.org/wiki/Q310719",
+            "quote": "iSimangaliso Wetland Park: countries = Mozambique, South Africa"
+          }
+        ]
+      },
+      {
+        "claim": {
+          "text": "criterion",
+          "kind": "criterion",
+          "place_ids": [
+            "whs-1007",
+            "whs-914"
+          ],
+          "value": "(ix), (vii), (x)"
+        },
+        "verdict": "uncertain",
+        "reason": "Cape Floristic Region: value not in the expected form for a criterion claim: '(ix), (vii), (x)'; iSimangaliso Wetland Park: value not in the expected form for a criterion claim: '(ix), (vii), (x)'",
+        "evidence": []
+      }
+    ]
+  },
+  {
+    "source_id": "whs-1007",
+    "target_id": "whs-1265",
+    "theme": "shared desert adaptation and indigenous knowledge",
+    "summary": "Both the Cape Floristic Region and Richtersveld share a cultural and ecological link through the traditional knowledge and land use practices of Khoisan and San peoples in arid environments.",
+    "claims": [
+      {
+        "text": "shared desert adaptation practices",
+        "kind": "relation",
+        "place_ids": [
+          "whs-1007",
+          "whs-1265"
+        ],
+        "value": "Both regions reflect traditional Khoisan and San knowledge systems for survival in arid environments, including water harvesting and plant use."
+      },
+      {
+        "text": "polity",
+        "kind": "polity",
+        "place_ids": [
+          "whs-1007",
+          "whs-1265"
+        ],
+        "value": {
+          "polity": "Khoisan",
+          "year": -3000
+        }
+      },
+      {
+        "text": "category",
+        "kind": "category",
+        "place_ids": [
+          "whs-1007",
+          "whs-1265"
+        ],
+        "value": "natural"
+      },
+      {
+        "text": "inscribed_year",
+        "kind": "inscribed_year",
+        "place_ids": [
+          "whs-1007",
+          "whs-1265"
+        ],
+        "value": 2004
+      },
+      {
+        "text": "countries",
+        "kind": "country",
+        "place_ids": [
+          "whs-1007",
+          "whs-1265"
+        ],
+        "value": "South Africa"
+      }
+    ],
+    "verdict": "contradicted",
+    "results": [
+      {
+        "claim": {
+          "text": "shared desert adaptation practices",
+          "kind": "relation",
+          "place_ids": [
+            "whs-1007",
+            "whs-1265"
+          ],
+          "value": "Both regions reflect traditional Khoisan and San knowledge systems for survival in arid environments, including water harvesting and plant use."
+        },
+        "verdict": "unsupported",
+        "reason": "The provided evidence does not mention or imply any shared desert adaptation practices between communities or species in the Richtersveld or Cape Floristic Region. While the text describes the unique flora, fauna, and cultural practices of the Nama people and the harsh environmental conditions, there is no explicit reference to shared desert adaptation practices.",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "polity",
+          "kind": "polity",
+          "place_ids": [
+            "whs-1007",
+            "whs-1265"
+          ],
+          "value": {
+            "polity": "Khoisan",
+            "year": -3000
+          }
+        },
+        "verdict": "supported",
+        "reason": "Cape Floristic Region: border snapshot -3000 places it in Khoisan (borders approximate); Richtersveld: border snapshot -3000 places it in Khoisan (borders approximate)",
+        "evidence": [
+          {
+            "source": "historical-basemaps:-3000",
+            "quote": "Cape Floristic Region lies in Khoisan, snapshot -3000, border precision 1"
+          },
+          {
+            "source": "historical-basemaps:-3000",
+            "quote": "Richtersveld lies in Khoisan, snapshot -3000, border precision 1"
+          }
+        ]
+      },
+      {
+        "claim": {
+          "text": "category",
+          "kind": "category",
+          "place_ids": [
+            "whs-1007",
+            "whs-1265"
+          ],
+          "value": "natural"
+        },
+        "verdict": "contradicted",
+        "reason": "Cape Floristic Region: record says category = natural; Richtersveld: record says category = cultural",
+        "evidence": [
+          {
+            "source": "https://www.wikidata.org/wiki/Q1974274",
+            "quote": "Cape Floristic Region: category = natural"
+          },
+          {
+            "source": "https://www.wikidata.org/wiki/Q1353565",
+            "quote": "Richtersveld: category = cultural"
+          }
+        ]
+      },
+      {
+        "claim": {
+          "text": "inscribed_year",
+          "kind": "inscribed_year",
+          "place_ids": [
+            "whs-1007",
+            "whs-1265"
+          ],
+          "value": 2004
+        },
+        "verdict": "contradicted",
+        "reason": "Cape Floristic Region: record says inscribed_year = 2004; Richtersveld: record says inscribed_year = 2007",
+        "evidence": [
+          {
+            "source": "https://www.wikidata.org/wiki/Q1974274",
+            "quote": "Cape Floristic Region: inscribed_year = 2004"
+          },
+          {
+            "source": "https://www.wikidata.org/wiki/Q1353565",
+            "quote": "Richtersveld: inscribed_year = 2007"
+          }
+        ]
+      },
+      {
+        "claim": {
+          "text": "countries",
+          "kind": "country",
+          "place_ids": [
+            "whs-1007",
+            "whs-1265"
+          ],
+          "value": "South Africa"
+        },
+        "verdict": "supported",
+        "reason": "Cape Floristic Region: record says countries = South Africa; Richtersveld: record says countries = South Africa",
+        "evidence": [
+          {
+            "source": "https://www.wikidata.org/wiki/Q1974274",
+            "quote": "Cape Floristic Region: countries = South Africa"
+          },
+          {
+            "source": "https://www.wikidata.org/wiki/Q1353565",
+            "quote": "Richtersveld: countries = South Africa"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "source_id": "whs-1007",
+    "target_id": "whs-1545",
+    "theme": "shared cultural landscapes and indigenous heritage",
+    "summary": "The Cape Floristic Region and Khomani Cultural Landscape are linked through the shared cultural and spiritual practices of the Khomani San people, who inhabit both areas and maintain traditional knowledge systems.",
+    "claims": [
+      {
+        "text": "shared San cultural practices",
+        "kind": "relation",
+        "place_ids": [
+          "whs-1007",
+          "whs-1545"
+        ],
+        "value": "Both sites reflect the cultural and spiritual traditions of the Khomani San people, including traditional hunting, gathering, and spiritual beliefs tied to the land."
+      },
+      {
+        "text": "polity",
+        "kind": "polity",
+        "place_ids": [
+          "whs-1007",
+          "whs-1545"
+        ],
+        "value": {
+          "polity": "Khoisan",
+          "year": -3000
+        }
+      },
+      {
+        "text": "category",
+        "kind": "category",
+        "place_ids": [
+          "whs-1007",
+          "whs-1545"
+        ],
+        "value": "cultural"
+      },
+      {
+        "text": "inscribed_year",
+        "kind": "inscribed_year",
+        "place_ids": [
+          "whs-1007",
+          "whs-1545"
+        ],
+        "value": 2004
+      },
+      {
+        "text": "countries",
+        "kind": "country",
+        "place_ids": [
+          "whs-1007",
+          "whs-1545"
+        ],
+        "value": "South Africa"
+      }
+    ],
+    "verdict": "contradicted",
+    "results": [
+      {
+        "claim": {
+          "text": "shared San cultural practices",
+          "kind": "relation",
+          "place_ids": [
+            "whs-1007",
+            "whs-1545"
+          ],
+          "value": "Both sites reflect the cultural and spiritual traditions of the Khomani San people, including traditional hunting, gathering, and spiritual beliefs tied to the land."
+        },
+        "verdict": "unsupported",
+        "reason": "The provided evidence does not mention or support any claim about 'shared San cultural practices'. While the text references the ǀXam and ǂKhomani San people and their cultural and linguistic connections, there is no information about shared cultural practices between them or with any other group.",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "polity",
+          "kind": "polity",
+          "place_ids": [
+            "whs-1007",
+            "whs-1545"
+          ],
+          "value": {
+            "polity": "Khoisan",
+            "year": -3000
+          }
+        },
+        "verdict": "supported",
+        "reason": "Cape Floristic Region: border snapshot -3000 places it in Khoisan (borders approximate); Khomani Cultural Landscape: border snapshot -3000 places it in Khoisan (borders approximate)",
+        "evidence": [
+          {
+            "source": "historical-basemaps:-3000",
+            "quote": "Cape Floristic Region lies in Khoisan, snapshot -3000, border precision 1"
+          },
+          {
+            "source": "historical-basemaps:-3000",
+            "quote": "Khomani Cultural Landscape lies in Khoisan, snapshot -3000, border precision 1"
+          }
+        ]
+      },
+      {
+        "claim": {
+          "text": "category",
+          "kind": "category",
+          "place_ids": [
+            "whs-1007",
+            "whs-1545"
+          ],
+          "value": "cultural"
+        },
+        "verdict": "contradicted",
+        "reason": "Cape Floristic Region: record says category = natural; Khomani Cultural Landscape: record says category = cultural",
+        "evidence": [
+          {
+            "source": "https://www.wikidata.org/wiki/Q1974274",
+            "quote": "Cape Floristic Region: category = natural"
+          },
+          {
+            "source": "https://www.wikidata.org/wiki/Q33800328",
+            "quote": "Khomani Cultural Landscape: category = cultural"
+          }
+        ]
+      },
+      {
+        "claim": {
+          "text": "inscribed_year",
+          "kind": "inscribed_year",
+          "place_ids": [
+            "whs-1007",
+            "whs-1545"
+          ],
+          "value": 2004
+        },
+        "verdict": "contradicted",
+        "reason": "Cape Floristic Region: record says inscribed_year = 2004; Khomani Cultural Landscape: record says inscribed_year = 2017",
+        "evidence": [
+          {
+            "source": "https://www.wikidata.org/wiki/Q1974274",
+            "quote": "Cape Floristic Region: inscribed_year = 2004"
+          },
+          {
+            "source": "https://www.wikidata.org/wiki/Q33800328",
+            "quote": "Khomani Cultural Landscape: inscribed_year = 2017"
+          }
+        ]
+      },
+      {
+        "claim": {
+          "text": "countries",
+          "kind": "country",
+          "place_ids": [
+            "whs-1007",
+            "whs-1545"
+          ],
+          "value": "South Africa"
+        },
+        "verdict": "supported",
+        "reason": "Cape Floristic Region: record says countries = South Africa; Khomani Cultural Landscape: record says countries = South Africa",
+        "evidence": [
+          {
+            "source": "https://www.wikidata.org/wiki/Q1974274",
+            "quote": "Cape Floristic Region: countries = South Africa"
+          },
+          {
+            "source": "https://www.wikidata.org/wiki/Q33800328",
+            "quote": "Khomani Cultural Landscape: countries = South Africa"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "source_id": "whs-1007",
+    "target_id": "whs-1162",
+    "theme": "shared geological and scientific significance",
+    "summary": "The Cape Floristic Region and Vredefort impact structure are linked through their shared geological history and scientific importance in understanding Earth's impact events and ancient ecosystems.",
+    "claims": [
+      {
+        "text": "shared geological history",
+        "kind": "relation",
+        "place_ids": [
+          "whs-1007",
+          "whs-1162"
+        ],
+        "value": "Both sites are key to understanding ancient Earth impacts and geological processes, with Vredefort being the oldest known impact structure and the Cape region hosting unique fossil records."
+      },
+      {
+        "text": "category",
+        "kind": "category",
+        "place_ids": [
+          "whs-1007",
+          "whs-1162"
+        ],
+        "value": "natural"
+      },
+      {
+        "text": "inscribed_year",
+        "kind": "inscribed_year",
+        "place_ids": [
+          "whs-1007",
+          "whs-1162"
+        ],
+        "value": 2004
+      },
+      {
+        "text": "countries",
+        "kind": "country",
+        "place_ids": [
+          "whs-1007",
+          "whs-1162"
+        ],
+        "value": "South Africa"
+      },
+      {
+        "text": "polity",
+        "kind": "polity",
+        "place_ids": [
+          "whs-1007",
+          "whs-1162"
+        ],
+        "value": {
+          "polity": "Khoisan",
+          "year": -3000
+        }
+      }
+    ],
+    "verdict": "contradicted",
+    "results": [
+      {
+        "claim": {
+          "text": "shared geological history",
+          "kind": "relation",
+          "place_ids": [
+            "whs-1007",
+            "whs-1162"
+          ],
+          "value": "Both sites are key to understanding ancient Earth impacts and geological processes, with Vredefort being the oldest known impact structure and the Cape region hosting unique fossil records."
+        },
+        "verdict": "unsupported",
+        "reason": "The provided evidence does not mention or address a 'shared geological history' between any regions or entities in a way that supports, contradicts, or even touches upon the claim. While the evidence discusses the Vredefort impact structure and the Cape Floristic Region, it does not establish or imply a shared geological history between them or any other geological context relevant to the claim.",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "category",
+          "kind": "category",
+          "place_ids": [
+            "whs-1007",
+            "whs-1162"
+          ],
+          "value": "natural"
+        },
+        "verdict": "supported",
+        "reason": "Cape Floristic Region: record says category = natural; Vredefort impact structure: record says category = natural",
+        "evidence": [
+          {
+            "source": "https://www.wikidata.org/wiki/Q1974274",
+            "quote": "Cape Floristic Region: category = natural"
+          },
+          {
+            "source": "https://www.wikidata.org/wiki/Q330095",
+            "quote": "Vredefort impact structure: category = natural"
+          }
+        ]
+      },
+      {
+        "claim": {
+          "text": "inscribed_year",
+          "kind": "inscribed_year",
+          "place_ids": [
+            "whs-1007",
+            "whs-1162"
+          ],
+          "value": 2004
+        },
+        "verdict": "contradicted",
+        "reason": "Cape Floristic Region: record says inscribed_year = 2004; Vredefort impact structure: record says inscribed_year = 2005",
+        "evidence": [
+          {
+            "source": "https://www.wikidata.org/wiki/Q1974274",
+            "quote": "Cape Floristic Region: inscribed_year = 2004"
+          },
+          {
+            "source": "https://www.wikidata.org/wiki/Q330095",
+            "quote": "Vredefort impact structure: inscribed_year = 2005"
+          }
+        ]
+      },
+      {
+        "claim": {
+          "text": "countries",
+          "kind": "country",
+          "place_ids": [
+            "whs-1007",
+            "whs-1162"
+          ],
+          "value": "South Africa"
+        },
+        "verdict": "supported",
+        "reason": "Cape Floristic Region: record says countries = South Africa; Vredefort impact structure: record says countries = South Africa",
+        "evidence": [
+          {
+            "source": "https://www.wikidata.org/wiki/Q1974274",
+            "quote": "Cape Floristic Region: countries = South Africa"
+          },
+          {
+            "source": "https://www.wikidata.org/wiki/Q330095",
+            "quote": "Vredefort impact structure: countries = South Africa"
+          }
+        ]
+      },
+      {
+        "claim": {
+          "text": "polity",
+          "kind": "polity",
+          "place_ids": [
+            "whs-1007",
+            "whs-1162"
+          ],
+          "value": {
+            "polity": "Khoisan",
+            "year": -3000
+          }
+        },
+        "verdict": "supported",
+        "reason": "Cape Floristic Region: border snapshot -3000 places it in Khoisan (borders approximate); Vredefort impact structure: border snapshot -3000 places it in Khoisan (borders approximate)",
+        "evidence": [
+          {
+            "source": "historical-basemaps:-3000",
+            "quote": "Cape Floristic Region lies in Khoisan, snapshot -3000, border precision 1"
+          },
+          {
+            "source": "historical-basemaps:-3000",
+            "quote": "Vredefort impact structure lies in Khoisan, snapshot -3000, border precision 1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "source_id": "whs-1007",
+    "target_id": "whs-1676",
+    "theme": "shared historical and political transformation",
+    "summary": "The Cape Floristic Region and Nelson Mandela Legacy Sites are connected through the historical and political legacy of South Africa's transition from apartheid to democracy, with the region reflecting the ecological and social changes during that era.",
+    "claims": [
+      {
+        "text": "shared political transformation",
+        "kind": "relation",
+        "place_ids": [
+          "whs-1007",
+          "whs-1676"
+        ],
+        "value": "Both sites reflect the socio-political transformation of South Africa, with the Cape region as a historical center of colonial and post-colonial change and the Mandela legacy sites as symbols of reconciliation."
+      },
+      {
+        "text": "inscribed_year",
+        "kind": "inscribed_year",
+        "place_ids": [
+          "whs-1007",
+          "whs-1676"
+        ],
+        "value": 2004
+      },
+      {
+        "text": "category",
+        "kind": "category",
+        "place_ids": [
+          "whs-1007",
+          "whs-1676"
+        ],
+        "value": "cultural"
+      },
+      {
+        "text": "countries",
+        "kind": "country",
+        "place_ids": [
+          "whs-1007",
+          "whs-1676"
+        ],
+        "value": "South Africa"
+      },
+      {
+        "text": "polity",
+        "kind": "polity",
+        "place_ids": [
+          "whs-1007",
+          "whs-1676"
+        ],
+        "value": {
+          "polity": "Khoisan",
+          "year": -3000
+        }
+      }
+    ],
+    "verdict": "contradicted",
+    "results": [
+      {
+        "claim": {
+          "text": "shared political transformation",
+          "kind": "relation",
+          "place_ids": [
+            "whs-1007",
+            "whs-1676"
+          ],
+          "value": "Both sites reflect the socio-political transformation of South Africa, with the Cape region as a historical center of colonial and post-colonial change and the Mandela legacy sites as symbols of reconciliation."
+        },
+        "verdict": "unsupported",
+        "reason": "The provided evidence does not mention or address 'shared political transformation' in any context. The content discusses the Cape Floristic Region and human rights, but neither passage provides information relevant to a shared political transformation.",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "inscribed_year",
+          "kind": "inscribed_year",
+          "place_ids": [
+            "whs-1007",
+            "whs-1676"
+          ],
+          "value": 2004
+        },
+        "verdict": "contradicted",
+        "reason": "Cape Floristic Region: record says inscribed_year = 2004; Human Rights, Liberation and Reconciliation: Nelson Mandela Legacy Sites: record says inscribed_year = 2024",
+        "evidence": [
+          {
+            "source": "https://www.wikidata.org/wiki/Q1974274",
+            "quote": "Cape Floristic Region: inscribed_year = 2004"
+          },
+          {
+            "source": "https://www.wikidata.org/wiki/Q65936861",
+            "quote": "Human Rights, Liberation and Reconciliation: Nelson Mandela Legacy Sites: inscribed_year = 2024"
+          }
+        ]
+      },
+      {
+        "claim": {
+          "text": "category",
+          "kind": "category",
+          "place_ids": [
+            "whs-1007",
+            "whs-1676"
+          ],
+          "value": "cultural"
+        },
+        "verdict": "contradicted",
+        "reason": "Cape Floristic Region: record says category = natural; Human Rights, Liberation and Reconciliation: Nelson Mandela Legacy Sites: record says category = cultural",
+        "evidence": [
+          {
+            "source": "https://www.wikidata.org/wiki/Q1974274",
+            "quote": "Cape Floristic Region: category = natural"
+          },
+          {
+            "source": "https://www.wikidata.org/wiki/Q65936861",
+            "quote": "Human Rights, Liberation and Reconciliation: Nelson Mandela Legacy Sites: category = cultural"
+          }
+        ]
+      },
+      {
+        "claim": {
+          "text": "countries",
+          "kind": "country",
+          "place_ids": [
+            "whs-1007",
+            "whs-1676"
+          ],
+          "value": "South Africa"
+        },
+        "verdict": "supported",
+        "reason": "Cape Floristic Region: record says countries = South Africa; Human Rights, Liberation and Reconciliation: Nelson Mandela Legacy Sites: record says countries = South Africa",
+        "evidence": [
+          {
+            "source": "https://www.wikidata.org/wiki/Q1974274",
+            "quote": "Cape Floristic Region: countries = South Africa"
+          },
+          {
+            "source": "https://www.wikidata.org/wiki/Q65936861",
+            "quote": "Human Rights, Liberation and Reconciliation: Nelson Mandela Legacy Sites: countries = South Africa"
+          }
+        ]
+      },
+      {
+        "claim": {
+          "text": "polity",
+          "kind": "polity",
+          "place_ids": [
+            "whs-1007",
+            "whs-1676"
+          ],
+          "value": {
+            "polity": "Khoisan",
+            "year": -3000
+          }
+        },
+        "verdict": "supported",
+        "reason": "Cape Floristic Region: border snapshot -3000 places it in Khoisan (borders approximate); Human Rights, Liberation and Reconciliation: Nelson Mandela Legacy Sites: border snapshot -3000 places it in Khoisan (borders approximate)",
+        "evidence": [
+          {
+            "source": "historical-basemaps:-3000",
+            "quote": "Cape Floristic Region lies in Khoisan, snapshot -3000, border precision 1"
+          },
+          {
+            "source": "historical-basemaps:-3000",
+            "quote": "Human Rights, Liberation and Reconciliation: Nelson Mandela Legacy Sites lies in Khoisan, snapshot -3000, border precision 1"
+          }
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,379 @@
+[
+  {
+    "source_id": "whs-1774",
+    "target_id": "whs-821",
+    "theme": "Colonial urban development and indigenous presence",
+    "summary": "Both sites reflect the colonial Portuguese influence in Brazil, with the Historic Centre of São Luís developed under Portuguese colonial administration and the Amazonia Theaters representing indigenous and early colonial interactions in the Amazon basin. Shared colonial governance and indigenous presence (e.g., Tupi people) link them.",
+    "claims": [
+      {
+        "text": "1600: Portuguese Brazil",
+        "kind": "polity",
+        "place_ids": [
+          "whs-1774",
+          "whs-821"
+        ],
+        "value": "1600"
+      },
+      {
+        "text": "800: Tupis",
+        "kind": "polity",
+        "place_ids": [
+          "whs-1774",
+          "whs-821"
+        ],
+        "value": "800"
+      },
+      {
+        "text": "relation: shared indigenous presence and colonial administration",
+        "kind": "relation",
+        "place_ids": [
+          "whs-1774",
+          "whs-821"
+        ],
+        "value": "Both sites reflect the presence of Tupi peoples and Portuguese colonial administration during the 16th century, with São Luís as a colonial administrative center and Amazonia Theaters in a region of indigenous interaction."
+      }
+    ],
+    "verdict": "unsupported",
+    "results": [
+      {
+        "claim": {
+          "text": "1600: Portuguese Brazil",
+          "kind": "polity",
+          "place_ids": [
+            "whs-1774",
+            "whs-821"
+          ],
+          "value": "1600"
+        },
+        "verdict": "uncertain",
+        "reason": "Amazonia Theaters: value not in the expected form for a polity claim: '1600'; Historic Centre of São Luís: value not in the expected form for a polity claim: '1600'",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "800: Tupis",
+          "kind": "polity",
+          "place_ids": [
+            "whs-1774",
+            "whs-821"
+          ],
+          "value": "800"
+        },
+        "verdict": "uncertain",
+        "reason": "Amazonia Theaters: value not in the expected form for a polity claim: '800'; Historic Centre of São Luís: value not in the expected form for a polity claim: '800'",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "relation: shared indigenous presence and colonial administration",
+          "kind": "relation",
+          "place_ids": [
+            "whs-1774",
+            "whs-821"
+          ],
+          "value": "Both sites reflect the presence of Tupi peoples and Portuguese colonial administration during the 16th century, with São Luís as a colonial administrative center and Amazonia Theaters in a region of indigenous interaction."
+        },
+        "verdict": "unsupported",
+        "reason": "The provided evidence does not address the claim of a shared Indigenous presence and colonial administration. While the evidence mentions the Tupinambá people pre-dating European settlement in São Luís and the Portuguese colonial administration, it does not establish or discuss any shared presence or interaction between Indigenous peoples and colonial administration as implied by the claim. Thus, the claim is not supported, contradicted, or directly addressed by the evidence.",
+        "evidence": []
+      }
+    ]
+  },
+  {
+    "source_id": "whs-1774",
+    "target_id": "whs-993",
+    "theme": "Colonial-era settlement and indigenous adaptation",
+    "summary": "The Historic Centre of Goiás and Amazonia Theaters both developed under Portuguese colonial rule and show evidence of indigenous adaptation to colonial systems, particularly through the presence of Tupi and savanna-based cultures.",
+    "claims": [
+      {
+        "text": "1600: Portuguese Brazil",
+        "kind": "polity",
+        "place_ids": [
+          "whs-1774",
+          "whs-993"
+        ],
+        "value": "1600"
+      },
+      {
+        "text": "800: Tupis",
+        "kind": "polity",
+        "place_ids": [
+          "whs-1774",
+          "whs-993"
+        ],
+        "value": "800"
+      },
+      {
+        "text": "relation: shared colonial-era indigenous adaptation",
+        "kind": "relation",
+        "place_ids": [
+          "whs-1774",
+          "whs-993"
+        ],
+        "value": "Both sites reflect the adaptation of indigenous groups (Tupi and savanna peoples) under Portuguese colonial rule, with Goiás as a colonial settlement and Amazonia Theaters in a region of indigenous cultural continuity."
+      }
+    ],
+    "verdict": "unsupported",
+    "results": [
+      {
+        "claim": {
+          "text": "1600: Portuguese Brazil",
+          "kind": "polity",
+          "place_ids": [
+            "whs-1774",
+            "whs-993"
+          ],
+          "value": "1600"
+        },
+        "verdict": "uncertain",
+        "reason": "Amazonia Theaters: value not in the expected form for a polity claim: '1600'; Historic Centre of the Town of Goiás: value not in the expected form for a polity claim: '1600'",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "800: Tupis",
+          "kind": "polity",
+          "place_ids": [
+            "whs-1774",
+            "whs-993"
+          ],
+          "value": "800"
+        },
+        "verdict": "uncertain",
+        "reason": "Amazonia Theaters: value not in the expected form for a polity claim: '800'; Historic Centre of the Town of Goiás: value not in the expected form for a polity claim: '800'",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "relation: shared colonial-era indigenous adaptation",
+          "kind": "relation",
+          "place_ids": [
+            "whs-1774",
+            "whs-993"
+          ],
+          "value": "Both sites reflect the adaptation of indigenous groups (Tupi and savanna peoples) under Portuguese colonial rule, with Goiás as a colonial settlement and Amazonia Theaters in a region of indigenous cultural continuity."
+        },
+        "verdict": "unsupported",
+        "reason": "The provided evidence does not mention any shared colonial-era indigenous adaptation related to the Amazon Theatre or Goiás. While both locations reference colonial-era heritage and indigenous connections (e.g., Goiás' ties to the Goyaz Indians and colonial architecture), there is no information indicating a shared indigenous adaptation during the colonial era.",
+        "evidence": []
+      }
+    ]
+  },
+  {
+    "source_id": "whs-1774",
+    "target_id": "whs-189",
+    "theme": "Colonial urban planning and cultural expression",
+    "summary": "Both the Historic Centre of Olinda and Amazonia Theaters were shaped by Portuguese colonial urban design and cultural practices, including religious and social traditions that evolved under colonial rule.",
+    "claims": [
+      {
+        "text": "1600: Portuguese Brazil",
+        "kind": "polity",
+        "place_ids": [
+          "whs-1774",
+          "whs-189"
+        ],
+        "value": "1600"
+      },
+      {
+        "text": "800: Tupis",
+        "kind": "polity",
+        "place_ids": [
+          "whs-1774",
+          "whs-189"
+        ],
+        "value": "800"
+      },
+      {
+        "text": "relation: shared colonial urban and cultural traditions",
+        "kind": "relation",
+        "place_ids": [
+          "whs-1774",
+          "whs-189"
+        ],
+        "value": "Both sites reflect Portuguese colonial urban planning and cultural traditions, including religious and social practices, with Olinda as a coastal colonial town and Amazonia Theaters in a region of indigenous cultural continuity."
+      }
+    ],
+    "verdict": "unsupported",
+    "results": [
+      {
+        "claim": {
+          "text": "1600: Portuguese Brazil",
+          "kind": "polity",
+          "place_ids": [
+            "whs-1774",
+            "whs-189"
+          ],
+          "value": "1600"
+        },
+        "verdict": "uncertain",
+        "reason": "Amazonia Theaters: value not in the expected form for a polity claim: '1600'; Historic Centre of the Town of Olinda: value not in the expected form for a polity claim: '1600'",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "800: Tupis",
+          "kind": "polity",
+          "place_ids": [
+            "whs-1774",
+            "whs-189"
+          ],
+          "value": "800"
+        },
+        "verdict": "uncertain",
+        "reason": "Amazonia Theaters: value not in the expected form for a polity claim: '800'; Historic Centre of the Town of Olinda: value not in the expected form for a polity claim: '800'",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "relation: shared colonial urban and cultural traditions",
+          "kind": "relation",
+          "place_ids": [
+            "whs-1774",
+            "whs-189"
+          ],
+          "value": "Both sites reflect Portuguese colonial urban planning and cultural traditions, including religious and social practices, with Olinda as a coastal colonial town and Amazonia Theaters in a region of indigenous cultural continuity."
+        },
+        "verdict": "unsupported",
+        "reason": "The provided evidence does not contain any information about shared colonial urban and cultural traditions between the Amazon Theatre in Manaus and Olinda. While both cities are mentioned in the context of colonial history and cultural preservation, there is no explicit or implicit claim about shared traditions between them. Thus, the claim cannot be supported or contradicted based on the evidence.",
+        "evidence": []
+      }
+    ]
+  },
+  {
+    "source_id": "whs-1774",
+    "target_id": "whs-1493",
+    "theme": "Modernist architecture and colonial legacy",
+    "summary": "Pampulha Modern Ensemble represents 20th-century modernist architecture influenced by colonial-era planning, while Amazonia Theaters reflect pre-colonial and colonial cultural expressions in the Amazon basin.",
+    "claims": [
+      {
+        "text": "1715: Viceroyalty of Brazil",
+        "kind": "polity",
+        "place_ids": [
+          "whs-1774",
+          "whs-1493"
+        ],
+        "value": "1715"
+      },
+      {
+        "text": "1878: Kingdom of Brazil",
+        "kind": "polity",
+        "place_ids": [
+          "whs-1774",
+          "whs-1493"
+        ],
+        "value": "1878"
+      },
+      {
+        "text": "relation: shared colonial administrative and cultural continuity",
+        "kind": "relation",
+        "place_ids": [
+          "whs-1774",
+          "whs-1493"
+        ],
+        "value": "Both sites reflect continuity from colonial administration to modern state development, with Pampulha as a modernist expression of national identity and Amazonia Theaters as a cultural space of indigenous and colonial interaction."
+      }
+    ],
+    "verdict": "unsupported",
+    "results": [
+      {
+        "claim": {
+          "text": "1715: Viceroyalty of Brazil",
+          "kind": "polity",
+          "place_ids": [
+            "whs-1774",
+            "whs-1493"
+          ],
+          "value": "1715"
+        },
+        "verdict": "uncertain",
+        "reason": "Amazonia Theaters: value not in the expected form for a polity claim: '1715'; Pampulha Modern Ensemble: value not in the expected form for a polity claim: '1715'",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "1878: Kingdom of Brazil",
+          "kind": "polity",
+          "place_ids": [
+            "whs-1774",
+            "whs-1493"
+          ],
+          "value": "1878"
+        },
+        "verdict": "uncertain",
+        "reason": "Amazonia Theaters: value not in the expected form for a polity claim: '1878'; Pampulha Modern Ensemble: value not in the expected form for a polity claim: '1878'",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "relation: shared colonial administrative and cultural continuity",
+          "kind": "relation",
+          "place_ids": [
+            "whs-1774",
+            "whs-1493"
+          ],
+          "value": "Both sites reflect continuity from colonial administration to modern state development, with Pampulha as a modernist expression of national identity and Amazonia Theaters as a cultural space of indigenous and colonial interaction."
+        },
+        "verdict": "unsupported",
+        "reason": "The provided evidence does not mention or imply any shared colonial administrative or cultural continuity between the Amazon Theatre in Manaus and other locations or institutions. The text describes the Amazon Theatre and the Pampulha Modern Ensemble separately, focusing on their architecture, history, and UNESCO recognition, but there is no information about colonial administrative or cultural continuity.",
+        "evidence": []
+      }
+    ]
+  },
+  {
+    "source_id": "whs-1774",
+    "target_id": "ich-RL-00101",
+    "theme": "Indigenous and popular cultural practices",
+    "summary": "The samba de roda (represented in the Representative List) and Amazonia Theaters both reflect indigenous and Afro-Brazilian cultural traditions that developed in the Amazon and coastal regions, sharing a legacy of communal performance and social expression.",
+    "claims": [
+      {
+        "text": "relation: shared cultural performance traditions",
+        "kind": "relation",
+        "place_ids": [
+          "whs-1774",
+          "ich-RL-00101"
+        ],
+        "value": "Samba de roda and Amazonia Theaters both reflect communal, performance-based traditions rooted in indigenous and Afro-Brazilian cultural expression, with samba de roda originating in Afro-Brazilian communities and Amazonia Theaters in indigenous and colonial interaction zones."
+      },
+      {
+        "text": "1600: Portuguese Brazil",
+        "kind": "polity",
+        "place_ids": [
+          "whs-1774",
+          "ich-RL-00101"
+        ],
+        "value": "1600"
+      }
+    ],
+    "verdict": "unsupported",
+    "results": [
+      {
+        "claim": {
+          "text": "relation: shared cultural performance traditions",
+          "kind": "relation",
+          "place_ids": [
+            "whs-1774",
+            "ich-RL-00101"
+          ],
+          "value": "Samba de roda and Amazonia Theaters both reflect communal, performance-based traditions rooted in indigenous and Afro-Brazilian cultural expression, with samba de roda originating in Afro-Brazilian communities and Amazonia Theaters in indigenous and colonial interaction zones."
+        },
+        "verdict": "unsupported",
+        "reason": "The evidence provided does not mention any shared cultural performance traditions between the Amazon Theatre and samba, or any other cultural performance traditions. While samba is described as a significant cultural phenomenon and the Amazon Theatre hosts various performances, there is no explicit information about shared cultural performance traditions between them or any such traditions being practiced together.",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "1600: Portuguese Brazil",
+          "kind": "polity",
+          "place_ids": [
+            "whs-1774",
+            "ich-RL-00101"
+          ],
+          "value": "1600"
+        },
+        "verdict": "uncertain",
+        "reason": "Amazonia Theaters: value not in the expected form for a polity claim: '1600'; samba de roda: value not in the expected form for a polity claim: '1600'",
+        "evidence": []
+      }
+    ]
+  }
+]

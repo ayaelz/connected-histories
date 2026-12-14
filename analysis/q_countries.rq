@@ -1,0 +1,11 @@
+SELECT ?c ?cLabel ?iso ?iso2 ?pop ?area ?gdppc ?hdi ?continentLabel WHERE {
+  ?c wdt:P31 wd:Q3624078 ; wdt:P299 ?iso .
+  FILTER NOT EXISTS { ?c wdt:P576 ?end . }
+  OPTIONAL { ?c wdt:P297 ?iso2 . }
+  OPTIONAL { ?c p:P1082 ?ps . ?ps ps:P1082 ?pop ; wikibase:rank wikibase:PreferredRank . }
+  OPTIONAL { ?c wdt:P2046 ?area . }
+  OPTIONAL { ?c p:P2132 ?gs . ?gs ps:P2132 ?gdppc ; wikibase:rank wikibase:PreferredRank . }
+  OPTIONAL { ?c p:P1081 ?hs . ?hs ps:P1081 ?hdi ; wikibase:rank wikibase:PreferredRank . }
+  OPTIONAL { ?c wdt:P30 ?continent . }
+  SERVICE wikibase:label { bd:serviceParam wikibase:language "en". }
+}

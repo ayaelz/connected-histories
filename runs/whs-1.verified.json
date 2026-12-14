@@ -1,0 +1,618 @@
+[
+  {
+    "source_id": "whs-1",
+    "target_id": "whs-260",
+    "theme": "Shared ecological and cultural landscape in the Ecuadorian Andes",
+    "summary": "Both sites are located in Ecuador and represent natural ecosystems with deep indigenous cultural ties, particularly involving the Shuar people and their traditional practices. The Sangay National Park and Galápagos Islands share a history of indigenous presence and conservation practices tied to pre-Columbian and colonial-era land use.",
+    "claims": [
+      {
+        "text": "Ecuador",
+        "kind": "country",
+        "place_ids": [
+          "whs-1",
+          "whs-260"
+        ],
+        "value": "Ecuador"
+      },
+      {
+        "text": "1492: Shuar-Wampis",
+        "kind": "polity",
+        "place_ids": [
+          "whs-260"
+        ],
+        "value": "1492: Shuar-Wampis"
+      },
+      {
+        "text": "1500: Inca Empire",
+        "kind": "polity",
+        "place_ids": [
+          "whs-260"
+        ],
+        "value": "1500: Inca Empire"
+      },
+      {
+        "text": "1600: Viceroyalty of Peru",
+        "kind": "polity",
+        "place_ids": [
+          "whs-260"
+        ],
+        "value": "1600: Viceroyalty of Peru"
+      },
+      {
+        "text": "1783: Viceroyalty of New Granada",
+        "kind": "polity",
+        "place_ids": [
+          "whs-260"
+        ],
+        "value": "1783: Viceroyalty of New Granada"
+      },
+      {
+        "text": "1878: Ecuador",
+        "kind": "polity",
+        "place_ids": [
+          "whs-260"
+        ],
+        "value": "1878: Ecuador"
+      },
+      {
+        "text": "shared indigenous presence and land stewardship",
+        "kind": "relation",
+        "place_ids": [
+          "whs-1",
+          "whs-260"
+        ],
+        "value": "The Shuar people, known for their traditional ecological knowledge and land-based spiritual practices, inhabit both regions, with documented cultural continuity and shared environmental management traditions."
+      }
+    ],
+    "verdict": "unsupported",
+    "results": [
+      {
+        "claim": {
+          "text": "Ecuador",
+          "kind": "country",
+          "place_ids": [
+            "whs-1",
+            "whs-260"
+          ],
+          "value": "Ecuador"
+        },
+        "verdict": "supported",
+        "reason": "Galápagos Islands: record says countries = Ecuador; Sangay National Park: record says countries = Ecuador",
+        "evidence": [
+          {
+            "source": "https://www.wikidata.org/wiki/Q117188122",
+            "quote": "Galápagos Islands: countries = Ecuador"
+          },
+          {
+            "source": "https://www.wikidata.org/wiki/Q839603",
+            "quote": "Sangay National Park: countries = Ecuador"
+          }
+        ]
+      },
+      {
+        "claim": {
+          "text": "1492: Shuar-Wampis",
+          "kind": "polity",
+          "place_ids": [
+            "whs-260"
+          ],
+          "value": "1492: Shuar-Wampis"
+        },
+        "verdict": "supported",
+        "reason": "border snapshot 1492 places it in Shuar-Wampis (borders approximate)",
+        "evidence": [
+          {
+            "source": "historical-basemaps:1492",
+            "quote": "Sangay National Park lies in Shuar-Wampis, snapshot 1492, border precision 1"
+          }
+        ]
+      },
+      {
+        "claim": {
+          "text": "1500: Inca Empire",
+          "kind": "polity",
+          "place_ids": [
+            "whs-260"
+          ],
+          "value": "1500: Inca Empire"
+        },
+        "verdict": "supported",
+        "reason": "border snapshot 1500 places it in Inca Empire (borders approximate)",
+        "evidence": [
+          {
+            "source": "historical-basemaps:1500",
+            "quote": "Sangay National Park lies in Inca Empire, snapshot 1500, border precision 1"
+          }
+        ]
+      },
+      {
+        "claim": {
+          "text": "1600: Viceroyalty of Peru",
+          "kind": "polity",
+          "place_ids": [
+            "whs-260"
+          ],
+          "value": "1600: Viceroyalty of Peru"
+        },
+        "verdict": "supported",
+        "reason": "border snapshot 1600 places it in Viceroyalty of Peru",
+        "evidence": [
+          {
+            "source": "historical-basemaps:1600",
+            "quote": "Sangay National Park lies in Viceroyalty of Peru (ruled by Spanish Habsburg), snapshot 1600, border precision 3"
+          }
+        ]
+      },
+      {
+        "claim": {
+          "text": "1783: Viceroyalty of New Granada",
+          "kind": "polity",
+          "place_ids": [
+            "whs-260"
+          ],
+          "value": "1783: Viceroyalty of New Granada"
+        },
+        "verdict": "supported",
+        "reason": "border snapshot 1783 places it in Viceroyalty of New Granada",
+        "evidence": [
+          {
+            "source": "historical-basemaps:1783",
+            "quote": "Sangay National Park lies in Viceroyalty of New Granada (ruled by Spain), snapshot 1783, border precision 3"
+          }
+        ]
+      },
+      {
+        "claim": {
+          "text": "1878: Ecuador",
+          "kind": "polity",
+          "place_ids": [
+            "whs-260"
+          ],
+          "value": "1878: Ecuador"
+        },
+        "verdict": "supported",
+        "reason": "border snapshot 1878 places it in Ecuador",
+        "evidence": [
+          {
+            "source": "historical-basemaps:1878",
+            "quote": "Sangay National Park lies in Ecuador, snapshot 1878, border precision 3"
+          }
+        ]
+      },
+      {
+        "claim": {
+          "text": "shared indigenous presence and land stewardship",
+          "kind": "relation",
+          "place_ids": [
+            "whs-1",
+            "whs-260"
+          ],
+          "value": "The Shuar people, known for their traditional ecological knowledge and land-based spiritual practices, inhabit both regions, with documented cultural continuity and shared environmental management traditions."
+        },
+        "verdict": "unsupported",
+        "reason": "The provided evidence does not mention any shared Indigenous presence or land stewardship in the Galápagos Islands. The text states there is no firm evidence that Polynesians or Indigenous peoples of South America reached the islands before 1535, and discusses only the Spanish, British, and later Ecuadorian involvement. There is no information about Indigenous stewardship or shared presence that would support the claim of 'shared indigenous presence and land stewardship'.",
+        "evidence": []
+      }
+    ]
+  },
+  {
+    "source_id": "whs-1",
+    "target_id": "ich-RL-00007",
+    "theme": "Shared oral heritage of the Zápara people",
+    "summary": "The Zápara people, known for their oral traditions and cultural practices, are present in both Ecuador and Peru. The Galápagos Islands and the Peruvian-Ecuadorian borderlands share a history of indigenous oral traditions that have been preserved through intergenerational transmission and regional migration patterns.",
+    "claims": [
+      {
+        "text": "Ecuador",
+        "kind": "country",
+        "place_ids": [
+          "whs-1",
+          "ich-RL-00007"
+        ],
+        "value": "Ecuador"
+      },
+      {
+        "text": "Peru",
+        "kind": "country",
+        "place_ids": [
+          "whs-1",
+          "ich-RL-00007"
+        ],
+        "value": "Peru"
+      },
+      {
+        "text": "other: Oral heritage and cultural manifestations of the Zápara people",
+        "kind": "other",
+        "place_ids": [
+          "ich-RL-00007"
+        ],
+        "value": "Oral heritage and cultural manifestations of the Zápara people"
+      },
+      {
+        "text": "shared indigenous oral traditions and migration patterns",
+        "kind": "relation",
+        "place_ids": [
+          "whs-1",
+          "ich-RL-00007"
+        ],
+        "value": "The Zápara people maintain oral traditions across the Ecuadorian-Peruvian border, with historical movements and cultural continuity observed in both regions, particularly in the context of pre-colonial and colonial-era social structures."
+      }
+    ],
+    "verdict": "contradicted",
+    "results": [
+      {
+        "claim": {
+          "text": "Ecuador",
+          "kind": "country",
+          "place_ids": [
+            "whs-1",
+            "ich-RL-00007"
+          ],
+          "value": "Ecuador"
+        },
+        "verdict": "supported",
+        "reason": "Galápagos Islands: record says countries = Ecuador; Oral heritage and cultural manifestations of the Zápara people: record says countries = Ecuador, Peru",
+        "evidence": [
+          {
+            "source": "https://www.wikidata.org/wiki/Q117188122",
+            "quote": "Galápagos Islands: countries = Ecuador"
+          },
+          {
+            "source": "https://www.wikidata.org/wiki/Q113025300",
+            "quote": "Oral heritage and cultural manifestations of the Zápara people: countries = Ecuador, Peru"
+          }
+        ]
+      },
+      {
+        "claim": {
+          "text": "Peru",
+          "kind": "country",
+          "place_ids": [
+            "whs-1",
+            "ich-RL-00007"
+          ],
+          "value": "Peru"
+        },
+        "verdict": "contradicted",
+        "reason": "Galápagos Islands: record says countries = Ecuador; Oral heritage and cultural manifestations of the Zápara people: record says countries = Ecuador, Peru",
+        "evidence": [
+          {
+            "source": "https://www.wikidata.org/wiki/Q117188122",
+            "quote": "Galápagos Islands: countries = Ecuador"
+          },
+          {
+            "source": "https://www.wikidata.org/wiki/Q113025300",
+            "quote": "Oral heritage and cultural manifestations of the Zápara people: countries = Ecuador, Peru"
+          }
+        ]
+      },
+      {
+        "claim": {
+          "text": "other: Oral heritage and cultural manifestations of the Zápara people",
+          "kind": "other",
+          "place_ids": [
+            "ich-RL-00007"
+          ],
+          "value": "Oral heritage and cultural manifestations of the Zápara people"
+        },
+        "verdict": "uncertain",
+        "reason": "the checker has no rule for this kind of claim",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "shared indigenous oral traditions and migration patterns",
+          "kind": "relation",
+          "place_ids": [
+            "whs-1",
+            "ich-RL-00007"
+          ],
+          "value": "The Zápara people maintain oral traditions across the Ecuadorian-Peruvian border, with historical movements and cultural continuity observed in both regions, particularly in the context of pre-colonial and colonial-era social structures."
+        },
+        "verdict": "unsupported",
+        "reason": "The provided evidence does not mention shared Indigenous oral traditions or migration patterns between any groups and the Galápagos Islands or the Sápara people specifically. There is no information about such traditions or patterns being shared, nor is there any reference to migration patterns connecting Indigenous peoples to the Galápagos or the Sápara. Thus, the claim is unsupported by the evidence.",
+        "evidence": []
+      }
+    ]
+  },
+  {
+    "source_id": "whs-1",
+    "target_id": "ich-RL-00729",
+    "theme": "Shared production and trade of the panama hat",
+    "summary": "The panama hat, traditionally made from the leaves of the 'abacá' plant in Ecuador, is a product of indigenous and colonial-era trade networks. The Galápagos Islands, though remote, were historically linked to Ecuadorian trade routes that extended into South America, where the hat became a symbol of regional craftsmanship and export.",
+    "claims": [
+      {
+        "text": "Ecuador",
+        "kind": "country",
+        "place_ids": [
+          "whs-1",
+          "ich-RL-00729"
+        ],
+        "value": "Ecuador"
+      },
+      {
+        "text": "other: panama hat",
+        "kind": "other",
+        "place_ids": [
+          "ich-RL-00729"
+        ],
+        "value": "panama hat"
+      },
+      {
+        "text": "shared production and trade networks",
+        "kind": "relation",
+        "place_ids": [
+          "whs-1",
+          "ich-RL-00729"
+        ],
+        "value": "Ecuadorian artisans in the Galápagos and coastal regions historically produced and exported panama hats through regional trade routes connected to South American markets."
+      }
+    ],
+    "verdict": "unsupported",
+    "results": [
+      {
+        "claim": {
+          "text": "Ecuador",
+          "kind": "country",
+          "place_ids": [
+            "whs-1",
+            "ich-RL-00729"
+          ],
+          "value": "Ecuador"
+        },
+        "verdict": "supported",
+        "reason": "Galápagos Islands: record says countries = Ecuador; panama hat: record says countries = Ecuador",
+        "evidence": [
+          {
+            "source": "https://www.wikidata.org/wiki/Q117188122",
+            "quote": "Galápagos Islands: countries = Ecuador"
+          },
+          {
+            "source": "https://www.wikidata.org/wiki/Q741814",
+            "quote": "panama hat: countries = Ecuador"
+          }
+        ]
+      },
+      {
+        "claim": {
+          "text": "other: panama hat",
+          "kind": "other",
+          "place_ids": [
+            "ich-RL-00729"
+          ],
+          "value": "panama hat"
+        },
+        "verdict": "uncertain",
+        "reason": "the checker has no rule for this kind of claim",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "shared production and trade networks",
+          "kind": "relation",
+          "place_ids": [
+            "whs-1",
+            "ich-RL-00729"
+          ],
+          "value": "Ecuadorian artisans in the Galápagos and coastal regions historically produced and exported panama hats through regional trade routes connected to South American markets."
+        },
+        "verdict": "unsupported",
+        "reason": "The provided evidence does not mention or address shared production and trade networks in relation to the Galápagos Islands or the Panama hat. While the text discusses the trade of Panama hats from Ecuador to Asia, the Americas, and Europe, and their popularity due to the California gold rush, there is no explicit reference to shared production and trade networks as a concept involving multiple parties or systems. Thus, the claim is not supported, contradicted, or directly addressed by the evidence.",
+        "evidence": []
+      }
+    ]
+  },
+  {
+    "source_id": "whs-1",
+    "target_id": "ich-RL-01099",
+    "theme": "Shared traditional music and dance traditions",
+    "summary": "The marimba music and traditional chants from the South Pacific region of Colombia and Esmeraldas Province of Ecuador reflect a shared cultural and musical heritage. This tradition developed through interregional contact and migration, particularly between coastal and Andean communities.",
+    "claims": [
+      {
+        "text": "Colombia",
+        "kind": "country",
+        "place_ids": [
+          "ich-RL-01099"
+        ],
+        "value": "Colombia"
+      },
+      {
+        "text": "Ecuador",
+        "kind": "country",
+        "place_ids": [
+          "ich-RL-01099"
+        ],
+        "value": "Ecuador"
+      },
+      {
+        "text": "other: Marimba music, traditional chants and dances from the Colombia South Pacific region and Esmeraldas Province of Ecuador",
+        "kind": "other",
+        "place_ids": [
+          "ich-RL-01099"
+        ],
+        "value": "Marimba music, traditional chants and dances from the Colombia South Pacific region and Esmeraldas Province of Ecuador"
+      },
+      {
+        "text": "interregional musical exchange and migration",
+        "kind": "relation",
+        "place_ids": [
+          "whs-1",
+          "ich-RL-01099"
+        ],
+        "value": "The marimba tradition developed through shared musical practices between coastal Ecuador and Colombian Pacific communities, influenced by pre-colonial and colonial-era intercultural interactions."
+      }
+    ],
+    "verdict": "unsupported",
+    "results": [
+      {
+        "claim": {
+          "text": "Colombia",
+          "kind": "country",
+          "place_ids": [
+            "ich-RL-01099"
+          ],
+          "value": "Colombia"
+        },
+        "verdict": "supported",
+        "reason": "record says countries = Colombia, Ecuador",
+        "evidence": [
+          {
+            "source": "https://www.wikidata.org/wiki/Q50922874",
+            "quote": "Marimba music, traditional chants and dances from the Colombia South Pacific region and Esmeraldas Province of Ecuador: countries = Colombia, Ecuador"
+          }
+        ]
+      },
+      {
+        "claim": {
+          "text": "Ecuador",
+          "kind": "country",
+          "place_ids": [
+            "ich-RL-01099"
+          ],
+          "value": "Ecuador"
+        },
+        "verdict": "supported",
+        "reason": "record says countries = Colombia, Ecuador",
+        "evidence": [
+          {
+            "source": "https://www.wikidata.org/wiki/Q50922874",
+            "quote": "Marimba music, traditional chants and dances from the Colombia South Pacific region and Esmeraldas Province of Ecuador: countries = Colombia, Ecuador"
+          }
+        ]
+      },
+      {
+        "claim": {
+          "text": "other: Marimba music, traditional chants and dances from the Colombia South Pacific region and Esmeraldas Province of Ecuador",
+          "kind": "other",
+          "place_ids": [
+            "ich-RL-01099"
+          ],
+          "value": "Marimba music, traditional chants and dances from the Colombia South Pacific region and Esmeraldas Province of Ecuador"
+        },
+        "verdict": "uncertain",
+        "reason": "the checker has no rule for this kind of claim",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "interregional musical exchange and migration",
+          "kind": "relation",
+          "place_ids": [
+            "whs-1",
+            "ich-RL-01099"
+          ],
+          "value": "The marimba tradition developed through shared musical practices between coastal Ecuador and Colombian Pacific communities, influenced by pre-colonial and colonial-era intercultural interactions."
+        },
+        "verdict": "unsupported",
+        "reason": "The provided evidence does not contain any information about interregional musical exchange and migration. While the text discusses the marimba's presence in Africa, Central America, and South America, and touches on its African and Maya origins, it does not provide evidence for or against interregional musical exchange and migration as a phenomenon.",
+        "evidence": []
+      }
+    ]
+  },
+  {
+    "source_id": "whs-1",
+    "target_id": "ich-RL-01702",
+    "theme": "Shared musical traditions and dance forms",
+    "summary": "The pasillo, a traditional musical genre, is practiced in both Colombia and Ecuador. Its roots lie in the colonial-era fusion of African, Spanish, and indigenous influences, with the Galápagos and coastal Ecuadorian regions sharing cultural and musical networks through regional migration and trade.",
+    "claims": [
+      {
+        "text": "Colombia",
+        "kind": "country",
+        "place_ids": [
+          "ich-RL-01702"
+        ],
+        "value": "Colombia"
+      },
+      {
+        "text": "Ecuador",
+        "kind": "country",
+        "place_ids": [
+          "ich-RL-01702"
+        ],
+        "value": "Ecuador"
+      },
+      {
+        "text": "other: pasillo",
+        "kind": "other",
+        "place_ids": [
+          "ich-RL-01702"
+        ],
+        "value": "pasillo"
+      },
+      {
+        "text": "colonial-era musical fusion and migration",
+        "kind": "relation",
+        "place_ids": [
+          "whs-1",
+          "ich-RL-01702"
+        ],
+        "value": "The pasillo genre emerged from colonial-era syncretism and spread through migration networks between coastal Ecuador and Colombia, with shared performance traditions and regional variations."
+      }
+    ],
+    "verdict": "unsupported",
+    "results": [
+      {
+        "claim": {
+          "text": "Colombia",
+          "kind": "country",
+          "place_ids": [
+            "ich-RL-01702"
+          ],
+          "value": "Colombia"
+        },
+        "verdict": "supported",
+        "reason": "record says countries = Colombia, Ecuador",
+        "evidence": [
+          {
+            "source": "https://www.wikidata.org/wiki/Q7142141",
+            "quote": "pasillo: countries = Colombia, Ecuador"
+          }
+        ]
+      },
+      {
+        "claim": {
+          "text": "Ecuador",
+          "kind": "country",
+          "place_ids": [
+            "ich-RL-01702"
+          ],
+          "value": "Ecuador"
+        },
+        "verdict": "supported",
+        "reason": "record says countries = Colombia, Ecuador",
+        "evidence": [
+          {
+            "source": "https://www.wikidata.org/wiki/Q7142141",
+            "quote": "pasillo: countries = Colombia, Ecuador"
+          }
+        ]
+      },
+      {
+        "claim": {
+          "text": "other: pasillo",
+          "kind": "other",
+          "place_ids": [
+            "ich-RL-01702"
+          ],
+          "value": "pasillo"
+        },
+        "verdict": "uncertain",
+        "reason": "the checker has no rule for this kind of claim",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "colonial-era musical fusion and migration",
+          "kind": "relation",
+          "place_ids": [
+            "whs-1",
+            "ich-RL-01702"
+          ],
+          "value": "The pasillo genre emerged from colonial-era syncretism and spread through migration networks between coastal Ecuador and Colombia, with shared performance traditions and regional variations."
+        },
+        "verdict": "unsupported",
+        "reason": "The provided evidence does not mention colonial-era musical fusion or migration in the context of the Galápagos Islands or any other region. While the evidence discusses the pasillo music genre and its spread during the 19th century in Ecuador and Colombia, it does not address colonial-era musical fusion or migration specifically. Therefore, the claim cannot be supported or contradicted based on the given information.",
+        "evidence": []
+      }
+    ]
+  }
+]

@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Connected Histories</title>
+<style>/*CSS*/</style>
+</head>
+<body>
+<header class="top">
+  <div class="brand">
+    <h1>Connected Histories</h1>
+    <p>The history of the world on one map. Turn filters on and off, move through time, zoom in. Tour captions are written by an AI agent and checked sentence by sentence against the data.</p>
+  </div>
+  <nav class="tabs" role="tablist" aria-label="View">
+    <button id="tab-map" role="tab" aria-selected="true">Explore</button>
+    <button id="tab-story" role="tab" aria-selected="false" aria-haspopup="menu" aria-expanded="false">Tours ▾</button>
+    <button id="tab-data" role="tab" aria-selected="false">Evaluation</button>
+  </nav>
+  <div class="search">
+    <label for="q" class="sr-only">Search territories, art and music</label>
+    <input id="q" type="search" placeholder="Search territories, music…" autocomplete="off">
+    <ul id="results" class="results"></ul>
+  </div>
+  <button id="help-btn" class="icon" aria-haspopup="dialog" aria-label="How to read">?</button>
+  <div id="tour-menu" class="tour-menu" role="menu" hidden></div>
+</header>
+<fieldset id="layers" class="filters"><legend class="sr-only">Filters</legend>
+  <label class="f-rulers"><input type="checkbox" value="rulers" checked><span class="f-dot"></span>Borders</label>
+  <label class="f-changes"><input type="checkbox" value="changes" checked><span class="f-dot"></span>Border changes</label>
+  <label class="f-events"><input type="checkbox" value="events"><span class="f-dot"></span>Conflicts and treaties</label>
+  <label class="f-disputes"><input type="checkbox" value="disputes"><span class="f-dot"></span>Disputed territories</label>
+  <label class="f-un"><input type="checkbox" value="un"><span class="f-dot"></span>UN human rights scrutiny</label>
+  <label class="f-colonial"><input type="checkbox" value="colonial"><span class="f-dot"></span>Colonial rule</label>
+  <label class="f-imperial"><input type="checkbox" value="imperial"><span class="f-dot"></span>Imperial or Soviet rule</label>
+  <label class="f-slavetrade"><input type="checkbox" value="slavetrade"><span class="f-dot"></span>Slave trade</label>
+  <label class="f-migration"><input type="checkbox" value="migration"><span class="f-dot"></span>Migration</label>
+  <label class="f-religion"><input type="checkbox" value="religion"><span class="f-dot"></span>Religion</label>
+  <label class="f-regime"><input type="checkbox" value="regime"><span class="f-dot"></span>Political system</label>
+  <label class="f-arts"><input type="checkbox" value="arts"><span class="f-dot"></span>Art and music</label>
+</fieldset>
+<section id="dataview" class="dataview" hidden></section>
+<main class="layout">
+  <section class="mapcol">
+    <div id="map" role="application" aria-label="Map of the world through time. Hover a territory to see what it was, click it for its story; drag to pan, scroll to zoom.">
+      <canvas id="map-canvas"></canvas><svg id="map-svg"></svg>
+      <div id="yearcard" class="yearcard" aria-live="polite"></div>
+      <section id="caption" class="caption" hidden aria-live="polite"></section>
+      <section id="herecard" class="here-card" hidden aria-live="polite"></section>
+      <div id="legend" class="legend-box" aria-live="polite"></div>
+      <aside id="keypanel" class="key-panel" aria-live="polite" hidden></aside>
+      <div id="tip" class="tip" hidden></div>
+    </div>
+    <div id="strip" class="strip" hidden><svg width="100%" height="40"></svg></div>
+    <aside id="panel" class="panel drawer" aria-live="polite" hidden></aside>
+  </section>
+  <div class="timebar">
+    <button id="play" aria-pressed="false">Play</button>
+    <select id="speed" class="speed" aria-label="Playback speed"><option value="slow">Slow</option><option value="normal" selected>Normal</option><option value="fast">Fast</option></select>
+    <div id="timeline" class="timeline" role="slider" tabindex="0" aria-label="Year" aria-valuemin="-3000" aria-valuemax="2026"><svg width="100%" height="62"></svg></div>
+  </div>
+
+</main>
+<footer class="foot">
+  <span>Sources: historical-basemaps (A. Ourednik, GPL-3.0) · COLDAT · ICOW Colonial History · SlaveVoyages · UN DESA International Migrant Stock · Wikidata · Wikipedia · Natural Earth</span>
+</footer>
+<p id="live" class="sr-only" aria-live="polite"></p>
+<dialog id="help">
+  <h2>How to read this</h2>
+  <p><b>One map.</b> The filters under the title turn each dataset on and off. The time deck at the bottom has one lane per filter, so you can see when things happened before you move there; drag along it to move through time, and click a lane's name to turn that filter off. The shaded band is the stretch of time the map is showing. Zoom in for more labels and rings.</p>
+  <p><b>Tours</b> are guided runs over the same map: empires; colonial rule and the slave trade; independence; migration today. A card on the map gives the year, the agent's captions for that step and what happened elsewhere at the same time. Close the card to keep exploring from where the tour stopped.</p>
+  <p><b>What the agent wrote.</b> An AI agent wrote each tour's captions from the tour's data. Every sentence was then checked: numbers and names against the datasets, with no AI involved, and context sentences against Wikipedia by an AI judge that must quote its source word for word. The card shows only checked sentences; open "Everything the agent wrote" for every verdict, reason and source.</p>
+  <p><b>Details.</b> Hover anything for a short note. Click a territory, movement or genre to open its details in the drawer on the right.</p>
+  <p><b>Border changes:</b> rings mark where territories split, merged or ended colonial rule in the years before the chosen one; they pulse while you drag the timeline. Wars and treaties listed with a change happened nearby in the same years; the data does not say they caused it.</p>
+  <p><b>Disputed territories</b> are the breakaway and disputed areas Natural Earth maps today, each shown from the year its dispute or present control began (from Wikipedia). <b>UN human rights scrutiny</b> marks the countries under a UN country mandate (a special rapporteur or independent expert) or a UN commission of inquiry, fact-finding mission or OHCHR assessment in that year: the UN Office at Geneva Library guides, with the current country mandates from Wikipedia and later endings and extensions from named sources.</p>
+  <p><b>Religion</b> colours each state by its largest religion, 1945 to 2010 (World Religion Project); the key on the left says which colour is which. Dots mark how each religion spread: places, years and means (trade, conquest, missionaries, colonial rule, migration, a ruler's conversion) that an AI agent read from Wikipedia, each kept only when its quoted sentence was found word for word. A dark ring marks a step in a place a European power ruled at the time (COLDAT). <b>Political system</b> colours each state by V-Dem's Regimes of the World category (closed autocracy, electoral autocracy, electoral democracy, liberal democracy), from 1886 on the yearly borders; rings mark changes, and a country's drawer lists each change with the coups, revolutions and civil wars Wikidata records there in the same years. They are listed for the same years; the data does not say they caused the change. <b>Art and music</b> shows movements and genres where they began, with lines from what each grew out of; click one for its lineage.</p>
+  <p><b>Zooming in:</b> click a place to zoom to the present-day country around it. A "Here" lane appears at the top of the time deck: who held most of the country's land on every map (top row) and the next largest part (bottom row). A card beside the country gives this year's holder and the changes around it; "Its whole history" opens the full list. Territory names, events and genres are named as you zoom in, and at close zoom over Israel and the Palestinian territories the year-by-year detail (1949 lines, 1967, Oslo areas, settlements, barrier) is drawn on the map.</p>
+  <p><b>Territories</b> come from 48 historical border maps (3000 BCE to 2000), named as the maps name them. The maps draw cultural zones the same way as states.</p>
+  <p><b>Colonial rule</b> lines run from a European capital to each present-day country it ruled, in the years the Colonial Dates Dataset (COLDAT) gives: Belgium, Britain, France, Germany, Italy, the Netherlands, Portugal and Spain. <b>Imperial or Soviet rule</b> covers the other powers from 1886: dependencies of the Ottoman Empire, Russia and the Soviet Union, Japan, the United States and others, from the CShapes record of each unit's status and owner, and countries the ICOW Colonial History data names as ruled from inside those empires, drawn while the yearly borders put them inside. A country's panel also lists ICOW's earlier rulers and the year that rule ended.</p>
+  <p><b>Transatlantic slave trade</b> lines run from African regions of embarkation to regions of arrival, by decade, from the Trans-Atlantic Slave Trade Database (SlaveVoyages). Width is the number of enslaved people recorded as arriving on documented voyages, so the totals are a lower bound.</p>
+  <p><b>Migration</b> lines show the largest corridors between countries in each year of the UN's International Migrant Stock, 1990 to 2024.</p>
+  <p><b>Evaluation</b> shows how well the checks perform on test cases with known answers.</p>
+  <button id="help-close">Close</button>
+</dialog>
+<script type="module">/*JS*/</script>
+</body>
+</html>

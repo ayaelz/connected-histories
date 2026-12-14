@@ -1,0 +1,416 @@
+[
+  {
+    "source_id": "whs-689",
+    "target_id": "whs-86",
+    "theme": "Trade and religious exchange along ancient routes",
+    "summary": "Salt production and trade in Jordan and Egypt were linked through the trans-Saharan and Nile trade networks, where salt was a key commodity for preservation and ritual use. Both sites reflect shared practices in ancient trade and religious use of salt, especially in funerary and ritual contexts.",
+    "claims": [
+      {
+        "text": "shared use of salt in religious and funerary practices",
+        "kind": "relation",
+        "place_ids": [
+          "whs-689",
+          "whs-86"
+        ],
+        "value": "Salt was used in ancient Egyptian and Jordanian funerary rites, including mummification and offerings, indicating shared religious practices."
+      },
+      {
+        "text": "trade routes connecting Jordan and Egypt via the Sinai and Nile",
+        "kind": "relation",
+        "place_ids": [
+          "whs-689",
+          "whs-86"
+        ],
+        "value": "Salt from the Jordanian Wadi Rum and Dead Sea region was transported via desert and Sinai routes to Egypt, where it was used in trade and religious ceremonies."
+      },
+      {
+        "text": "shared polity: Ptolemaic Kingdom (300–30 BCE)",
+        "kind": "polity",
+        "place_ids": [
+          "whs-689",
+          "whs-86"
+        ],
+        "value": "Both sites were under Ptolemaic rule, which facilitated cultural and economic integration between Jordan and Egypt."
+      }
+    ],
+    "verdict": "unsupported",
+    "results": [
+      {
+        "claim": {
+          "text": "shared use of salt in religious and funerary practices",
+          "kind": "relation",
+          "place_ids": [
+            "whs-689",
+            "whs-86"
+          ],
+          "value": "Salt was used in ancient Egyptian and Jordanian funerary rites, including mummification and offerings, indicating shared religious practices."
+        },
+        "verdict": "unsupported",
+        "reason": "The provided evidence does not mention or address the shared use of salt in religious and funerary practices. The text about Salt (the city) discusses its history, trade, and demographics, but does not link salt to religious or funerary practices. The other source discusses Memphis and pyramid fields, which is unrelated to salt usage. Thus, the claim is not supported by the evidence.",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "trade routes connecting Jordan and Egypt via the Sinai and Nile",
+          "kind": "relation",
+          "place_ids": [
+            "whs-689",
+            "whs-86"
+          ],
+          "value": "Salt from the Jordanian Wadi Rum and Dead Sea region was transported via desert and Sinai routes to Egypt, where it was used in trade and religious ceremonies."
+        },
+        "verdict": "unsupported",
+        "reason": "The evidence provided does not mention any trade routes connecting Jordan and Egypt via the Sinai and Nile. While the text about As-Salt mentions trade connections with Egypt and Nablus, and goods being exported to Egypt, it does not specify trade routes connecting Jordan and Egypt via the Sinai and Nile. Therefore, the claim is not supported by the evidence and cannot be confirmed as such.",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "shared polity: Ptolemaic Kingdom (300–30 BCE)",
+          "kind": "polity",
+          "place_ids": [
+            "whs-689",
+            "whs-86"
+          ],
+          "value": "Both sites were under Ptolemaic rule, which facilitated cultural and economic integration between Jordan and Egypt."
+        },
+        "verdict": "uncertain",
+        "reason": "Salt: value not in the expected form for a polity claim: 'Both sites were under Ptolemaic rule, which facilitated cultural and economic integration between Jordan and Egypt.'; Memphis and its Necropolis – the Pyramid Fields from Giza to Dahshur: value not in the expected form for a polity claim: 'Both sites were under Ptolemaic rule, which facilitated cultural and economic integration between Jordan and Egypt.'",
+        "evidence": []
+      }
+    ]
+  },
+  {
+    "source_id": "whs-689",
+    "target_id": "whs-23",
+    "theme": "Transregional religious and commercial networks",
+    "summary": "Palmyra and the Jordanian salt trade were connected through the broader network of the Roman and Parthian trade routes, where salt and luxury goods were exchanged between the Arabian, Syrian, and Jordanian regions.",
+    "claims": [
+      {
+        "text": "shared use of salt in Roman-era trade and economy",
+        "kind": "relation",
+        "place_ids": [
+          "whs-689",
+          "whs-23"
+        ],
+        "value": "Salt was a key trade item in Roman-era Palmyra and Jordan, used for preservation and as a currency in regional markets."
+      },
+      {
+        "text": "Roman Empire (300 CE) as a shared polity",
+        "kind": "polity",
+        "place_ids": [
+          "whs-689",
+          "whs-23"
+        ],
+        "value": "Both sites were under Roman rule during the 3rd century CE, fostering shared economic and cultural practices."
+      },
+      {
+        "text": "shared religious practices in Greco-Roman and early Christian contexts",
+        "kind": "relation",
+        "place_ids": [
+          "whs-689",
+          "whs-23"
+        ],
+        "value": "Both sites show evidence of Greco-Roman and early Christian religious syncretism, including use of salt in rituals and burial practices."
+      }
+    ],
+    "verdict": "unsupported",
+    "results": [
+      {
+        "claim": {
+          "text": "shared use of salt in Roman-era trade and economy",
+          "kind": "relation",
+          "place_ids": [
+            "whs-689",
+            "whs-23"
+          ],
+          "value": "Salt was a key trade item in Roman-era Palmyra and Jordan, used for preservation and as a currency in regional markets."
+        },
+        "verdict": "unsupported",
+        "reason": "The provided evidence does not mention the shared use of salt in Roman-era trade and economy. While the text discusses the Roman Empire's influence on Palmyra and trade routes, and references salt as a name (As-Salt), there is no indication that salt was used in trade or economy during the Roman era in the context of shared use. Thus, the claim is not supported by the evidence.",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "Roman Empire (300 CE) as a shared polity",
+          "kind": "polity",
+          "place_ids": [
+            "whs-689",
+            "whs-23"
+          ],
+          "value": "Both sites were under Roman rule during the 3rd century CE, fostering shared economic and cultural practices."
+        },
+        "verdict": "uncertain",
+        "reason": "Salt: value not in the expected form for a polity claim: 'Both sites were under Roman rule during the 3rd century CE, fostering shared economic and cultural practices.'; Palmyra: value not in the expected form for a polity claim: 'Both sites were under Roman rule during the 3rd century CE, fostering shared economic and cultural practices.'",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "shared religious practices in Greco-Roman and early Christian contexts",
+          "kind": "relation",
+          "place_ids": [
+            "whs-689",
+            "whs-23"
+          ],
+          "value": "Both sites show evidence of Greco-Roman and early Christian religious syncretism, including use of salt in rituals and burial practices."
+        },
+        "verdict": "unsupported",
+        "reason": "The provided evidence does not contain any information about shared religious practices between Greco-Roman and early Christian contexts. While Palmyra is mentioned as having a mix of Semitic, Mesopotamian, and Arab deities and later converting to Christianity, and the text notes Greco-Roman influence in Palmyra, there is no direct mention or evidence of shared religious practices between Greco-Roman and early Christian contexts in the given passages.",
+        "evidence": []
+      }
+    ]
+  },
+  {
+    "source_id": "whs-689",
+    "target_id": "whs-89",
+    "theme": "Islamic architectural and cultural exchange",
+    "summary": "Jordan and Egypt share a long history of Islamic architectural and cultural influence, especially during the Fatimid and Mamluk periods, where salt and desert-based traditions were integrated into urban and religious life.",
+    "claims": [
+      {
+        "text": "shared Islamic architectural styles in mosques and palaces",
+        "kind": "relation",
+        "place_ids": [
+          "whs-689",
+          "whs-89"
+        ],
+        "value": "Both Jordan and Egypt developed Islamic architectural traditions using similar techniques, including salt-curing and desert-adapted construction."
+      },
+      {
+        "text": "Fatimid Caliphate (1000 CE) as a shared polity",
+        "kind": "polity",
+        "place_ids": [
+          "whs-689",
+          "whs-89"
+        ],
+        "value": "Both sites were under Fatimid rule, promoting shared cultural and religious practices."
+      },
+      {
+        "text": "shared use of date palms and desert agriculture",
+        "kind": "relation",
+        "place_ids": [
+          "whs-689",
+          "whs-89"
+        ],
+        "value": "Date palms and salt-based agriculture were central to both Jordan and Egypt's desert economies during the Islamic period."
+      }
+    ],
+    "verdict": "unsupported",
+    "results": [
+      {
+        "claim": {
+          "text": "shared Islamic architectural styles in mosques and palaces",
+          "kind": "relation",
+          "place_ids": [
+            "whs-689",
+            "whs-89"
+          ],
+          "value": "Both Jordan and Egypt developed Islamic architectural traditions using similar techniques, including salt-curing and desert-adapted construction."
+        },
+        "verdict": "supported",
+        "reason": "The evidence explicitly states that Islamic Cairo is characterized by hundreds of mosques, tombs, madrasas, mansions, caravanserais, and fortifications dating from throughout the Islamic era. This directly supports the claim of shared Islamic architectural styles in mosques and palaces, as both mosques and palaces (implied by mansions and fortifications) are mentioned as part of the Islamic-era architecture.",
+        "evidence": [
+          {
+            "source": "https://en.wikipedia.org/wiki/Islamic_Cairo",
+            "quote": "This area holds one of the largest and densest concentrations of historic architecture in the Islamic world. It is characterized by hundreds of mosques, tombs, madrasas, mansions, caravanserais, and fortifications dating from throughout the Islamic era of Egypt."
+          }
+        ]
+      },
+      {
+        "claim": {
+          "text": "Fatimid Caliphate (1000 CE) as a shared polity",
+          "kind": "polity",
+          "place_ids": [
+            "whs-689",
+            "whs-89"
+          ],
+          "value": "Both sites were under Fatimid rule, promoting shared cultural and religious practices."
+        },
+        "verdict": "uncertain",
+        "reason": "Salt: value not in the expected form for a polity claim: 'Both sites were under Fatimid rule, promoting shared cultural and religious practices.'; Islamic Cairo: value not in the expected form for a polity claim: 'Both sites were under Fatimid rule, promoting shared cultural and religious practices.'",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "shared use of date palms and desert agriculture",
+          "kind": "relation",
+          "place_ids": [
+            "whs-689",
+            "whs-89"
+          ],
+          "value": "Date palms and salt-based agriculture were central to both Jordan and Egypt's desert economies during the Islamic period."
+        },
+        "verdict": "unsupported",
+        "reason": "The provided evidence does not mention or address the shared use of date palms and desert agriculture in relation to As-Salt or any other location. The text discusses Salt's history, trade, and interactions with Bedouin tribes, but there is no information about date palms or desert agriculture.",
+        "evidence": []
+      }
+    ]
+  },
+  {
+    "source_id": "whs-689",
+    "target_id": "whs-190",
+    "theme": "Trans-Saharan and Mediterranean trade networks",
+    "summary": "Cyrene in Libya and the Jordanian salt trade were linked through Mediterranean and North African trade routes, where salt and desert goods were exchanged across the Sahara and Mediterranean coasts.",
+    "claims": [
+      {
+        "text": "shared use of salt in desert trade and preservation",
+        "kind": "relation",
+        "place_ids": [
+          "whs-689",
+          "whs-190"
+        ],
+        "value": "Salt was used in preserving goods and foodstuffs in desert trade routes, including those from Cyrene to the Red Sea and Jordan."
+      },
+      {
+        "text": "Roman Empire (300 CE) as a shared polity",
+        "kind": "polity",
+        "place_ids": [
+          "whs-689",
+          "whs-190"
+        ],
+        "value": "Both sites were under Roman rule during the 3rd century, promoting shared economic and cultural practices."
+      },
+      {
+        "text": "shared desert pastoral traditions",
+        "kind": "relation",
+        "place_ids": [
+          "whs-689",
+          "whs-190"
+        ],
+        "value": "Bedouin and Saharan pastoral traditions influenced both regions, with shared knowledge of desert survival and salt use."
+      }
+    ],
+    "verdict": "unsupported",
+    "results": [
+      {
+        "claim": {
+          "text": "shared use of salt in desert trade and preservation",
+          "kind": "relation",
+          "place_ids": [
+            "whs-689",
+            "whs-190"
+          ],
+          "value": "Salt was used in preserving goods and foodstuffs in desert trade routes, including those from Cyrene to the Red Sea and Jordan."
+        },
+        "verdict": "unsupported",
+        "reason": "The provided evidence does not mention salt being used for trade or preservation in desert contexts. While the city of Salt in Jordan is described as a trading center and hub for goods like raisins, sumac, and ostrich feathers, there is no mention of salt being used for preservation or trade in the desert. The claim about 'shared use of salt in desert trade and preservation' is not directly addressed or supported by any of the provided texts.",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "Roman Empire (300 CE) as a shared polity",
+          "kind": "polity",
+          "place_ids": [
+            "whs-689",
+            "whs-190"
+          ],
+          "value": "Both sites were under Roman rule during the 3rd century, promoting shared economic and cultural practices."
+        },
+        "verdict": "uncertain",
+        "reason": "Salt: value not in the expected form for a polity claim: 'Both sites were under Roman rule during the 3rd century, promoting shared economic and cultural practices.'; Cyrene: value not in the expected form for a polity claim: 'Both sites were under Roman rule during the 3rd century, promoting shared economic and cultural practices.'",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "shared desert pastoral traditions",
+          "kind": "relation",
+          "place_ids": [
+            "whs-689",
+            "whs-190"
+          ],
+          "value": "Bedouin and Saharan pastoral traditions influenced both regions, with shared knowledge of desert survival and salt use."
+        },
+        "verdict": "unsupported",
+        "reason": "The provided evidence does not mention or address 'shared desert pastoral traditions' in any context. The text discusses the history, trade, and social structures of Salt in Jordan and Cyrene in Libya, but neither text provides information about shared pastoral traditions in the desert.",
+        "evidence": []
+      }
+    ]
+  },
+  {
+    "source_id": "whs-689",
+    "target_id": "ich-RL-01902",
+    "theme": "Shared desert knowledge and practices",
+    "summary": "The 'Date palm, knowledge, skills, traditions and practices' intangible heritage is present in both Jordan and Egypt, reflecting shared desert-based agricultural and ecological knowledge.",
+    "claims": [
+      {
+        "text": "shared knowledge of date palm cultivation and use",
+        "kind": "relation",
+        "place_ids": [
+          "whs-689",
+          "ich-RL-01902"
+        ],
+        "value": "Date palms are cultivated in both Jordan and Egypt, and their use in food, medicine, and construction is part of shared desert traditions."
+      },
+      {
+        "text": "shared desert ecological knowledge",
+        "kind": "relation",
+        "place_ids": [
+          "whs-689",
+          "ich-RL-01902"
+        ],
+        "value": "Both regions developed shared knowledge of desert survival, including water conservation, salt harvesting, and soil management."
+      },
+      {
+        "text": "shared country: Jordan and Egypt",
+        "kind": "country",
+        "place_ids": [
+          "whs-689",
+          "ich-RL-01902"
+        ],
+        "value": "Jordan and Egypt are both listed in the shared list of countries for this intangible heritage element."
+      }
+    ],
+    "verdict": "contradicted",
+    "results": [
+      {
+        "claim": {
+          "text": "shared knowledge of date palm cultivation and use",
+          "kind": "relation",
+          "place_ids": [
+            "whs-689",
+            "ich-RL-01902"
+          ],
+          "value": "Date palms are cultivated in both Jordan and Egypt, and their use in food, medicine, and construction is part of shared desert traditions."
+        },
+        "verdict": "unsupported",
+        "reason": "The provided evidence does not mention or imply any shared knowledge of date palm cultivation and use among specific groups or communities. While the text notes archaeological evidence of date cultivation since the 6th millennium BCE and details about the cultivation, distribution, and use of date palms, there is no information indicating shared knowledge of cultivation and use between people, particularly in a social or cultural context. Therefore, the claim cannot be supported or contradicted based on the evidence.",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "shared desert ecological knowledge",
+          "kind": "relation",
+          "place_ids": [
+            "whs-689",
+            "ich-RL-01902"
+          ],
+          "value": "Both regions developed shared knowledge of desert survival, including water conservation, salt harvesting, and soil management."
+        },
+        "verdict": "unsupported",
+        "reason": "The provided evidence does not mention or address 'shared desert ecological knowledge' in any context. The information about As-Salt discusses trade, historical interactions, and local governance, while the date palm text discusses cultivation, ecology, and distribution. Neither passage provides evidence for or against shared desert ecological knowledge.",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "shared country: Jordan and Egypt",
+          "kind": "country",
+          "place_ids": [
+            "whs-689",
+            "ich-RL-01902"
+          ],
+          "value": "Jordan and Egypt are both listed in the shared list of countries for this intangible heritage element."
+        },
+        "verdict": "contradicted",
+        "reason": "Salt: record says countries = Jordan; Date palm, knowledge, skills, traditions and practices: record says countries = Bahrain, Egypt, Iraq, Jordan, Kuwait, Mauritania, Morocco, Oman, Palestine, Qatar, Saudi Arabia, Sudan, Tunisia, United Arab Emirates, Yemen",
+        "evidence": [
+          {
+            "source": "https://www.wikidata.org/wiki/Q867586",
+            "quote": "Salt: countries = Jordan"
+          },
+          {
+            "source": "https://www.wikidata.org/wiki/Q113025268",
+            "quote": "Date palm, knowledge, skills, traditions and practices: countries = Bahrain, Egypt, Iraq, Jordan, Kuwait, Mauritania, Morocco, Oman, Palestine, Qatar, Saudi Arabia, Sudan, Tunisia, United Arab Emirates, Yemen"
+          }
+        ]
+      }
+    ]
+  }
+]

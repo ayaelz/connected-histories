@@ -1,0 +1,217 @@
+{
+ "seed": 2026,
+ "per_region": 6,
+ "skipped_existing": [],
+ "sites": [
+  {
+   "id": "whs-1426",
+   "name": "Decorated Cave of Pont d’Arc, known as Grotte Chauvet-Pont d’Arc, Ardèche",
+   "region": "Europe and North America",
+   "category": "cultural",
+   "states": "France"
+  },
+  {
+   "id": "whs-409",
+   "name": "Hawaii Volcanoes National Park",
+   "region": "Europe and North America",
+   "category": "natural",
+   "states": "United States of America"
+  },
+  {
+   "id": "whs-856",
+   "name": "The Four Lifts on the Canal du Centre and their Environs, La Louvière and Le Roeulx (Hainaut)",
+   "region": "Europe and North America",
+   "category": "cultural",
+   "states": "Belgium"
+  },
+  {
+   "id": "whs-872",
+   "name": "Historic Site of Lyon",
+   "region": "Europe and North America",
+   "category": "cultural",
+   "states": "France"
+  },
+  {
+   "id": "whs-1368",
+   "name": "Fagus Factory in Alfeld",
+   "region": "Europe and North America",
+   "category": "cultural",
+   "states": "Germany"
+  },
+  {
+   "id": "whs-1718",
+   "name": "Frontiers of the Roman Empire – Dacia",
+   "region": "Europe and North America",
+   "category": "cultural",
+   "states": "Romania"
+  },
+  {
+   "id": "whs-881",
+   "name": "Temple of Heaven: an Imperial Sacrificial Altar in Beijing",
+   "region": "Asia and the Pacific",
+   "category": "cultural",
+   "states": "China"
+  },
+  {
+   "id": "whs-447",
+   "name": "Ulu<U>r</U>u-Kata Tju<U>t</U>a National Park",
+   "region": "Asia and the Pacific",
+   "category": "mixed",
+   "states": "Australia"
+  },
+  {
+   "id": "whs-925",
+   "name": "Rock Shelters of Bhimbetka",
+   "region": "Asia and the Pacific",
+   "category": "cultural",
+   "states": "India"
+  },
+  {
+   "id": "whs-854",
+   "name": "East Rennell",
+   "region": "Asia and the Pacific",
+   "category": "natural",
+   "states": "Solomon Islands"
+  },
+  {
+   "id": "whs-660",
+   "name": "Buddhist Monuments in the Horyu-ji Area",
+   "region": "Asia and the Pacific",
+   "category": "cultural",
+   "states": "Japan"
+  },
+  {
+   "id": "whs-972",
+   "name": "Gusuku Sites and Related Properties of the Kingdom of Ryukyu",
+   "region": "Asia and the Pacific",
+   "category": "cultural",
+   "states": "Japan"
+  },
+  {
+   "id": "whs-711",
+   "name": "Los Katíos National Park",
+   "region": "Latin America and the Caribbean",
+   "category": "natural",
+   "states": "Colombia"
+  },
+  {
+   "id": "whs-1774",
+   "name": "Amazonia Theaters",
+   "region": "Latin America and the Caribbean",
+   "category": "cultural",
+   "states": "Brazil"
+  },
+  {
+   "id": "whs-1",
+   "name": "Galápagos Islands",
+   "region": "Latin America and the Caribbean",
+   "category": "natural",
+   "states": "Ecuador"
+  },
+  {
+   "id": "whs-1236",
+   "name": "León Cathedral",
+   "region": "Latin America and the Caribbean",
+   "category": "cultural",
+   "states": "Nicaragua"
+  },
+  {
+   "id": "whs-1290",
+   "name": "Monarch Butterfly Biosphere Reserve",
+   "region": "Latin America and the Caribbean",
+   "category": "natural",
+   "states": "Mexico"
+  },
+  {
+   "id": "whs-303",
+   "name": "Iguazu National Park",
+   "region": "Latin America and the Caribbean",
+   "category": "natural",
+   "states": "Argentina"
+  },
+  {
+   "id": "whs-801",
+   "name": "Lake Turkana National Parks",
+   "region": "Africa",
+   "category": "natural",
+   "states": "Kenya"
+  },
+  {
+   "id": "whs-116",
+   "name": "Old Towns of Djenné",
+   "region": "Africa",
+   "category": "cultural",
+   "states": "Mali"
+  },
+  {
+   "id": "whs-1676",
+   "name": "Human Rights, Liberation and Reconciliation: Nelson Mandela Legacy Sites",
+   "region": "Africa",
+   "category": "cultural",
+   "states": "South Africa"
+  },
+  {
+   "id": "whs-1007",
+   "name": "Cape Floral Region Protected Areas",
+   "region": "Africa",
+   "category": "natural",
+   "states": "South Africa"
+  },
+  {
+   "id": "whs-39",
+   "name": "Ngorongoro Conservation Area",
+   "region": "Africa",
+   "category": "mixed",
+   "states": "United Republic of Tanzania"
+  },
+  {
+   "id": "whs-1723",
+   "name": "The Emergence of Modern Human Behaviour: The Pleistocene Occupation Sites of South Africa",
+   "region": "Africa",
+   "category": "cultural",
+   "states": "South Africa"
+  },
+  {
+   "id": "whs-689",
+   "name": "As-Salt - The Place of Tolerance and Urban Hospitality",
+   "region": "Arab States",
+   "category": "cultural",
+   "states": "Jordan"
+  },
+  {
+   "id": "whs-1721",
+   "name": "Umm Al-Jimāl",
+   "region": "Arab States",
+   "category": "cultural",
+   "states": "Jordan"
+  },
+  {
+   "id": "whs-1481",
+   "name": "The Ahwar of Southern Iraq: Refuge of Biodiversity and the Relict Landscape of the Mesopotamian Cities",
+   "region": "Arab States",
+   "category": "mixed",
+   "states": "Iraq"
+  },
+  {
+   "id": "whs-188",
+   "name": "M'Zab Valley",
+   "region": "Arab States",
+   "category": "cultural",
+   "states": "Algeria"
+  },
+  {
+   "id": "whs-1619",
+   "name": "Ḥimā Cultural Area",
+   "region": "Arab States",
+   "category": "cultural",
+   "states": "Saudi Arabia"
+  },
+  {
+   "id": "whs-1749",
+   "name": "Saint Hilarion Monastery/ Tell Umm Amer",
+   "region": "Arab States",
+   "category": "cultural",
+   "states": "State of Palestine"
+  }
+ ]
+}

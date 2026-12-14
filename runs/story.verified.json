@@ -1,0 +1,370 @@
+{
+ "meta": {
+  "provider": "local",
+  "model": "qwen/qwen3-4b-2507",
+  "finished": "2026-12-06T19:41:22+00:00"
+ },
+ "chapters": [
+  {
+   "id": "empires",
+   "sentences": [
+    {
+     "text": "The Achaemenid Empire was the largest state in 500 BCE, covering 5,964,015 square kilometers.",
+     "kind": "largest_state",
+     "value": {
+      "year": -500,
+      "territory": "Achaemenid Empire"
+     },
+     "verdict": "supported",
+     "reason": "the largest state on the -500 map is Achaemenid Empire",
+     "evidence": [
+      {
+       "source": "historical-basemaps",
+       "quote": "largest state on the -500 map: Achaemenid Empire, 5,964,015 km²"
+      }
+     ]
+    },
+    {
+     "text": "By 1279, the Great Khanate became the largest state, covering 10,560,314 square kilometers.",
+     "kind": "largest_state",
+     "value": {
+      "year": 1279,
+      "territory": "Great Khanate"
+     },
+     "verdict": "supported",
+     "reason": "the largest state on the 1279 map is Great Khanate",
+     "evidence": [
+      {
+       "source": "historical-basemaps",
+       "quote": "largest state on the 1279 map: Great Khanate, 10,560,314 km²"
+      }
+     ]
+    },
+    {
+     "text": "The Xiongnu were the largest state in 200 BCE, with an area of 3,230,591 square kilometers.",
+     "kind": "largest_state",
+     "value": {
+      "year": -200,
+      "territory": "Xiongnu"
+     },
+     "verdict": "supported",
+     "reason": "the largest state on the -200 map is Xiongnu",
+     "evidence": [
+      {
+       "source": "historical-basemaps",
+       "quote": "largest state on the -200 map: Xiongnu, 3,230,591 km²"
+      }
+     ]
+    },
+    {
+     "text": "Meanwhile, in 312 CE, the Battle of the Milvian Bridge occurred, a key event in the rise of the Roman Empire under Constantine.",
+     "kind": "event_year",
+     "value": {
+      "event": "Battle of the Milvian Bridge",
+      "year": 312
+     },
+     "verdict": "supported",
+     "reason": "Wikidata dates Battle of the Milvian Bridge: 312",
+     "evidence": [
+      {
+       "source": "Wikidata events (CC0), scripts/build_events.py",
+       "quote": "Battle of the Milvian Bridge: 312"
+      }
+     ]
+    },
+    {
+     "text": "By 1500, the Chagatai Khanate and the Ming Empire were the two largest states, each with 8,404,722 and 4,179,460 square kilometers respectively.",
+     "kind": "largest_state",
+     "value": {
+      "year": 1500,
+      "territory": "Chagatai Khanate"
+     },
+     "verdict": "supported",
+     "reason": "the largest state on the 1500 map is Chagatai Khanate",
+     "evidence": [
+      {
+       "source": "historical-basemaps",
+       "quote": "largest state on the 1500 map: Chagatai Khanate, 8,404,722 km²"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "colonial",
+   "sentences": [
+    {
+     "text": "By 1900, the British Empire ruled 47 countries, the highest number among the eight European colonial powers.",
+     "kind": "colonial_count",
+     "value": {
+      "ruler": "Britain",
+      "year": 1900,
+      "count": 47
+     },
+     "verdict": "supported",
+     "reason": "COLDAT counts 47 present-day countries ruled by britain in 1900",
+     "evidence": [
+      {
+       "source": "COLDAT (Becker 2019), Harvard Dataverse doi:10.7910/DVN/T9SDEW, CC0",
+       "quote": "britain ruled 47 present-day countries in 1900"
+      }
+     ]
+    },
+    {
+     "text": "From the 1520s to the 1860s, an estimated 5,062,608 enslaved Africans were recorded as arriving in the Americas through documented voyages.",
+     "kind": "slave_flow",
+     "value": {
+      "from": "West Central Africa and St. Helena",
+      "to": "Southeast Brazil",
+      "arrived": 670772
+     },
+     "verdict": "uncertain",
+     "reason": "the tagged value does not match the sentence (arrived 670772, from 'West Central Africa and St. Helena', to 'Southeast Brazil' not in the sentence), so the check would test a different claim",
+     "evidence": []
+    },
+    {
+     "text": "In the 1790s, the largest flow of enslaved Africans was to Southeast Brazil, with 397,750 arriving from West Central Africa and St. Helena.",
+     "kind": "slave_flow",
+     "value": {
+      "from": "West Central Africa and St. Helena",
+      "to": "Southeast Brazil",
+      "arrived": 39775
+     },
+     "verdict": "uncertain",
+     "reason": "the tagged value does not match the sentence (arrived 39775 not in the sentence), so the check would test a different claim",
+     "evidence": []
+    },
+    {
+     "text": "By 1850, the British Empire ruled 21 countries, while the Spanish Empire ruled 5, and the Dutch Empire ruled 2.",
+     "kind": "largest_state",
+     "value": {
+      "year": 1850,
+      "territory": "British Empire"
+     },
+     "verdict": "uncertain",
+     "reason": "no state named 'British Empire' on the 1815 map; the largest is Russian Empire",
+     "evidence": [
+      {
+       "source": "historical-basemaps",
+       "quote": "largest state on the 1815 map: Russian Empire, 20,016,021 km²"
+      }
+     ]
+    },
+    {
+     "text": "Meanwhile, in 1840, the Russian Empire expanded to 20.0 million km², and Karl Marx was born in Trier.",
+     "kind": "relation",
+     "value": null,
+     "verdict": "uncertain",
+     "reason": "states a figure ('0 million') but was tagged as a context sentence; figures are checked against the datasets, so it needs a figure's claim kind",
+     "evidence": []
+    }
+   ]
+  },
+  {
+   "id": "independence",
+   "sentences": [
+    {
+     "text": "From 1946 to 1950, 10 colonial rule ended, with 8 under British administration and 2 under French administration.",
+     "kind": "colonial_count",
+     "value": {
+      "ruler": "britain",
+      "year": 1946,
+      "count": 8
+     },
+     "verdict": "contradicted",
+     "reason": "COLDAT counts 55 present-day countries ruled by britain in 1946",
+     "evidence": [
+      {
+       "source": "COLDAT (Becker 2019), Harvard Dataverse doi:10.7910/DVN/T9SDEW, CC0",
+       "quote": "britain ruled 55 present-day countries in 1946"
+      }
+     ]
+    },
+    {
+     "text": "From 1951 to 1955, 5 colonial rule ended, with 3 under French administration and 2 under British administration.",
+     "kind": "colonial_count",
+     "value": {
+      "ruler": "france",
+      "year": 1951,
+      "count": 3
+     },
+     "verdict": "contradicted",
+     "reason": "COLDAT counts 24 present-day countries ruled by france in 1951",
+     "evidence": [
+      {
+       "source": "COLDAT (Becker 2019), Harvard Dataverse doi:10.7910/DVN/T9SDEW, CC0",
+       "quote": "france ruled 24 present-day countries in 1951"
+      }
+     ]
+    },
+    {
+     "text": "From 1956 to 1960, 23 colonial rule ended, with 17 under French administration, 5 under British, and 1 under Belgian administration.",
+     "kind": "colonial_count",
+     "value": {
+      "ruler": "france",
+      "year": 1956,
+      "count": 17
+     },
+     "verdict": "contradicted",
+     "reason": "COLDAT counts 21 present-day countries ruled by france in 1956",
+     "evidence": [
+      {
+       "source": "COLDAT (Becker 2019), Harvard Dataverse doi:10.7910/DVN/T9SDEW, CC0",
+       "quote": "france ruled 21 present-day countries in 1956"
+      }
+     ]
+    },
+    {
+     "text": "From 1961 to 1965, 17 colonial rule ended, with 13 under British administration, 1 under Dutch, 1 under French, and 2 under Belgian administration.",
+     "kind": "colonial_count",
+     "value": {
+      "ruler": "britain",
+      "year": 1961,
+      "count": 13
+     },
+     "verdict": "contradicted",
+     "reason": "COLDAT counts 41 present-day countries ruled by britain in 1961",
+     "evidence": [
+      {
+       "source": "COLDAT (Becker 2019), Harvard Dataverse doi:10.7910/DVN/T9SDEW, CC0",
+       "quote": "britain ruled 41 present-day countries in 1961"
+      }
+     ]
+    },
+    {
+     "text": "From 1971 to 1975, 14 colonial rule ended, with 6 under Portuguese administration, 5 under British, 1 under Dutch, 1 under French, and 1 under Spanish administration.",
+     "kind": "colonial_count",
+     "value": {
+      "ruler": "portugal",
+      "year": 1971,
+      "count": 6
+     },
+     "verdict": "supported",
+     "reason": "COLDAT counts 6 present-day countries ruled by portugal in 1971",
+     "evidence": [
+      {
+       "source": "COLDAT (Becker 2019), Harvard Dataverse doi:10.7910/DVN/T9SDEW, CC0",
+       "quote": "portugal ruled 6 present-day countries in 1971"
+      }
+     ]
+    },
+    {
+     "text": "meanwhile_elsewhere: Meanwhile, in 1945, the USSR had 21.8 million km² on the map, and the United States had 9.3 million km², while the Potsdam Conference and Battle of Berlin occurred.",
+     "kind": "other",
+     "value": {
+      "year": 1945,
+      "items": [
+       "USSR",
+       "United States",
+       "Potsdam Conference",
+       "Battle of Berlin"
+      ]
+     },
+     "verdict": "uncertain",
+     "reason": "a other claim needs a place, and story sentences have none",
+     "evidence": []
+    }
+   ]
+  },
+  {
+   "id": "migration",
+   "sentences": [
+    {
+     "text": "In 1990, 5,018,098 people migrated from the Russian Federation to Ukraine.",
+     "kind": "migration_corridor",
+     "value": {
+      "from": "Russian Federation",
+      "to": "Ukraine",
+      "year": 1990,
+      "people": 5018098
+     },
+     "verdict": "supported",
+     "reason": "the UN counts 5,018,098 people born in Russian Federation living in Ukraine in 1990",
+     "evidence": [
+      {
+       "source": "UN DESA Population Division, International Migrant Stock 2024 (CC BY 3.0 IGO)",
+       "quote": "Russian Federation to Ukraine, 1990: 5,018,098 people"
+      }
+     ]
+    },
+    {
+     "text": "By 2024, 11,279,561 people migrated from Mexico to the United States of America.",
+     "kind": "migration_corridor",
+     "value": {
+      "from": "Mexico",
+      "to": "United States of America",
+      "year": 2024,
+      "people": 11279561
+     },
+     "verdict": "supported",
+     "reason": "the UN counts 11,279,561 people born in Mexico living in United States of America in 2024",
+     "evidence": [
+      {
+       "source": "UN DESA Population Division, International Migrant Stock 2024 (CC BY 3.0 IGO)",
+       "quote": "Mexico to United States of America, 2024: 11,279,561 people"
+      }
+     ]
+    },
+    {
+     "text": "In 2020, 3,375,095 people migrated from the Russian Federation to Ukraine.",
+     "kind": "migration_corridor",
+     "value": {
+      "from": "Russian Federation",
+      "to": "Ukraine",
+      "year": 2020,
+      "people": 3375095
+     },
+     "verdict": "supported",
+     "reason": "the UN counts 3,330,586 people born in Russian Federation living in Ukraine in 2020",
+     "evidence": [
+      {
+       "source": "UN DESA Population Division, International Migrant Stock 2024 (CC BY 3.0 IGO)",
+       "quote": "Russian Federation to Ukraine, 2020: 3,330,586 people"
+      }
+     ]
+    },
+    {
+     "text": "From 1990 to 2024, the largest migration corridor between India and the United Arab Emirates saw 2,731,583 people move from India to the United Arab Emirates in 2015.",
+     "kind": "migration_corridor",
+     "value": {
+      "from": "India",
+      "to": "United Arab Emirates",
+      "year": 2015,
+      "people": 2731583
+     },
+     "verdict": "supported",
+     "reason": "the UN counts 2,731,583 people born in India living in United Arab Emirates in 2015",
+     "evidence": [
+      {
+       "source": "UN DESA Population Division, International Migrant Stock 2024 (CC BY 3.0 IGO)",
+       "quote": "India to United Arab Emirates, 2015: 2,731,583 people"
+      }
+     ]
+    },
+    {
+     "text": "Meanwhile, in 2020, the Syrian Arab Republic saw 3,830,526 people migrate to Türkiye.",
+     "kind": "migration_corridor",
+     "value": {
+      "from": "Syrian Arab Republic",
+      "to": "Türkiye",
+      "year": 2020,
+      "people": 3830526
+     },
+     "verdict": "supported",
+     "reason": "the UN counts 3,830,526 people born in Syrian Arab Republic living in Türkiye in 2020",
+     "evidence": [
+      {
+       "source": "UN DESA Population Division, International Migrant Stock 2024 (CC BY 3.0 IGO)",
+       "quote": "Syrian Arab Republic to Türkiye, 2020: 3,830,526 people"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ideas",
+   "sentences": [],
+   "error": "ModelUnavailable: HTTP 400 from http://localhost:1234/v1/chat/completions: request refused. Provider says: {\"error\":\"The number of tokens to keep from the initial prompt is greater than the context length. Try to load the model with a larger context length, or provide a shorter input\"}"
+  }
+ ]
+}

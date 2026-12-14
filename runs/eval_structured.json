@@ -1,0 +1,542 @@
+{
+  "summary": {
+    "structured": {
+      "reviewed": {
+        "cases": 64,
+        "exact_match": 1.0,
+        "false_pass_rate": 0.0,
+        "false_alarm_rate": 0.0,
+        "confusion": {
+          "supported->supported": 30,
+          "contradicted->contradicted": 30,
+          "unsupported->unsupported": 4
+        }
+      },
+      "all_including_unreviewed": {
+        "cases": 64,
+        "exact_match": 1.0,
+        "false_pass_rate": 0.0,
+        "false_alarm_rate": 0.0,
+        "confusion": {
+          "supported->supported": 30,
+          "contradicted->contradicted": 30,
+          "unsupported->unsupported": 4
+        }
+      }
+    }
+  },
+  "rows": [
+    {
+      "id": "s001",
+      "set": "structured",
+      "reviewed": true,
+      "expected": "supported",
+      "got": "supported",
+      "reason": "record says inscribed_year = 1985"
+    },
+    {
+      "id": "s002",
+      "set": "structured",
+      "reviewed": true,
+      "expected": "contradicted",
+      "got": "contradicted",
+      "reason": "record says inscribed_year = 1985"
+    },
+    {
+      "id": "s003",
+      "set": "structured",
+      "reviewed": true,
+      "expected": "supported",
+      "got": "supported",
+      "reason": "record says inscribed_year = 2015"
+    },
+    {
+      "id": "s004",
+      "set": "structured",
+      "reviewed": true,
+      "expected": "contradicted",
+      "got": "contradicted",
+      "reason": "record says inscribed_year = 2015"
+    },
+    {
+      "id": "s005",
+      "set": "structured",
+      "reviewed": true,
+      "expected": "supported",
+      "got": "supported",
+      "reason": "record says inscribed_year = 1994"
+    },
+    {
+      "id": "s006",
+      "set": "structured",
+      "reviewed": true,
+      "expected": "contradicted",
+      "got": "contradicted",
+      "reason": "record says inscribed_year = 1994"
+    },
+    {
+      "id": "s007",
+      "set": "structured",
+      "reviewed": true,
+      "expected": "supported",
+      "got": "supported",
+      "reason": "record says inscribed_year = 2011"
+    },
+    {
+      "id": "s008",
+      "set": "structured",
+      "reviewed": true,
+      "expected": "contradicted",
+      "got": "contradicted",
+      "reason": "record says inscribed_year = 2011"
+    },
+    {
+      "id": "s009",
+      "set": "structured",
+      "reviewed": true,
+      "expected": "supported",
+      "got": "supported",
+      "reason": "record says inscribed_year = 1980"
+    },
+    {
+      "id": "s010",
+      "set": "structured",
+      "reviewed": true,
+      "expected": "contradicted",
+      "got": "contradicted",
+      "reason": "record says inscribed_year = 1980"
+    },
+    {
+      "id": "s011",
+      "set": "structured",
+      "reviewed": true,
+      "expected": "supported",
+      "got": "supported",
+      "reason": "record says inscribed_year = 2003"
+    },
+    {
+      "id": "s012",
+      "set": "structured",
+      "reviewed": true,
+      "expected": "contradicted",
+      "got": "contradicted",
+      "reason": "record says inscribed_year = 2003"
+    },
+    {
+      "id": "s013",
+      "set": "structured",
+      "reviewed": true,
+      "expected": "supported",
+      "got": "supported",
+      "reason": "record says inscribed_year = 1980"
+    },
+    {
+      "id": "s014",
+      "set": "structured",
+      "reviewed": true,
+      "expected": "contradicted",
+      "got": "contradicted",
+      "reason": "record says inscribed_year = 1980"
+    },
+    {
+      "id": "s015",
+      "set": "structured",
+      "reviewed": true,
+      "expected": "supported",
+      "got": "supported",
+      "reason": "record says inscribed_year = 1987"
+    },
+    {
+      "id": "s016",
+      "set": "structured",
+      "reviewed": true,
+      "expected": "contradicted",
+      "got": "contradicted",
+      "reason": "record says inscribed_year = 1987"
+    },
+    {
+      "id": "s017",
+      "set": "structured",
+      "reviewed": true,
+      "expected": "supported",
+      "got": "supported",
+      "reason": "record says countries = Honduras"
+    },
+    {
+      "id": "s018",
+      "set": "structured",
+      "reviewed": true,
+      "expected": "contradicted",
+      "got": "contradicted",
+      "reason": "record says countries = Honduras"
+    },
+    {
+      "id": "s019",
+      "set": "structured",
+      "reviewed": true,
+      "expected": "supported",
+      "got": "supported",
+      "reason": "record says countries = Spain"
+    },
+    {
+      "id": "s020",
+      "set": "structured",
+      "reviewed": true,
+      "expected": "contradicted",
+      "got": "contradicted",
+      "reason": "record says countries = Spain"
+    },
+    {
+      "id": "s021",
+      "set": "structured",
+      "reviewed": true,
+      "expected": "supported",
+      "got": "supported",
+      "reason": "record says countries = Nicaragua"
+    },
+    {
+      "id": "s022",
+      "set": "structured",
+      "reviewed": true,
+      "expected": "contradicted",
+      "got": "contradicted",
+      "reason": "record says countries = Nicaragua"
+    },
+    {
+      "id": "s023",
+      "set": "structured",
+      "reviewed": true,
+      "expected": "supported",
+      "got": "supported",
+      "reason": "record says countries = Japan"
+    },
+    {
+      "id": "s024",
+      "set": "structured",
+      "reviewed": true,
+      "expected": "contradicted",
+      "got": "contradicted",
+      "reason": "record says countries = Japan"
+    },
+    {
+      "id": "s025",
+      "set": "structured",
+      "reviewed": true,
+      "expected": "supported",
+      "got": "supported",
+      "reason": "record says countries = Sweden"
+    },
+    {
+      "id": "s026",
+      "set": "structured",
+      "reviewed": true,
+      "expected": "contradicted",
+      "got": "contradicted",
+      "reason": "record says countries = Sweden"
+    },
+    {
+      "id": "s027",
+      "set": "structured",
+      "reviewed": true,
+      "expected": "supported",
+      "got": "supported",
+      "reason": "record says countries = People's Republic of China"
+    },
+    {
+      "id": "s028",
+      "set": "structured",
+      "reviewed": true,
+      "expected": "contradicted",
+      "got": "contradicted",
+      "reason": "record says countries = People's Republic of China"
+    },
+    {
+      "id": "s029",
+      "set": "structured",
+      "reviewed": true,
+      "expected": "supported",
+      "got": "supported",
+      "reason": "record says criteria = (i) (ii) (iv) (vi)"
+    },
+    {
+      "id": "s030",
+      "set": "structured",
+      "reviewed": true,
+      "expected": "contradicted",
+      "got": "contradicted",
+      "reason": "record says criteria = (i) (ii) (iv) (vi)"
+    },
+    {
+      "id": "s031",
+      "set": "structured",
+      "reviewed": true,
+      "expected": "supported",
+      "got": "supported",
+      "reason": "record says criteria = (iii) (v)"
+    },
+    {
+      "id": "s032",
+      "set": "structured",
+      "reviewed": true,
+      "expected": "contradicted",
+      "got": "contradicted",
+      "reason": "record says criteria = (iii) (v)"
+    },
+    {
+      "id": "s033",
+      "set": "structured",
+      "reviewed": true,
+      "expected": "supported",
+      "got": "supported",
+      "reason": "record says criteria = (ii) (iii) (vi)"
+    },
+    {
+      "id": "s034",
+      "set": "structured",
+      "reviewed": true,
+      "expected": "contradicted",
+      "got": "contradicted",
+      "reason": "record says criteria = (ii) (iii) (vi)"
+    },
+    {
+      "id": "s035",
+      "set": "structured",
+      "reviewed": true,
+      "expected": "supported",
+      "got": "supported",
+      "reason": "record says criteria = (v)"
+    },
+    {
+      "id": "s036",
+      "set": "structured",
+      "reviewed": true,
+      "expected": "contradicted",
+      "got": "contradicted",
+      "reason": "record says criteria = (v)"
+    },
+    {
+      "id": "s037",
+      "set": "structured",
+      "reviewed": true,
+      "expected": "supported",
+      "got": "supported",
+      "reason": "record says criteria = (ii) (v)"
+    },
+    {
+      "id": "s038",
+      "set": "structured",
+      "reviewed": true,
+      "expected": "contradicted",
+      "got": "contradicted",
+      "reason": "record says criteria = (ii) (v)"
+    },
+    {
+      "id": "s039",
+      "set": "structured",
+      "reviewed": true,
+      "expected": "supported",
+      "got": "supported",
+      "reason": "record says criteria = (iii) (iv)"
+    },
+    {
+      "id": "s040",
+      "set": "structured",
+      "reviewed": true,
+      "expected": "contradicted",
+      "got": "contradicted",
+      "reason": "record says criteria = (iii) (iv)"
+    },
+    {
+      "id": "s041",
+      "set": "structured",
+      "reviewed": true,
+      "expected": "supported",
+      "got": "supported",
+      "reason": "within 25 years of the record"
+    },
+    {
+      "id": "s042",
+      "set": "structured",
+      "reviewed": true,
+      "expected": "contradicted",
+      "got": "contradicted",
+      "reason": "400 years from the record"
+    },
+    {
+      "id": "s043",
+      "set": "structured",
+      "reviewed": true,
+      "expected": "supported",
+      "got": "supported",
+      "reason": "within 25 years of the record"
+    },
+    {
+      "id": "s044",
+      "set": "structured",
+      "reviewed": true,
+      "expected": "contradicted",
+      "got": "contradicted",
+      "reason": "400 years from the record"
+    },
+    {
+      "id": "s045",
+      "set": "structured",
+      "reviewed": true,
+      "expected": "supported",
+      "got": "supported",
+      "reason": "within 25 years of the record"
+    },
+    {
+      "id": "s046",
+      "set": "structured",
+      "reviewed": true,
+      "expected": "contradicted",
+      "got": "contradicted",
+      "reason": "400 years from the record"
+    },
+    {
+      "id": "s047",
+      "set": "structured",
+      "reviewed": true,
+      "expected": "supported",
+      "got": "supported",
+      "reason": "within 25 years of the record"
+    },
+    {
+      "id": "s048",
+      "set": "structured",
+      "reviewed": true,
+      "expected": "contradicted",
+      "got": "contradicted",
+      "reason": "400 years from the record"
+    },
+    {
+      "id": "s049",
+      "set": "structured",
+      "reviewed": true,
+      "expected": "supported",
+      "got": "supported",
+      "reason": "within 25 years of the record"
+    },
+    {
+      "id": "s050",
+      "set": "structured",
+      "reviewed": true,
+      "expected": "contradicted",
+      "got": "contradicted",
+      "reason": "400 years from the record"
+    },
+    {
+      "id": "s051",
+      "set": "structured",
+      "reviewed": true,
+      "expected": "supported",
+      "got": "supported",
+      "reason": "within 25 years of the record"
+    },
+    {
+      "id": "s052",
+      "set": "structured",
+      "reviewed": true,
+      "expected": "contradicted",
+      "got": "contradicted",
+      "reason": "400 years from the record"
+    },
+    {
+      "id": "s053",
+      "set": "structured",
+      "reviewed": true,
+      "expected": "unsupported",
+      "got": "unsupported",
+      "reason": "no start year on record for Kuk Swamp"
+    },
+    {
+      "id": "s054",
+      "set": "structured",
+      "reviewed": true,
+      "expected": "unsupported",
+      "got": "unsupported",
+      "reason": "no start year on record for Fray Bentos Industrial Landscape"
+    },
+    {
+      "id": "s055",
+      "set": "structured",
+      "reviewed": true,
+      "expected": "unsupported",
+      "got": "unsupported",
+      "reason": "no start year on record for Great Living Chola Temples"
+    },
+    {
+      "id": "s056",
+      "set": "structured",
+      "reviewed": true,
+      "expected": "supported",
+      "got": "supported",
+      "reason": "computed distance 16081 km"
+    },
+    {
+      "id": "s057",
+      "set": "structured",
+      "reviewed": true,
+      "expected": "contradicted",
+      "got": "contradicted",
+      "reason": "computed distance 16081 km"
+    },
+    {
+      "id": "s058",
+      "set": "structured",
+      "reviewed": true,
+      "expected": "supported",
+      "got": "supported",
+      "reason": "computed distance 1850 km"
+    },
+    {
+      "id": "s059",
+      "set": "structured",
+      "reviewed": true,
+      "expected": "contradicted",
+      "got": "contradicted",
+      "reason": "computed distance 1850 km"
+    },
+    {
+      "id": "s060",
+      "set": "structured",
+      "reviewed": true,
+      "expected": "supported",
+      "got": "supported",
+      "reason": "computed distance 12572 km"
+    },
+    {
+      "id": "s061",
+      "set": "structured",
+      "reviewed": true,
+      "expected": "contradicted",
+      "got": "contradicted",
+      "reason": "computed distance 12572 km"
+    },
+    {
+      "id": "s062",
+      "set": "structured",
+      "reviewed": true,
+      "expected": "supported",
+      "got": "supported",
+      "reason": "computed distance 8438 km"
+    },
+    {
+      "id": "s063",
+      "set": "structured",
+      "reviewed": true,
+      "expected": "contradicted",
+      "got": "contradicted",
+      "reason": "computed distance 8438 km"
+    },
+    {
+      "id": "s064",
+      "set": "structured",
+      "reviewed": true,
+      "expected": "unsupported",
+      "got": "unsupported",
+      "reason": "unknown place id(s): whs-999999"
+    }
+  ]
+}

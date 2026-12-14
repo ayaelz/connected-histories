@@ -1,0 +1,3452 @@
+{
+ "meta": {
+  "provider": "local",
+  "model": "qwen/qwen3-4b-2507",
+  "finished": "2026-12-12T16:15:42+00:00"
+ },
+ "religions": [
+  {
+   "religion": "Christianity",
+   "articles": [
+    {
+     "title": "Spread of Christianity",
+     "source": "https://en.wikipedia.org/wiki/Spread_of_Christianity",
+     "parts": 4
+    },
+    {
+     "title": "Christian mission",
+     "source": "https://en.wikipedia.org/wiki/Christian_mission",
+     "parts": 8
+    }
+   ],
+   "steps": [
+    {
+     "place": "Antioch",
+     "quote": "It is also believed that it was there that the term Christian was coined.",
+     "source": "https://en.wikipedia.org/wiki/Spread_of_Christianity",
+     "year": null,
+     "how": [],
+     "how_not_in_quote": [],
+     "at": null,
+     "verdict": "uncertain",
+     "reason": "the quote does not name 'Antioch'"
+    },
+    {
+     "place": "Ephesus",
+     "quote": "Paul was responsible for bringing Christianity to Ephesus, Corinth, Philippi, and Thessalonica.",
+     "source": "https://en.wikipedia.org/wiki/Spread_of_Christianity",
+     "year": null,
+     "how": [],
+     "how_not_in_quote": [
+      "missionaries"
+     ],
+     "at": {
+      "name": "Ephesus",
+      "lon": 27.341,
+      "lat": 37.94,
+      "source": "project gazetteer"
+     },
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words; no year in the quote"
+    },
+    {
+     "place": "Corinth",
+     "quote": "Paul was responsible for bringing Christianity to Ephesus, Corinth, Philippi, and Thessalonica.",
+     "source": "https://en.wikipedia.org/wiki/Spread_of_Christianity",
+     "year": null,
+     "how": [],
+     "how_not_in_quote": [
+      "missionaries"
+     ],
+     "at": {
+      "name": "Corinth",
+      "lon": 22.927,
+      "lat": 37.939,
+      "source": "project gazetteer"
+     },
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words; no year in the quote"
+    },
+    {
+     "place": "Philippi",
+     "quote": "Paul was responsible for bringing Christianity to Ephesus, Corinth, Philippi, and Thessalonica.",
+     "source": "https://en.wikipedia.org/wiki/Spread_of_Christianity",
+     "year": null,
+     "how": [],
+     "how_not_in_quote": [
+      "missionaries"
+     ],
+     "at": {
+      "name": "Philippi",
+      "lon": -80.043,
+      "lat": 39.152,
+      "source": "Wikidata Q957279"
+     },
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words; no year in the quote"
+    },
+    {
+     "place": "Thessalonica",
+     "quote": "Paul was responsible for bringing Christianity to Ephesus, Corinth, Philippi, and Thessalonica.",
+     "source": "https://en.wikipedia.org/wiki/Spread_of_Christianity",
+     "year": null,
+     "how": [],
+     "how_not_in_quote": [
+      "missionaries"
+     ],
+     "at": {
+      "name": "Thessaloniki",
+      "lon": 22.936,
+      "lat": 40.64,
+      "source": "Wikidata Q17151"
+     },
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words; no year in the quote"
+    },
+    {
+     "place": "Alexandria",
+     "quote": "Within 10 years of the death of Jesus, apostles had attracted enthusiasts for \"the Christian Way\" from Jerusalem to Antioch, Edessa, Ephesus, Corinth, Thessalonica, Cyprus, Crete, Alexandria and Rome.",
+     "source": "https://en.wikipedia.org/wiki/Spread_of_Christianity",
+     "year": null,
+     "how": [
+      "missionaries"
+     ],
+     "how_not_in_quote": [],
+     "at": {
+      "name": "Alexandria",
+      "lon": 29.892,
+      "lat": 31.198,
+      "source": "project gazetteer"
+     },
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words; no year in the quote"
+    },
+    {
+     "place": "greater Levant and inland parts of the Roman Empire",
+     "quote": "Christianity spread to Late Aramaic-speaking peoples in the greater Levant and also to the inland parts of the Roman Empire, and beyond that into the Parthian (ended in 224) and subsequent Sasanian Empire (224-651), including Upper and Lower Mesopotamia.",
+     "source": "https://en.wikipedia.org/wiki/Spread_of_Christianity",
+     "year": null,
+     "how": [],
+     "how_not_in_quote": [
+      "trade"
+     ],
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words; no year in the quote; the place could not be located, so it is listed, not drawn"
+    },
+    {
+     "place": "Upper and Lower Mesopotamia",
+     "quote": "Christianity spread to Late Aramaic-speaking peoples in the greater Levant and also to the inland parts of the Roman Empire, and beyond that into the Parthian (ended in 224) and subsequent Sasanian Empire (224-651), including Upper and Lower Mesopotamia.",
+     "source": "https://en.wikipedia.org/wiki/Spread_of_Christianity",
+     "year": null,
+     "how": [],
+     "how_not_in_quote": [
+      "trade"
+     ],
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words; no year in the quote; the place could not be located, so it is listed, not drawn"
+    },
+    {
+     "place": "Media, Pars, Parthia, and Bactria",
+     "quote": "By the latter half of the second century, Christianity had spread east throughout Media, Pars, Parthia, and Bactria.",
+     "source": "https://en.wikipedia.org/wiki/Spread_of_Christianity",
+     "year": null,
+     "how": [],
+     "how_not_in_quote": [
+      "missionaries"
+     ],
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words; no year in the quote; the place could not be located, so it is listed, not drawn"
+    },
+    {
+     "place": "Armenia",
+     "quote": "In 301, the Kingdom of Armenia became the first Persian-allied state to declare Christianity as its state religion, following the conversion of the ruling Arsacid dynasty of Armenia, although the Arab-ruled but Syriac-speaking statelet of Osroene, converted earlier.",
+     "source": "https://en.wikipedia.org/wiki/Spread_of_Christianity",
+     "year": 301,
+     "how": [
+      "rulers' conversion"
+     ],
+     "how_not_in_quote": [],
+     "at": {
+      "name": "Armenia",
+      "lon": 44.95,
+      "lat": 40.08,
+      "source": "project gazetteer"
+     },
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    },
+    {
+     "place": "northwest India",
+     "quote": "According to Indian Christian traditional legends, following previous migration by Jews, Christianity arrived along the southern Indian Malabar Coast via Thomas the Apostle in 52 AD and from this came Thomasine Christianity.",
+     "source": "https://en.wikipedia.org/wiki/Spread_of_Christianity",
+     "year": 52,
+     "how": [
+      "missionaries"
+     ],
+     "how_not_in_quote": [],
+     "at": {
+      "name": "Northwest Indian War",
+      "lon": -86,
+      "lat": 41,
+      "source": "Wikidata Q2656995"
+     },
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    },
+    {
+     "place": "northwest India, Afghanistan, and Baluchistan",
+     "quote": "Certainly by the time of the establishment of the Sassanid Empire (AD 226), there were bishops of the Assyrian Church of the East in northwest India, Afghanistan and Baluchistan, with laymen and clergy alike engaging in missionary activity.",
+     "source": "https://en.wikipedia.org/wiki/Spread_of_Christianity",
+     "year": 226,
+     "how": [
+      "missionaries"
+     ],
+     "how_not_in_quote": [],
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words; the place could not be located, so it is listed, not drawn"
+    },
+    {
+     "place": "Edessa",
+     "quote": "When early Christians were scattered abroad because of persecution, some found refuge at Edessa.",
+     "source": "https://en.wikipedia.org/wiki/Spread_of_Christianity",
+     "year": null,
+     "how": [],
+     "how_not_in_quote": [],
+     "at": {
+      "name": "Edessa",
+      "lon": 38.776,
+      "lat": 37.176,
+      "source": "project gazetteer"
+     },
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words; no year in the quote"
+    },
+    {
+     "place": "Mesopotamia and Persia",
+     "quote": "The missionary movement in the East began which gradually spread throughout Mesopotamia and Persia and by AD 280.",
+     "source": "https://en.wikipedia.org/wiki/Spread_of_Christianity",
+     "year": 280,
+     "how": [
+      "missionaries"
+     ],
+     "how_not_in_quote": [],
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words; the place could not be located, so it is listed, not drawn"
+    },
+    {
+     "place": "Seleucia",
+     "quote": "in AD 424 a council of the church at Seleucia elected the first patriarch to have jurisdiction over the whole church of the East, including India and Ceylon (Sri Lanka).",
+     "source": "https://en.wikipedia.org/wiki/Spread_of_Christianity",
+     "year": 424,
+     "how": [],
+     "how_not_in_quote": [
+      "missionaries"
+     ],
+     "at": {
+      "name": "Seleucia",
+      "lon": 44.517,
+      "lat": 33.137,
+      "source": "project gazetteer"
+     },
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    },
+    {
+     "place": "Armenia",
+     "quote": "Christianity became the official religion of Armenia in 301 or 314, when Christianity was still illegal in the Roman Empire.",
+     "source": "https://en.wikipedia.org/wiki/Spread_of_Christianity",
+     "year": 301,
+     "how": [
+      "rulers' conversion"
+     ],
+     "how_not_in_quote": [],
+     "at": {
+      "name": "Armenia",
+      "lon": 44.95,
+      "lat": 40.08,
+      "source": "project gazetteer"
+     },
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    },
+    {
+     "place": "Georgia (ancient Iberia)",
+     "quote": "The Iberian king, Mirian III, converted to Christianity, probably in 326.",
+     "source": "https://en.wikipedia.org/wiki/Spread_of_Christianity",
+     "year": 326,
+     "how": [
+      "rulers' conversion"
+     ],
+     "how_not_in_quote": [],
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words; the place could not be located, so it is listed, not drawn"
+    },
+    {
+     "place": "Axum (Ethiopia)",
+     "quote": "According to the fourth-century Western historian Rufinius, it was Frumentius who brought Christianity to Ethiopia (the city of Axum) and served as its first bishop, probably shortly after 325.",
+     "source": "https://en.wikipedia.org/wiki/Spread_of_Christianity",
+     "year": 325,
+     "how": [],
+     "how_not_in_quote": [
+      "missionaries"
+     ],
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words; the place could not be located, so it is listed, not drawn"
+    },
+    {
+     "place": "Moesia Secunda",
+     "quote": "Wulfila and a number of other Christian Goths fled to Moesia Secunda (in modern Bulgaria) in the Roman Empire.",
+     "source": "https://en.wikipedia.org/wiki/Spread_of_Christianity",
+     "year": null,
+     "how": [],
+     "how_not_in_quote": [],
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words; no year in the quote; the place could not be located, so it is listed, not drawn"
+    },
+    {
+     "place": "Gaul",
+     "quote": "On Christmas 696, however, Clovis I following his victory at the Battle of Tolbiac converted to the orthodox faith of the Catholic Church and let himself be baptised at Rheims.",
+     "source": "https://en.wikipedia.org/wiki/Spread_of_Christianity",
+     "year": null,
+     "how": [],
+     "how_not_in_quote": [],
+     "at": null,
+     "verdict": "uncertain",
+     "reason": "the quote is not in the article"
+    },
+    {
+     "place": "Kingdom of Aksum",
+     "quote": "Christianity spread to other great pre-modern states, including the Kingdom of Aksum where as in the Roman Empire, in Armenia, and in Georgia, it became the state religion",
+     "source": "https://en.wikipedia.org/wiki/Spread_of_Christianity",
+     "year": null,
+     "how": [],
+     "how_not_in_quote": [],
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words; no year in the quote; the place could not be located, so it is listed, not drawn"
+    },
+    {
+     "place": "Armenia",
+     "quote": "Christianity spread to other great pre-modern states, including the Kingdom of Aksum where as in the Roman Empire, in Armenia, and in Georgia, it became the state religion",
+     "source": "https://en.wikipedia.org/wiki/Spread_of_Christianity",
+     "year": null,
+     "how": [],
+     "how_not_in_quote": [],
+     "at": {
+      "name": "Armenia",
+      "lon": 44.95,
+      "lat": 40.08,
+      "source": "project gazetteer"
+     },
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words; no year in the quote"
+    },
+    {
+     "place": "Georgia",
+     "quote": "Christianity spread to other great pre-modern states, including the Kingdom of Aksum where as in the Roman Empire, in Armenia, and in Georgia, it became the state religion",
+     "source": "https://en.wikipedia.org/wiki/Spread_of_Christianity",
+     "year": null,
+     "how": [],
+     "how_not_in_quote": [],
+     "at": {
+      "name": "Georgia",
+      "lon": 43.65,
+      "lat": 42.35,
+      "source": "project gazetteer"
+     },
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words; no year in the quote"
+    },
+    {
+     "place": "Samaria",
+     "quote": "Philip, one of the seven deacons, spread Christianity beyond Jerusalem, notably in Samaria, where his preaching and miracles led many to believe",
+     "source": "https://en.wikipedia.org/wiki/Christian_mission",
+     "year": null,
+     "how": [],
+     "how_not_in_quote": [],
+     "at": {
+      "name": "Samaria",
+      "lon": 139.49,
+      "lat": -3.96,
+      "source": "Wikidata Q25906383"
+     },
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words; no year in the quote"
+    },
+    {
+     "place": "Alexandria",
+     "quote": "the Coptic Church (traditionally founded c. 42 AD) in Alexandria (in present-day Egypt) has the reputation of spreading the faith as far afield as Switzerland, Abyssinia and India",
+     "source": "https://en.wikipedia.org/wiki/Christian_mission",
+     "year": 42,
+     "how": [],
+     "how_not_in_quote": [],
+     "at": {
+      "name": "Alexandria",
+      "lon": 29.892,
+      "lat": 31.198,
+      "source": "project gazetteer"
+     },
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    },
+    {
+     "place": "Ireland",
+     "quote": "St Patrick (fl. c. 5th century) evangelized many in Ireland",
+     "source": "https://en.wikipedia.org/wiki/Christian_mission",
+     "year": null,
+     "how": [],
+     "how_not_in_quote": [],
+     "at": {
+      "name": "Ireland",
+      "lon": -7.99,
+      "lat": 53.41,
+      "source": "project gazetteer"
+     },
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words; no year in the quote"
+    },
+    {
+     "place": "Wales",
+     "quote": "St David was active in Wales",
+     "source": "https://en.wikipedia.org/wiki/Christian_mission",
+     "year": null,
+     "how": [],
+     "how_not_in_quote": [],
+     "at": {
+      "name": "Wales",
+      "lon": -3.633,
+      "lat": 52.35,
+      "source": "project gazetteer"
+     },
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words; no year in the quote"
+    },
+    {
+     "place": "England",
+     "quote": "Gregory the Great sent missionaries, including Augustine of Canterbury, into England",
+     "source": "https://en.wikipedia.org/wiki/Christian_mission",
+     "year": null,
+     "how": [],
+     "how_not_in_quote": [],
+     "at": {
+      "name": "England",
+      "lon": -1.0,
+      "lat": 53.0,
+      "source": "project gazetteer"
+     },
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words; no year in the quote"
+    },
+    {
+     "place": "Germany",
+     "quote": "English Christians, notably Saint Boniface, spread Christianity into Germany",
+     "source": "https://en.wikipedia.org/wiki/Christian_mission",
+     "year": null,
+     "how": [],
+     "how_not_in_quote": [],
+     "at": {
+      "name": "Germany",
+      "lon": 12.17,
+      "lat": 51.47,
+      "source": "project gazetteer"
+     },
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words; no year in the quote"
+    },
+    {
+     "place": "Francia",
+     "quote": "the Anglo-Saxon mission which evangelised in Francia in the 8th century",
+     "source": "https://en.wikipedia.org/wiki/Christian_mission",
+     "year": null,
+     "how": [],
+     "how_not_in_quote": [],
+     "at": {
+      "name": "France",
+      "lon": 2,
+      "lat": 47,
+      "source": "Wikidata Q142"
+     },
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words; no year in the quote"
+    },
+    {
+     "place": "Baltic regions",
+     "quote": "military-religious orders operated in the Baltic regions of the Northern Crusades, spreading Catholicism at the expense of heathenism and Eastern Orthodoxy",
+     "source": "https://en.wikipedia.org/wiki/Christian_mission",
+     "year": null,
+     "how": [],
+     "how_not_in_quote": [],
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words; no year in the quote; the place could not be located, so it is listed, not drawn"
+    },
+    {
+     "place": "India",
+     "quote": "Jesuits arrived in India around 1541",
+     "source": "https://en.wikipedia.org/wiki/Christian_mission",
+     "year": 1541,
+     "how": [],
+     "how_not_in_quote": [],
+     "at": {
+      "name": "India",
+      "lon": 80.36,
+      "lat": 22.75,
+      "source": "project gazetteer"
+     },
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    },
+    {
+     "place": "China",
+     "quote": "Beginning in 1552, the Church sent Jesuits to China and to other countries in Asia",
+     "source": "https://en.wikipedia.org/wiki/Christian_mission",
+     "year": 1552,
+     "how": [],
+     "how_not_in_quote": [],
+     "at": {
+      "name": "China",
+      "lon": 99.07,
+      "lat": 36.95,
+      "source": "project gazetteer"
+     },
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    },
+    {
+     "place": "Goa",
+     "quote": "the Portuguese colonial government in Goa supported the mission with incentives for baptized Christians",
+     "source": "https://en.wikipedia.org/wiki/Christian_mission",
+     "year": null,
+     "how": [],
+     "how_not_in_quote": [],
+     "at": {
+      "name": "Goa",
+      "lon": 123.489,
+      "lat": 13.698,
+      "source": "Wikidata Q208782"
+     },
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words; no year in the quote"
+    },
+    {
+     "place": "Hawaii",
+     "quote": "Congregational missionaries from New England went there and converted the native population, including the royalty",
+     "source": "https://en.wikipedia.org/wiki/Christian_mission",
+     "year": null,
+     "how": [],
+     "how_not_in_quote": [],
+     "at": null,
+     "verdict": "uncertain",
+     "reason": "the quote does not name 'Hawaii'"
+    },
+    {
+     "place": "Paraguay",
+     "quote": "the Jesuits in the region of the future Paraguay between the early 17th century and 1767",
+     "source": "https://en.wikipedia.org/wiki/Christian_mission",
+     "year": null,
+     "how": [],
+     "how_not_in_quote": [],
+     "at": {
+      "name": "Paraguay",
+      "lon": -56.85,
+      "lat": -24.41,
+      "source": "project gazetteer"
+     },
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words; no year in the quote"
+    },
+    {
+     "place": "Ottoman Empire",
+     "quote": "Protestant missionaries from the Anglican, Lutheran and Presbyterian traditions starting arriving in what was then the Ottoman Empire in the first half of the 19th Century",
+     "source": "https://en.wikipedia.org/wiki/Christian_mission",
+     "year": null,
+     "how": [],
+     "how_not_in_quote": [],
+     "at": {
+      "name": "Ottoman Empire",
+      "lon": 24.15,
+      "lat": 41.31,
+      "source": "project gazetteer"
+     },
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words; no year in the quote"
+    },
+    {
+     "place": "China",
+     "quote": "The opening of the country in the 1860s facilitated the great effort to Christianize China.",
+     "source": "https://en.wikipedia.org/wiki/Christian_mission",
+     "year": 1860,
+     "how": [],
+     "how_not_in_quote": [
+      "missionaries"
+     ],
+     "at": {
+      "name": "China",
+      "lon": 99.07,
+      "lat": 36.95,
+      "source": "project gazetteer"
+     },
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    },
+    {
+     "place": "China",
+     "quote": "By 1894 the newer Protestant mission effort supported over 1300 missionaries, mainly British and American, and maintained some 500 stations-each with a church, residences, street chapels, and usually a small school and possibly a hospital or dispensary-in about 350 different cities and towns.",
+     "source": "https://en.wikipedia.org/wiki/Christian_mission",
+     "year": null,
+     "how": [],
+     "how_not_in_quote": [],
+     "at": null,
+     "verdict": "uncertain",
+     "reason": "the quote does not name 'China'"
+    },
+    {
+     "place": "British Empire",
+     "quote": "The Church Mission Society (CMS) originated in 1799 and went on to undertake activity all around the world, including in what became known as \"the Middle East\".",
+     "source": "https://en.wikipedia.org/wiki/Christian_mission",
+     "year": null,
+     "how": [],
+     "how_not_in_quote": [],
+     "at": null,
+     "verdict": "uncertain",
+     "reason": "the quote does not name 'British Empire'"
+    },
+    {
+     "place": "Thirteen Colonies",
+     "quote": "Before the American Revolution of the late-18th century, British Anglican and Methodist missionaries were active in the Thirteen Colonies.",
+     "source": "https://en.wikipedia.org/wiki/Christian_mission",
+     "year": null,
+     "how": [
+      "missionaries"
+     ],
+     "how_not_in_quote": [],
+     "at": {
+      "name": "Thirteen Colonies",
+      "lon": -76.61,
+      "lat": 39.284,
+      "source": "Wikidata Q179997"
+     },
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words; no year in the quote"
+    },
+    {
+     "place": "New Zealand",
+     "quote": "Anglican, Wesleyan and Roman Catholic missions operated in New Zealand from 1814, initially with few conversion successes.",
+     "source": "https://en.wikipedia.org/wiki/Christian_mission",
+     "year": 1814,
+     "how": [
+      "missionaries"
+     ],
+     "how_not_in_quote": [],
+     "at": {
+      "name": "New Zealand",
+      "lon": 176.63,
+      "lat": -38.05,
+      "source": "project gazetteer"
+     },
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    },
+    {
+     "place": "Australia",
+     "quote": "German missionaries ran Lutheran and other mission stations and schools from the earliest days of European colonisation of Australia.",
+     "source": "https://en.wikipedia.org/wiki/Christian_mission",
+     "year": null,
+     "how": [
+      "missionaries"
+     ],
+     "how_not_in_quote": [],
+     "at": {
+      "name": "Australia",
+      "lon": 133.09,
+      "lat": -24.96,
+      "source": "project gazetteer"
+     },
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words; no year in the quote"
+    }
+   ]
+  },
+  {
+   "religion": "Islam",
+   "articles": [
+    {
+     "title": "Spread of Islam",
+     "source": "https://en.wikipedia.org/wiki/Spread_of_Islam",
+     "parts": 8
+    }
+   ],
+   "steps": [
+    {
+     "place": "Levant",
+     "quote": "The people of the Islamic world created numerous sophisticated centers of culture and science, supported by far-reaching mercantile networks, travelers, scientists, hunters, mathematicians, physicians, and philosophers, all contributing to the Islamic Golden Age.",
+     "source": "https://en.wikipedia.org/wiki/Spread_of_Islam",
+     "year": null,
+     "how": [],
+     "how_not_in_quote": [],
+     "at": null,
+     "verdict": "uncertain",
+     "reason": "the quote does not name 'Levant'"
+    },
+    {
+     "place": "Iran",
+     "quote": "For the polytheistic and pagan societies, apart from the religious and spiritual reasons that individuals may have had, conversion to Islam \"represented the response of a tribal, pastoral population to the need for a larger framework for political and economic integration, a more stable state, and a more imaginative and encompassing moral vision to cope with the problems of a tumultuous society.\"",
+     "source": "https://en.wikipedia.org/wiki/Spread_of_Islam",
+     "year": null,
+     "how": [],
+     "how_not_in_quote": [],
+     "at": null,
+     "verdict": "uncertain",
+     "reason": "the quote does not name 'Iran'"
+    },
+    {
+     "place": "North Africa",
+     "quote": "The empire spread from the Atlantic Ocean to the Aral Sea, from the Atlas Mountains to the Hindu Kush. It was bounded mostly by \"a combination of natural barriers and well-organized states\".",
+     "source": "https://en.wikipedia.org/wiki/Spread_of_Islam",
+     "year": null,
+     "how": [],
+     "how_not_in_quote": [],
+     "at": null,
+     "verdict": "uncertain",
+     "reason": "the quote does not name 'North Africa'"
+    },
+    {
+     "place": "Horn of Africa",
+     "quote": "Terminology... notable shifts occurring in the Levant, Iran, North Africa, the Horn of Africa, West Africa, Central Asia, South Asia (in Afghanistan, Maldives, Pakistan, and Bangladesh), Southeast Asia (in Malaysia, Brunei, and Indonesia), Southeastern Europe (in Albania, Bosnia and Herzegovina, and Kosovo, among others), Eastern Europe (in the Caucasus, Crimea, and the Volga), and Southern Europe (in Spain, Portugal, and Sicily prior to re-Christianizations).",
+     "source": "https://en.wikipedia.org/wiki/Spread_of_Islam",
+     "year": null,
+     "how": [],
+     "how_not_in_quote": [],
+     "at": null,
+     "verdict": "uncertain",
+     "reason": "the quote is not in the article"
+    },
+    {
+     "place": "West Africa",
+     "quote": "The empire spread from the Atlantic Ocean to the Aral Sea, from the Atlas Mountains to the Hindu Kush. It was bounded mostly by \"a combination of natural barriers and well-organized states\".",
+     "source": "https://en.wikipedia.org/wiki/Spread_of_Islam",
+     "year": null,
+     "how": [],
+     "how_not_in_quote": [],
+     "at": null,
+     "verdict": "uncertain",
+     "reason": "the quote does not name 'West Africa'"
+    },
+    {
+     "place": "Central Asia",
+     "quote": "The empire spread from the Atlantic Ocean to the Aral Sea, from the Atlas Mountains to the Hindu Kush. It was bounded mostly by \"a combination of natural barriers and well-organized states\".",
+     "source": "https://en.wikipedia.org/wiki/Spread_of_Islam",
+     "year": null,
+     "how": [],
+     "how_not_in_quote": [],
+     "at": null,
+     "verdict": "uncertain",
+     "reason": "the quote does not name 'Central Asia'"
+    },
+    {
+     "place": "Timbuktu",
+     "quote": "In Africa, Islam spread along three routes, across the Sahara and Sahel via trading towns such as Timbuktu, up the Nile Valley through the Sudan up to Uganda and across the Red Sea and down East Africa through settlements such as Mombasa and Zanzibar.",
+     "source": "https://en.wikipedia.org/wiki/Spread_of_Islam",
+     "year": null,
+     "how": [],
+     "how_not_in_quote": [],
+     "at": {
+      "name": "Timbuktu Region",
+      "lon": -3,
+      "lat": 16.3,
+      "source": "Wikidata Q339462"
+     },
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words; no year in the quote"
+    },
+    {
+     "place": "Sahel and regions south of the Sahara",
+     "quote": "Significant conversions also occurred beyond the extent of the empire such as that of the Turkic tribes in Central Asia and peoples living in regions south of the Sahara and north of the Sahel in Africa through contact with Muslim traders active in the area and Sufi orders.",
+     "source": "https://en.wikipedia.org/wiki/Spread_of_Islam",
+     "year": null,
+     "how": [],
+     "how_not_in_quote": [],
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words; no year in the quote; the place could not be located, so it is listed, not drawn"
+    },
+    {
+     "place": "Sudan to Uganda",
+     "quote": "In Africa, Islam spread along three routes, across the Sahara and Sahel via trading towns such as Timbuktu, up the Nile Valley through the Sudan up to Uganda and across the Red Sea and down East Africa through settlements such as Mombasa and Zanzibar.",
+     "source": "https://en.wikipedia.org/wiki/Spread_of_Islam",
+     "year": null,
+     "how": [],
+     "how_not_in_quote": [],
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words; no year in the quote; the place could not be located, so it is listed, not drawn"
+    },
+    {
+     "place": "Mombasa and Zanzibar",
+     "quote": "In Africa, Islam spread along three routes, across the Sahara and Sahel via trading towns such as Timbuktu, up the Nile Valley through the Sudan up to Uganda and across the Red Sea and down East Africa through settlements such as Mombasa and Zanzibar.",
+     "source": "https://en.wikipedia.org/wiki/Spread_of_Islam",
+     "year": null,
+     "how": [],
+     "how_not_in_quote": [],
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words; no year in the quote; the place could not be located, so it is listed, not drawn"
+    },
+    {
+     "place": "Anatolia",
+     "quote": "the migration of substantial Muslim Turkish populations into the areas of Anatolia and the Balkans, the \"social and cultural relevance of Islam\" were enhanced and a large number of peoples were converted.",
+     "source": "https://en.wikipedia.org/wiki/Spread_of_Islam",
+     "year": null,
+     "how": [],
+     "how_not_in_quote": [],
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words; no year in the quote; the place could not be located, so it is listed, not drawn"
+    },
+    {
+     "place": "Balkans",
+     "quote": "the migration of substantial Muslim Turkish populations into the areas of Anatolia and the Balkans, the \"social and cultural relevance of Islam\" were enhanced and a large number of peoples were converted.",
+     "source": "https://en.wikipedia.org/wiki/Spread_of_Islam",
+     "year": null,
+     "how": [],
+     "how_not_in_quote": [],
+     "at": {
+      "name": "Balkans",
+      "lon": 22,
+      "lat": 42,
+      "source": "Wikidata Q23522"
+     },
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words; no year in the quote"
+    },
+    {
+     "place": "Jerusalem",
+     "quote": "The Siege of Jerusalem (636–637) by the forces of the Rashidun caliph Umar against the Byzantines began in November 636. For four months, the siege continued. Ultimately, the Greek Orthodox Patriarch of Jerusalem, Sophronius, an ethnic Arab, agreed to surrender Jerusalem to Umar in person. The caliph, then in Medina, agreed to these terms and travelled to Jerusalem to sign the capitulation in the spring of 637.",
+     "source": "https://en.wikipedia.org/wiki/Spread_of_Islam",
+     "year": 637,
+     "how": [],
+     "how_not_in_quote": [],
+     "at": {
+      "name": "Jerusalem",
+      "lon": 35.234,
+      "lat": 31.777,
+      "source": "project gazetteer"
+     },
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    },
+    {
+     "place": "Jerusalem",
+     "quote": "The sixth Fatimid caliph, al-Hakim bi-amr Allah (996–1021), who was believed to be \"God made manifest\" by his most zealous Shi'a followers, now known as the Druze, destroyed the Holy Sepulchre in 1009.",
+     "source": "https://en.wikipedia.org/wiki/Spread_of_Islam",
+     "year": null,
+     "how": [],
+     "how_not_in_quote": [],
+     "at": null,
+     "verdict": "uncertain",
+     "reason": "the quote does not name 'Jerusalem'"
+    },
+    {
+     "place": "Alexandria",
+     "quote": "In the initial invasion, the victorious Muslims granted religious freedom to the Christian community in Alexandria, and the Alexandrians quickly recalled their exiled monophysite patriarch to rule over them, subject only to the ultimate political authority of the conquerors.",
+     "source": "https://en.wikipedia.org/wiki/Spread_of_Islam",
+     "year": null,
+     "how": [],
+     "how_not_in_quote": [],
+     "at": {
+      "name": "Alexandria",
+      "lon": 29.892,
+      "lat": 31.198,
+      "source": "project gazetteer"
+     },
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words; no year in the quote"
+    },
+    {
+     "place": "Tunisia",
+     "quote": "Byzantine rule was ended by the Arabs, who invaded Tunisia from 647 to 648 and Morocco in 682 in the course of their drive to expand the power of Islam.",
+     "source": "https://en.wikipedia.org/wiki/Spread_of_Islam",
+     "year": 647,
+     "how": [
+      "conquest"
+     ],
+     "how_not_in_quote": [],
+     "at": {
+      "name": "Tunisia",
+      "lon": 8.9,
+      "lat": 33.8,
+      "source": "project gazetteer"
+     },
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    },
+    {
+     "place": "Morocco",
+     "quote": "Byzantine rule was ended by the Arabs, who invaded Tunisia from 647 to 648 and Morocco in 682 in the course of their drive to expand the power of Islam.",
+     "source": "https://en.wikipedia.org/wiki/Spread_of_Islam",
+     "year": 682,
+     "how": [
+      "conquest"
+     ],
+     "how_not_in_quote": [],
+     "at": {
+      "name": "Morocco",
+      "lon": -6.04,
+      "lat": 32.1,
+      "source": "project gazetteer"
+     },
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    },
+    {
+     "place": "Kairouan",
+     "quote": "In 670, the Arab general and conqueror Uqba ibn Nafi established the city of Kairouan (in Tunisia) and the Great Mosque (also known as the Mosque of Uqba), which is the ancestor of all the mosques of the western Islamic world.",
+     "source": "https://en.wikipedia.org/wiki/Spread_of_Islam",
+     "year": null,
+     "how": [],
+     "how_not_in_quote": [
+      "rulers' conversion"
+     ],
+     "at": {
+      "name": "Kairouan",
+      "lon": 10.1,
+      "lat": 35.683,
+      "source": "Wikidata Q179570"
+     },
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words; no year in the quote"
+    },
+    {
+     "place": "Iberian Peninsula",
+     "quote": "The Arabs drew heavily on Berbers for troops in the Muslim conquest of the Iberian Peninsula, which began in 711.",
+     "source": "https://en.wikipedia.org/wiki/Spread_of_Islam",
+     "year": 711,
+     "how": [],
+     "how_not_in_quote": [
+      "migration"
+     ],
+     "at": {
+      "name": "Iberian Peninsula",
+      "lon": -4.239,
+      "lat": 40.24,
+      "source": "Wikidata Q12837"
+     },
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    },
+    {
+     "place": "Sahara and Sahel",
+     "quote": "At first, only Berbers nearer the coast were involved, but by the 11th century, Muslim affiliation had begun to spread far into the Sahara and Sahel.",
+     "source": "https://en.wikipedia.org/wiki/Spread_of_Islam",
+     "year": 1001,
+     "how": [],
+     "how_not_in_quote": [
+      "migration"
+     ],
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words; the place could not be located, so it is listed, not drawn"
+    },
+    {
+     "place": "Somaliland",
+     "quote": "The victory of the Muslims over the Quraysh in the 7th century had a significant impact on local merchants and sailors, as their trading partners in Arabia had then all adopted Islam, and the major trading routes in the Mediterranean and the Red Sea came under the sway of the Muslim Caliphs. Through trade, Islam spread among the Somali population in coastal cities.",
+     "source": "https://en.wikipedia.org/wiki/Spread_of_Islam",
+     "year": null,
+     "how": [],
+     "how_not_in_quote": [],
+     "at": null,
+     "verdict": "uncertain",
+     "reason": "the quote does not name 'Somaliland'"
+    },
+    {
+     "place": "Zanzibar",
+     "quote": "On the east coast of Africa, where Arab mariners had for many years journeyed to trade, mainly in slaves, Arabs founded permanent colonies on the offshore islands, especially on Zanzibar, in the 9th and 10th centuries. From there, Arab trade routes into the interior of Africa helped the slow acceptance of Islam.",
+     "source": "https://en.wikipedia.org/wiki/Spread_of_Islam",
+     "year": 801,
+     "how": [
+      "trade"
+     ],
+     "how_not_in_quote": [],
+     "at": {
+      "name": "Zanzibar",
+      "lon": 39.33,
+      "lat": -5.97,
+      "source": "project gazetteer"
+     },
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    },
+    {
+     "place": "Kilwa Sultanate",
+     "quote": "By the 10th century, the Kilwa Sultanate was founded by Ali ibn al-Hassan Shirazi (one of seven sons of a ruler of Shiraz, Persia, his mother was an Abyssinian slave girl). Upon his father's death, Ali was driven out of his inheritance by his brothers. His successors would rule the most powerful of sultanates on the Swahili coast.",
+     "source": "https://en.wikipedia.org/wiki/Spread_of_Islam",
+     "year": 901,
+     "how": [],
+     "how_not_in_quote": [
+      "trade"
+     ],
+     "at": {
+      "name": "Kilwa Sultanate",
+      "lon": 39.523,
+      "lat": -8.958,
+      "source": "Wikidata Q3107156"
+     },
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    },
+    {
+     "place": "Taraz",
+     "quote": "The population within its areas began firmly accepting Islam in significant numbers, notably in Taraz, now in modern-day Kazakhstan.",
+     "source": "https://en.wikipedia.org/wiki/Spread_of_Islam",
+     "year": null,
+     "how": [],
+     "how_not_in_quote": [],
+     "at": {
+      "name": "Taraz",
+      "lon": 71.367,
+      "lat": 42.883,
+      "source": "Wikidata Q486545"
+     },
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words; no year in the quote"
+    },
+    {
+     "place": "Malabar region",
+     "quote": "According to Historians Elliot and Dowson in their book The History of India as told by its own Historians, the first ship bearing Muslim travelers was seen on the Indian coast as early as 630 CE.",
+     "source": "https://en.wikipedia.org/wiki/Spread_of_Islam",
+     "year": null,
+     "how": [],
+     "how_not_in_quote": [],
+     "at": null,
+     "verdict": "uncertain",
+     "reason": "the quote does not name 'Malabar region'"
+    },
+    {
+     "place": "Kodungallur, Kerala",
+     "quote": "The first Indian mosque is thought to have been built in 629 CE, purportedly at the behest of an unknown Chera dynasty ruler, during the lifetime of Muhammad (c. 571–632) in Kodungallur, in the district of Thrissur, Kerala, by Malik Bin Deenar.",
+     "source": "https://en.wikipedia.org/wiki/Spread_of_Islam",
+     "year": 629,
+     "how": [],
+     "how_not_in_quote": [
+      "trade"
+     ],
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words; the place could not be located, so it is listed, not drawn"
+    },
+    {
+     "place": "Chittagong",
+     "quote": "In Bengal, Arab merchants helped found the Port of Chittagong.",
+     "source": "https://en.wikipedia.org/wiki/Spread_of_Islam",
+     "year": null,
+     "how": [
+      "trade"
+     ],
+     "how_not_in_quote": [],
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words; no year in the quote; the place could not be located, so it is listed, not drawn"
+    },
+    {
+     "place": "Malacca",
+     "quote": "The spread of Islam generally followed the trade routes east through the primarily Buddhist region, and a half century later, in the Malaccas, the first dynasty arose as the Sultanate of Malacca at the far end of the archipelago, following the conversion of Parameswara Dewa Shah to Islam and the adoption of the name Muhammad Iskandar Shah after his marriage to a daughter of the ruler of Pasai.",
+     "source": "https://en.wikipedia.org/wiki/Spread_of_Islam",
+     "year": null,
+     "how": [
+      "trade"
+     ],
+     "how_not_in_quote": [],
+     "at": {
+      "name": "Malacca",
+      "lon": 102.251,
+      "lat": 2.2,
+      "source": "Wikidata Q185221"
+     },
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words; no year in the quote"
+    },
+    {
+     "place": "Aceh",
+     "quote": "The first communities arose in Northern Sumatra (Aceh) and the Malacca's remained a stronghold of Islam from where it was propagated along the trade routes in the region.",
+     "source": "https://en.wikipedia.org/wiki/Spread_of_Islam",
+     "year": null,
+     "how": [
+      "trade"
+     ],
+     "how_not_in_quote": [],
+     "at": {
+      "name": "Aceh",
+      "lon": 95.341,
+      "lat": 5.57,
+      "source": "Wikidata Q1823"
+     },
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words; no year in the quote"
+    },
+    {
+     "place": "Mindanao",
+     "quote": "In 1380, Sufi orders carried Islam from here on to Mindanao.",
+     "source": "https://en.wikipedia.org/wiki/Spread_of_Islam",
+     "year": null,
+     "how": [],
+     "how_not_in_quote": [
+      "trade"
+     ],
+     "at": {
+      "name": "Mindanao",
+      "lon": 125,
+      "lat": 7.5,
+      "source": "Wikidata Q4294079"
+     },
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words; no year in the quote"
+    },
+    {
+     "place": "Java",
+     "quote": "by the time Raja Kertawijaya converted in 1475 at the hands of Sufi sheikh Rahmat, the Sultanate was already of a Muslim character.",
+     "source": "https://en.wikipedia.org/wiki/Spread_of_Islam",
+     "year": null,
+     "how": [],
+     "how_not_in_quote": [],
+     "at": null,
+     "verdict": "uncertain",
+     "reason": "the quote does not name 'Java'"
+    },
+    {
+     "place": "Vietnam",
+     "quote": "In Vietnam, the Cham people were proselytized through contact with traders and missionaries from Kelantan.",
+     "source": "https://en.wikipedia.org/wiki/Spread_of_Islam",
+     "year": null,
+     "how": [
+      "missionaries"
+     ],
+     "how_not_in_quote": [],
+     "at": {
+      "name": "Vietnam",
+      "lon": 107.84,
+      "lat": 15.97,
+      "source": "project gazetteer"
+     },
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words; no year in the quote"
+    },
+    {
+     "place": "Pechenegs",
+     "quote": "The Muslim prisoner was brought into the territory of the Pechenegs, where he taught and converted individuals to Islam.",
+     "source": "https://en.wikipedia.org/wiki/Spread_of_Islam",
+     "year": null,
+     "how": [
+      "missionaries"
+     ],
+     "how_not_in_quote": [],
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words; no year in the quote; the place could not be located, so it is listed, not drawn"
+    },
+    {
+     "place": "Volga Bulgaria",
+     "quote": "The Bulgars of the Volga (to whom the modern Volga Tatars trace their Islamic roots) adopted Islam by the 10th century under Almış.",
+     "source": "https://en.wikipedia.org/wiki/Spread_of_Islam",
+     "year": 901,
+     "how": [],
+     "how_not_in_quote": [
+      "rulers' conversion"
+     ],
+     "at": {
+      "name": "Volga Bulgaria",
+      "lon": 49.033,
+      "lat": 54.967,
+      "source": "Wikidata Q185488"
+     },
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    },
+    {
+     "place": "Chagatai Khanate",
+     "quote": "In the 1330s, the Mongol ruler of the Chagatai Khanate (in Central Asia) converted to Islam, causing the eastern part of his realm (called Moghulistan) to rebel.",
+     "source": "https://en.wikipedia.org/wiki/Spread_of_Islam",
+     "year": 1330,
+     "how": [],
+     "how_not_in_quote": [
+      "migration"
+     ],
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words; the place could not be located, so it is listed, not drawn"
+    },
+    {
+     "place": "Cordoba in Spain",
+     "quote": "A major development in the history of Muslim Spain was the dynastic change in 750 in the Arab Caliphate, when an Umayyad Prince escaped the slaughter of his family in Damascus, fled to Cordoba in Spain, and created a new Islamic state in the area.",
+     "source": "https://en.wikipedia.org/wiki/Spread_of_Islam",
+     "year": null,
+     "how": [],
+     "how_not_in_quote": [],
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words; no year in the quote; the place could not be located, so it is listed, not drawn"
+    },
+    {
+     "place": "Granada in the south",
+     "quote": "The last Muslim kingdom of Granada in the south was finally taken in 1492 by Queen Isabelle of Castile and Ferdinand of Aragon.",
+     "source": "https://en.wikipedia.org/wiki/Spread_of_Islam",
+     "year": 1492,
+     "how": [],
+     "how_not_in_quote": [],
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words; the place could not be located, so it is listed, not drawn"
+    },
+    {
+     "place": "Valencia",
+     "quote": "In 1238, James I of Aragon took Valencia.",
+     "source": "https://en.wikipedia.org/wiki/Spread_of_Islam",
+     "year": 1238,
+     "how": [],
+     "how_not_in_quote": [],
+     "at": {
+      "name": "Valencia",
+      "lon": -0.376,
+      "lat": 39.47,
+      "source": "project gazetteer"
+     },
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    },
+    {
+     "place": "Cordoba",
+     "quote": "In 1236, the ancient Roman city of Cordoba was reconquered by Ferdinand III of Castile,",
+     "source": "https://en.wikipedia.org/wiki/Spread_of_Islam",
+     "year": 1236,
+     "how": [],
+     "how_not_in_quote": [],
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words; the place could not be located, so it is listed, not drawn"
+    },
+    {
+     "place": "Seville",
+     "quote": "in 1248, the city of Seville was also reconquered.",
+     "source": "https://en.wikipedia.org/wiki/Spread_of_Islam",
+     "year": 1248,
+     "how": [],
+     "how_not_in_quote": [],
+     "at": {
+      "name": "Seville",
+      "lon": -5.995,
+      "lat": 37.389,
+      "source": "project gazetteer"
+     },
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    },
+    {
+     "place": "Balkans",
+     "quote": "Ottoman conquests were initially military and economic enterprises, and religious conversions were not their primary objective.",
+     "source": "https://en.wikipedia.org/wiki/Spread_of_Islam",
+     "year": null,
+     "how": [],
+     "how_not_in_quote": [],
+     "at": null,
+     "verdict": "uncertain",
+     "reason": "the quote does not name 'Balkans'"
+    }
+   ]
+  },
+  {
+   "religion": "Buddhism",
+   "articles": [
+    {
+     "title": "Silk Road transmission of Buddhism",
+     "source": "https://en.wikipedia.org/wiki/Silk_Road_transmission_of_Buddhism",
+     "parts": 5
+    },
+    {
+     "title": "History of Buddhism",
+     "source": "https://en.wikipedia.org/wiki/History_of_Buddhism",
+     "parts": 8
+    }
+   ],
+   "steps": [
+    {
+     "place": "Gaochang",
+     "quote": "Gaochang, strategically located in the middle of the Silk Road, was a crucial center for the spread of Buddhism along the Silk Road. Surrounded by major trade routes and diverse ethnic groups, it became a melting pot of traditions. Buddhism thrived in this environment, shaped by Indian, Central Asian, and Han Chinese influences. As Buddhist teachings moved eastward and westward, Gaochang played a crucial role in their transmission and adaptation. This cultural exchange enriched its religious landscape, blending local traditions with Buddhist practices, making Gaochang a significant center for Buddhism along the Silk Road.",
+     "source": "https://en.wikipedia.org/wiki/Silk_Road_transmission_of_Buddhism",
+     "year": null,
+     "how": [
+      "trade"
+     ],
+     "how_not_in_quote": [],
+     "at": {
+      "name": "Gaochang",
+      "lon": 89.529,
+      "lat": 42.853,
+      "source": "Wikidata Q877381"
+     },
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words; no year in the quote"
+    },
+    {
+     "place": "Tarim Basin",
+     "quote": "Extensive contacts however started in the 2nd century CE, probably as a consequence of the expansion of the Greco-Buddhist Kushan Empire into the Chinese territory of the Tarim Basin, with the missionary efforts of a great number of Central Asian Buddhist monks to Chinese lands.",
+     "source": "https://en.wikipedia.org/wiki/Silk_Road_transmission_of_Buddhism",
+     "year": 101,
+     "how": [],
+     "how_not_in_quote": [
+      "trade"
+     ],
+     "at": {
+      "name": "Tarim Basin",
+      "lon": 76.05,
+      "lat": 39.467,
+      "source": "Wikidata Q216622"
+     },
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    },
+    {
+     "place": "Loyang and Nanjing",
+     "quote": "Central Asian Buddhist missionaries became active shortly thereafter in the Chinese capitals of Loyang and Nanjing, where they distinguished themselves by their translation work. They promoted both Nikāya and Mahayana scriptures. Thirty-seven of these early translators of Buddhist texts are known.",
+     "source": "https://en.wikipedia.org/wiki/Silk_Road_transmission_of_Buddhism",
+     "year": null,
+     "how": [
+      "missionaries"
+     ],
+     "how_not_in_quote": [],
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words; no year in the quote; the place could not be located, so it is listed, not drawn"
+    },
+    {
+     "place": "Kushan Empire",
+     "quote": "In the middle of the 2nd century, the Kushan Empire under king Kaniṣka from its capital at Purushapura (modern Peshawar), India expanded into Central Asia. As a consequence, cultural exchanges greatly increased with the regions of Kashgar, Khotan and Yarkand (all in the Tarim Basin, modern Xinjiang).",
+     "source": "https://en.wikipedia.org/wiki/Silk_Road_transmission_of_Buddhism",
+     "year": 101,
+     "how": [],
+     "how_not_in_quote": [
+      "migration"
+     ],
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words; the place could not be located, so it is listed, not drawn"
+    },
+    {
+     "place": "China",
+     "quote": "The first documented translation of Buddhist scriptures into Chinese occurs in 148 CE with the arrival of the Parthian prince-turned-monk, An Shigao. He worked to establish Buddhist temples in Luoyang and organized the translation of Buddhist scriptures into Chinese, testifying to the beginning of a wave of Central Asian Buddhist proselytism that was to last several centuries. An Shigao translated Buddhist texts on basic doctrines, meditation and abhidharma. An Xuan, a Parthian layman who worked alongside An Shigao, also translated an early Mahayana Buddhist text on the bodhisattva path.",
+     "source": "https://en.wikipedia.org/wiki/Silk_Road_transmission_of_Buddhism",
+     "year": null,
+     "how": [],
+     "how_not_in_quote": [],
+     "at": null,
+     "verdict": "uncertain",
+     "reason": "the quote does not name 'China'"
+    },
+    {
+     "place": "China",
+     "quote": "Mahayana Buddhism was first widely propagated in China by the Kushan monk Lokakṣema (active ca. 164–186 CE), who came from the ancient Buddhist kingdom of Gandhāra. Lokakṣema translated important Mahayana sūtras such as the Aṣṭasāhasrikā Prajñāpāramitā Sūtra, as well as rare, early Mahayana sūtras on topics such as samādhi and meditation on the buddha Akṣobhya. These translations from Lokakṣema continue to give insight into the early period of Mahayana Buddhism.",
+     "source": "https://en.wikipedia.org/wiki/Silk_Road_transmission_of_Buddhism",
+     "year": 164,
+     "how": [],
+     "how_not_in_quote": [
+      "migration"
+     ],
+     "at": {
+      "name": "China",
+      "lon": 99.07,
+      "lat": 36.95,
+      "source": "project gazetteer"
+     },
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    },
+    {
+     "place": "Gandhāra",
+     "quote": "Five monks from Gandhāra who traveled in 485 CE to the country of Fusang (\"the country of the extreme east\" beyond the sea, probably Japan), where they introduced Buddhism.",
+     "source": "https://en.wikipedia.org/wiki/Silk_Road_transmission_of_Buddhism",
+     "year": 485,
+     "how": [],
+     "how_not_in_quote": [
+      "migration"
+     ],
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words; the place could not be located, so it is listed, not drawn"
+    },
+    {
+     "place": "Japan",
+     "quote": "Five monks from Gandhāra who traveled in 485 CE to the country of Fusang (\"the country of the extreme east\" beyond the sea, probably Japan), where they introduced Buddhism.",
+     "source": "https://en.wikipedia.org/wiki/Silk_Road_transmission_of_Buddhism",
+     "year": null,
+     "how": [],
+     "how_not_in_quote": [
+      "migration"
+     ],
+     "at": {
+      "name": "Japan",
+      "lon": 143.27,
+      "lat": 43.54,
+      "source": "project gazetteer"
+     },
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words; no year in the quote"
+    },
+    {
+     "place": "Korea",
+     "quote": "Dhyānabhadra – 14th-century monk from Nalanda monastery who travelled to China and Korea during the period of the Yuan dynasty. Founded the Hoemsa temple in Korea.",
+     "source": "https://en.wikipedia.org/wiki/Silk_Road_transmission_of_Buddhism",
+     "year": null,
+     "how": [
+      "rulers' conversion"
+     ],
+     "how_not_in_quote": [],
+     "at": {
+      "name": "Korea",
+      "lon": 126.99,
+      "lat": 38.66,
+      "source": "project gazetteer"
+     },
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words; no year in the quote"
+    },
+    {
+     "place": "China",
+     "quote": "Xuanzang, the most famous Chinese pilgrim, spent 17 years travelling across Central Asia and India in the 7th sanctuary, seeking Buddhist scriptures. His journey, recorded in Records of the Western Regions offers insights into the era's political, cultural, and religious landscape. Bringing back numerous texts, he pioneered a \"new translation period\" that shaped Chinese Buddhism.",
+     "source": "https://en.wikipedia.org/wiki/Silk_Road_transmission_of_Buddhism",
+     "year": null,
+     "how": [],
+     "how_not_in_quote": [],
+     "at": null,
+     "verdict": "uncertain",
+     "reason": "the quote does not name 'China'"
+    },
+    {
+     "place": "Central Asia",
+     "quote": "Buddhism in Central Asia began to decline in the 7th century during the course of the Muslim conquest of Transoxiana.",
+     "source": "https://en.wikipedia.org/wiki/Silk_Road_transmission_of_Buddhism",
+     "year": null,
+     "how": [
+      "conquest"
+     ],
+     "how_not_in_quote": [],
+     "at": {
+      "name": "Central Asia",
+      "lon": 63.9,
+      "lat": 45.3,
+      "source": "Wikidata Q27275"
+     },
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words; no year in the quote"
+    },
+    {
+     "place": "Central Asia",
+     "quote": "This change happened not just because of religious conflict, but also due to political changes, shifts in trade routes, and new alliances that favored the spread of Islam.",
+     "source": "https://en.wikipedia.org/wiki/Silk_Road_transmission_of_Buddhism",
+     "year": null,
+     "how": [],
+     "how_not_in_quote": [],
+     "at": null,
+     "verdict": "uncertain",
+     "reason": "the quote does not name 'Central Asia'"
+    },
+    {
+     "place": "Tarim Basin",
+     "quote": "Buddhist monks and pilgrims to travel between India and China. By the end of the 8th century, the regular exchange of Buddhist teachings and texts between Indian and Chinese monks came to a stop.",
+     "source": "https://en.wikipedia.org/wiki/Silk_Road_transmission_of_Buddhism",
+     "year": null,
+     "how": [],
+     "how_not_in_quote": [],
+     "at": null,
+     "verdict": "uncertain",
+     "reason": "the quote does not name 'Tarim Basin'"
+    },
+    {
+     "place": "China",
+     "quote": "The spread of Buddhism was also linked to trade routes, including sea routes connected to the Silk Road.",
+     "source": "https://en.wikipedia.org/wiki/Silk_Road_transmission_of_Buddhism",
+     "year": null,
+     "how": [],
+     "how_not_in_quote": [],
+     "at": null,
+     "verdict": "uncertain",
+     "reason": "the quote does not name 'China'"
+    },
+    {
+     "place": "Sri Lanka",
+     "quote": "Buddhism spread to Southeast Asia through what is called the Southern Transmission. This form of Buddhism came from the Tamrashatiya school in Sri Lanka and was based on the Pāli Canon, a collection of sacred texts.",
+     "source": "https://en.wikipedia.org/wiki/Silk_Road_transmission_of_Buddhism",
+     "year": null,
+     "how": [],
+     "how_not_in_quote": [
+      "trade"
+     ],
+     "at": {
+      "name": "Sri Lanka",
+      "lon": 80.72,
+      "lat": 7.65,
+      "source": "project gazetteer"
+     },
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words; no year in the quote"
+    },
+    {
+     "place": "Xianyang",
+     "quote": "One story, first appearing in the (597 CE) Lidai sanbao ji 歷代三寶紀, concerns a group of Buddhist priests who arrived in 217 BCE at the capital of Qin Shi Huang in Xianyang (near Xi'an).",
+     "source": "https://en.wikipedia.org/wiki/Silk_Road_transmission_of_Buddhism",
+     "year": -217,
+     "how": [],
+     "how_not_in_quote": [
+      "rulers' conversion"
+     ],
+     "at": {
+      "name": "Xianyang",
+      "lon": 108.709,
+      "lat": 34.33,
+      "source": "Wikidata Q497341"
+     },
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    },
+    {
+     "place": "southern China, the Yangtze River and Huai River region",
+     "quote": "King Ying of Chu was worshipping Laozi and Buddha c. 65 CE",
+     "source": "https://en.wikipedia.org/wiki/Silk_Road_transmission_of_Buddhism",
+     "year": null,
+     "how": [],
+     "how_not_in_quote": [],
+     "at": null,
+     "verdict": "uncertain",
+     "reason": "the quote does not name 'southern China, the Yangtze River and Huai River region'"
+    },
+    {
+     "place": "Han capital Luoyang",
+     "quote": "Emperor Ming established the White Horse Temple c. 68 CE",
+     "source": "https://en.wikipedia.org/wiki/Silk_Road_transmission_of_Buddhism",
+     "year": null,
+     "how": [],
+     "how_not_in_quote": [],
+     "at": null,
+     "verdict": "uncertain",
+     "reason": "the quote does not name 'Han capital Luoyang'"
+    },
+    {
+     "place": "Tianzhu (Northwestern India)",
+     "quote": "The Emperor, to discover the true doctrine, sent an envoy to Tianzhu (Northwestern India) to inquire about the Buddha's doctrine",
+     "source": "https://en.wikipedia.org/wiki/Silk_Road_transmission_of_Buddhism",
+     "year": null,
+     "how": [],
+     "how_not_in_quote": [],
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words; no year in the quote; the place could not be located, so it is listed, not drawn"
+    },
+    {
+     "place": "Chu (a dependent kingdom)",
+     "quote": "Then Ying, the king of Chu [a dependent kingdom which he ruled 41–71 CE], began to believe in this Practice",
+     "source": "https://en.wikipedia.org/wiki/Silk_Road_transmission_of_Buddhism",
+     "year": 41,
+     "how": [],
+     "how_not_in_quote": [],
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words; the place could not be located, so it is listed, not drawn"
+    },
+    {
+     "place": "Korean Peninsula",
+     "quote": "Sundo – a monk from northern Chinese state Former Qin brought Buddhism to Goguryeo in northern Korea in 372 CE",
+     "source": "https://en.wikipedia.org/wiki/Silk_Road_transmission_of_Buddhism",
+     "year": null,
+     "how": [],
+     "how_not_in_quote": [],
+     "at": null,
+     "verdict": "uncertain",
+     "reason": "the quote does not name 'Korean Peninsula'"
+    },
+    {
+     "place": "Silla (central Korea)",
+     "quote": "Ado – a monk who brought Buddhism to Silla in central Korea",
+     "source": "https://en.wikipedia.org/wiki/Silk_Road_transmission_of_Buddhism",
+     "year": null,
+     "how": [],
+     "how_not_in_quote": [],
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words; no year in the quote; the place could not be located, so it is listed, not drawn"
+    },
+    {
+     "place": "Iran",
+     "quote": "In areas such as Iran, Afghanistan, and parts of the Indian subcontinent that were once home to thriving Buddhist communities and monasteries, Buddhist institutions gradually lost support as Islamic rule became more established.",
+     "source": "https://en.wikipedia.org/wiki/Silk_Road_transmission_of_Buddhism",
+     "year": null,
+     "how": [],
+     "how_not_in_quote": [],
+     "at": {
+      "name": "Iran",
+      "lon": 53.83,
+      "lat": 32.66,
+      "source": "project gazetteer"
+     },
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words; no year in the quote"
+    },
+    {
+     "place": "Afghanistan",
+     "quote": "In areas such as Iran, Afghanistan, and parts of the Indian subcontinent that were once home to thriving Buddhist communities and monasteries, Buddhist institutions gradually lost support as Islamic rule became more established.",
+     "source": "https://en.wikipedia.org/wiki/Silk_Road_transmission_of_Buddhism",
+     "year": null,
+     "how": [],
+     "how_not_in_quote": [],
+     "at": {
+      "name": "Afghanistan",
+      "lon": 66.0,
+      "lat": 33.97,
+      "source": "project gazetteer"
+     },
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words; no year in the quote"
+    },
+    {
+     "place": "parts of the Indian subcontinent",
+     "quote": "In areas such as Iran, Afghanistan, and parts of the Indian subcontinent that were once home to thriving Buddhist communities and monasteries, Buddhist institutions gradually lost support as Islamic rule became more established.",
+     "source": "https://en.wikipedia.org/wiki/Silk_Road_transmission_of_Buddhism",
+     "year": null,
+     "how": [],
+     "how_not_in_quote": [],
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words; no year in the quote; the place could not be located, so it is listed, not drawn"
+    },
+    {
+     "place": "Gangetic Plains of eastern-central India",
+     "quote": "For the remaining 45 years of his life, he travelled the Gangetic Plains of eastern-central India (the region of the Ganges River and its tributaries), teaching his doctrine to a diverse range of people from different castes and initiating monks, nuns, and lay people into his order.",
+     "source": "https://en.wikipedia.org/wiki/History_of_Buddhism",
+     "year": null,
+     "how": [],
+     "how_not_in_quote": [],
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words; no year in the quote; the place could not be located, so it is listed, not drawn"
+    },
+    {
+     "place": "Rājagṛha (today's Rajgir)",
+     "quote": "The first Buddhist council is traditionally said to have been held just after Buddha's Parinirvana, and presided over by Mahākāśyapa, one of his most senior disciples, at Rājagṛha (today's Rajgir) with the support of king Ajātasattu.",
+     "source": "https://en.wikipedia.org/wiki/History_of_Buddhism",
+     "year": null,
+     "how": [],
+     "how_not_in_quote": [],
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words; no year in the quote; the place could not be located, so it is listed, not drawn"
+    },
+    {
+     "place": "Vaishali",
+     "quote": "The Second Buddhist council, which took place at Vaishali, approximately one hundred years after Gautama Buddha's parinirvāṇa.",
+     "source": "https://en.wikipedia.org/wiki/History_of_Buddhism",
+     "year": null,
+     "how": [],
+     "how_not_in_quote": [],
+     "at": {
+      "name": "Vaishali district",
+      "lon": 85.126,
+      "lat": 25.987,
+      "source": "Wikidata Q100130"
+     },
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words; no year in the quote"
+    },
+    {
+     "place": "Sri Lanka",
+     "quote": "According to the plates and pillars left by Aśoka (known as the Edicts of Ashoka), emissaries were sent to various countries in order to spread Buddhism, as far south as Sri Lanka and as far west as the Greek kingdoms, in particular the neighboring Greco-Bactrian Kingdom, and possibly even farther to the Mediterranean.",
+     "source": "https://en.wikipedia.org/wiki/History_of_Buddhism",
+     "year": null,
+     "how": [],
+     "how_not_in_quote": [],
+     "at": {
+      "name": "Sri Lanka",
+      "lon": 80.72,
+      "lat": 7.65,
+      "source": "project gazetteer"
+     },
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words; no year in the quote"
+    },
+    {
+     "place": "the Greek kingdoms, in particular the neighboring Greco-Bactrian Kingdom",
+     "quote": "According to the plates and pillars left by Aśoka (known as the Edicts of Ashoka), emissaries were sent to various countries in order to spread Buddhism, as far south as Sri Lanka and as far west as the Greek kingdoms, in particular the neighboring Greco-Bactrian Kingdom, and possibly even farther to the Mediterranean.",
+     "source": "https://en.wikipedia.org/wiki/History_of_Buddhism",
+     "year": null,
+     "how": [],
+     "how_not_in_quote": [],
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words; no year in the quote; the place could not be located, so it is listed, not drawn"
+    },
+    {
+     "place": "the Great Stupa of Sanchi",
+     "quote": "Perhaps the best-preserved example of a Mauryan Buddhist site is the Great Stupa of Sanchi (dating from the 3rd century BCE).",
+     "source": "https://en.wikipedia.org/wiki/History_of_Buddhism",
+     "year": -300,
+     "how": [],
+     "how_not_in_quote": [],
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words; the place could not be located, so it is listed, not drawn"
+    },
+    {
+     "place": "Antiochus II Theos of the Seleucid Empire",
+     "quote": "The conquest by Dharma has been won here, on the borders, and even six hundred yojanas (5,400–9,600 km) away, where the Greek king Antiochos rules, beyond there where the four kings named Ptolemy, Antigonos, Magas and Alexander rule, likewise in the south among the Cholas, the Pandyas, and as far as Tamraparni (Sri Lanka).",
+     "source": "https://en.wikipedia.org/wiki/History_of_Buddhism",
+     "year": null,
+     "how": [],
+     "how_not_in_quote": [],
+     "at": null,
+     "verdict": "uncertain",
+     "reason": "the quote does not name 'Antiochus II Theos of the Seleucid Empire'"
+    },
+    {
+     "place": "Ptolemy II Philadelphos of Egypt",
+     "quote": "The conquest by Dharma has been won here, on the borders, and even six hundred yojanas (5,400–9,600 km) away, where the Greek king Antiochos rules, beyond there where the four kings named Ptolemy, Antigonos, Magas and Alexander rule, likewise in the south among the Cholas, the Pandyas, and as far as Tamraparni (Sri Lanka).",
+     "source": "https://en.wikipedia.org/wiki/History_of_Buddhism",
+     "year": null,
+     "how": [],
+     "how_not_in_quote": [],
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words; no year in the quote; the place could not be located, so it is listed, not drawn"
+    },
+    {
+     "place": "Antigonus Gonatas of Macedonia",
+     "quote": "The conquest by Dharma has been won here, on the borders, and even six hundred yojanas (5,400–9,600 km) away, where the Greek king Antiochos rules, beyond there where the four kings named Ptolemy, Antigonos, Magas and Alexander rule, likewise in the south among the Cholas, the Pandyas, and as far as Tamraparni (Sri Lanka).",
+     "source": "https://en.wikipedia.org/wiki/History_of_Buddhism",
+     "year": null,
+     "how": [],
+     "how_not_in_quote": [],
+     "at": null,
+     "verdict": "uncertain",
+     "reason": "the quote does not name 'Antigonus Gonatas of Macedonia'"
+    },
+    {
+     "place": "Magas in Cyrenaica",
+     "quote": "The conquest by Dharma has been won here, on the borders, and even six hundred yojanas (5,400–9,600 km) away, where the Greek king Antiochos rules, beyond there where the four kings named Ptolemy, Antigonos, Magas and Alexander rule, likewise in the south among the Cholas, the Pandyas, and as far as Tamraparni (Sri Lanka).",
+     "source": "https://en.wikipedia.org/wiki/History_of_Buddhism",
+     "year": null,
+     "how": [],
+     "how_not_in_quote": [],
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words; no year in the quote; the place could not be located, so it is listed, not drawn"
+    },
+    {
+     "place": "Alexander II in Epirus",
+     "quote": "The conquest by Dharma has been won here, on the borders, and even six hundred yojanas (5,400–9,600 km) away, where the Greek king Antiochos rules, beyond there where the four kings named Ptolemy, Antigonos, Magas and Alexander rule, likewise in the south among the Cholas, the Pandyas, and as far as Tamraparni (Sri Lanka).",
+     "source": "https://en.wikipedia.org/wiki/History_of_Buddhism",
+     "year": null,
+     "how": [],
+     "how_not_in_quote": [],
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words; no year in the quote; the place could not be located, so it is listed, not drawn"
+    },
+    {
+     "place": "Sri Lanka",
+     "quote": "Ashoka's son Mahinda brought Buddhism to the island during the 2nd century BCE.",
+     "source": "https://en.wikipedia.org/wiki/History_of_Buddhism",
+     "year": null,
+     "how": [],
+     "how_not_in_quote": [],
+     "at": null,
+     "verdict": "uncertain",
+     "reason": "the quote does not name 'Sri Lanka'"
+    },
+    {
+     "place": "Gandhāra",
+     "quote": "Kushan royal support and the opening of trade routes allowed Gandharan Buddhism to spread along the Silk Road to Central Asia, the Tarim Basin and thus to China.",
+     "source": "https://en.wikipedia.org/wiki/History_of_Buddhism",
+     "year": null,
+     "how": [],
+     "how_not_in_quote": [],
+     "at": null,
+     "verdict": "uncertain",
+     "reason": "the quote does not name 'Gandhāra'"
+    },
+    {
+     "place": "Peshawar (Skt. Purusapura)",
+     "quote": "During his reign, stupas and monasteries were built in the Gandhāran city of Peshawar (Skt. Purusapura), which he used as a capital.",
+     "source": "https://en.wikipedia.org/wiki/History_of_Buddhism",
+     "year": null,
+     "how": [],
+     "how_not_in_quote": [],
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words; no year in the quote; the place could not be located, so it is listed, not drawn"
+    },
+    {
+     "place": "Gandhāra",
+     "quote": "The Buddhist art of Kushan Gandhara was a synthesis of Greco-Roman, Iranian and Indian elements.",
+     "source": "https://en.wikipedia.org/wiki/History_of_Buddhism",
+     "year": null,
+     "how": [],
+     "how_not_in_quote": [],
+     "at": null,
+     "verdict": "uncertain",
+     "reason": "the quote does not name 'Gandhāra'"
+    },
+    {
+     "place": "Central Asia",
+     "quote": "Buddhism was present in this region from about the second century BCE.",
+     "source": "https://en.wikipedia.org/wiki/History_of_Buddhism",
+     "year": null,
+     "how": [],
+     "how_not_in_quote": [],
+     "at": null,
+     "verdict": "uncertain",
+     "reason": "the quote does not name 'Central Asia'"
+    },
+    {
+     "place": "Khotan",
+     "quote": "The Kingdom of Khotan was one of the earliest Buddhist kingdoms in the area and helped transmit Buddhism from India to China.",
+     "source": "https://en.wikipedia.org/wiki/History_of_Buddhism",
+     "year": null,
+     "how": [],
+     "how_not_in_quote": [],
+     "at": {
+      "name": "Hotan",
+      "lon": 79.933,
+      "lat": 37.101,
+      "source": "Wikidata Q235389"
+     },
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words; no year in the quote"
+    },
+    {
+     "place": "Central Asia",
+     "quote": "The Kushan Empire's unification of most of this area and their support of Buddhism allowed it to easily spread along the trade routes of the region throughout Central Asia.",
+     "source": "https://en.wikipedia.org/wiki/History_of_Buddhism",
+     "year": null,
+     "how": [
+      "trade"
+     ],
+     "how_not_in_quote": [],
+     "at": {
+      "name": "Central Asia",
+      "lon": 63.9,
+      "lat": 45.3,
+      "source": "Wikidata Q27275"
+     },
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words; no year in the quote"
+    },
+    {
+     "place": "modern-day Pakistan, Kashmir, Afghanistan, Uzbekistan, Turkmenistan and Tajikistan",
+     "quote": "Buddhism would eventually reach modern-day Pakistan, Kashmir, Afghanistan, Uzbekistan, Turkmenistan and Tajikistan.",
+     "source": "https://en.wikipedia.org/wiki/History_of_Buddhism",
+     "year": null,
+     "how": [],
+     "how_not_in_quote": [
+      "trade"
+     ],
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words; no year in the quote; the place could not be located, so it is listed, not drawn"
+    },
+    {
+     "place": "Tarim Basin",
+     "quote": "The Uyghurs conquered the area in the 8th century and blended with the local Iranian peoples, absorbing the Buddhist culture of the region.",
+     "source": "https://en.wikipedia.org/wiki/History_of_Buddhism",
+     "year": null,
+     "how": [],
+     "how_not_in_quote": [],
+     "at": null,
+     "verdict": "uncertain",
+     "reason": "the quote does not name 'Tarim Basin'"
+    },
+    {
+     "place": "Xinjiang",
+     "quote": "The Uyghurs also restored cave temples and repainted Buddhist wall paintings such as at Bezeklik.",
+     "source": "https://en.wikipedia.org/wiki/History_of_Buddhism",
+     "year": null,
+     "how": [],
+     "how_not_in_quote": [],
+     "at": null,
+     "verdict": "uncertain",
+     "reason": "the quote does not name 'Xinjiang'"
+    },
+    {
+     "place": "Nalanda",
+     "quote": "Gupta rulers such as Kumaragupta I (c. 414–455 CE) supported Buddhism. He enlarged Nālandā university, which became the largest and most influential Buddhist university in India for many centuries.",
+     "source": "https://en.wikipedia.org/wiki/History_of_Buddhism",
+     "year": null,
+     "how": [],
+     "how_not_in_quote": [],
+     "at": null,
+     "verdict": "uncertain",
+     "reason": "the quote does not name 'Nalanda'"
+    },
+    {
+     "place": "Bengal region",
+     "quote": "The Pālas were stanch supporters of Buddhism, and built several important Buddhist centers, such as Vikramashila, Somapura and Odantapuri.",
+     "source": "https://en.wikipedia.org/wiki/History_of_Buddhism",
+     "year": null,
+     "how": [],
+     "how_not_in_quote": [],
+     "at": null,
+     "verdict": "uncertain",
+     "reason": "the quote does not name 'Bengal region'"
+    },
+    {
+     "place": "China",
+     "quote": "Buddhism was introduced in China during the Han dynasty (206 BCE – 220 CE) and was present by around 50 CE",
+     "source": "https://en.wikipedia.org/wiki/History_of_Buddhism",
+     "year": -206,
+     "how": [],
+     "how_not_in_quote": [],
+     "at": {
+      "name": "China",
+      "lon": 99.07,
+      "lat": 36.95,
+      "source": "project gazetteer"
+     },
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    },
+    {
+     "place": "China",
+     "quote": "The first documented Buddhist texts translated into Chinese are those of the Parthian An Shigao (148–180 CE)",
+     "source": "https://en.wikipedia.org/wiki/History_of_Buddhism",
+     "year": null,
+     "how": [],
+     "how_not_in_quote": [],
+     "at": null,
+     "verdict": "uncertain",
+     "reason": "the quote does not name 'China'"
+    },
+    {
+     "place": "China",
+     "quote": "The first known Mahāyāna scriptural texts are translations into Chinese by the Kushan monk Lokakṣema in Luoyang, between 178 and 189 CE",
+     "source": "https://en.wikipedia.org/wiki/History_of_Buddhism",
+     "year": null,
+     "how": [],
+     "how_not_in_quote": [],
+     "at": null,
+     "verdict": "uncertain",
+     "reason": "the quote does not name 'China'"
+    },
+    {
+     "place": "China",
+     "quote": "Buddhism continued to grow during the early Tang dynasty (618–907)",
+     "source": "https://en.wikipedia.org/wiki/History_of_Buddhism",
+     "year": null,
+     "how": [],
+     "how_not_in_quote": [],
+     "at": null,
+     "verdict": "uncertain",
+     "reason": "the quote does not name 'China'"
+    },
+    {
+     "place": "China",
+     "quote": "Buddhism suffered a setback during the Great Anti-Buddhist Persecution of 845",
+     "source": "https://en.wikipedia.org/wiki/History_of_Buddhism",
+     "year": null,
+     "how": [],
+     "how_not_in_quote": [],
+     "at": null,
+     "verdict": "uncertain",
+     "reason": "the quote does not name 'China'"
+    },
+    {
+     "place": "China",
+     "quote": "Buddhism recovered during the Song dynasty (960–1279), which is known as the \"golden age\" of Chan",
+     "source": "https://en.wikipedia.org/wiki/History_of_Buddhism",
+     "year": null,
+     "how": [],
+     "how_not_in_quote": [],
+     "at": null,
+     "verdict": "uncertain",
+     "reason": "the quote does not name 'China'"
+    },
+    {
+     "place": "China",
+     "quote": "During the Yuan dynasty, Tibetan Buddhism became the state religion",
+     "source": "https://en.wikipedia.org/wiki/History_of_Buddhism",
+     "year": null,
+     "how": [],
+     "how_not_in_quote": [],
+     "at": null,
+     "verdict": "uncertain",
+     "reason": "the quote does not name 'China'"
+    },
+    {
+     "place": "China",
+     "quote": "In the Ming (1368–1644), the Chan school became the dominant tradition in China and all monks were affiliated with Chan",
+     "source": "https://en.wikipedia.org/wiki/History_of_Buddhism",
+     "year": null,
+     "how": [],
+     "how_not_in_quote": [],
+     "at": null,
+     "verdict": "uncertain",
+     "reason": "the quote is not in the article"
+    },
+    {
+     "place": "Yuan dynasty",
+     "quote": "The emperors of the Yuan dynasty (1271–1368) in the 13th and 14th century converted to Tibetan Buddhism.",
+     "source": "https://en.wikipedia.org/wiki/History_of_Buddhism",
+     "year": null,
+     "how": [],
+     "how_not_in_quote": [],
+     "at": {
+      "name": "Yuan dynasty",
+      "lon": 116.39,
+      "lat": 39.915,
+      "source": "Wikidata Q7313"
+     },
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words; no year in the quote"
+    },
+    {
+     "place": "Yuan dynasty",
+     "quote": "Kublai Khan invited lama Drogön Chögyal Phagpa of the Sakya school of Tibetan Buddhism to spread Buddhism throughout his realm",
+     "source": "https://en.wikipedia.org/wiki/History_of_Buddhism",
+     "year": null,
+     "how": [],
+     "how_not_in_quote": [],
+     "at": null,
+     "verdict": "uncertain",
+     "reason": "the quote is not in the article"
+    },
+    {
+     "place": "Mongolia",
+     "quote": "In 1578 Altan Khan, a Mongol military leader with ambitions to unite the Mongols and to emulate the career of Genghis Khan, invited the 3rd Dalai Lama, the head of the rising Gelug lineage to a summit.",
+     "source": "https://en.wikipedia.org/wiki/History_of_Buddhism",
+     "year": null,
+     "how": [],
+     "how_not_in_quote": [],
+     "at": null,
+     "verdict": "uncertain",
+     "reason": "the quote does not name 'Mongolia'"
+    },
+    {
+     "place": "Funan",
+     "quote": "Buddhist monks traveled to China from the kingdom of Funan in the 5th century CE, bringing Mahayana texts",
+     "source": "https://en.wikipedia.org/wiki/History_of_Buddhism",
+     "year": 500,
+     "how": [],
+     "how_not_in_quote": [],
+     "at": {
+      "name": "Funan County",
+      "lon": 115.587,
+      "lat": 32.641,
+      "source": "Wikidata Q1360165"
+     },
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    },
+    {
+     "place": "Khmer Empire",
+     "quote": "One of the greatest Khmer kings, Jayavarman VII (1181–1219), built large Mahāyāna Buddhist structures at Bayon and Angkor Thom.",
+     "source": "https://en.wikipedia.org/wiki/History_of_Buddhism",
+     "year": 1181,
+     "how": [],
+     "how_not_in_quote": [],
+     "at": {
+      "name": "Khmer Empire",
+      "lon": 103.833,
+      "lat": 13.433,
+      "source": "Wikidata Q201705"
+     },
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    },
+    {
+     "place": "Srivijaya Empire",
+     "quote": "The Malay Srivijaya (650–1377), a maritime empire centered on the island of Sumatra, adopted Mahāyāna and Vajrayāna Buddhism and spread Buddhism to Java, Malaya and other regions they conquered.",
+     "source": "https://en.wikipedia.org/wiki/History_of_Buddhism",
+     "year": 650,
+     "how": [],
+     "how_not_in_quote": [],
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words; the place could not be located, so it is listed, not drawn"
+    },
+    {
+     "place": "Pagan",
+     "quote": "King Anawrahta (1044–1078); the founder of the Pagan Empire, adopted the Theravādin Buddhist faith from Sri Lanka",
+     "source": "https://en.wikipedia.org/wiki/History_of_Buddhism",
+     "year": 1044,
+     "how": [],
+     "how_not_in_quote": [],
+     "at": {
+      "name": "Bagan",
+      "lon": 94.86,
+      "lat": 21.172,
+      "source": "Wikidata Q29317"
+     },
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    },
+    {
+     "place": "Cambodia",
+     "quote": "During the 13th and 14th centuries, Theravada became the dominant religion of Cambodia",
+     "source": "https://en.wikipedia.org/wiki/History_of_Buddhism",
+     "year": 1300,
+     "how": [],
+     "how_not_in_quote": [],
+     "at": {
+      "name": "Cambodia",
+      "lon": 105.39,
+      "lat": 12.49,
+      "source": "project gazetteer"
+     },
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    },
+    {
+     "place": "British Ceylon",
+     "quote": "In British Ceylon, Christian missionaries ran all the state-approved schools and commonly criticized Buddhist beliefs.",
+     "source": "https://en.wikipedia.org/wiki/History_of_Buddhism",
+     "year": null,
+     "how": [
+      "missionaries"
+     ],
+     "how_not_in_quote": [],
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words; no year in the quote; the place could not be located, so it is listed, not drawn"
+    },
+    {
+     "place": "India",
+     "quote": "This society helped usher in a revival of Buddhism in India, where Buddhism became popular among some Indian intellectuals.",
+     "source": "https://en.wikipedia.org/wiki/History_of_Buddhism",
+     "year": null,
+     "how": [],
+     "how_not_in_quote": [
+      "rulers' conversion"
+     ],
+     "at": {
+      "name": "India",
+      "lon": 80.36,
+      "lat": 22.75,
+      "source": "project gazetteer"
+     },
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words; no year in the quote"
+    },
+    {
+     "place": "Burma",
+     "quote": "In 1868, the 5th Buddhist council (1868–71), where different editions of the Pali Canon were cross-checked and a final version was inscribed on 729 stone slabs, currently still the world's largest book.",
+     "source": "https://en.wikipedia.org/wiki/History_of_Buddhism",
+     "year": null,
+     "how": [],
+     "how_not_in_quote": [],
+     "at": null,
+     "verdict": "uncertain",
+     "reason": "the quote is not in the article"
+    },
+    {
+     "place": "Thailand",
+     "quote": "Thailand, which was the only country to avoid colonization, had two important Buddhist kings, who pushed for modernization and reformation of the Buddhist sangha.",
+     "source": "https://en.wikipedia.org/wiki/History_of_Buddhism",
+     "year": null,
+     "how": [
+      "rulers' conversion"
+     ],
+     "how_not_in_quote": [],
+     "at": {
+      "name": "Thailand",
+      "lon": 102.63,
+      "lat": 12.46,
+      "source": "project gazetteer"
+     },
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words; no year in the quote"
+    },
+    {
+     "place": "Vietnam, Cambodia and Laos",
+     "quote": "From 1893, Vietnam, Cambodia and Laos were all French colonies.",
+     "source": "https://en.wikipedia.org/wiki/History_of_Buddhism",
+     "year": null,
+     "how": [
+      "colonial rule"
+     ],
+     "how_not_in_quote": [],
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words; no year in the quote; the place could not be located, so it is listed, not drawn"
+    },
+    {
+     "place": "Japan",
+     "quote": "In 1872, the Japanese government decreed that Buddhist clerics could marry.",
+     "source": "https://en.wikipedia.org/wiki/History_of_Buddhism",
+     "year": 1872,
+     "how": [],
+     "how_not_in_quote": [
+      "colonial rule"
+     ],
+     "at": {
+      "name": "Japan",
+      "lon": 143.27,
+      "lat": 43.54,
+      "source": "project gazetteer"
+     },
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    },
+    {
+     "place": "the West",
+     "quote": "The Tibetan diaspora has also been active in promoting Tibetan Buddhism in the West.",
+     "source": "https://en.wikipedia.org/wiki/History_of_Buddhism",
+     "year": null,
+     "how": [],
+     "how_not_in_quote": [
+      "trade"
+     ],
+     "at": {
+      "name": "Western world",
+      "lon": -33,
+      "lat": 47,
+      "source": "Wikidata Q160381"
+     },
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words; no year in the quote"
+    },
+    {
+     "place": "the US",
+     "quote": "The Theravada tradition has established various temples in the West, especially among immigrant communities in the US.",
+     "source": "https://en.wikipedia.org/wiki/History_of_Buddhism",
+     "year": null,
+     "how": [
+      "migration"
+     ],
+     "how_not_in_quote": [],
+     "at": {
+      "name": "United States",
+      "lon": -98.579,
+      "lat": 39.828,
+      "source": "Wikidata Q30"
+     },
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words; no year in the quote"
+    },
+    {
+     "place": "the UK",
+     "quote": "In the UK, the Triratna Buddhist Community arose as a new modern Buddhist movement.",
+     "source": "https://en.wikipedia.org/wiki/History_of_Buddhism",
+     "year": null,
+     "how": [],
+     "how_not_in_quote": [
+      "missionaries"
+     ],
+     "at": {
+      "name": "United Kingdom",
+      "lon": -2,
+      "lat": 54.6,
+      "source": "Wikidata Q145"
+     },
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words; no year in the quote"
+    },
+    {
+     "place": "Germany",
+     "quote": "In Continental Europe, interest in Buddhism also increased during the late 20th century, with an exponential increase in Buddhist groups in countries like Germany.",
+     "source": "https://en.wikipedia.org/wiki/History_of_Buddhism",
+     "year": null,
+     "how": [],
+     "how_not_in_quote": [
+      "trade"
+     ],
+     "at": {
+      "name": "Germany",
+      "lon": 12.17,
+      "lat": 51.47,
+      "source": "project gazetteer"
+     },
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words; no year in the quote"
+    },
+    {
+     "place": "France and Spain",
+     "quote": "In France and Spain, Tibetan Buddhism has the largest following.",
+     "source": "https://en.wikipedia.org/wiki/History_of_Buddhism",
+     "year": null,
+     "how": [],
+     "how_not_in_quote": [
+      "migration"
+     ],
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words; no year in the quote; the place could not be located, so it is listed, not drawn"
+    },
+    {
+     "place": "Australia and New Zealand",
+     "quote": "Tibetan and East Asian and Theravada traditions are now also present and active in Australia and New Zealand.",
+     "source": "https://en.wikipedia.org/wiki/History_of_Buddhism",
+     "year": null,
+     "how": [],
+     "how_not_in_quote": [],
+     "at": null,
+     "verdict": "uncertain",
+     "reason": "the quote is not in the article"
+    }
+   ]
+  },
+  {
+   "religion": "Hinduism",
+   "articles": [
+    {
+     "title": "Hinduism in Southeast Asia",
+     "source": "https://en.wikipedia.org/wiki/Hinduism_in_Southeast_Asia",
+     "parts": 4
+    },
+    {
+     "title": "Hinduism by country",
+     "source": "https://en.wikipedia.org/wiki/Hinduism_by_country",
+     "parts": 1
+    }
+   ],
+   "steps": [
+    {
+     "place": "Java",
+     "quote": "Indian scholars wrote about the Dwipantara or Jawa Dwipa Hindu kingdom in Java and Sumatra around 200 BC.",
+     "source": "https://en.wikipedia.org/wiki/Hinduism_in_Southeast_Asia",
+     "year": null,
+     "how": [],
+     "how_not_in_quote": [],
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words; no year in the quote; the place could not be located, so it is listed, not drawn"
+    },
+    {
+     "place": "Sumatra",
+     "quote": "Indian scholars wrote about the Dwipantara or Jawa Dwipa Hindu kingdom in Java and Sumatra around 200 BC.",
+     "source": "https://en.wikipedia.org/wiki/Hinduism_in_Southeast_Asia",
+     "year": null,
+     "how": [],
+     "how_not_in_quote": [],
+     "at": {
+      "name": "Sumatra",
+      "lon": 101.271,
+      "lat": -0.299,
+      "source": "Wikidata Q3492"
+     },
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words; no year in the quote"
+    },
+    {
+     "place": "West Java",
+     "quote": "The Indianized Tarumanagara kingdom was established in West Java around 400s",
+     "source": "https://en.wikipedia.org/wiki/Hinduism_in_Southeast_Asia",
+     "year": null,
+     "how": [],
+     "how_not_in_quote": [],
+     "at": null,
+     "verdict": "uncertain",
+     "reason": "the quote is not in the article"
+    },
+    {
+     "place": "Central Java",
+     "quote": "Around the 6th century, the Indianized Kalingga kingdom was established on the northern coast of Central Java.",
+     "source": "https://en.wikipedia.org/wiki/Hinduism_in_Southeast_Asia",
+     "year": 600,
+     "how": [],
+     "how_not_in_quote": [],
+     "at": {
+      "name": "Central Java",
+      "lon": 110,
+      "lat": -7.5,
+      "source": "Wikidata Q3557"
+     },
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    },
+    {
+     "place": "Bali",
+     "quote": "In Indonesia, it is not only people of Indian descent who practice Hinduism; Hinduism still survives as the major religion in Bali",
+     "source": "https://en.wikipedia.org/wiki/Hinduism_in_Southeast_Asia",
+     "year": null,
+     "how": [],
+     "how_not_in_quote": [],
+     "at": {
+      "name": "Bali",
+      "lon": 115,
+      "lat": -8.5,
+      "source": "Wikidata Q3125978"
+     },
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words; no year in the quote"
+    },
+    {
+     "place": "Sulawesi",
+     "quote": "In the early 1970s, the Toraja people of Sulawesi were the first to be identified under the umbrella of 'Hinduism'",
+     "source": "https://en.wikipedia.org/wiki/Hinduism_in_Southeast_Asia",
+     "year": 1970,
+     "how": [],
+     "how_not_in_quote": [],
+     "at": {
+      "name": "Sulawesi",
+      "lon": 121,
+      "lat": -2,
+      "source": "Wikidata Q3812"
+     },
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    },
+    {
+     "place": "Sumatra",
+     "quote": "the Karo Batak of Sumatra in 1977",
+     "source": "https://en.wikipedia.org/wiki/Hinduism_in_Southeast_Asia",
+     "year": 1977,
+     "how": [],
+     "how_not_in_quote": [],
+     "at": {
+      "name": "Sumatra",
+      "lon": 101.271,
+      "lat": -0.299,
+      "source": "Wikidata Q3492"
+     },
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    },
+    {
+     "place": "Kalimantan",
+     "quote": "the Ngaju Dayak of Kalimantan in 1980",
+     "source": "https://en.wikipedia.org/wiki/Hinduism_in_Southeast_Asia",
+     "year": 1980,
+     "how": [],
+     "how_not_in_quote": [],
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words; the place could not be located, so it is listed, not drawn"
+    },
+    {
+     "place": "Cambodia",
+     "quote": "Cambodia was first influenced by Hinduism during the beginning of the Kingdom of Funan. Hinduism was one of the Khmer Empire's official religions. Angkor Wat, the largest temple complex in the world (now Buddhist) was once a Hindu temple. The main religion adhered to in Khmer kingdom was Hinduism, followed by Buddhism in popularity. Initially, the kingdom followed Hinduism as its main state religion.",
+     "source": "https://en.wikipedia.org/wiki/Hinduism_in_Southeast_Asia",
+     "year": null,
+     "how": [],
+     "how_not_in_quote": [],
+     "at": {
+      "name": "Cambodia",
+      "lon": 105.39,
+      "lat": 12.49,
+      "source": "project gazetteer"
+     },
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words; no year in the quote"
+    },
+    {
+     "place": "Indonesia",
+     "quote": "Hindu influences reached the Indonesian Archipelago as early as first century. In 4th-century, the kingdom of Kutai in East Kalimantan, Tarumanagara in West Java, and Holing (Kalingga) in Central Java, were among the early Hindu states established in the region.",
+     "source": "https://en.wikipedia.org/wiki/Hinduism_in_Southeast_Asia",
+     "year": null,
+     "how": [],
+     "how_not_in_quote": [],
+     "at": {
+      "name": "Indonesia",
+      "lon": 113.32,
+      "lat": -0.05,
+      "source": "project gazetteer"
+     },
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words; no year in the quote"
+    },
+    {
+     "place": "Indonesia",
+     "quote": "The notable ancient Indonesian Hindu kingdoms are Mataram kingdom (famous for the construction of the majestic 9th-century Trimurti Prambanan temple) followed by Kediri, Singhasari and the 14th-century Majapahit, the last and largest among Hindu-Buddhist Javanese empires.",
+     "source": "https://en.wikipedia.org/wiki/Hinduism_in_Southeast_Asia",
+     "year": null,
+     "how": [],
+     "how_not_in_quote": [],
+     "at": {
+      "name": "Indonesia",
+      "lon": 113.32,
+      "lat": -0.05,
+      "source": "project gazetteer"
+     },
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words; no year in the quote"
+    },
+    {
+     "place": "Indonesia",
+     "quote": "The Abhiṣeka sacred ceremony was held for the first time after 1,163 years after the Prambanan temple was founded on 856.",
+     "source": "https://en.wikipedia.org/wiki/Hinduism_in_Southeast_Asia",
+     "year": null,
+     "how": [],
+     "how_not_in_quote": [],
+     "at": null,
+     "verdict": "uncertain",
+     "reason": "the quote is not in the article"
+    },
+    {
+     "place": "Laos",
+     "quote": "Ancient Laos used to be a part of Hindu-Buddhist Khmer Empire. The Wat Phou is one of the last influences of that period.",
+     "source": "https://en.wikipedia.org/wiki/Hinduism_in_Southeast_Asia",
+     "year": null,
+     "how": [],
+     "how_not_in_quote": [],
+     "at": {
+      "name": "Laos",
+      "lon": 102.16,
+      "lat": 18.27,
+      "source": "project gazetteer"
+     },
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words; no year in the quote"
+    },
+    {
+     "place": "western parts of Peninsular Malaysia",
+     "quote": "A large number of Hindus from South India were brought to Malaysia by British colonial empire during the 19th and 20th century, as indentured labourers to work on coffee and sugarcane plantations and tin mining; later they were deployed in large numbers, along with Chinese Buddhists, on rubber plantations.",
+     "source": "https://en.wikipedia.org/wiki/Hinduism_in_Southeast_Asia",
+     "year": null,
+     "how": [],
+     "how_not_in_quote": [],
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words; no year in the quote; the place could not be located, so it is listed, not drawn"
+    },
+    {
+     "place": "Yangon and Mandalay",
+     "quote": "Most Hindus in Myanmar are found in the urban centres of Yangon and Mandalay.",
+     "source": "https://en.wikipedia.org/wiki/Hinduism_in_Southeast_Asia",
+     "year": null,
+     "how": [],
+     "how_not_in_quote": [],
+     "at": null,
+     "verdict": "uncertain",
+     "reason": "the quote is not in the article"
+    },
+    {
+     "place": "Bagan",
+     "quote": "Ancient Hindu temples are present in other parts of Burma, such as the 11th century Nathlaung Kyaung Temple dedicated to Vishnu in Bagan.",
+     "source": "https://en.wikipedia.org/wiki/Hinduism_in_Southeast_Asia",
+     "year": 1001,
+     "how": [],
+     "how_not_in_quote": [
+      "migration"
+     ],
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words; the place could not be located, so it is listed, not drawn"
+    },
+    {
+     "place": "Singapore",
+     "quote": "Immigrants from Southern India, mostly Tamils, arrived as labourers for the British East India Company, bringing with them their religion and culture.",
+     "source": "https://en.wikipedia.org/wiki/Hinduism_in_Southeast_Asia",
+     "year": null,
+     "how": [],
+     "how_not_in_quote": [],
+     "at": null,
+     "verdict": "uncertain",
+     "reason": "the quote does not name 'Singapore'"
+    },
+    {
+     "place": "Ayutthaya near Bangkok",
+     "quote": "The Thai city, Ayutthaya near Bangkok, is named after Ayodhya, the birthplace of Rama.",
+     "source": "https://en.wikipedia.org/wiki/Hinduism_in_Southeast_Asia",
+     "year": null,
+     "how": [],
+     "how_not_in_quote": [
+      "migration"
+     ],
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words; no year in the quote; the place could not be located, so it is listed, not drawn"
+    },
+    {
+     "place": "Surin Province",
+     "quote": "Reliefs in temple walls, such as the 12th-century Prasat Sikhoraphum in Surin Province, show a dancing Shiva, with smaller images of Parvati, Vishnu, Brahma and Ganesha.",
+     "source": "https://en.wikipedia.org/wiki/Hinduism_in_Southeast_Asia",
+     "year": 1101,
+     "how": [],
+     "how_not_in_quote": [
+      "migration"
+     ],
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words; the place could not be located, so it is listed, not drawn"
+    },
+    {
+     "place": "central Vietnam",
+     "quote": "The mainly Hindu Óc Eo archaeological site in Mekong River Delta in southern Vietnam, dates back to the 7th century and earlier.",
+     "source": "https://en.wikipedia.org/wiki/Hinduism_in_Southeast_Asia",
+     "year": null,
+     "how": [],
+     "how_not_in_quote": [],
+     "at": null,
+     "verdict": "uncertain",
+     "reason": "the quote is not in the article"
+    },
+    {
+     "place": "central Vietnam",
+     "quote": "Mỹ Sơn, a Hindu temple complex in central Vietnam built by the Cham people is still standing albeit in ruins in Quảng Nam Province, in Vietnam.",
+     "source": "https://en.wikipedia.org/wiki/Hinduism_in_Southeast_Asia",
+     "year": null,
+     "how": [],
+     "how_not_in_quote": [],
+     "at": {
+      "name": "Central Vietnam",
+      "lon": 107.36,
+      "lat": 16.49,
+      "source": "Wikidata Q1863140"
+     },
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words; no year in the quote"
+    },
+    {
+     "place": "Champa civilisation",
+     "quote": "The Champa civilisation was located in the more southern part of what is today Central Vietnam, and was a highly Indianized Hindu Kingdom, practising a form of Shaivite Hinduism brought by sea from India.",
+     "source": "https://en.wikipedia.org/wiki/Hinduism_in_Southeast_Asia",
+     "year": null,
+     "how": [],
+     "how_not_in_quote": [],
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words; no year in the quote; the place could not be located, so it is listed, not drawn"
+    },
+    {
+     "place": "southern Vietnam",
+     "quote": "Hindu temples are called Bimong in the Cham language and the priests are called Halau Tamunay Ahier.",
+     "source": "https://en.wikipedia.org/wiki/Hinduism_in_Southeast_Asia",
+     "year": null,
+     "how": [],
+     "how_not_in_quote": [],
+     "at": null,
+     "verdict": "uncertain",
+     "reason": "the quote does not name 'southern Vietnam'"
+    },
+    {
+     "place": "Guyana",
+     "quote": "Under indenture contracts, many Hindus migrated far across the world to Guyana, Surinam, Trinidad, Mauritius, South Africa, Eastern Africa, Fiji, Burma and Malaysia.",
+     "source": "https://en.wikipedia.org/wiki/Hinduism_by_country",
+     "year": null,
+     "how": [
+      "migration"
+     ],
+     "how_not_in_quote": [],
+     "at": {
+      "name": "Guyana",
+      "lon": -58.99,
+      "lat": 4.72,
+      "source": "project gazetteer"
+     },
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words; no year in the quote"
+    },
+    {
+     "place": "Surinam",
+     "quote": "Under indenture contracts, many Hindus migrated far across the world to Guyana, Surinam, Trinidad, Mauritius, South Africa, Eastern Africa, Fiji, Burma and Malaysia.",
+     "source": "https://en.wikipedia.org/wiki/Hinduism_by_country",
+     "year": null,
+     "how": [
+      "migration"
+     ],
+     "how_not_in_quote": [],
+     "at": {
+      "name": "Surinam",
+      "lon": -56.04,
+      "lat": 3.8,
+      "source": "project gazetteer"
+     },
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words; no year in the quote"
+    },
+    {
+     "place": "Trinidad",
+     "quote": "Under indenture contracts, many Hindus migrated far across the world to Guyana, Surinam, Trinidad, Mauritius, South Africa, Eastern Africa, Fiji, Burma and Malaysia.",
+     "source": "https://en.wikipedia.org/wiki/Hinduism_by_country",
+     "year": null,
+     "how": [
+      "migration"
+     ],
+     "how_not_in_quote": [],
+     "at": {
+      "name": "Trinidad",
+      "lon": -61.249,
+      "lat": 10.461,
+      "source": "project gazetteer"
+     },
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words; no year in the quote"
+    },
+    {
+     "place": "Mauritius",
+     "quote": "Under indenture contracts, many Hindus migrated far across the world to Guyana, Surinam, Trinidad, Mauritius, South Africa, Eastern Africa, Fiji, Burma and Malaysia.",
+     "source": "https://en.wikipedia.org/wiki/Hinduism_by_country",
+     "year": null,
+     "how": [
+      "migration"
+     ],
+     "how_not_in_quote": [],
+     "at": {
+      "name": "Mauritius",
+      "lon": 57.61,
+      "lat": -20.13,
+      "source": "project gazetteer"
+     },
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words; no year in the quote"
+    },
+    {
+     "place": "South Africa",
+     "quote": "Under indenture contracts, many Hindus migrated far across the world to Guyana, Surinam, Trinidad, Mauritius, South Africa, Eastern Africa, Fiji, Burma and Malaysia.",
+     "source": "https://en.wikipedia.org/wiki/Hinduism_by_country",
+     "year": null,
+     "how": [
+      "migration"
+     ],
+     "how_not_in_quote": [],
+     "at": {
+      "name": "South Africa",
+      "lon": 26.08,
+      "lat": -28.48,
+      "source": "project gazetteer"
+     },
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words; no year in the quote"
+    },
+    {
+     "place": "Eastern Africa",
+     "quote": "Under indenture contracts, many Hindus migrated far across the world to Guyana, Surinam, Trinidad, Mauritius, South Africa, Eastern Africa, Fiji, Burma and Malaysia.",
+     "source": "https://en.wikipedia.org/wiki/Hinduism_by_country",
+     "year": null,
+     "how": [
+      "migration"
+     ],
+     "how_not_in_quote": [],
+     "at": {
+      "name": "East Africa",
+      "lon": 36.847,
+      "lat": -1.3,
+      "source": "Wikidata Q27407"
+     },
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words; no year in the quote"
+    },
+    {
+     "place": "Fiji",
+     "quote": "Under indenture contracts, many Hindus migrated far across the world to Guyana, Surinam, Trinidad, Mauritius, South Africa, Eastern Africa, Fiji, Burma and Malaysia.",
+     "source": "https://en.wikipedia.org/wiki/Hinduism_by_country",
+     "year": null,
+     "how": [
+      "migration"
+     ],
+     "how_not_in_quote": [],
+     "at": {
+      "name": "Fiji",
+      "lon": 177.97,
+      "lat": -17.76,
+      "source": "project gazetteer"
+     },
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words; no year in the quote"
+    },
+    {
+     "place": "Burma",
+     "quote": "Under indenture contracts, many Hindus migrated far across the world to Guyana, Surinam, Trinidad, Mauritius, South Africa, Eastern Africa, Fiji, Burma and Malaysia.",
+     "source": "https://en.wikipedia.org/wiki/Hinduism_by_country",
+     "year": null,
+     "how": [
+      "migration"
+     ],
+     "how_not_in_quote": [],
+     "at": {
+      "name": "Burma",
+      "lon": 95.88,
+      "lat": 19.31,
+      "source": "project gazetteer"
+     },
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words; no year in the quote"
+    }
+   ]
+  },
+  {
+   "religion": "Judaism",
+   "articles": [
+    {
+     "title": "Jewish diaspora",
+     "source": "https://en.wikipedia.org/wiki/Jewish_diaspora",
+     "parts": 8
+    }
+   ],
+   "steps": [
+    {
+     "place": "Babylonia",
+     "quote": "After the overthrow of the Kingdom of Judah in 586 BCE by Nebuchadnezzar II of Babylon (see Babylonian captivity) and the deportation of a considerable portion of its inhabitants to Mesopotamia, the Jews had two principal cultural centers: Babylonia and the land of Israel.",
+     "source": "https://en.wikipedia.org/wiki/Jewish_diaspora",
+     "year": -586,
+     "how": [],
+     "how_not_in_quote": [
+      "conquest"
+     ],
+     "at": {
+      "name": "Babylonia",
+      "lon": 44.5,
+      "lat": 32.5,
+      "source": "Wikidata Q47690"
+     },
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    },
+    {
+     "place": "Mesopotamia",
+     "quote": "In 722 BCE, the Assyrians, under Sargon II, successor to Shalmaneser V, conquered the Kingdom of Israel, and many Israelites were deported to Mesopotamia.",
+     "source": "https://en.wikipedia.org/wiki/Jewish_diaspora",
+     "year": -722,
+     "how": [
+      "conquest"
+     ],
+     "how_not_in_quote": [],
+     "at": {
+      "name": "Mesopotamia",
+      "lon": 43.5,
+      "lat": 33.7,
+      "source": "Wikidata Q11767"
+     },
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    },
+    {
+     "place": "Cyrenaica",
+     "quote": "Jews began settling in Cyrenaica (modern-day eastern Libya) around the third century BCE, during the rule of Ptolemy I of Egypt, who sent them to secure the region for his kingdom.",
+     "source": "https://en.wikipedia.org/wiki/Jewish_diaspora",
+     "year": null,
+     "how": [],
+     "how_not_in_quote": [
+      "migration"
+     ],
+     "at": {
+      "name": "Cyrenaica",
+      "lon": 21.633,
+      "lat": 32.283,
+      "source": "Wikidata Q165198"
+     },
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words; no year in the quote"
+    },
+    {
+     "place": "Egypt",
+     "quote": "According to Josephus, when Ptolemy I took Judea, he led 120,000 Jewish captives to Egypt, and many other Jews, attracted by Ptolemy's liberal and tolerant policies and Egypt's fertile soil, emigrated from Judea to Egypt of their own free will.",
+     "source": "https://en.wikipedia.org/wiki/Jewish_diaspora",
+     "year": null,
+     "how": [
+      "migration"
+     ],
+     "how_not_in_quote": [],
+     "at": {
+      "name": "Egypt",
+      "lon": 30.08,
+      "lat": 24.66,
+      "source": "project gazetteer"
+     },
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words; no year in the quote"
+    },
+    {
+     "place": "Alexandria",
+     "quote": "While communities in Alexandria and Rome dated back to before the Maccabean Revolt, the population in the Jewish diaspora expanded after the Pompey's campaign in 62 BCE.",
+     "source": "https://en.wikipedia.org/wiki/Jewish_diaspora",
+     "year": null,
+     "how": [
+      "migration"
+     ],
+     "how_not_in_quote": [],
+     "at": {
+      "name": "Alexandria",
+      "lon": 29.892,
+      "lat": 31.198,
+      "source": "project gazetteer"
+     },
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words; no year in the quote"
+    },
+    {
+     "place": "Rome",
+     "quote": "While communities in Alexandria and Rome dated back to before the Maccabean Revolt, the population in the Jewish diaspora expanded after the Pompey's campaign in 62 BCE.",
+     "source": "https://en.wikipedia.org/wiki/Jewish_diaspora",
+     "year": null,
+     "how": [
+      "migration"
+     ],
+     "how_not_in_quote": [],
+     "at": {
+      "name": "Rome",
+      "lon": 12.483,
+      "lat": 41.893,
+      "source": "project gazetteer"
+     },
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words; no year in the quote"
+    },
+    {
+     "place": "Aegean islands",
+     "quote": "As early as the third century BCE Jewish communities sprang up in the Aegean islands, Greece, Asia Minor, Cyrenaica, Italy and Egypt.",
+     "source": "https://en.wikipedia.org/wiki/Jewish_diaspora",
+     "year": null,
+     "how": [],
+     "how_not_in_quote": [
+      "trade"
+     ],
+     "at": {
+      "name": "Aegean Islands",
+      "lon": 25,
+      "lat": 38,
+      "source": "Wikidata Q878481"
+     },
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words; no year in the quote"
+    },
+    {
+     "place": "Greece",
+     "quote": "As early as the third century BCE Jewish communities sprang up in the Aegean islands, Greece, Asia Minor, Cyrenaica, Italy and Egypt.",
+     "source": "https://en.wikipedia.org/wiki/Jewish_diaspora",
+     "year": null,
+     "how": [],
+     "how_not_in_quote": [
+      "trade"
+     ],
+     "at": {
+      "name": "Greece",
+      "lon": 23.6,
+      "lat": 38.18,
+      "source": "project gazetteer"
+     },
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words; no year in the quote"
+    },
+    {
+     "place": "Asia Minor",
+     "quote": "As early as the third century BCE Jewish communities sprang up in the Aegean islands, Greece, Asia Minor, Cyrenaica, Italy and Egypt.",
+     "source": "https://en.wikipedia.org/wiki/Jewish_diaspora",
+     "year": null,
+     "how": [],
+     "how_not_in_quote": [
+      "trade"
+     ],
+     "at": {
+      "name": "Anatolia",
+      "lon": 35,
+      "lat": 39,
+      "source": "Wikidata Q51614"
+     },
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words; no year in the quote"
+    },
+    {
+     "place": "Cyrenaica",
+     "quote": "To judge by the later accounts of wholesale massacres in 115 CE, the number of Jewish residents in Cyrenaica, Cyprus, and Mesopotamia must also have been large.",
+     "source": "https://en.wikipedia.org/wiki/Jewish_diaspora",
+     "year": null,
+     "how": [],
+     "how_not_in_quote": [
+      "migration"
+     ],
+     "at": {
+      "name": "Cyrenaica",
+      "lon": 21.633,
+      "lat": 32.283,
+      "source": "Wikidata Q165198"
+     },
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words; no year in the quote"
+    },
+    {
+     "place": "Cyprus",
+     "quote": "To judge by the later accounts of wholesale massacres in 115 CE, the number of Jewish residents in Cyrenaica, Cyprus, and Mesopotamia must also have been large.",
+     "source": "https://en.wikipedia.org/wiki/Jewish_diaspora",
+     "year": null,
+     "how": [],
+     "how_not_in_quote": [
+      "migration"
+     ],
+     "at": {
+      "name": "Cyprus",
+      "lon": 33.43,
+      "lat": 35.21,
+      "source": "project gazetteer"
+     },
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words; no year in the quote"
+    },
+    {
+     "place": "Mesopotamia",
+     "quote": "To judge by the later accounts of wholesale massacres in 115 CE, the number of Jewish residents in Cyrenaica, Cyprus, and Mesopotamia must also have been large.",
+     "source": "https://en.wikipedia.org/wiki/Jewish_diaspora",
+     "year": null,
+     "how": [],
+     "how_not_in_quote": [
+      "migration"
+     ],
+     "at": {
+      "name": "Mesopotamia",
+      "lon": 43.5,
+      "lat": 33.7,
+      "source": "Wikidata Q11767"
+     },
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words; no year in the quote"
+    },
+    {
+     "place": "Rome",
+     "quote": "After these Jewish slaves were manumitted, they settled permanently in Rome on the right bank of the Tiber as traders.",
+     "source": "https://en.wikipedia.org/wiki/Jewish_diaspora",
+     "year": null,
+     "how": [
+      "trade"
+     ],
+     "how_not_in_quote": [],
+     "at": {
+      "name": "Rome",
+      "lon": 12.483,
+      "lat": 41.893,
+      "source": "project gazetteer"
+     },
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words; no year in the quote"
+    },
+    {
+     "place": "Carthage",
+     "quote": "Josephus wrote that 30,000 Jews were deported from Judea to Carthage by the Romans.",
+     "source": "https://en.wikipedia.org/wiki/Jewish_diaspora",
+     "year": null,
+     "how": [],
+     "how_not_in_quote": [
+      "colonial rule"
+     ],
+     "at": {
+      "name": "Carthage",
+      "lon": 10.323,
+      "lat": 36.853,
+      "source": "project gazetteer"
+     },
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words; no year in the quote"
+    },
+    {
+     "place": "Cyrenaica",
+     "quote": "According to Jewish tradition, the Romans deported twelve boatloads of Jews to Cyrenaica.",
+     "source": "https://en.wikipedia.org/wiki/Jewish_diaspora",
+     "year": null,
+     "how": [
+      "migration"
+     ],
+     "how_not_in_quote": [],
+     "at": {
+      "name": "Cyrenaica",
+      "lon": 21.633,
+      "lat": 32.283,
+      "source": "Wikidata Q165198"
+     },
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words; no year in the quote"
+    },
+    {
+     "place": "Babylon",
+     "quote": "As a result, many Jews emigrated to Babylon under the more tolerant Sassanid Empire, where autonomous Jewish communities continued to flourish.",
+     "source": "https://en.wikipedia.org/wiki/Jewish_diaspora",
+     "year": null,
+     "how": [],
+     "how_not_in_quote": [],
+     "at": null,
+     "verdict": "uncertain",
+     "reason": "the quote is not in the article"
+    },
+    {
+     "place": "Palestine",
+     "quote": "In 638, Palestine came under Muslim rule with the Muslim conquest of the Levant.",
+     "source": "https://en.wikipedia.org/wiki/Jewish_diaspora",
+     "year": 638,
+     "how": [],
+     "how_not_in_quote": [],
+     "at": {
+      "name": "Palestine",
+      "lon": 34.98,
+      "lat": 31.63,
+      "source": "project gazetteer"
+     },
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    },
+    {
+     "place": "Jerusalem",
+     "quote": "Umar allowed and encouraged Jews to settle in Jerusalem. It was the first time in about 500 years that Jews were allowed to freely enter and worship in their holiest city.",
+     "source": "https://en.wikipedia.org/wiki/Jewish_diaspora",
+     "year": null,
+     "how": [],
+     "how_not_in_quote": [],
+     "at": {
+      "name": "Jerusalem",
+      "lon": 35.234,
+      "lat": 31.777,
+      "source": "project gazetteer"
+     },
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words; no year in the quote"
+    },
+    {
+     "place": "Palestine",
+     "quote": "In 717, new restrictions were imposed against non-Muslims that negatively affected the Jews.",
+     "source": "https://en.wikipedia.org/wiki/Jewish_diaspora",
+     "year": null,
+     "how": [],
+     "how_not_in_quote": [],
+     "at": null,
+     "verdict": "uncertain",
+     "reason": "the quote does not name 'Palestine'"
+    },
+    {
+     "place": "Palestine",
+     "quote": "Social and economic discrimination caused significant Jewish emigration from Palestine, and Muslim civil wars in the 8th and 9th centuries pushed many Jews out of the country.",
+     "source": "https://en.wikipedia.org/wiki/Jewish_diaspora",
+     "year": null,
+     "how": [],
+     "how_not_in_quote": [],
+     "at": {
+      "name": "Palestine",
+      "lon": 34.98,
+      "lat": 31.63,
+      "source": "project gazetteer"
+     },
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words; no year in the quote"
+    },
+    {
+     "place": "Palestine",
+     "quote": "Relief for the Jewish population of Palestine came when the Ayyubid dynasty defeated the Crusaders and conquered Palestine (see 1187 Battle of Hattin).",
+     "source": "https://en.wikipedia.org/wiki/Jewish_diaspora",
+     "year": 1187,
+     "how": [],
+     "how_not_in_quote": [],
+     "at": {
+      "name": "Palestine",
+      "lon": 34.98,
+      "lat": 31.63,
+      "source": "project gazetteer"
+     },
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    },
+    {
+     "place": "Palestine",
+     "quote": "came to an end when Mamluks took over Palestine (see 1291 Fall of Acre).",
+     "source": "https://en.wikipedia.org/wiki/Jewish_diaspora",
+     "year": 1291,
+     "how": [],
+     "how_not_in_quote": [],
+     "at": {
+      "name": "Palestine",
+      "lon": 34.98,
+      "lat": 31.63,
+      "source": "project gazetteer"
+     },
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words"
+    },
+    {
+     "place": "Selânik",
+     "quote": "Sephardic Jews subsequently migrated to North Africa (Maghreb), Christian Europe (Netherlands, Britain, France and Poland), throughout the Ottoman Empire and even the newly discovered Latin America. In the Ottoman Empire, the Sephardim mostly settled in the European portion of the Empire, and mainly in the major cities such as: Istanbul, Selânik and Bursa.",
+     "source": "https://en.wikipedia.org/wiki/Jewish_diaspora",
+     "year": null,
+     "how": [
+      "migration"
+     ],
+     "how_not_in_quote": [],
+     "at": {
+      "name": "Thessaloniki",
+      "lon": 22.936,
+      "lat": 40.64,
+      "source": "Wikidata Q17151"
+     },
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words; no year in the quote"
+    },
+    {
+     "place": "Thessaloniki",
+     "quote": "Selânik, which is today known as Thessaloniki and found in modern-day Greece, had a large and flourishing Sephardic community as was the community of Maltese Jews in Malta.",
+     "source": "https://en.wikipedia.org/wiki/Jewish_diaspora",
+     "year": null,
+     "how": [],
+     "how_not_in_quote": [
+      "migration"
+     ],
+     "at": {
+      "name": "Thessaloniki",
+      "lon": 22.936,
+      "lat": 40.64,
+      "source": "project gazetteer"
+     },
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words; no year in the quote"
+    },
+    {
+     "place": "Hamburg and Altona",
+     "quote": "A small number of Sephardic refugees who fled via the Netherlands as Marranos settled in Hamburg and Altona Germany in the early 16th century, eventually appropriating Ashkenazic Jewish rituals into their religious practice.",
+     "source": "https://en.wikipedia.org/wiki/Jewish_diaspora",
+     "year": null,
+     "how": [
+      "migration"
+     ],
+     "how_not_in_quote": [],
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words; no year in the quote; the place could not be located, so it is listed, not drawn"
+    },
+    {
+     "place": "Kochin",
+     "quote": "The Paradesi Jews of Cochin are a community of Sephardic Jews whose ancestors settled among the larger Cochin Jewish community located in Kerala, a coastal southern state of India.",
+     "source": "https://en.wikipedia.org/wiki/Jewish_diaspora",
+     "year": null,
+     "how": [],
+     "how_not_in_quote": [],
+     "at": null,
+     "verdict": "uncertain",
+     "reason": "the quote does not name 'Kochin'"
+    },
+    {
+     "place": "Kerala",
+     "quote": "Cochin Jews, also called Malabar Jews, are the oldest group of Jews in India, with possible roots that are claimed to date back to the time of King Solomon. The Cochin Jews settled in the Kingdom of Cochin in South India, now part of the state of Kerala.",
+     "source": "https://en.wikipedia.org/wiki/Jewish_diaspora",
+     "year": null,
+     "how": [
+      "migration"
+     ],
+     "how_not_in_quote": [],
+     "at": {
+      "name": "Kerala",
+      "lon": 76.3,
+      "lat": 10,
+      "source": "Wikidata Q1186"
+     },
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words; no year in the quote"
+    },
+    {
+     "place": "Kaifeng",
+     "quote": "The Kaifeng Jews are members of a small Jewish community in Kaifeng, in the Henan province of China who have assimilated into Chinese society while preserving some Jewish traditions and customs.",
+     "source": "https://en.wikipedia.org/wiki/Jewish_diaspora",
+     "year": null,
+     "how": [],
+     "how_not_in_quote": [
+      "migration"
+     ],
+     "at": {
+      "name": "Kaifeng",
+      "lon": 114.345,
+      "lat": 34.795,
+      "source": "project gazetteer"
+     },
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words; no year in the quote"
+    },
+    {
+     "place": "Madras",
+     "quote": "The Paradesi Jews of Madras traded in diamonds, precious stones and corals, they had very good relations with the rulers of Golkonda, they maintained trade connections with Europe, and their language skills were useful.",
+     "source": "https://en.wikipedia.org/wiki/Jewish_diaspora",
+     "year": null,
+     "how": [
+      "trade"
+     ],
+     "how_not_in_quote": [],
+     "at": {
+      "name": "Chennai",
+      "lon": 80.275,
+      "lat": 13.082,
+      "source": "Wikidata Q1352"
+     },
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words; no year in the quote"
+    }
+   ]
+  },
+  {
+   "religion": "Sikhism",
+   "articles": [
+    {
+     "title": "Sikh diaspora",
+     "source": "https://en.wikipedia.org/wiki/Sikh_diaspora",
+     "parts": 2
+    }
+   ],
+   "steps": [
+    {
+     "place": "British East Africa",
+     "quote": "Semiskilled artisans were transported from the Punjab to British East Africa to help in the building of railways, while many Sikhs found themselves in Australia, working as ghans, or cameleers, and as labourers on cane plantations.",
+     "source": "https://en.wikipedia.org/wiki/Sikh_diaspora",
+     "year": null,
+     "how": [],
+     "how_not_in_quote": [
+      "trade"
+     ],
+     "at": {
+      "name": "East Africa Protectorate",
+      "lon": 39.667,
+      "lat": -4.05,
+      "source": "Wikidata Q876185"
+     },
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words; no year in the quote"
+    },
+    {
+     "place": "Australia",
+     "quote": "many Sikhs found themselves in Australia, working as ghans, or cameleers, and as labourers on cane plantations.",
+     "source": "https://en.wikipedia.org/wiki/Sikh_diaspora",
+     "year": null,
+     "how": [],
+     "how_not_in_quote": [
+      "trade"
+     ],
+     "at": {
+      "name": "Australia",
+      "lon": 133.09,
+      "lat": -24.96,
+      "source": "project gazetteer"
+     },
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words; no year in the quote"
+    },
+    {
+     "place": "Canada",
+     "quote": "In the 1960s and beyond, many Sikhs migrated to the UK and North America in search of economic opportunities.",
+     "source": "https://en.wikipedia.org/wiki/Sikh_diaspora",
+     "year": null,
+     "how": [],
+     "how_not_in_quote": [],
+     "at": null,
+     "verdict": "uncertain",
+     "reason": "the quote does not name 'Canada'"
+    },
+    {
+     "place": "UK",
+     "quote": "In the 1960s and beyond, many Sikhs migrated to the UK and North America in search of economic opportunities.",
+     "source": "https://en.wikipedia.org/wiki/Sikh_diaspora",
+     "year": null,
+     "how": [
+      "migration"
+     ],
+     "how_not_in_quote": [],
+     "at": {
+      "name": "Ukrainian",
+      "lon": 31,
+      "lat": 48,
+      "source": "Wikidata Q8798"
+     },
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words; no year in the quote"
+    },
+    {
+     "place": "United States",
+     "quote": "In the 1960s and beyond, many Sikhs migrated to the UK and North America in search of economic opportunities.",
+     "source": "https://en.wikipedia.org/wiki/Sikh_diaspora",
+     "year": null,
+     "how": [],
+     "how_not_in_quote": [],
+     "at": null,
+     "verdict": "uncertain",
+     "reason": "the quote does not name 'United States'"
+    },
+    {
+     "place": "Philippines",
+     "quote": "significant Sikh communities becoming established in the Philippines, Canada, the UK, US, Malaysia, East Africa, Australia, and Thailand.",
+     "source": "https://en.wikipedia.org/wiki/Sikh_diaspora",
+     "year": null,
+     "how": [],
+     "how_not_in_quote": [
+      "migration"
+     ],
+     "at": {
+      "name": "Philippines",
+      "lon": 125.16,
+      "lat": 7.69,
+      "source": "project gazetteer"
+     },
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words; no year in the quote"
+    },
+    {
+     "place": "Malaysia",
+     "quote": "significant Sikh communities becoming established in the Philippines, Canada, the UK, US, Malaysia, East Africa, Australia, and Thailand.",
+     "source": "https://en.wikipedia.org/wiki/Sikh_diaspora",
+     "year": null,
+     "how": [],
+     "how_not_in_quote": [
+      "migration"
+     ],
+     "at": {
+      "name": "Malaysia",
+      "lon": 102.09,
+      "lat": 3.96,
+      "source": "project gazetteer"
+     },
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words; no year in the quote"
+    },
+    {
+     "place": "East Africa",
+     "quote": "Some of the Sikhs who had settled in eastern Africa were expelled by Ugandan leader Idi Amin in 1972.",
+     "source": "https://en.wikipedia.org/wiki/Sikh_diaspora",
+     "year": null,
+     "how": [
+      "migration"
+     ],
+     "how_not_in_quote": [],
+     "at": {
+      "name": "East Africa",
+      "lon": 36.847,
+      "lat": -1.3,
+      "source": "Wikidata Q27407"
+     },
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words; no year in the quote"
+    },
+    {
+     "place": "Reggio Emilia and the province of Vicenza",
+     "quote": "Italy has now emerged as a fast-growing area for Sikh migration, with Reggio Emilia and the province of Vicenza being areas of significant Sikh population clusters.",
+     "source": "https://en.wikipedia.org/wiki/Sikh_diaspora",
+     "year": null,
+     "how": [
+      "migration"
+     ],
+     "how_not_in_quote": [],
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words; no year in the quote; the place could not be located, so it is listed, not drawn"
+    },
+    {
+     "place": "Canada",
+     "quote": "Canada has maintained a liberal immigration policy, and the Sikh community there is the largest in proportion to the country's population, even above India (2.1% of Canada's population versus 1.7% of India's).",
+     "source": "https://en.wikipedia.org/wiki/Sikh_diaspora",
+     "year": null,
+     "how": [
+      "migration"
+     ],
+     "how_not_in_quote": [],
+     "at": {
+      "name": "Canada",
+      "lon": -110.47,
+      "lat": 56.84,
+      "source": "project gazetteer"
+     },
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words; no year in the quote"
+    },
+    {
+     "place": "south Vancouver, British Columbia, and nearby Surrey",
+     "quote": "The largest North American Sikh community is thought to be located in south Vancouver, British Columbia, and nearby Surrey.",
+     "source": "https://en.wikipedia.org/wiki/Sikh_diaspora",
+     "year": null,
+     "how": [],
+     "how_not_in_quote": [
+      "migration"
+     ],
+     "at": null,
+     "verdict": "supported",
+     "reason": "the article states it, in the quoted words; no year in the quote; the place could not be located, so it is listed, not drawn"
+    }
+   ]
+  }
+ ]
+}

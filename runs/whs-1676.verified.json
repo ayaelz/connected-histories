@@ -1,0 +1,443 @@
+[
+  {
+    "source_id": "whs-1676",
+    "target_id": "whs-1099",
+    "theme": "Pre-colonial African heritage and early human presence",
+    "summary": "Both sites reflect early human occupation and cultural development in South Africa, with Mapungubwe representing the Khoisan and early Bantu interactions, and the Nelson Mandela Legacy Sites reflecting the continuity of African resistance and identity through colonial and post-colonial periods.",
+    "claims": [
+      {
+        "text": "shared pre-colonial occupation by Khoisan and early Bantu groups",
+        "kind": "relation",
+        "place_ids": [
+          "whs-1676",
+          "whs-1099"
+        ],
+        "value": "Both sites are associated with pre-colonial South African societies, including Khoisan and early Bantu groups, as indicated by the -3000: Khoisan polity in both. Mapungubwe (whs-1099) is linked to early trade and settlement networks, while the Mandela Legacy Sites reflect the continuity of African resistance and governance traditions."
+      },
+      {
+        "text": "shared polity: -3000: Khoisan",
+        "kind": "polity",
+        "place_ids": [
+          "whs-1676",
+          "whs-1099"
+        ],
+        "value": "Both sites are associated with the Khoisan polity from -3000, indicating deep prehistoric human presence and cultural continuity."
+      },
+      {
+        "text": "shared country: South Africa",
+        "kind": "country",
+        "place_ids": [
+          "whs-1676",
+          "whs-1099"
+        ],
+        "value": "Both sites are located in South Africa, reflecting regional cultural and historical continuity."
+      }
+    ],
+    "verdict": "contradicted",
+    "results": [
+      {
+        "claim": {
+          "text": "shared pre-colonial occupation by Khoisan and early Bantu groups",
+          "kind": "relation",
+          "place_ids": [
+            "whs-1676",
+            "whs-1099"
+          ],
+          "value": "Both sites are associated with pre-colonial South African societies, including Khoisan and early Bantu groups, as indicated by the -3000: Khoisan polity in both. Mapungubwe (whs-1099) is linked to early trade and settlement networks, while the Mandela Legacy Sites reflect the continuity of African resistance and governance traditions."
+        },
+        "verdict": "unsupported",
+        "reason": "The evidence does not provide any direct information about shared pre-colonial occupation by Khoisan and early Bantu groups. While the text mentions the San (Khoisan people) and early Bantu-speakers in the region, it does not indicate any shared occupation or interaction between them prior to colonization. The passage describes separate groups (San and Bantu-speakers) with distinct movements and settlements, and notes that the San were driven off ancestral lands, but there is no evidence of shared occupation or coexistence.",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "shared polity: -3000: Khoisan",
+          "kind": "polity",
+          "place_ids": [
+            "whs-1676",
+            "whs-1099"
+          ],
+          "value": "Both sites are associated with the Khoisan polity from -3000, indicating deep prehistoric human presence and cultural continuity."
+        },
+        "verdict": "uncertain",
+        "reason": "Human Rights, Liberation and Reconciliation: Nelson Mandela Legacy Sites: value not in the expected form for a polity claim: 'Both sites are associated with the Khoisan polity from -3000, indicating deep prehistoric human presence and cultural continuity.'; Mapungubwe Cultural Landscape: value not in the expected form for a polity claim: 'Both sites are associated with the Khoisan polity from -3000, indicating deep prehistoric human presence and cultural continuity.'",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "shared country: South Africa",
+          "kind": "country",
+          "place_ids": [
+            "whs-1676",
+            "whs-1099"
+          ],
+          "value": "Both sites are located in South Africa, reflecting regional cultural and historical continuity."
+        },
+        "verdict": "contradicted",
+        "reason": "Human Rights, Liberation and Reconciliation: Nelson Mandela Legacy Sites: record says countries = South Africa; Mapungubwe Cultural Landscape: record says countries = South Africa",
+        "evidence": [
+          {
+            "source": "https://www.wikidata.org/wiki/Q65936861",
+            "quote": "Human Rights, Liberation and Reconciliation: Nelson Mandela Legacy Sites: countries = South Africa"
+          },
+          {
+            "source": "https://www.wikidata.org/wiki/Q1136251",
+            "quote": "Mapungubwe Cultural Landscape: countries = South Africa"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "source_id": "whs-1676",
+    "target_id": "whs-1545",
+    "theme": "Indigenous pastoral and cultural traditions of the Khoisan people",
+    "summary": "Both sites are linked to the Khoisan people, with Khomani Cultural Landscape representing contemporary pastoral practices and the Mandela Legacy Sites reflecting the legacy of African resistance and identity, rooted in pre-colonial traditions.",
+    "claims": [
+      {
+        "text": "shared polity: -3000: Khoisan",
+        "kind": "polity",
+        "place_ids": [
+          "whs-1676",
+          "whs-1545"
+        ],
+        "value": "Both sites are associated with the Khoisan polity from -3000, indicating shared ancestral and cultural roots."
+      },
+      {
+        "text": "shared country: South Africa",
+        "kind": "country",
+        "place_ids": [
+          "whs-1676",
+          "whs-1545"
+        ],
+        "value": "Both sites are located in South Africa, reflecting the continuity of indigenous pastoral and cultural practices."
+      },
+      {
+        "text": "shared traditional pastoral and cultural practices of Khoisan people",
+        "kind": "relation",
+        "place_ids": [
+          "whs-1676",
+          "whs-1545"
+        ],
+        "value": "Khomani Cultural Landscape reflects ongoing Khoisan pastoral traditions, while the Mandela Legacy Sites reflect the cultural memory and resistance rooted in pre-colonial African identities."
+      }
+    ],
+    "verdict": "contradicted",
+    "results": [
+      {
+        "claim": {
+          "text": "shared polity: -3000: Khoisan",
+          "kind": "polity",
+          "place_ids": [
+            "whs-1676",
+            "whs-1545"
+          ],
+          "value": "Both sites are associated with the Khoisan polity from -3000, indicating shared ancestral and cultural roots."
+        },
+        "verdict": "uncertain",
+        "reason": "Human Rights, Liberation and Reconciliation: Nelson Mandela Legacy Sites: value not in the expected form for a polity claim: 'Both sites are associated with the Khoisan polity from -3000, indicating shared ancestral and cultural roots.'; Khomani Cultural Landscape: value not in the expected form for a polity claim: 'Both sites are associated with the Khoisan polity from -3000, indicating shared ancestral and cultural roots.'",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "shared country: South Africa",
+          "kind": "country",
+          "place_ids": [
+            "whs-1676",
+            "whs-1545"
+          ],
+          "value": "Both sites are located in South Africa, reflecting the continuity of indigenous pastoral and cultural practices."
+        },
+        "verdict": "contradicted",
+        "reason": "Human Rights, Liberation and Reconciliation: Nelson Mandela Legacy Sites: record says countries = South Africa; Khomani Cultural Landscape: record says countries = South Africa",
+        "evidence": [
+          {
+            "source": "https://www.wikidata.org/wiki/Q65936861",
+            "quote": "Human Rights, Liberation and Reconciliation: Nelson Mandela Legacy Sites: countries = South Africa"
+          },
+          {
+            "source": "https://www.wikidata.org/wiki/Q33800328",
+            "quote": "Khomani Cultural Landscape: countries = South Africa"
+          }
+        ]
+      },
+      {
+        "claim": {
+          "text": "shared traditional pastoral and cultural practices of Khoisan people",
+          "kind": "relation",
+          "place_ids": [
+            "whs-1676",
+            "whs-1545"
+          ],
+          "value": "Khomani Cultural Landscape reflects ongoing Khoisan pastoral traditions, while the Mandela Legacy Sites reflect the cultural memory and resistance rooted in pre-colonial African identities."
+        },
+        "verdict": "unsupported",
+        "reason": "The provided evidence does not mention or address any shared traditional pastoral and cultural practices of the Khoisan people. The text discusses the ǀXam and ǂKhomani (San/Bushman) people, their languages, rock art, and historical displacement, but does not reference shared pastoral or cultural practices specifically.",
+        "evidence": []
+      }
+    ]
+  },
+  {
+    "source_id": "whs-1676",
+    "target_id": "whs-914",
+    "theme": "Transboundary conservation and shared wetland ecosystems",
+    "summary": "Both sites are located in shared wetland ecosystems spanning South Africa and Mozambique, reflecting transnational conservation efforts and ecological continuity.",
+    "claims": [
+      {
+        "text": "shared country: South Africa",
+        "kind": "country",
+        "place_ids": [
+          "whs-1676",
+          "whs-914"
+        ],
+        "value": "Both sites are in South Africa, with iSimangaliso extending into Mozambique."
+      },
+      {
+        "text": "shared ecosystem: wetland and biodiversity",
+        "kind": "relation",
+        "place_ids": [
+          "whs-1676",
+          "whs-914"
+        ],
+        "value": "Both sites are part of the same wetland and biodiversity network, supporting shared conservation and ecological significance."
+      },
+      {
+        "text": "shared inscribed year: 1999",
+        "kind": "inscribed_year",
+        "place_ids": [
+          "whs-1676",
+          "whs-914"
+        ],
+        "value": "Both were inscribed in 1999, indicating a shared recognition of ecological value."
+      }
+    ],
+    "verdict": "contradicted",
+    "results": [
+      {
+        "claim": {
+          "text": "shared country: South Africa",
+          "kind": "country",
+          "place_ids": [
+            "whs-1676",
+            "whs-914"
+          ],
+          "value": "Both sites are in South Africa, with iSimangaliso extending into Mozambique."
+        },
+        "verdict": "contradicted",
+        "reason": "Human Rights, Liberation and Reconciliation: Nelson Mandela Legacy Sites: record says countries = South Africa; iSimangaliso Wetland Park: record says countries = Mozambique, South Africa",
+        "evidence": [
+          {
+            "source": "https://www.wikidata.org/wiki/Q65936861",
+            "quote": "Human Rights, Liberation and Reconciliation: Nelson Mandela Legacy Sites: countries = South Africa"
+          },
+          {
+            "source": "https://www.wikidata.org/wiki/Q310719",
+            "quote": "iSimangaliso Wetland Park: countries = Mozambique, South Africa"
+          }
+        ]
+      },
+      {
+        "claim": {
+          "text": "shared ecosystem: wetland and biodiversity",
+          "kind": "relation",
+          "place_ids": [
+            "whs-1676",
+            "whs-914"
+          ],
+          "value": "Both sites are part of the same wetland and biodiversity network, supporting shared conservation and ecological significance."
+        },
+        "verdict": "supported",
+        "reason": "The evidence explicitly states that the iSimangaliso Wetland Park is recognized for its rich biodiversity, unique ecosystems, and natural beauty, directly supporting the claim of a shared ecosystem with high biodiversity.",
+        "evidence": [
+          {
+            "source": "https://en.wikipedia.org/wiki/ISimangaliso_Wetland_Park",
+            "quote": "The park was proclaimed a world heritage site because of the rich biodiversity, unique ecosystems and natural beauty occurring in a relatively small area."
+          }
+        ]
+      },
+      {
+        "claim": {
+          "text": "shared inscribed year: 1999",
+          "kind": "inscribed_year",
+          "place_ids": [
+            "whs-1676",
+            "whs-914"
+          ],
+          "value": "Both were inscribed in 1999, indicating a shared recognition of ecological value."
+        },
+        "verdict": "uncertain",
+        "reason": "Human Rights, Liberation and Reconciliation: Nelson Mandela Legacy Sites: value not in the expected form for a inscribed_year claim: 'Both were inscribed in 1999, indicating a shared recognition of ecological value.'; iSimangaliso Wetland Park: value not in the expected form for a inscribed_year claim: 'Both were inscribed in 1999, indicating a shared recognition of ecological value.'",
+        "evidence": []
+      }
+    ]
+  },
+  {
+    "source_id": "whs-1676",
+    "target_id": "whs-1723",
+    "theme": "Pleistocene human occupation and early modern human emergence",
+    "summary": "Both sites reflect early human presence in South Africa, with the Pleistocene occupation sites representing early Homo sapiens and the Mandela Legacy Sites reflecting the development of human rights and reconciliation in a post-colonial context.",
+    "claims": [
+      {
+        "text": "shared polity: -3000: Khoisan",
+        "kind": "polity",
+        "place_ids": [
+          "whs-1676",
+          "whs-1723"
+        ],
+        "value": "Both sites are linked to the Khoisan polity from -3000, indicating deep prehistoric human presence."
+      },
+      {
+        "text": "shared start year: prehistoric occupation",
+        "kind": "start_year",
+        "place_ids": [
+          "whs-1676",
+          "whs-1723"
+        ],
+        "value": "The Pleistocene occupation sites (whs-1723) and the Mandela Legacy Sites (whs-1676) both reflect human presence from prehistoric times, with the latter reflecting a modern political and social evolution."
+      },
+      {
+        "text": "shared relation: early human migration and cultural continuity",
+        "kind": "relation",
+        "place_ids": [
+          "whs-1676",
+          "whs-1723"
+        ],
+        "value": "Both sites reflect the continuity of early human occupation and cultural development, from the Pleistocene to the present."
+      }
+    ],
+    "verdict": "unsupported",
+    "results": [
+      {
+        "claim": {
+          "text": "shared polity: -3000: Khoisan",
+          "kind": "polity",
+          "place_ids": [
+            "whs-1676",
+            "whs-1723"
+          ],
+          "value": "Both sites are linked to the Khoisan polity from -3000, indicating deep prehistoric human presence."
+        },
+        "verdict": "uncertain",
+        "reason": "Human Rights, Liberation and Reconciliation: Nelson Mandela Legacy Sites: value not in the expected form for a polity claim: 'Both sites are linked to the Khoisan polity from -3000, indicating deep prehistoric human presence.'; The Emergence of Modern Humans: The Pleistocene occupation sites of South Africa: value not in the expected form for a polity claim: 'Both sites are linked to the Khoisan polity from -3000, indicating deep prehistoric human presence.'",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "shared start year: prehistoric occupation",
+          "kind": "start_year",
+          "place_ids": [
+            "whs-1676",
+            "whs-1723"
+          ],
+          "value": "The Pleistocene occupation sites (whs-1723) and the Mandela Legacy Sites (whs-1676) both reflect human presence from prehistoric times, with the latter reflecting a modern political and social evolution."
+        },
+        "verdict": "unsupported",
+        "reason": "Human Rights, Liberation and Reconciliation: Nelson Mandela Legacy Sites: no start year on record for Human Rights, Liberation and Reconciliation: Nelson Mandela Legacy Sites; The Emergence of Modern Humans: The Pleistocene occupation sites of South Africa: no start year on record for The Emergence of Modern Humans: The Pleistocene occupation sites of South Africa",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "shared relation: early human migration and cultural continuity",
+          "kind": "relation",
+          "place_ids": [
+            "whs-1676",
+            "whs-1723"
+          ],
+          "value": "Both sites reflect the continuity of early human occupation and cultural development, from the Pleistocene to the present."
+        },
+        "verdict": "unsupported",
+        "reason": "The provided evidence does not address the claim of a 'shared relation: early human migration and cultural continuity.' While the evidence discusses early human migration, anatomical modern humans, and genetic splits, it does not provide information on cultural continuity between early human populations or any direct link between migration and cultural continuity. Therefore, the claim is unsupported by the given passages.",
+        "evidence": []
+      }
+    ]
+  },
+  {
+    "source_id": "whs-1676",
+    "target_id": "whs-1265",
+    "theme": "Shared pre-colonial and colonial resistance and environmental resilience",
+    "summary": "Both sites reflect resilience of indigenous communities in the face of colonial and environmental pressures, with Richtersveld representing traditional pastoral resistance and the Mandela Legacy Sites reflecting post-colonial reconciliation.",
+    "claims": [
+      {
+        "text": "shared polity: -3000: Khoisan",
+        "kind": "polity",
+        "place_ids": [
+          "whs-1676",
+          "whs-1265"
+        ],
+        "value": "Both sites are associated with the Khoisan polity from -3000, indicating deep ancestral roots."
+      },
+      {
+        "text": "shared country: South Africa",
+        "kind": "country",
+        "place_ids": [
+          "whs-1676",
+          "whs-1265"
+        ],
+        "value": "Both are located in South Africa, reflecting regional cultural and environmental continuity."
+      },
+      {
+        "text": "shared relation: resistance to colonial and environmental degradation",
+        "kind": "relation",
+        "place_ids": [
+          "whs-1676",
+          "whs-1265"
+        ],
+        "value": "Richtersveld and the Mandela Legacy Sites both reflect indigenous resistance to colonial and environmental pressures, with the latter representing a political and social form of resistance."
+      }
+    ],
+    "verdict": "contradicted",
+    "results": [
+      {
+        "claim": {
+          "text": "shared polity: -3000: Khoisan",
+          "kind": "polity",
+          "place_ids": [
+            "whs-1676",
+            "whs-1265"
+          ],
+          "value": "Both sites are associated with the Khoisan polity from -3000, indicating deep ancestral roots."
+        },
+        "verdict": "uncertain",
+        "reason": "Human Rights, Liberation and Reconciliation: Nelson Mandela Legacy Sites: value not in the expected form for a polity claim: 'Both sites are associated with the Khoisan polity from -3000, indicating deep ancestral roots.'; Richtersveld: value not in the expected form for a polity claim: 'Both sites are associated with the Khoisan polity from -3000, indicating deep ancestral roots.'",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "shared country: South Africa",
+          "kind": "country",
+          "place_ids": [
+            "whs-1676",
+            "whs-1265"
+          ],
+          "value": "Both are located in South Africa, reflecting regional cultural and environmental continuity."
+        },
+        "verdict": "contradicted",
+        "reason": "Human Rights, Liberation and Reconciliation: Nelson Mandela Legacy Sites: record says countries = South Africa; Richtersveld: record says countries = South Africa",
+        "evidence": [
+          {
+            "source": "https://www.wikidata.org/wiki/Q65936861",
+            "quote": "Human Rights, Liberation and Reconciliation: Nelson Mandela Legacy Sites: countries = South Africa"
+          },
+          {
+            "source": "https://www.wikidata.org/wiki/Q1353565",
+            "quote": "Richtersveld: countries = South Africa"
+          }
+        ]
+      },
+      {
+        "claim": {
+          "text": "shared relation: resistance to colonial and environmental degradation",
+          "kind": "relation",
+          "place_ids": [
+            "whs-1676",
+            "whs-1265"
+          ],
+          "value": "Richtersveld and the Mandela Legacy Sites both reflect indigenous resistance to colonial and environmental pressures, with the latter representing a political and social form of resistance."
+        },
+        "verdict": "unsupported",
+        "reason": "The provided evidence does not address a 'shared relation: resistance to colonial and environmental degradation' in any explicit or implicit way. While the text mentions the Nama people's claim to traditional land, their transhumant lifestyle, and the conservation of the Richtersveld as a World Heritage Site, there is no mention of resistance to colonialism or environmental degradation as a shared relation. Therefore, the claim is unsupported by the evidence.",
+        "evidence": []
+      }
+    ]
+  }
+]

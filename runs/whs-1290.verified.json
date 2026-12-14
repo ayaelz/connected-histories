@@ -1,0 +1,632 @@
+[
+  {
+    "source_id": "whs-1290",
+    "target_id": "whs-631",
+    "theme": "Mesoamerican urban development and ceremonial architecture",
+    "summary": "Both sites reflect the evolution of Mesoamerican city-states and chiefdoms, with El Tajín representing early urban planning and monumental architecture during the 800–1500 CE period, linked to the broader cultural and political networks of pre-Columbian Mesoamerica.",
+    "claims": [
+      {
+        "text": "800: Mesoamerican city-states and chiefdoms",
+        "kind": "polity",
+        "place_ids": [
+          "whs-1290",
+          "whs-631"
+        ],
+        "value": "800"
+      },
+      {
+        "text": "1492: Mexihcah (Triple Alliance)",
+        "kind": "polity",
+        "place_ids": [
+          "whs-1290",
+          "whs-631"
+        ],
+        "value": "1492"
+      },
+      {
+        "text": "1500: Aztec Empire",
+        "kind": "polity",
+        "place_ids": [
+          "whs-1290",
+          "whs-631"
+        ],
+        "value": "1500"
+      },
+      {
+        "text": "1530: Viceroyalty of New Spain",
+        "kind": "polity",
+        "place_ids": [
+          "whs-1290",
+          "whs-631"
+        ],
+        "value": "1530"
+      },
+      {
+        "text": "shared religious and architectural styles",
+        "kind": "relation",
+        "place_ids": [
+          "whs-1290",
+          "whs-631"
+        ],
+        "value": "Both sites exhibit Mesoamerican ceremonial architecture, including stepped pyramids and intricate stonework, reflecting shared religious and cosmological traditions of the pre-Columbian era."
+      }
+    ],
+    "verdict": "unsupported",
+    "results": [
+      {
+        "claim": {
+          "text": "800: Mesoamerican city-states and chiefdoms",
+          "kind": "polity",
+          "place_ids": [
+            "whs-1290",
+            "whs-631"
+          ],
+          "value": "800"
+        },
+        "verdict": "uncertain",
+        "reason": "Monarch Butterfly Biosphere Reserve: value not in the expected form for a polity claim: '800'; El Tajín: value not in the expected form for a polity claim: '800'",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "1492: Mexihcah (Triple Alliance)",
+          "kind": "polity",
+          "place_ids": [
+            "whs-1290",
+            "whs-631"
+          ],
+          "value": "1492"
+        },
+        "verdict": "uncertain",
+        "reason": "Monarch Butterfly Biosphere Reserve: value not in the expected form for a polity claim: '1492'; El Tajín: value not in the expected form for a polity claim: '1492'",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "1500: Aztec Empire",
+          "kind": "polity",
+          "place_ids": [
+            "whs-1290",
+            "whs-631"
+          ],
+          "value": "1500"
+        },
+        "verdict": "uncertain",
+        "reason": "Monarch Butterfly Biosphere Reserve: value not in the expected form for a polity claim: '1500'; El Tajín: value not in the expected form for a polity claim: '1500'",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "1530: Viceroyalty of New Spain",
+          "kind": "polity",
+          "place_ids": [
+            "whs-1290",
+            "whs-631"
+          ],
+          "value": "1530"
+        },
+        "verdict": "uncertain",
+        "reason": "Monarch Butterfly Biosphere Reserve: value not in the expected form for a polity claim: '1530'; El Tajín: value not in the expected form for a polity claim: '1530'",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "shared religious and architectural styles",
+          "kind": "relation",
+          "place_ids": [
+            "whs-1290",
+            "whs-631"
+          ],
+          "value": "Both sites exhibit Mesoamerican ceremonial architecture, including stepped pyramids and intricate stonework, reflecting shared religious and cosmological traditions of the pre-Columbian era."
+        },
+        "verdict": "unsupported",
+        "reason": "The provided evidence does not mention any shared religious or architectural styles between different cultures or regions. While El Tajín discusses Mesoamerican architecture and religious practices (e.g., ballcourts, pyramids, and temples), and the Monarch Butterfly Biosphere Reserve mentions indigenous communities and traditional practices, there is no explicit reference to shared religious or architectural styles between these entities or groups. Therefore, the claim cannot be supported or contradicted based on the evidence.",
+        "evidence": []
+      }
+    ]
+  },
+  {
+    "source_id": "whs-1290",
+    "target_id": "whs-1534",
+    "theme": "Pre-Columbian agricultural and ecological knowledge",
+    "summary": "Both sites are located in central Mexico and reflect the long-standing agricultural and ecological practices of pre-Columbian societies, particularly the cultivation of maize and adaptation to local environments.",
+    "claims": [
+      {
+        "text": "800: Mesoamerican city-states and chiefdoms",
+        "kind": "polity",
+        "place_ids": [
+          "whs-1290",
+          "whs-1534"
+        ],
+        "value": "800"
+      },
+      {
+        "text": "1492: Ngi-iva (Popoloca)",
+        "kind": "polity",
+        "place_ids": [
+          "whs-1290",
+          "whs-1534"
+        ],
+        "value": "1492"
+      },
+      {
+        "text": "1500: Aztec Empire",
+        "kind": "polity",
+        "place_ids": [
+          "whs-1290",
+          "whs-1534"
+        ],
+        "value": "1500"
+      },
+      {
+        "text": "1530: Viceroyalty of New Spain",
+        "kind": "polity",
+        "place_ids": [
+          "whs-1290",
+          "whs-1534"
+        ],
+        "value": "1530"
+      },
+      {
+        "text": "shared agricultural practices and ecological adaptation",
+        "kind": "relation",
+        "place_ids": [
+          "whs-1290",
+          "whs-1534"
+        ],
+        "value": "Both sites reflect the traditional cultivation of maize and adaptation to local ecosystems, including water management and soil conservation, as practiced by pre-Columbian communities."
+      }
+    ],
+    "verdict": "unsupported",
+    "results": [
+      {
+        "claim": {
+          "text": "800: Mesoamerican city-states and chiefdoms",
+          "kind": "polity",
+          "place_ids": [
+            "whs-1290",
+            "whs-1534"
+          ],
+          "value": "800"
+        },
+        "verdict": "uncertain",
+        "reason": "Monarch Butterfly Biosphere Reserve: value not in the expected form for a polity claim: '800'; Tehuacán-Cuicatlán Biosphere Reserve: value not in the expected form for a polity claim: '800'",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "1492: Ngi-iva (Popoloca)",
+          "kind": "polity",
+          "place_ids": [
+            "whs-1290",
+            "whs-1534"
+          ],
+          "value": "1492"
+        },
+        "verdict": "uncertain",
+        "reason": "Monarch Butterfly Biosphere Reserve: value not in the expected form for a polity claim: '1492'; Tehuacán-Cuicatlán Biosphere Reserve: value not in the expected form for a polity claim: '1492'",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "1500: Aztec Empire",
+          "kind": "polity",
+          "place_ids": [
+            "whs-1290",
+            "whs-1534"
+          ],
+          "value": "1500"
+        },
+        "verdict": "uncertain",
+        "reason": "Monarch Butterfly Biosphere Reserve: value not in the expected form for a polity claim: '1500'; Tehuacán-Cuicatlán Biosphere Reserve: value not in the expected form for a polity claim: '1500'",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "1530: Viceroyalty of New Spain",
+          "kind": "polity",
+          "place_ids": [
+            "whs-1290",
+            "whs-1534"
+          ],
+          "value": "1530"
+        },
+        "verdict": "uncertain",
+        "reason": "Monarch Butterfly Biosphere Reserve: value not in the expected form for a polity claim: '1530'; Tehuacán-Cuicatlán Biosphere Reserve: value not in the expected form for a polity claim: '1530'",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "shared agricultural practices and ecological adaptation",
+          "kind": "relation",
+          "place_ids": [
+            "whs-1290",
+            "whs-1534"
+          ],
+          "value": "Both sites reflect the traditional cultivation of maize and adaptation to local ecosystems, including water management and soil conservation, as practiced by pre-Columbian communities."
+        },
+        "verdict": "unsupported",
+        "reason": "The provided evidence does not mention or support the claim of 'shared agricultural practices and ecological adaptation' in any direct or indirect way. While the text references traditional farming, crop cultivation, and sustainable forest exploitation in the Monarch Butterfly Biosphere Reserve, and notes biodiversity and agricultural practices in the Tehuacán-Cuicatlán Biosphere Reserve, there is no explicit mention of shared agricultural practices or ecological adaptation between regions or communities as implied by the claim. Thus, the claim is not supported by the evidence.",
+        "evidence": []
+      }
+    ]
+  },
+  {
+    "source_id": "whs-1290",
+    "target_id": "whs-815",
+    "theme": "Colonial-era social and religious institutions",
+    "summary": "Hospicio Cabañas reflects the colonial-era response to social welfare, particularly in the context of 18th–19th century Mexico, where religious and charitable institutions were established under the Viceroyalty of New Spain.",
+    "claims": [
+      {
+        "text": "1492: Coca",
+        "kind": "polity",
+        "place_ids": [
+          "whs-1290",
+          "whs-815"
+        ],
+        "value": "1492"
+      },
+      {
+        "text": "1530: Tecuexe",
+        "kind": "polity",
+        "place_ids": [
+          "whs-1290",
+          "whs-815"
+        ],
+        "value": "1530"
+      },
+      {
+        "text": "1600: Viceroyalty of New Spain",
+        "kind": "polity",
+        "place_ids": [
+          "whs-1290",
+          "whs-815"
+        ],
+        "value": "1600"
+      },
+      {
+        "text": "1650: Viceroyalty of New Spain",
+        "kind": "polity",
+        "place_ids": [
+          "whs-1290",
+          "whs-815"
+        ],
+        "value": "1650"
+      },
+      {
+        "text": "shared colonial-era social and religious functions",
+        "kind": "relation",
+        "place_ids": [
+          "whs-1290",
+          "whs-815"
+        ],
+        "value": "Hospicio Cabañas and the Monarch Butterfly Reserve both reflect colonial-era social structures and religious motivations, with the former serving as a charitable institution and the latter preserving ecological balance tied to indigenous knowledge."
+      }
+    ],
+    "verdict": "unsupported",
+    "results": [
+      {
+        "claim": {
+          "text": "1492: Coca",
+          "kind": "polity",
+          "place_ids": [
+            "whs-1290",
+            "whs-815"
+          ],
+          "value": "1492"
+        },
+        "verdict": "uncertain",
+        "reason": "Monarch Butterfly Biosphere Reserve: value not in the expected form for a polity claim: '1492'; Hospicio Cabañas: value not in the expected form for a polity claim: '1492'",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "1530: Tecuexe",
+          "kind": "polity",
+          "place_ids": [
+            "whs-1290",
+            "whs-815"
+          ],
+          "value": "1530"
+        },
+        "verdict": "uncertain",
+        "reason": "Monarch Butterfly Biosphere Reserve: value not in the expected form for a polity claim: '1530'; Hospicio Cabañas: value not in the expected form for a polity claim: '1530'",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "1600: Viceroyalty of New Spain",
+          "kind": "polity",
+          "place_ids": [
+            "whs-1290",
+            "whs-815"
+          ],
+          "value": "1600"
+        },
+        "verdict": "uncertain",
+        "reason": "Monarch Butterfly Biosphere Reserve: value not in the expected form for a polity claim: '1600'; Hospicio Cabañas: value not in the expected form for a polity claim: '1600'",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "1650: Viceroyalty of New Spain",
+          "kind": "polity",
+          "place_ids": [
+            "whs-1290",
+            "whs-815"
+          ],
+          "value": "1650"
+        },
+        "verdict": "uncertain",
+        "reason": "Monarch Butterfly Biosphere Reserve: value not in the expected form for a polity claim: '1650'; Hospicio Cabañas: value not in the expected form for a polity claim: '1650'",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "shared colonial-era social and religious functions",
+          "kind": "relation",
+          "place_ids": [
+            "whs-1290",
+            "whs-815"
+          ],
+          "value": "Hospicio Cabañas and the Monarch Butterfly Reserve both reflect colonial-era social structures and religious motivations, with the former serving as a charitable institution and the latter preserving ecological balance tied to indigenous knowledge."
+        },
+        "verdict": "unsupported",
+        "reason": "The provided evidence does not mention any shared colonial-era social and religious functions in relation to the Monarch Butterfly Biosphere Reserve or Hospicio Cabañas. While the text references colonial-era logging and some social functions like communal land use in the reserve, and mentions the founding of Hospicio Cabañas in 1810 with functions like hospital, orphanage, and almshouse, there is no explicit or implicit indication of shared colonial-era social and religious functions between the two sites or any such shared function being colonial in origin and socially/religiously significant. Thus, the claim is not supported by the evidence.",
+        "evidence": []
+      }
+    ]
+  },
+  {
+    "source_id": "whs-1290",
+    "target_id": "whs-415",
+    "theme": "Pre-Columbian religious and political networks",
+    "summary": "Both sites are tied to the Zapotec and Mixtec empires and reflect the religious and political influence of pre-Columbian Mesoamerican civilizations, particularly through the shared presence of Monte Albán and ceremonial centers.",
+    "claims": [
+      {
+        "text": "800: Mesoamerican city-states and chiefdoms",
+        "kind": "polity",
+        "place_ids": [
+          "whs-1290",
+          "whs-415"
+        ],
+        "value": "800"
+      },
+      {
+        "text": "1279: Zapotec Empire",
+        "kind": "polity",
+        "place_ids": [
+          "whs-1290",
+          "whs-415"
+        ],
+        "value": "1279"
+      },
+      {
+        "text": "1492: Ben 'Zaa/Binnizá/Mén Diiste/Bene Xhon (Zapoteco)",
+        "kind": "polity",
+        "place_ids": [
+          "whs-1290",
+          "whs-415"
+        ],
+        "value": "1492"
+      },
+      {
+        "text": "1500: Mixtec Empire",
+        "kind": "polity",
+        "place_ids": [
+          "whs-1290",
+          "whs-415"
+        ],
+        "value": "1500"
+      },
+      {
+        "text": "shared religious and political traditions",
+        "kind": "relation",
+        "place_ids": [
+          "whs-1290",
+          "whs-415"
+        ],
+        "value": "Both sites reflect the religious and political traditions of the Zapotec and Mixtec peoples, including ceremonial practices and the veneration of deities tied to agriculture and the afterlife."
+      }
+    ],
+    "verdict": "unsupported",
+    "results": [
+      {
+        "claim": {
+          "text": "800: Mesoamerican city-states and chiefdoms",
+          "kind": "polity",
+          "place_ids": [
+            "whs-1290",
+            "whs-415"
+          ],
+          "value": "800"
+        },
+        "verdict": "uncertain",
+        "reason": "Monarch Butterfly Biosphere Reserve: value not in the expected form for a polity claim: '800'; Historic Centre of Oaxaca and Archaeological Site of Monte Albán: value not in the expected form for a polity claim: '800'",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "1279: Zapotec Empire",
+          "kind": "polity",
+          "place_ids": [
+            "whs-1290",
+            "whs-415"
+          ],
+          "value": "1279"
+        },
+        "verdict": "uncertain",
+        "reason": "Monarch Butterfly Biosphere Reserve: value not in the expected form for a polity claim: '1279'; Historic Centre of Oaxaca and Archaeological Site of Monte Albán: value not in the expected form for a polity claim: '1279'",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "1492: Ben 'Zaa/Binnizá/Mén Diiste/Bene Xhon (Zapoteco)",
+          "kind": "polity",
+          "place_ids": [
+            "whs-1290",
+            "whs-415"
+          ],
+          "value": "1492"
+        },
+        "verdict": "uncertain",
+        "reason": "Monarch Butterfly Biosphere Reserve: value not in the expected form for a polity claim: '1492'; Historic Centre of Oaxaca and Archaeological Site of Monte Albán: value not in the expected form for a polity claim: '1492'",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "1500: Mixtec Empire",
+          "kind": "polity",
+          "place_ids": [
+            "whs-1290",
+            "whs-415"
+          ],
+          "value": "1500"
+        },
+        "verdict": "uncertain",
+        "reason": "Monarch Butterfly Biosphere Reserve: value not in the expected form for a polity claim: '1500'; Historic Centre of Oaxaca and Archaeological Site of Monte Albán: value not in the expected form for a polity claim: '1500'",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "shared religious and political traditions",
+          "kind": "relation",
+          "place_ids": [
+            "whs-1290",
+            "whs-415"
+          ],
+          "value": "Both sites reflect the religious and political traditions of the Zapotec and Mixtec peoples, including ceremonial practices and the veneration of deities tied to agriculture and the afterlife."
+        },
+        "verdict": "unsupported",
+        "reason": "The provided evidence does not mention or address shared religious and political traditions. The text discusses the Monarch Butterfly Biosphere Reserve and Monte Albán as archaeological sites, including their historical, cultural, and environmental contexts, but there is no information about shared religious or political traditions between groups or regions.",
+        "evidence": []
+      }
+    ]
+  },
+  {
+    "source_id": "whs-1290",
+    "target_id": "whs-135",
+    "theme": "Trans-Mesoamerican trade and colonial military networks",
+    "summary": "The Monarch Butterfly Reserve and the Panama fortifications are linked through the broader colonial-era trade and military networks of the Spanish Empire, particularly the Viceroyalty of New Spain and the Viceroyalty of Peru.",
+    "claims": [
+      {
+        "text": "1530: Viceroyalty of New Spain",
+        "kind": "polity",
+        "place_ids": [
+          "whs-1290",
+          "whs-135"
+        ],
+        "value": "1530"
+      },
+      {
+        "text": "1600: Viceroyalty of Peru",
+        "kind": "polity",
+        "place_ids": [
+          "whs-1290",
+          "whs-135"
+        ],
+        "value": "1600"
+      },
+      {
+        "text": "1715: Viceroyalty of Peru",
+        "kind": "polity",
+        "place_ids": [
+          "whs-1290",
+          "whs-135"
+        ],
+        "value": "1715"
+      },
+      {
+        "text": "1783: Viceroyalty of New Granada",
+        "kind": "polity",
+        "place_ids": [
+          "whs-1290",
+          "whs-135"
+        ],
+        "value": "1783"
+      },
+      {
+        "text": "shared colonial-era trade and military routes",
+        "kind": "relation",
+        "place_ids": [
+          "whs-1290",
+          "whs-135"
+        ],
+        "value": "Both sites are part of the Spanish colonial network, with the Panama fortifications protecting key trade and military routes between Mexico and South America, and the Monarch Butterfly Reserve reflecting ecological continuity across the isthmus."
+      }
+    ],
+    "verdict": "unsupported",
+    "results": [
+      {
+        "claim": {
+          "text": "1530: Viceroyalty of New Spain",
+          "kind": "polity",
+          "place_ids": [
+            "whs-1290",
+            "whs-135"
+          ],
+          "value": "1530"
+        },
+        "verdict": "uncertain",
+        "reason": "Monarch Butterfly Biosphere Reserve: value not in the expected form for a polity claim: '1530'; fortifications on the Caribbean Side of Panama: Portobelo-San Lorenzo: value not in the expected form for a polity claim: '1530'",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "1600: Viceroyalty of Peru",
+          "kind": "polity",
+          "place_ids": [
+            "whs-1290",
+            "whs-135"
+          ],
+          "value": "1600"
+        },
+        "verdict": "uncertain",
+        "reason": "Monarch Butterfly Biosphere Reserve: value not in the expected form for a polity claim: '1600'; fortifications on the Caribbean Side of Panama: Portobelo-San Lorenzo: value not in the expected form for a polity claim: '1600'",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "1715: Viceroyalty of Peru",
+          "kind": "polity",
+          "place_ids": [
+            "whs-1290",
+            "whs-135"
+          ],
+          "value": "1715"
+        },
+        "verdict": "uncertain",
+        "reason": "Monarch Butterfly Biosphere Reserve: value not in the expected form for a polity claim: '1715'; fortifications on the Caribbean Side of Panama: Portobelo-San Lorenzo: value not in the expected form for a polity claim: '1715'",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "1783: Viceroyalty of New Granada",
+          "kind": "polity",
+          "place_ids": [
+            "whs-1290",
+            "whs-135"
+          ],
+          "value": "1783"
+        },
+        "verdict": "uncertain",
+        "reason": "Monarch Butterfly Biosphere Reserve: value not in the expected form for a polity claim: '1783'; fortifications on the Caribbean Side of Panama: Portobelo-San Lorenzo: value not in the expected form for a polity claim: '1783'",
+        "evidence": []
+      },
+      {
+        "claim": {
+          "text": "shared colonial-era trade and military routes",
+          "kind": "relation",
+          "place_ids": [
+            "whs-1290",
+            "whs-135"
+          ],
+          "value": "Both sites are part of the Spanish colonial network, with the Panama fortifications protecting key trade and military routes between Mexico and South America, and the Monarch Butterfly Reserve reflecting ecological continuity across the isthmus."
+        },
+        "verdict": "unsupported",
+        "reason": "The provided evidence does not mention or imply any shared colonial-era trade and military routes between entities. While the text discusses Spanish colonial fortifications in Panama and their role in protecting transatlantic trade, and mentions the Monarch Butterfly Biosphere Reserve in Mexico, there is no explicit or implicit connection between these two locations regarding shared colonial-era trade and military routes. Therefore, the claim cannot be supported or contradicted by the evidence.",
+        "evidence": []
+      }
+    ]
+  }
+]
